@@ -82,10 +82,40 @@ Every line has a `role`. `npm run short -- lint SLUG` checks the rules below. `r
 | `promise` | — | Deprecated (lint warns). It gave the answer away at ~3 s in Wasseypur and Mughal-e-Azam. |
 | `reveal` (optional) | short | Punch line right after its fact beat; the headline swaps. |
 | `payoff` | short | Answers the exact hook question, in the last 3–5 s. Its still racks into focus. |
-| `loop` | short | Repeats the hook's key word. The hook frame returns, so the restart reads as one shot. |
+| `take` ×1 | one sentence | The owner's real opinion, first person, after the payoff. Adds no fact and needs no source. `approved: true` once the owner has picked or edited it. |
+| `loop` | short | The last line. Repeats the hook's key word (ending `echo`), or follows the script's `ending`. The hook frame returns, so the restart reads as one shot. |
 | `cta` (optional) | very short | Only after the loop. Prefer pinned comment/description. |
 
 **Hook → Setup → Tension → Payoff.** One question, answered last. Matched against Studio "stayed to watch" (Oct 2026): Sholay (57%), Interval (55%) and Nana Patekar (53%) follow it; Wasseypur (38%) leaked the answer in the promise, and Mughal-e-Azam (38%) and Coolie (32%) drifted off the question in the middle. Sources: [Subscribr](https://subscribr.ai/p/scripting-youtube-shorts-engagement), [OutlierKit](https://outlierkit.com/resources/youtube-script-template/), [SocialK](https://socialk.it/en/blog/tiktok-storytelling-guide) (practitioner guides, not controlled data).
+
+### Shapes, the take line and variety (12 Nov 2026)
+
+By November 2026 all 46 Shorts since 18 Oct had the same line order, 42 of 49 tension lines opened on "पर", every hook was a question, and no line was in the first person. YouTube does not monetise channels whose videos look "made with a template" or lack "the creator's original, authentic insights or perspective" ([channel monetization policies](https://support.google.com/youtube/answer/1311392)). The voice is in [channel-voice.md](channel-voice.md); the checks are in `src/collage/formats/shapes.ts`.
+
+A script opts in with `export const shape = '…'` (and optionally `export const ending = '…'`). Scripts without `shape` are linted as before.
+
+| Shape | Lines | Use it when |
+|---|---|---|
+| `question` | hook (a question the viewer cannot answer) → setup → tension → payoff → take → last line | The question is really open. Not for a yes/no question whose answer is "yes". |
+| `statement` | hook (the answer, as a fact) → setup (how) → tension (the catch) → payoff (what it means) → take → last line | The answer is "yes" or one big number. |
+| `versus` | hook (A against B) → setup (A) → tension (B) → payoff (what decides it) → take → last line | Clashes, comparisons, before and after. |
+| `story` | hook → setup (who wants what) → tension (but …) → tension (so …) → payoff → take → last line | One person and one decision. |
+| `myth` | hook (what everyone believes) → setup (why) → tension (what is wrong with it) → payoff (the real version) → take → last line | A well-known "fact" that is wrong or half true. |
+| `take` | hook → take (line 2) → setup → tension (the best argument against) → payoff (why the take stands) → last line (ask) | The opinion is the Short. |
+
+| Ending | Last line |
+|---|---|
+| `echo` (default) | Repeats the hook. |
+| `ask` | A question to the viewer that the comments can answer. |
+| `twist` | One more sourced fact that changes how the payoff reads (needs `source`). |
+| `tease` | Points at a related Short. |
+
+- **Each line causes the next.** "But" or "therefore" must be true between two lines, not just written. With a shape, lint no longer asks for a turn word; `/review-short` checks the logic.
+- **The take.** One `take` line per Short. Claude offers options from the owner's views; the owner picks or rewrites one; then `approved: true`. `voice --elevenlabs` refuses to run before that. In the plan, `take: {lines: ['take'], headline: …}` gives it its own beat with a "My take" kicker (`after: 'hook'` for shape `take`). With an ending other than `echo`, set `loop.headline` so the returning hook frame shows the new line.
+- **Voice checks.** Emoji, cringe phrases, politics/religion words, more than two hedged lines, "idiots" more than once or in the hook, more than one signature phrase.
+- **Variety.** `npm run short -- variety [SLUG]` prints shape, hook type, turn word, payoff opener, ending and voice arc of the last ten Shorts. Lint warns when a new script repeats the shape of either of the last two, the ending or payoff opener of the last one, the voice arc of either of the last two, or a turn word or hook type three times running. Direct each line's `delivery.emotion` for what it says, not for its role.
+- **Voice.** `voice SLUG --elevenlabs --voice clone` uses the owner's cloned voice.
+- `docs/uploads.csv` has a `shape` column (`facts` is the pre-18 Oct list shape). Compare results by shape before changing the mix.
 
 Target 28–36 s total (lint warns over 36). The voice starts 0.1 s in (`LEAD_IN` in `src/collage/timeline.ts`). Picture changes every 2–4 s; new beat every 5–9 s. On-screen headlines add a label, name or number; they never repeat the caption.
 
@@ -146,6 +176,7 @@ Plan options for a livelier beat (`src/collage/formats/FunFactsShort.tsx`):
 | `still.width`, `still.aspect`, `still.push` | Print size, crop ratio and slow-push range. Prints of ~860–980 px fill the frame; a small print over empty space looks unfinished. |
 | `hook.blur` | Default 0. Channel rule: the hook (first) image is always sharp, so don't blur it. |
 | `cuts: [{word, line?, src, …, offset?, tilt?, replace?}]` | Another print drops in when `word` is spoken. `replace: true` takes the previous print away; otherwise it stacks. Use it so a 7–9 s beat changes picture every 2–4 s. |
+| `hook.cuts: [{word, line?, src, …, tilt?}]` | Design v2. Each print replaces the hook still when `word` is spoken, so the opening is not one held picture. The loop beat shows `hook.still` again. |
 | `pop: {word, line?, text}` | Short stamp (number, label) on a spoken word. |
 
 Prints hold until the next beat starts, so a directed pause never shows an empty frame.
@@ -175,6 +206,8 @@ Pick anchor words early in the line for `number` and `ticket`; a figure that lan
 - **Honorific.** `export const honorific = true` in `script.ts` flags singular verbs (गया, था, रहा, करता …) for a Short about a real person who should be spoken of respectfully.
 - **Stills ledger.** Every plan still must be in `stills.json` (error). A tag year that is missing from the ledger label is flagged, so check the photo's own date.
 - **Static beats.** A beat of more than ~6 s with one still and no `cuts`, `pop` or `reveal` is flagged.
+- **Static hook.** A v2 hook of more than ~3 s with one still and no hook `cuts`, `pop` or `react` is flagged.
+- **Shape, take, voice, variety.** For scripts that export `shape`; see "Shapes, the take line and variety".
 
 Lint cannot hear the line. Still read every line aloud for collocations ("सूखे farmers" means dry farmers), ambiguity and tone, and open every contact sheet.
 

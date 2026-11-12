@@ -325,11 +325,20 @@ function Hook2({plan, pal, c, from, settle = false}: BeatProps & {plan: FunFacts
   const {hook} = plan;
   const at = settle ? -30 : -20;
   const out = settle ? undefined : L(c.end(hook.lines[hook.lines.length - 1]));
+  // Cuts swap the print on spoken words, so the first seconds are not one held picture. The loop beat keeps the first still.
+  const cuts = settle ? [] : hook.cuts ?? [];
+  const cutAt = cuts.map((cut) => L(c.word(cut.line ?? hook.lines[0], cut.word)));
   return (
     <AbsoluteFill>
       {!settle && <Kicker2 text={plan.kicker ?? 'Did you know?'} pal={pal} at={0} exit={36} />}
-      <Headline2 text={hook.headline} accent={hook.accent} pal={pal} at={at} exit={out} size={100} />
-      {hook.still && <At top={540}><FilmStill {...fit(hook.still, 960, 800)} at={at} exit={out} tilt={-1} credit={undefined} film={undefined} year={undefined} /></At>}
+      <Headline2 text={settle && plan.loop.headline ? plan.loop.headline : hook.headline} accent={settle && plan.loop.headline ? plan.loop.accent : hook.accent} pal={pal} at={at} exit={out} size={100} />
+      {hook.still && <At top={540}><FilmStill {...fit(hook.still, 960, 800)} at={at} exit={cutAt.length ? cutAt[0] + 4 : out} tilt={-1} credit={undefined} film={undefined} year={undefined} /></At>}
+      {cuts.map((cut, i) => (
+        <At key={i} top={540}>
+          <FilmStill {...fit(cut, 960, 800)} at={cutAt[i]} exit={i + 1 < cutAt.length ? cutAt[i + 1] + 4 : out} tilt={cut.tilt ?? (i % 2 ? -1.5 : 1.5)} credit={undefined} film={undefined} year={undefined} />
+          <Sfx at={cutAt[i]} src="shutter.wav" volume={0.3} />
+        </At>
+      ))}
       <Pop2 pop={hook.pop} c={c} from={from} fallbackLine={hook.lines[0]} pal={pal} />
       {!settle && <Cameo react={hook.react} c={c} from={from} fallbackLine={hook.lines[0]} />}
       {!settle && <Sfx at={0} src="riser.wav" volume={0.3} />}
@@ -337,11 +346,12 @@ function Hook2({plan, pal, c, from, settle = false}: BeatProps & {plan: FunFacts
   );
 }
 
-function Payoff2({plan, pal, c, from, to}: BeatProps & {plan: FunFactsPlan; pal: Palette}) {
+/** The payoff beat. The take beat reuses it (`beat`, with a kicker) so the opinion gets its own picture change. */
+function Payoff2({plan, pal, c, from, to, beat, kicker}: BeatProps & {plan: FunFactsPlan; pal: Palette; beat?: FunFactsPlan['payoff']; kicker?: string}) {
   const frame = useCurrentFrame();
   const L = local(from);
-  const {payoff} = plan;
-  const still = payoff.still ?? plan.hook.still;
+  const payoff = beat ?? plan.payoff;
+  const still = payoff.still ?? plan.payoff.still ?? plan.hook.still;
   const end = L(c.end(payoff.lines[0]));
   // A short rack focus on the answer still; the hook itself is never blurred.
   const focus = interpolate(frame, [4, 18], [10, 0], clamp);
@@ -350,6 +360,7 @@ function Payoff2({plan, pal, c, from, to}: BeatProps & {plan: FunFactsPlan; pal:
   const firstOut = cutAt.length ? cutAt[0] + 4 : end;
   return (
     <Enter2 kind="static">
+      {kicker && <Kicker2 text={kicker} pal={pal} at={0} exit={end} />}
       <Headline2 text={payoff.headline} accent={payoff.accent} pal={pal} exit={end} />
       {still && <At top={540}><FilmStill {...fit(still, 960, 800)} at={-12} exit={firstOut} blur={focus} tilt={-1} duration={to - from} /></At>}
       {payoff.cuts?.map((cut, i) => (
@@ -368,6 +379,8 @@ function Payoff2({plan, pal, c, from, to}: BeatProps & {plan: FunFactsPlan; pal:
 export function funFactsV2(plan: FunFactsPlan): React.FC<ShortProps> {
   const pal = paletteOf(plan);
   const bg = <Backdrop2 pal={pal} />;
+  const {take} = plan;
+  const takeBeat = take ? [{first: take.lines[0], render: (p: BeatProps) => <>{bg}<Payoff2 {...p} plan={plan} pal={pal} beat={take} kicker={take.kicker ?? 'My take'} /></>}] : [];
   const FunFactsV2 = (props: ShortProps) => (
     <ShortShell
       {...props}
@@ -379,8 +392,10 @@ export function funFactsV2(plan: FunFactsPlan): React.FC<ShortProps> {
       lead={3}
       beats={[
         {first: plan.hook.lines[0], render: (p) => <>{bg}<Hook2 {...p} plan={plan} pal={pal} /></>},
+        ...(take?.after === 'hook' ? takeBeat : []),
         ...plan.facts.map((fact, i) => ({first: fact.lines[0], render: (p: BeatProps) => <>{bg}<Fact2 {...p} fact={fact} index={i} pal={pal} /></>})),
         {first: plan.payoff.lines[0], render: (p) => <>{bg}<Payoff2 {...p} plan={plan} pal={pal} /></>},
+        ...(take?.after !== 'hook' ? takeBeat : []),
         {first: plan.loop.lines[0], render: (p) => <>{bg}<Hook2 {...p} plan={plan} pal={pal} settle /></>},
       ]}
     />

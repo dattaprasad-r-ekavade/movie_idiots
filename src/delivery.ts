@@ -4,7 +4,7 @@
 // Windows speech rate. Pauses and music moves are applied by the edit, not the voice.
 
 export type Mood = 'neutral' | 'excited' | 'curious' | 'serious' | 'punch' | 'hushed' | 'deadpan' | 'warm';
-export type Role = 'hook' | 'setup' | 'tension' | 'promise' | 'fact' | 'reveal' | 'payoff' | 'loop' | 'cta';
+export type Role = 'hook' | 'setup' | 'tension' | 'promise' | 'fact' | 'reveal' | 'payoff' | 'take' | 'loop' | 'cta';
 
 export type Delivery = {
   mood?: Mood;
@@ -50,6 +50,8 @@ export const ROLE_DELIVERY: Record<Role, Delivery> = {
   reveal: {mood: 'punch', pause: 0.25},
   // No music drop by default: in tight 30 s Shorts it read as the track cutting out (owner, Oct 2026).
   payoff: {mood: 'serious', pause: 0.45},
+  // The owner's opinion: a person talking, not a narrator. Direct each take for what it says.
+  take: {mood: 'warm', pause: 0.2},
   loop: {mood: 'curious', music: 'swell'},
   cta: {mood: 'warm'},
 };

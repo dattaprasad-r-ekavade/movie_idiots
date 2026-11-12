@@ -3,13 +3,14 @@ description: Review and fix a Short's Hinglish script (grammar, tone) and its vi
 argument-hint: <slug> [notes]
 ---
 
-Review the Short `$ARGUMENTS` in `src/collage/shorts/<slug>/script.ts`, fix what fails, and report what changed. Follow CLAUDE.md and `docs/collage-shorts.md` ("Script and design review").
+Review the Short `$ARGUMENTS` in `src/collage/shorts/<slug>/script.ts`, fix what fails, and report what changed. Follow CLAUDE.md, `docs/channel-voice.md` and `docs/collage-shorts.md` ("Shapes, the take line and variety", "Script and design review").
 
 ## 1. Automated checks
 
 ```bash
 npm run short -- lint <slug>     # structure, sources, grammar, honorific, stills ledger, static beats
 npm run short -- say <slug>      # Devanagari the voice will read; fix every [guessing: …]
+npm run short -- variety <slug>  # what this script repeats from the Shorts before it
 ```
 
 Treat every warning as a question to answer, not noise. Errors block `render`.
@@ -25,9 +26,14 @@ Read each line's `text` out loud as a friend would say it, then check:
 - **Hinglish, not textbook Hindi.** Lint flags formal words; also avoid translated phrases ("मेरी कसौटी").
 - **Unambiguous.** "पहले film के लिए…" can read as "first film". Reorder until there is one reading.
 - **Claims still match `sources`.** Rewording must not add a number, quote or detail the source does not say.
-- **Hook ≤ 10 words, loop echoes the hook**, and the loop flows into the hook on replay.
+- **Hook ≤ 10 words.** The last line follows the script's `ending`; with `echo` it flows into the hook on replay.
+- **But / therefore.** Say "but" or "therefore" between each pair of lines. If only "and then" fits, the second line is a side fact: cut it or find the line that the first one causes. A tension line whose "पर" hides the answer or a side fact fails.
+- **Does it sound like one person?** Read it against `docs/channel-voice.md`: an average fan with insider knowledge, plain words, then one detail a fan would not know. A script where every line could be a news-wire sentence fails, even when lint is clean.
+- **The take.** One first-person line of the owner's own opinion, no new fact. If it is not `approved: true`, offer two or three options from the owner's views and stop for their choice. Never write the opinion for them.
+- **Limits.** No politics, no religion, no emojis, nothing vulgar or cheap. Roast the film, the numbers and the decision; never a person's body, family or private life, and never with a fact the sources do not state.
+- **Not the last Short again.** Different shape from the last two Shorts, a different ending from the last one, and voice directions written for these lines.
 - **A name everyone knows, in the first second.** The hook line, the headline and the first image all show a famous film, star or character (Gabbar, Nana Patekar, Wasseypur, Coolie). Hooks that open on something unnamed or obscure ("1930s की star", "पहली talking film", "Cannes hit", "Masterpiece") stalled at 30–250 views on this channel. If the subject is obscure, anchor it to a famous one ("Sholay से 40 साल पहले…").
-- **Short.** 28–40 s total. Promise under 3 s, or drop it.
+- **Short.** 28–36 s total. No promise line.
 
 Update the `en` line too when the meaning changes.
 

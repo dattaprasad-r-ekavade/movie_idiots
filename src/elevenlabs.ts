@@ -68,6 +68,9 @@ export async function resolveElevenLabsVoice() {
   return cachedVoiceId=ranked.voice_id;
 }
 
+/** The owner's cloned voice: the Road to Doomsday narrator, and Shorts voiced with `--voice clone`. */
+export const OWNER_VOICE='4eWuX5lSP750ilFG3O3o';
+
 /** Default voice model. Shorts voiced with eleven_v3 sounded AI-like and collapsed to 1-2 views (Oct 2026); v4 is the house model. */
 export const DEFAULT_ELEVENLABS_MODEL='eleven_v4';
 /** Model for this run: `ELEVENLABS_MODEL_ID` overrides the default. */

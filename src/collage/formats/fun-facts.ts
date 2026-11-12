@@ -14,14 +14,19 @@
 //   fact     Legacy role (counts as a fact beat). `reveal` may follow any fact beat for the punch.
 //   promise  Deprecated: in channel data it leaked the answer at ~3 s (Wasseypur, Mughal-e-Azam).
 //   payoff   The answer to the exact hook question, in the last 3–5 s.
-//   loop     Last line echoes the hook's words so the restart feels like a continuation.
+//   take     One first-person line of the owner's real opinion, after the payoff. Adds no fact, needs no source.
+//   loop     The last line. It echoes the hook's words unless the script's `ending` says otherwise.
 //   cta      Optional, very short, and only after the loop; prefer the pinned comment/description.
 //
 // Target 28–36 s. Visual change every 2–4 s, a new beat every 5–9 s.
+//
+// That order is one shape of six. A script that exports `shape` (./shapes.ts) is also checked for its
+// shape, its take line, the channel voice, and (in `short lint`) against the Shorts made just before it.
 import {estimateDuration, LEAD_IN, LINE_GAP, type LineRole, type ScriptLine} from '../timeline';
 import {toSpoken} from '../../speech';
 import {SOUNDS} from '../../delivery';
 import type {FunFactsPlan, StillRef} from './FunFactsShort';
+import {lintShape, lintVoice, type Ending, type ShapeId} from './shapes';
 
 // Formal/textbook words that make a Short sound like a news bulletin, with what people say.
 export const PURIST: Record<string, string> = {
@@ -71,6 +76,12 @@ export type LintOptions = {
   honorific?: boolean;
   /** A tribute or tragedy: no mascot cameos. */
   tribute?: boolean;
+  /** The script's shape (./shapes.ts). Set: the shape, take and channel-voice checks run too. */
+  shape?: ShapeId;
+  /** How the last line ends the Short (default `echo`). */
+  ending?: Ending;
+  /** Other viewer-facing text checked for the channel voice: title, description. */
+  text?: Record<string, string | undefined>;
 };
 
 /** Grammar checks for one line: verbless fact clauses, bare English verbs, and honorific agreement. */
@@ -96,7 +107,9 @@ export function lintGrammar(line: ScriptLine, options: LintOptions = {}): Issue[
   return issues;
 }
 
-export function lintFunFacts(lines: ScriptLine[], sources: {url: string}[], lexicon: Record<string, string> = {}, options: LintOptions = {}): Issue[] {
+export function lintFunFacts(all: ScriptLine[], sources: {url: string}[], lexicon: Record<string, string> = {}, options: LintOptions = {}): Issue[] {
+  // The take is an opinion, not a story beat: the structure checks run without it.
+  const lines = all.filter((l) => l.role !== 'take');
   const issues: Issue[] = [];
   const err = (message: string, line?: string) => issues.push({level: 'error', line, message});
   const warn = (message: string, line?: string) => issues.push({level: 'warn', line, message});
@@ -112,7 +125,7 @@ export function lintFunFacts(lines: ScriptLine[], sources: {url: string}[], lexi
     if (words(hook.text).length > 10 || secs > 4) warn(`Hook runs ~${secs.toFixed(1)} s; land it in about 3 s (≤ 10 words)`, hook.id);
     // Whole words only: "Hindi…" or "Highest…" is not a greeting.
     if (/^(?:नमस्ते|hello|hi|दोस्तों|आज हम|welcome)(?![\p{L}\p{M}])/iu.test(hook.text.trim())) err('Hook opens with a greeting/intro; open on the fact', hook.id);
-    if (!/[?…]|\.\.\.|\d/.test(hook.text)) warn('Hook has no question, number or trailing tease; make it specific and open a loop', hook.id);
+    if (!options.shape && !/[?…]|\.\.\.|\d/.test(hook.text)) warn('Hook has no question, number or trailing tease; make it specific and open a loop', hook.id);
   }
   if (of('hook').length > 2) warn('More than two hook lines; the hook is one breath');
   for (const p of of('promise')) warn('Drop the promise line: in channel data it gave the answer away by ~3 s. Open with a setup fact instead', p.id);
@@ -123,7 +136,7 @@ export function lintFunFacts(lines: ScriptLine[], sources: {url: string}[], lexi
   if (facts.length < minFacts || facts.length > maxFacts) err(`Use ${minFacts}–${maxFacts} fact beats${story ? ' (setup + tension)' : ''} (found ${facts.length})`);
   const lastFact = Math.max(...FACT_ROLES.map((r) => roles.lastIndexOf(r)));
   if (!of('payoff').length) err('Add a payoff line that closes the hook');
-  if (!of('loop').length) err('Add a loop line that echoes the hook');
+  if (!of('loop').length) err('Add a loop line (the last line; it echoes the hook unless `ending` says otherwise)');
   if (roles.lastIndexOf('payoff') >= 0 && roles.lastIndexOf('payoff') < lastFact) err('Payoff must come after the last fact');
   const loopAt = roles.indexOf('loop');
   if (loopAt >= 0 && lines.slice(loopAt + 1).some((l) => l.role !== 'cta')) err('Only a cta may follow the loop');
@@ -136,7 +149,8 @@ export function lintFunFacts(lines: ScriptLine[], sources: {url: string}[], lexi
     if (roles[1] !== 'setup') warn('The line after the hook should be the setup (one line of context)', lines[1]?.id);
     if (of('setup').length > 1) warn('One setup line; move the rest into tension or cut it');
     if (!of('tension').length) err('Add a tension line: the obstacle or turn that keeps the question open');
-    for (const t of of('tension')) if (!TURN.test(t.text)) warn('Tension line has no turn (पर / लेकिन / फिर भी / मना / नहीं); make the obstacle explicit', t.id);
+    // With a shape, the turn is judged in review (but / therefore), not by a keyword: the keyword rule gave 42 of 49 lines opening on "पर".
+    if (!options.shape) for (const t of of('tension')) if (!TURN.test(t.text)) warn('Tension line has no turn (पर / लेकिन / फिर भी / मना / नहीं); make the obstacle explicit', t.id);
   } else if (!facts.slice(1).some((l) => TURN.test(l.text)))
     warn('No turn in the middle (पर / लेकिन / फिर भी / मना). Use roles setup → tension and put an obstacle before the payoff');
   const payoff = of('payoff')[0];
@@ -149,7 +163,7 @@ export function lintFunFacts(lines: ScriptLine[], sources: {url: string}[], lexi
   }
 
   const loop = of('loop')[0];
-  if (hook && loop) {
+  if (hook && loop && (options.ending ?? 'echo') === 'echo') {
     const hookWords = new Set(words(hook.text).map(stem).filter((w) => [...w].length > 2));
     const shared = words(loop.text).map(stem).filter((w) => hookWords.has(w));
     if (!shared.length) warn('Loop line shares no key word with the hook; echo the hook so the restart lands', loop.id);
@@ -160,13 +174,13 @@ export function lintFunFacts(lines: ScriptLine[], sources: {url: string}[], lexi
     if (!refs.length) err('Fact needs a source index', l.id);
     for (const r of refs) if (!sources[r]) err(`Source ${r} does not exist`, l.id);
   }
-  for (const l of lines) {
+  for (const l of all) {
     const secs = estimateDuration(l.text);
     if (secs > 9) warn(`~${secs.toFixed(1)} s in one line; split it so the picture can change`, l.id);
     const spoken = toSpoken(l.text, l.say, lexicon);
     if (spoken.unknown.length) warn(`Voice will guess at: ${spoken.unknown.join(', ')}. Add to LEXICON or set \`say\``, l.id);
   }
-  for (const l of lines) {
+  for (const l of all) {
     if (l.text.includes('|') || l.say?.includes('|')) err('Use "." as the sentence mark, never "|"', l.id);
     if (l.text.includes('।')) warn('Use "." instead of "।" (shown as is, read as a full stop)', l.id);
     if (!l.en) warn('No English draft (en). Write the line in English first, then translate to Hinglish', l.id);
@@ -179,10 +193,11 @@ export function lintFunFacts(lines: ScriptLine[], sources: {url: string}[], lexi
       if (!SOUNDS.includes(s.sound)) err(`Unknown sound ${s.sound}; use one of ${SOUNDS.join(', ')}`, l.id);
     }
   }
-  const total = lines.reduce((n, l) => n + estimateDuration(l.text) + LINE_GAP, LEAD_IN);
+  const total = all.reduce((n, l) => n + estimateDuration(l.text) + LINE_GAP, LEAD_IN);
   // Channel data (Oct 2026): 28–32 s Shorts held 45–59% viewed; 42–47 s ones held 34–53%.
   if (total > 36) warn(`Estimated ${total.toFixed(0)} s; this channel's best Shorts run 28–32 s. Cut a side fact or tighten lines`);
   if (total < 20) warn(`Estimated ${total.toFixed(0)} s; too thin for 3+ facts`);
+  if (options.shape) issues.push(...lintShape(all, options.shape, options.ending), ...lintVoice(all, options.text));
   return issues;
 }
 
@@ -218,7 +233,11 @@ export function lintPlan(plan: FunFactsPlan, lines: ScriptLine[], ledger: Ledger
     if (word !== undefined && !line.text.split(/\s+/).some((w) => w.includes(word)))
       issues.push({level: 'error', line: where, message: `${what} word "${word}" is not in line "${lineId}"`});
   };
-  const beats: {lines: string[]; pop?: {line?: string; word: string}}[] = [plan.hook, ...plan.facts, plan.payoff, plan.loop];
+  const beats: {lines: string[]; pop?: {line?: string; word: string}}[] = [plan.hook, ...plan.facts, plan.payoff, ...(plan.take ? [plan.take] : []), plan.loop];
+  const takeLine = lines.find((l) => l.role === 'take');
+  if (takeLine && !beats.some((b) => b.lines.includes(takeLine.id)))
+    issues.push({level: 'warn', line: takeLine.id, message: 'The take line is in no beat of the plan; add `take: {lines: [\'' + takeLine.id + '\'], headline: …}` so the picture changes when the opinion starts'});
+  if (plan.take && plan.design !== 'v2') issues.push({level: 'warn', line: plan.take.lines[0], message: 'The `take` beat is drawn in design v2 only'});
   for (const b of beats) for (const id of b.lines) anchor(id, undefined, b.lines[0] ?? id, 'Plan');
   for (const b of beats) if (b.pop) anchor(b.pop.line ?? b.lines[0], b.pop.word, b.lines[0], 'pop');
   for (const fact of plan.facts) {
@@ -229,13 +248,29 @@ export function lintPlan(plan: FunFactsPlan, lines: ScriptLine[], ledger: Ledger
     }
   }
   // Every ledger entry is credited in the description; an unused one credits an image the video never shows.
-  const used = new Set([plan.hook.still?.src, plan.payoff.still?.src, ...(plan.payoff.cuts ?? []).map((c) => c.src), ...plan.facts.flatMap((f) => [f.still?.src, f.versus?.top.src, f.versus?.bottom.src, ...(f.cuts ?? []).map((c) => c.src)])].filter(Boolean));
+  const used = new Set([plan.hook.still?.src, ...(plan.hook.cuts ?? []).map((c) => c.src), plan.payoff.still?.src, ...(plan.payoff.cuts ?? []).map((c) => c.src), plan.take?.still?.src, ...(plan.take?.cuts ?? []).map((c) => c.src), ...plan.facts.flatMap((f) => [f.still?.src, f.versus?.top.src, f.versus?.bottom.src, ...(f.cuts ?? []).map((c) => c.src)])].filter(Boolean));
   for (const e of ledger) if (!used.has(e.file)) issues.push({level: 'warn', message: `${e.file} is in stills.json but not used in the plan; remove it so the description does not credit it`});
   check(plan.hook.still, plan.hook.lines[0]);
+  for (const cut of plan.hook.cuts ?? []) {
+    anchor(cut.line ?? plan.hook.lines[0], cut.word, plan.hook.lines[0], 'hook cut');
+    check(cut, plan.hook.lines[0]);
+  }
+  if (plan.hook.cuts?.length && plan.design !== 'v2') issues.push({level: 'warn', line: plan.hook.lines[0], message: 'Hook `cuts` are drawn in design v2 only; set `design: \'v2\'` or remove them'});
+  // The same rule as the fact beats, for the seconds where the viewer decides to stay: one held picture is a slide.
+  const hookSecs = plan.hook.lines.reduce((n, id) => n + estimateDuration(byId.get(id)?.text ?? ''), 0);
+  if (plan.design === 'v2' && hookSecs > 3 && !plan.hook.cuts?.length && !plan.hook.pop && !plan.hook.react)
+    issues.push({level: 'warn', line: plan.hook.lines[0], message: `~${hookSecs.toFixed(1)} s hook on one still with nothing else changing; add a hook \`cuts\` print or a \`pop\` on a spoken word`});
   check(plan.payoff.still, plan.payoff.lines[0]);
   for (const cut of plan.payoff.cuts ?? []) {
     anchor(cut.line ?? plan.payoff.lines[0], cut.word, plan.payoff.lines[0], 'payoff cut');
     check(cut, plan.payoff.lines[0]);
+  }
+  if (plan.take) {
+    check(plan.take.still, plan.take.lines[0]);
+    for (const cut of plan.take.cuts ?? []) {
+      anchor(cut.line ?? plan.take.lines[0], cut.word, plan.take.lines[0], 'take cut');
+      check(cut, plan.take.lines[0]);
+    }
   }
   // On-screen grammar: the hook headline is the first thing a viewer reads, and a question without a
   // verb ("Mr. India / Amitabh की?") reads as broken Hindi. Labels and answers ("Danny / Denzongpa") are fine.
@@ -244,6 +279,7 @@ export function lintPlan(plan: FunFactsPlan, lines: ScriptLine[], ledger: Ledger
     [plan.hook.headline, plan.hook.lines[0], true],
     ...plan.facts.flatMap((f) => [[f.headline, f.lines[0], false], ...(f.reveal ? [[f.reveal.headline, f.lines[0], false]] : [])] as [string, string, boolean][]),
     [plan.payoff.headline, plan.payoff.lines[0], false],
+    ...(plan.take ? [[plan.take.headline, plan.take.lines[0], false] as [string, string, boolean]] : []),
   ];
   for (const [text, where, isHook] of headlines) {
     if (hasVerb(text)) continue;
@@ -251,7 +287,7 @@ export function lintPlan(plan: FunFactsPlan, lines: ScriptLine[], ledger: Ledger
     if (isHook) issues.push({level: 'warn', line: where, message: `Hook headline "${flat}" has no verb. Write it as a short spoken sentence ("Mr. India पहले Amitabh को मिली थी?"), not a label`});
     else if (text.trim().endsWith('?')) issues.push({level: 'warn', line: where, message: `Question headline "${flat}" has no verb; add one or make it a plain label`});
   }
-  const reacts = [plan.hook, ...plan.facts, plan.payoff].filter((b) => b.react);
+  const reacts = [plan.hook, ...plan.facts, plan.payoff, ...(plan.take ? [plan.take] : [])].filter((b) => b.react);
   for (const b of reacts) anchor(b.react!.line ?? b.lines[0], b.react!.word, b.lines[0], 'react');
   if (plan.design === 'v2') {
     const cameos = reacts.length;

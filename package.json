@@ -14,6 +14,7 @@
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
     "short": "tsx scripts/short.ts",
+    "series": "tsx scripts/series.ts",
     "studio:shorts": "remotion studio src/collage/index.tsx",
     "brand": "tsx scripts/brand.ts"
   },

@@ -1,0 +1,35 @@
+[
+  {
+    "file": "shorts/varanasi-rights/stills/poster.jpg",
+    "label": "Varanasi (2027): textless poster",
+    "credit": "Sri Durga Arts / Showing Business",
+    "sourceUrl": "https://www.themoviedb.org/movie/920708",
+    "imageUrl": "https://image.tmdb.org/t/p/original/yuA9hZPbgy83uhUu7m2iUMncRxM.jpg",
+    "width": 1365,
+    "height": 2048,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-11-12T04:39:03.571Z"
+  },
+  {
+    "file": "shorts/varanasi-rights/stills/rajamouli.jpg",
+    "label": "S. S. Rajamouli (2022): RRR promotions",
+    "credit": "Bollywood Hungama / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:S.S_Rajamouli_promoting_RRR.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/S.S_Rajamouli_promoting_RRR.jpg",
+    "width": 585,
+    "height": 878,
+    "rights": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "retrievedAt": "2026-11-12T04:39:07.301Z"
+  },
+  {
+    "file": "shorts/varanasi-rights/stills/mahesh.jpg",
+    "label": "Mahesh Babu (2017): Spyder still",
+    "credit": "princemahesh.com / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahesh_Babu_in_Spyder_(cropped).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Mahesh_Babu_in_Spyder_%28cropped%29.jpg",
+    "width": 675,
+    "height": 901,
+    "rights": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+    "retrievedAt": "2026-11-12T04:39:11.424Z"
+  }
+]

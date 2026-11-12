@@ -2,9 +2,9 @@
 //   tsx scripts/still.ts COMPOSITION_ID OUT.png [--frame N] [--scale S] [--props '{"pose":"wave"}']
 import path from 'node:path';
 import {existsSync} from 'node:fs';
-import {bundle} from '@remotion/bundler';
 import {renderStill, selectComposition} from '@remotion/renderer';
-import {ROOT, PUBLIC} from '../src/paths';
+import {ROOT} from '../src/paths';
+import {cachedBundle} from '../src/bundle';
 
 const [id, out, ...rest] = process.argv.slice(2);
 const opt = (name: string, fallback: number) => {
@@ -17,7 +17,7 @@ if (!id || !out) {
 }
 const shell = '/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell';
 const browserExecutable = process.env.REMOTION_BROWSER || (existsSync(shell) ? shell : null);
-const serveUrl = await bundle({entryPoint: path.join(ROOT, 'src/collage/index.tsx'), publicDir: PUBLIC, onProgress: () => {}});
+const serveUrl = await cachedBundle('collage', path.join(ROOT, 'src/collage/index.tsx'));
 const propsAt = rest.indexOf('--props');
 const inputProps = propsAt >= 0 ? JSON.parse(rest[propsAt + 1]) : {};
 const composition = await selectComposition({serveUrl, id, inputProps, browserExecutable, logLevel: 'error'});

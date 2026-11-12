@@ -1,0 +1,6298 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 5.7999999999999545
+  },
+  {
+   "start": 5.7999999999999545,
+   "duration": 14.11,
+   "voice": "series/thor/voice/0233c70e05d1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "A"
+    },
+    {
+     "start": 0.16,
+     "end": 0.527,
+     "text": "hammer"
+    },
+    {
+     "start": 0.56,
+     "end": 0.76,
+     "text": "that"
+    },
+    {
+     "start": 0.8,
+     "end": 1.2,
+     "text": "only"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "the"
+    },
+    {
+     "start": 1.44,
+     "end": 1.84,
+     "text": "worthy"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "can"
+    },
+    {
+     "start": 2.08,
+     "end": 2.88,
+     "text": "lift."
+    },
+    {
+     "start": 2.96,
+     "end": 3.2,
+     "text": "Iron"
+    },
+    {
+     "start": 3.28,
+     "end": 3.52,
+     "text": "Man"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "was"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "a"
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "man"
+    },
+    {
+     "start": 4.2,
+     "end": 4.24,
+     "text": "in"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "a"
+    },
+    {
+     "start": 4.48,
+     "end": 5.28,
+     "text": "suit."
+    },
+    {
+     "start": 5.32,
+     "end": 5.36,
+     "text": "The"
+    },
+    {
+     "start": 5.52,
+     "end": 5.92,
+     "text": "Hulk"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "was"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "a"
+    },
+    {
+     "start": 6.44,
+     "end": 6.64,
+     "text": "science"
+    },
+    {
+     "start": 6.76,
+     "end": 7.68,
+     "text": "accident."
+    },
+    {
+     "start": 7.8,
+     "end": 7.92,
+     "text": "But"
+    },
+    {
+     "start": 8,
+     "end": 8.4,
+     "text": "Thor"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "is"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "a"
+    },
+    {
+     "start": 8.76,
+     "end": 9.04,
+     "text": "Norse"
+    },
+    {
+     "start": 9.12,
+     "end": 9.36,
+     "text": "god"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "from"
+    },
+    {
+     "start": 9.72,
+     "end": 9.92,
+     "text": "another"
+    },
+    {
+     "start": 10.12,
+     "end": 10.64,
+     "text": "world,"
+    },
+    {
+     "start": 10.76,
+     "end": 10.88,
+     "text": "and"
+    },
+    {
+     "start": 11,
+     "end": 11.12,
+     "text": "that"
+    },
+    {
+     "start": 11.2,
+     "end": 11.36,
+     "text": "made"
+    },
+    {
+     "start": 11.48,
+     "end": 11.6,
+     "text": "him"
+    },
+    {
+     "start": 11.76,
+     "end": 12.16,
+     "text": "Marvel's"
+    },
+    {
+     "start": 12.2,
+     "end": 12.8,
+     "text": "craziest"
+    },
+    {
+     "start": 12.92,
+     "end": 13.04,
+     "text": "bet"
+    },
+    {
+     "start": 13.12,
+     "end": 13.76,
+     "text": "yet."
+    }
+   ]
+  },
+  {
+   "start": 19.909999999999954,
+   "duration": 10.75,
+   "voice": "series/thor/voice/458807f19028.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Think"
+    },
+    {
+     "start": 0.36,
+     "end": 0.48,
+     "text": "about"
+    },
+    {
+     "start": 0.56,
+     "end": 1.12,
+     "text": "it."
+    },
+    {
+     "start": 1.32,
+     "end": 1.52,
+     "text": "Space"
+    },
+    {
+     "start": 1.6,
+     "end": 2.48,
+     "text": "Vikings."
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "A"
+    },
+    {
+     "start": 2.72,
+     "end": 3.2,
+     "text": "rainbow"
+    },
+    {
+     "start": 3.28,
+     "end": 4.08,
+     "text": "bridge."
+    },
+    {
+     "start": 4.32,
+     "end": 4.56,
+     "text": "Dialogue"
+    },
+    {
+     "start": 4.64,
+     "end": 4.8,
+     "text": "that"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "sounds"
+    },
+    {
+     "start": 5.24,
+     "end": 5.36,
+     "text": "like"
+    },
+    {
+     "start": 5.4,
+     "end": 6.48,
+     "text": "Shakespeare."
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "And"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "all"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "of"
+    },
+    {
+     "start": 7.04,
+     "end": 7.2,
+     "text": "it"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "had"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "to"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "live"
+    },
+    {
+     "start": 7.72,
+     "end": 7.76,
+     "text": "in"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "the"
+    },
+    {
+     "start": 8.08,
+     "end": 8.32,
+     "text": "same"
+    },
+    {
+     "start": 8.4,
+     "end": 8.72,
+     "text": "world"
+    },
+    {
+     "start": 8.8,
+     "end": 9.04,
+     "text": "as"
+    },
+    {
+     "start": 9.2,
+     "end": 9.36,
+     "text": "Tony"
+    },
+    {
+     "start": 9.44,
+     "end": 10.4,
+     "text": "Stark."
+    }
+   ]
+  },
+  {
+   "start": 30.659999999999954,
+   "duration": 5.47,
+   "voice": "series/thor/voice/dbacea7a0f7b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "So"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "could"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "Marvel"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "make"
+    },
+    {
+     "start": 1.12,
+     "end": 1.2,
+     "text": "a"
+    },
+    {
+     "start": 1.28,
+     "end": 1.6,
+     "text": "god"
+    },
+    {
+     "start": 1.76,
+     "end": 2.4,
+     "text": "work?"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "Grab"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "your"
+    },
+    {
+     "start": 3,
+     "end": 3.72,
+     "text": "popcorn."
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "We"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "are"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "going"
+    },
+    {
+     "start": 4.48,
+     "end": 5.2,
+     "text": "back."
+    }
+   ]
+  },
+  {
+   "start": 36.12999999999995,
+   "duration": 1.3900000000000001,
+   "voice": "series/thor/voice/4f2eccd8655d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 1.04,
+     "text": "Thor."
+    }
+   ]
+  },
+  {
+   "start": 37.51999999999995,
+   "duration": 9.87,
+   "voice": "series/thor/voice/d9af985eb2a4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Thor's"
+    },
+    {
+     "start": 0.48,
+     "end": 0.72,
+     "text": "road"
+    },
+    {
+     "start": 0.76,
+     "end": 0.8,
+     "text": "to"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "the"
+    },
+    {
+     "start": 1.04,
+     "end": 1.44,
+     "text": "screen"
+    },
+    {
+     "start": 1.52,
+     "end": 1.84,
+     "text": "started"
+    },
+    {
+     "start": 1.92,
+     "end": 2.08,
+     "text": "with"
+    },
+    {
+     "start": 2.24,
+     "end": 2.4,
+     "text": "Sam"
+    },
+    {
+     "start": 2.44,
+     "end": 3.32,
+     "text": "Raimi."
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "After"
+    },
+    {
+     "start": 3.68,
+     "end": 4.44,
+     "text": "Darkman,"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "he"
+    },
+    {
+     "start": 4.64,
+     "end": 4.88,
+     "text": "pitched"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "a"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "Thor"
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "movie"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "to"
+    },
+    {
+     "start": 5.84,
+     "end": 6.16,
+     "text": "20th"
+    },
+    {
+     "start": 6.24,
+     "end": 6.56,
+     "text": "Century"
+    },
+    {
+     "start": 6.64,
+     "end": 7.56,
+     "text": "Fox."
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "The"
+    },
+    {
+     "start": 7.76,
+     "end": 8.08,
+     "text": "studio"
+    },
+    {
+     "start": 8.16,
+     "end": 8.32,
+     "text": "didn't"
+    },
+    {
+     "start": 8.4,
+     "end": 8.88,
+     "text": "understand"
+    },
+    {
+     "start": 8.96,
+     "end": 9.6,
+     "text": "it."
+    }
+   ]
+  },
+  {
+   "start": 47.38999999999995,
+   "duration": 9.709999999999999,
+   "voice": "series/thor/voice/fcd9034513cd.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "For"
+    },
+    {
+     "start": 0.4,
+     "end": 0.84,
+     "text": "years,"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "it"
+    },
+    {
+     "start": 1.08,
+     "end": 1.36,
+     "text": "bounced"
+    },
+    {
+     "start": 1.44,
+     "end": 2.373,
+     "text": "around."
+    },
+    {
+     "start": 2.427,
+     "end": 2.48,
+     "text": "A"
+    },
+    {
+     "start": 2.56,
+     "end": 2.88,
+     "text": "TV"
+    },
+    {
+     "start": 2.96,
+     "end": 3.2,
+     "text": "movie"
+    },
+    {
+     "start": 3.28,
+     "end": 4.04,
+     "text": "idea."
+    },
+    {
+     "start": 4.08,
+     "end": 4.32,
+     "text": "Then"
+    },
+    {
+     "start": 4.4,
+     "end": 5.28,
+     "text": "Artisan."
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "Then"
+    },
+    {
+     "start": 5.52,
+     "end": 6.133,
+     "text": "Sony,"
+    },
+    {
+     "start": 6.187,
+     "end": 6.24,
+     "text": "with"
+    },
+    {
+     "start": 6.4,
+     "end": 6.56,
+     "text": "David"
+    },
+    {
+     "start": 6.72,
+     "end": 6.773,
+     "text": "S."
+    },
+    {
+     "start": 6.8,
+     "end": 7.12,
+     "text": "Goyer"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "in"
+    },
+    {
+     "start": 7.44,
+     "end": 8.12,
+     "text": "talks."
+    },
+    {
+     "start": 8.16,
+     "end": 8.32,
+     "text": "Then"
+    },
+    {
+     "start": 8.4,
+     "end": 9.44,
+     "text": "Paramount."
+    }
+   ]
+  },
+  {
+   "start": 57.09999999999995,
+   "duration": 13.79,
+   "voice": "series/thor/voice/8f9e4f3b2f23.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Matthew"
+    },
+    {
+     "start": 0.48,
+     "end": 0.72,
+     "text": "Vaughn"
+    },
+    {
+     "start": 0.8,
+     "end": 1.12,
+     "text": "signed"
+    },
+    {
+     "start": 1.24,
+     "end": 1.6,
+     "text": "on,"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "and"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "cut"
+    },
+    {
+     "start": 2.04,
+     "end": 2.08,
+     "text": "the"
+    },
+    {
+     "start": 2.16,
+     "end": 2.4,
+     "text": "budget"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "from"
+    },
+    {
+     "start": 2.68,
+     "end": 2.72,
+     "text": "an"
+    },
+    {
+     "start": 2.8,
+     "end": 3.36,
+     "text": "estimated"
+    },
+    {
+     "start": 3.44,
+     "end": 3.68,
+     "text": "three"
+    },
+    {
+     "start": 3.76,
+     "end": 4,
+     "text": "hundred"
+    },
+    {
+     "start": 4.08,
+     "end": 4.32,
+     "text": "million"
+    },
+    {
+     "start": 4.4,
+     "end": 4.8,
+     "text": "dollars"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "to"
+    },
+    {
+     "start": 5,
+     "end": 5.04,
+     "text": "a"
+    },
+    {
+     "start": 5.12,
+     "end": 5.36,
+     "text": "hundred"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "and"
+    },
+    {
+     "start": 5.56,
+     "end": 6.56,
+     "text": "fifty."
+    },
+    {
+     "start": 6.6,
+     "end": 6.64,
+     "text": "But"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "his"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "deal"
+    },
+    {
+     "start": 7.12,
+     "end": 7.84,
+     "text": "expired,"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "and"
+    },
+    {
+     "start": 8.08,
+     "end": 8.32,
+     "text": "Marvel"
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "let"
+    },
+    {
+     "start": 8.56,
+     "end": 8.72,
+     "text": "him"
+    },
+    {
+     "start": 8.84,
+     "end": 9.6,
+     "text": "go."
+    },
+    {
+     "start": 9.64,
+     "end": 10,
+     "text": "Guillermo"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "del"
+    },
+    {
+     "start": 10.32,
+     "end": 10.56,
+     "text": "Toro"
+    },
+    {
+     "start": 10.64,
+     "end": 10.72,
+     "text": "was"
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "in"
+    },
+    {
+     "start": 11,
+     "end": 11.2,
+     "text": "talks"
+    },
+    {
+     "start": 11.28,
+     "end": 11.68,
+     "text": "too,"
+    },
+    {
+     "start": 11.8,
+     "end": 11.92,
+     "text": "before"
+    },
+    {
+     "start": 12,
+     "end": 12.08,
+     "text": "he"
+    },
+    {
+     "start": 12.16,
+     "end": 12.24,
+     "text": "left"
+    },
+    {
+     "start": 12.32,
+     "end": 12.4,
+     "text": "for"
+    },
+    {
+     "start": 12.44,
+     "end": 12.48,
+     "text": "The"
+    },
+    {
+     "start": 12.56,
+     "end": 13.44,
+     "text": "Hobbit."
+    }
+   ]
+  },
+  {
+   "start": 70.88999999999996,
+   "duration": 13.629999999999999,
+   "voice": "series/thor/voice/8b065ebf541c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "Marvel"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "made"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "a"
+    },
+    {
+     "start": 1.08,
+     "end": 1.6,
+     "text": "surprising"
+    },
+    {
+     "start": 1.68,
+     "end": 2.6,
+     "text": "choice."
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "Kenneth"
+    },
+    {
+     "start": 3.04,
+     "end": 3.733,
+     "text": "Branagh,"
+    },
+    {
+     "start": 3.787,
+     "end": 3.84,
+     "text": "the"
+    },
+    {
+     "start": 3.88,
+     "end": 4.32,
+     "text": "Shakespeare"
+    },
+    {
+     "start": 4.4,
+     "end": 5.253,
+     "text": "guy."
+    },
+    {
+     "start": 5.307,
+     "end": 5.52,
+     "text": "Comics"
+    },
+    {
+     "start": 5.72,
+     "end": 5.92,
+     "text": "writer"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "J"
+    },
+    {
+     "start": 6.16,
+     "end": 6.4,
+     "text": "Michael"
+    },
+    {
+     "start": 6.48,
+     "end": 7.12,
+     "text": "Straczynski"
+    },
+    {
+     "start": 7.2,
+     "end": 7.6,
+     "text": "said"
+    },
+    {
+     "start": 7.68,
+     "end": 8.16,
+     "text": "classical"
+    },
+    {
+     "start": 8.36,
+     "end": 8.64,
+     "text": "dialogue"
+    },
+    {
+     "start": 8.72,
+     "end": 8.96,
+     "text": "needed"
+    },
+    {
+     "start": 9.12,
+     "end": 9.227,
+     "text": "a"
+    },
+    {
+     "start": 9.333,
+     "end": 9.76,
+     "text": "classically"
+    },
+    {
+     "start": 9.92,
+     "end": 10.08,
+     "text": "trained"
+    },
+    {
+     "start": 10.52,
+     "end": 11.013,
+     "text": "director,"
+    },
+    {
+     "start": 11.067,
+     "end": 11.12,
+     "text": "and"
+    },
+    {
+     "start": 11.24,
+     "end": 11.36,
+     "text": "called"
+    },
+    {
+     "start": 11.4,
+     "end": 11.76,
+     "text": "Branagh"
+    },
+    {
+     "start": 11.88,
+     "end": 12,
+     "text": "the"
+    },
+    {
+     "start": 12.2,
+     "end": 12.4,
+     "text": "perfect"
+    },
+    {
+     "start": 12.84,
+     "end": 13.36,
+     "text": "choice."
+    }
+   ]
+  },
+  {
+   "start": 84.51999999999995,
+   "duration": 15.389999999999999,
+   "voice": "series/thor/voice/1d525807e07e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Branagh"
+    },
+    {
+     "start": 0.52,
+     "end": 0.64,
+     "text": "had"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "loved"
+    },
+    {
+     "start": 1.04,
+     "end": 1.36,
+     "text": "comics"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "since"
+    },
+    {
+     "start": 1.64,
+     "end": 1.68,
+     "text": "he"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "was"
+    },
+    {
+     "start": 2,
+     "end": 2.32,
+     "text": "a"
+    },
+    {
+     "start": 2.64,
+     "end": 3.013,
+     "text": "kid."
+    },
+    {
+     "start": 3.067,
+     "end": 3.12,
+     "text": "He"
+    },
+    {
+     "start": 3.24,
+     "end": 3.36,
+     "text": "called"
+    },
+    {
+     "start": 3.44,
+     "end": 3.76,
+     "text": "Thor"
+    },
+    {
+     "start": 3.92,
+     "end": 3.96,
+     "text": "a"
+    },
+    {
+     "start": 4,
+     "end": 4.32,
+     "text": "human"
+    },
+    {
+     "start": 4.4,
+     "end": 5.08,
+     "text": "story,"
+    },
+    {
+     "start": 5.12,
+     "end": 5.28,
+     "text": "right"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "in"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "the"
+    },
+    {
+     "start": 5.76,
+     "end": 5.92,
+     "text": "centre"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "of"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "a"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "big"
+    },
+    {
+     "start": 6.64,
+     "end": 7.56,
+     "text": "epic."
+    },
+    {
+     "start": 7.6,
+     "end": 7.76,
+     "text": "His"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "big"
+    },
+    {
+     "start": 8,
+     "end": 8.76,
+     "text": "fear?"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "In"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "his"
+    },
+    {
+     "start": 9.12,
+     "end": 9.8,
+     "text": "words:"
+    },
+    {
+     "start": 9.84,
+     "end": 10.08,
+     "text": "don't"
+    },
+    {
+     "start": 10.12,
+     "end": 10.16,
+     "text": "let"
+    },
+    {
+     "start": 10.24,
+     "end": 10.32,
+     "text": "it"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "be"
+    },
+    {
+     "start": 10.6,
+     "end": 10.72,
+     "text": "like"
+    },
+    {
+     "start": 10.8,
+     "end": 11.72,
+     "text": "Fabio."
+    },
+    {
+     "start": 11.76,
+     "end": 11.92,
+     "text": "That's"
+    },
+    {
+     "start": 12,
+     "end": 12.08,
+     "text": "the"
+    },
+    {
+     "start": 12.2,
+     "end": 12.56,
+     "text": "long-haired"
+    },
+    {
+     "start": 12.72,
+     "end": 12.88,
+     "text": "model"
+    },
+    {
+     "start": 13,
+     "end": 13.12,
+     "text": "from"
+    },
+    {
+     "start": 13.2,
+     "end": 13.36,
+     "text": "old"
+    },
+    {
+     "start": 13.44,
+     "end": 13.84,
+     "text": "romance"
+    },
+    {
+     "start": 13.92,
+     "end": 14.08,
+     "text": "novel"
+    },
+    {
+     "start": 14.16,
+     "end": 15.12,
+     "text": "covers."
+    }
+   ]
+  },
+  {
+   "start": 99.90999999999995,
+   "duration": 11.79,
+   "voice": "series/thor/voice/e53848bfca67.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "So"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "who"
+    },
+    {
+     "start": 0.52,
+     "end": 0.64,
+     "text": "plays"
+    },
+    {
+     "start": 0.68,
+     "end": 0.72,
+     "text": "a"
+    },
+    {
+     "start": 0.8,
+     "end": 1.68,
+     "text": "god?"
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "Marvel"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "looked"
+    },
+    {
+     "start": 2.36,
+     "end": 2.4,
+     "text": "at"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "a"
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "lot"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "of"
+    },
+    {
+     "start": 3.04,
+     "end": 3.88,
+     "text": "people."
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "Charlie"
+    },
+    {
+     "start": 4.24,
+     "end": 4.92,
+     "text": "Hunnam."
+    },
+    {
+     "start": 4.96,
+     "end": 5.44,
+     "text": "Alexander"
+    },
+    {
+     "start": 5.52,
+     "end": 6.44,
+     "text": "Skarsgard."
+    },
+    {
+     "start": 6.48,
+     "end": 6.72,
+     "text": "Joel"
+    },
+    {
+     "start": 6.8,
+     "end": 7.56,
+     "text": "Kinnaman."
+    },
+    {
+     "start": 7.6,
+     "end": 7.76,
+     "text": "Even"
+    },
+    {
+     "start": 7.8,
+     "end": 7.84,
+     "text": "the"
+    },
+    {
+     "start": 7.92,
+     "end": 8.32,
+     "text": "wrestler"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "Triple"
+    },
+    {
+     "start": 8.88,
+     "end": 9.48,
+     "text": "H."
+    },
+    {
+     "start": 9.52,
+     "end": 9.68,
+     "text": "And"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "two"
+    },
+    {
+     "start": 9.92,
+     "end": 10.24,
+     "text": "brothers"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "from"
+    },
+    {
+     "start": 10.92,
+     "end": 11.52,
+     "text": "Australia."
+    }
+   ]
+  },
+  {
+   "start": 111.69999999999996,
+   "duration": 11.07,
+   "voice": "series/thor/voice/3b6f251f71b8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Liam"
+    },
+    {
+     "start": 0.4,
+     "end": 0.96,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "made"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "the"
+    },
+    {
+     "start": 1.56,
+     "end": 1.76,
+     "text": "final"
+    },
+    {
+     "start": 1.84,
+     "end": 2.507,
+     "text": "five,"
+    },
+    {
+     "start": 2.533,
+     "end": 2.56,
+     "text": "but"
+    },
+    {
+     "start": 2.64,
+     "end": 2.8,
+     "text": "was"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "felt"
+    },
+    {
+     "start": 3,
+     "end": 3.04,
+     "text": "to"
+    },
+    {
+     "start": 3.12,
+     "end": 3.28,
+     "text": "be"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "too"
+    },
+    {
+     "start": 4.04,
+     "end": 4.52,
+     "text": "young."
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "His"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "older"
+    },
+    {
+     "start": 4.96,
+     "end": 5.2,
+     "text": "brother"
+    },
+    {
+     "start": 5.28,
+     "end": 5.6,
+     "text": "Chris"
+    },
+    {
+     "start": 5.68,
+     "end": 5.84,
+     "text": "had"
+    },
+    {
+     "start": 5.92,
+     "end": 6.32,
+     "text": "already"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "been"
+    },
+    {
+     "start": 6.56,
+     "end": 6.8,
+     "text": "turned"
+    },
+    {
+     "start": 6.88,
+     "end": 7.72,
+     "text": "down."
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "As"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "he"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "put"
+    },
+    {
+     "start": 8.24,
+     "end": 8.88,
+     "text": "it,"
+    },
+    {
+     "start": 8.96,
+     "end": 9.013,
+     "text": "I"
+    },
+    {
+     "start": 9.067,
+     "end": 9.12,
+     "text": "think"
+    },
+    {
+     "start": 9.2,
+     "end": 9.28,
+     "text": "my"
+    },
+    {
+     "start": 9.36,
+     "end": 9.84,
+     "text": "audition"
+    },
+    {
+     "start": 9.92,
+     "end": 10.8,
+     "text": "sucked."
+    }
+   ]
+  },
+  {
+   "start": 122.76999999999995,
+   "duration": 10.43,
+   "voice": "series/thor/voice/a89669e4a44c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.72,
+     "text": "Chris's"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "manager"
+    },
+    {
+     "start": 1.24,
+     "end": 1.44,
+     "text": "told"
+    },
+    {
+     "start": 1.48,
+     "end": 2.24,
+     "text": "Branagh,"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "if"
+    },
+    {
+     "start": 2.44,
+     "end": 2.48,
+     "text": "you"
+    },
+    {
+     "start": 2.56,
+     "end": 2.8,
+     "text": "liked"
+    },
+    {
+     "start": 2.88,
+     "end": 3.52,
+     "text": "Liam,"
+    },
+    {
+     "start": 3.68,
+     "end": 3.84,
+     "text": "maybe"
+    },
+    {
+     "start": 3.88,
+     "end": 4,
+     "text": "you'll"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "like"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "his"
+    },
+    {
+     "start": 4.52,
+     "end": 4.64,
+     "text": "older"
+    },
+    {
+     "start": 4.72,
+     "end": 5.52,
+     "text": "brother."
+    },
+    {
+     "start": 5.64,
+     "end": 5.76,
+     "text": "Chris"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "got"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "a"
+    },
+    {
+     "start": 6.24,
+     "end": 6.4,
+     "text": "second"
+    },
+    {
+     "start": 6.48,
+     "end": 7.067,
+     "text": "shot,"
+    },
+    {
+     "start": 7.173,
+     "end": 7.28,
+     "text": "and"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "in"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "his"
+    },
+    {
+     "start": 8,
+     "end": 8.507,
+     "text": "words,"
+    },
+    {
+     "start": 8.693,
+     "end": 8.88,
+     "text": "swagger"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "got"
+    },
+    {
+     "start": 9.12,
+     "end": 9.2,
+     "text": "him"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "the"
+    },
+    {
+     "start": 9.44,
+     "end": 10.16,
+     "text": "part."
+    }
+   ]
+  },
+  {
+   "start": 133.19999999999996,
+   "duration": 16.19,
+   "voice": "series/thor/voice/c08fd211d7de.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "here"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "is"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "the"
+    },
+    {
+     "start": 0.8,
+     "end": 1.68,
+     "text": "twist."
+    },
+    {
+     "start": 1.8,
+     "end": 1.92,
+     "text": "Tom"
+    },
+    {
+     "start": 1.96,
+     "end": 2.56,
+     "text": "Hiddleston"
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "also"
+    },
+    {
+     "start": 3.04,
+     "end": 3.44,
+     "text": "auditioned"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "for"
+    },
+    {
+     "start": 3.68,
+     "end": 4.32,
+     "text": "Thor,"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "with"
+    },
+    {
+     "start": 4.56,
+     "end": 4.88,
+     "text": "blond"
+    },
+    {
+     "start": 5.32,
+     "end": 5.82,
+     "text": "hair."
+    },
+    {
+     "start": 5.88,
+     "end": 6.267,
+     "text": "Branagh,"
+    },
+    {
+     "start": 6.293,
+     "end": 6.32,
+     "text": "who"
+    },
+    {
+     "start": 6.4,
+     "end": 6.56,
+     "text": "had"
+    },
+    {
+     "start": 6.68,
+     "end": 6.8,
+     "text": "worked"
+    },
+    {
+     "start": 6.84,
+     "end": 6.88,
+     "text": "with"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "him"
+    },
+    {
+     "start": 7.44,
+     "end": 7.88,
+     "text": "before,"
+    },
+    {
+     "start": 7.92,
+     "end": 8.16,
+     "text": "cast"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "him"
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "as"
+    },
+    {
+     "start": 8.52,
+     "end": 8.88,
+     "text": "Loki"
+    },
+    {
+     "start": 9.36,
+     "end": 9.867,
+     "text": "instead."
+    },
+    {
+     "start": 9.893,
+     "end": 10.16,
+     "text": "Branagh"
+    },
+    {
+     "start": 10.32,
+     "end": 10.48,
+     "text": "says"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "the"
+    },
+    {
+     "start": 10.8,
+     "end": 10.96,
+     "text": "calls"
+    },
+    {
+     "start": 11,
+     "end": 11.04,
+     "text": "to"
+    },
+    {
+     "start": 11.12,
+     "end": 11.6,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 11.68,
+     "end": 11.76,
+     "text": "and"
+    },
+    {
+     "start": 11.8,
+     "end": 12.32,
+     "text": "Hiddleston"
+    },
+    {
+     "start": 12.44,
+     "end": 12.56,
+     "text": "went"
+    },
+    {
+     "start": 12.64,
+     "end": 12.72,
+     "text": "out"
+    },
+    {
+     "start": 12.8,
+     "end": 12.96,
+     "text": "the"
+    },
+    {
+     "start": 13.04,
+     "end": 13.28,
+     "text": "same"
+    },
+    {
+     "start": 13.36,
+     "end": 14.053,
+     "text": "morning,"
+    },
+    {
+     "start": 14.187,
+     "end": 14.32,
+     "text": "within"
+    },
+    {
+     "start": 14.44,
+     "end": 14.56,
+     "text": "two"
+    },
+    {
+     "start": 14.64,
+     "end": 14.88,
+     "text": "minutes"
+    },
+    {
+     "start": 14.96,
+     "end": 15.04,
+     "text": "of"
+    },
+    {
+     "start": 15.12,
+     "end": 15.2,
+     "text": "each"
+    },
+    {
+     "start": 15.28,
+     "end": 15.92,
+     "text": "other."
+    }
+   ]
+  },
+  {
+   "start": 149.38999999999996,
+   "duration": 8.91,
+   "voice": "series/thor/voice/db4672812814.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Natalie"
+    },
+    {
+     "start": 0.48,
+     "end": 0.88,
+     "text": "Portman"
+    },
+    {
+     "start": 1,
+     "end": 1.28,
+     "text": "became"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "Jane"
+    },
+    {
+     "start": 1.68,
+     "end": 2.52,
+     "text": "Foster."
+    },
+    {
+     "start": 2.56,
+     "end": 2.88,
+     "text": "Anthony"
+    },
+    {
+     "start": 3,
+     "end": 3.44,
+     "text": "Hopkins"
+    },
+    {
+     "start": 3.56,
+     "end": 3.92,
+     "text": "became"
+    },
+    {
+     "start": 4,
+     "end": 4.773,
+     "text": "Odin."
+    },
+    {
+     "start": 4.827,
+     "end": 4.88,
+     "text": "And"
+    },
+    {
+     "start": 4.96,
+     "end": 5.44,
+     "text": "Branagh"
+    },
+    {
+     "start": 5.52,
+     "end": 6.08,
+     "text": "personally"
+    },
+    {
+     "start": 6.24,
+     "end": 6.4,
+     "text": "called"
+    },
+    {
+     "start": 6.48,
+     "end": 6.8,
+     "text": "Idris"
+    },
+    {
+     "start": 6.88,
+     "end": 7.2,
+     "text": "Elba"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "to"
+    },
+    {
+     "start": 7.48,
+     "end": 7.6,
+     "text": "play"
+    },
+    {
+     "start": 7.68,
+     "end": 8.64,
+     "text": "Heimdall."
+    }
+   ]
+  },
+  {
+   "start": 158.29999999999995,
+   "duration": 13.79,
+   "voice": "series/thor/voice/4d3c8d22a604.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "bulked"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "up"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "by"
+    },
+    {
+     "start": 1.36,
+     "end": 2.04,
+     "text": "eating,"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "a"
+    },
+    {
+     "start": 2.32,
+     "end": 3.04,
+     "text": "lot,"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "until"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "his"
+    },
+    {
+     "start": 3.44,
+     "end": 3.84,
+     "text": "costume"
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "didn't"
+    },
+    {
+     "start": 4.52,
+     "end": 4.92,
+     "text": "fit."
+    },
+    {
+     "start": 4.96,
+     "end": 5.2,
+     "text": "So"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "he"
+    },
+    {
+     "start": 5.48,
+     "end": 5.64,
+     "text": "switched"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "to"
+    },
+    {
+     "start": 5.84,
+     "end": 6.987,
+     "text": "kettlebells."
+    },
+    {
+     "start": 7.013,
+     "end": 7.04,
+     "text": "He"
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "also"
+    },
+    {
+     "start": 7.44,
+     "end": 7.6,
+     "text": "used"
+    },
+    {
+     "start": 7.76,
+     "end": 7.893,
+     "text": "a"
+    },
+    {
+     "start": 8.027,
+     "end": 8.16,
+     "text": "British"
+    },
+    {
+     "start": 8.24,
+     "end": 8.88,
+     "text": "accent,"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "because"
+    },
+    {
+     "start": 9.08,
+     "end": 9.12,
+     "text": "an"
+    },
+    {
+     "start": 9.44,
+     "end": 9.76,
+     "text": "Australian"
+    },
+    {
+     "start": 9.84,
+     "end": 10.04,
+     "text": "one,"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "he"
+    },
+    {
+     "start": 10.24,
+     "end": 10.773,
+     "text": "said,"
+    },
+    {
+     "start": 10.827,
+     "end": 10.88,
+     "text": "would"
+    },
+    {
+     "start": 10.96,
+     "end": 11.12,
+     "text": "make"
+    },
+    {
+     "start": 11.2,
+     "end": 11.44,
+     "text": "Thor"
+    },
+    {
+     "start": 11.52,
+     "end": 11.76,
+     "text": "sound"
+    },
+    {
+     "start": 11.88,
+     "end": 12,
+     "text": "like"
+    },
+    {
+     "start": 12.08,
+     "end": 12.48,
+     "text": "Crocodile"
+    },
+    {
+     "start": 12.56,
+     "end": 13.52,
+     "text": "Dundee."
+    }
+   ]
+  },
+  {
+   "start": 172.08999999999995,
+   "duration": 7.55,
+   "voice": "series/thor/voice/1e8ab0fcd386.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Here"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "is"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "the"
+    },
+    {
+     "start": 0.56,
+     "end": 1.2,
+     "text": "story,"
+    },
+    {
+     "start": 1.28,
+     "end": 2.2,
+     "text": "fast."
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "In"
+    },
+    {
+     "start": 2.36,
+     "end": 2.4,
+     "text": "the"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "golden"
+    },
+    {
+     "start": 3,
+     "end": 3.12,
+     "text": "city"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "of"
+    },
+    {
+     "start": 3.36,
+     "end": 4.12,
+     "text": "Asgard,"
+    },
+    {
+     "start": 4.16,
+     "end": 4.4,
+     "text": "Odin"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "is"
+    },
+    {
+     "start": 4.64,
+     "end": 4.88,
+     "text": "about"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "to"
+    },
+    {
+     "start": 5.08,
+     "end": 5.36,
+     "text": "crown"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "his"
+    },
+    {
+     "start": 5.68,
+     "end": 5.84,
+     "text": "son"
+    },
+    {
+     "start": 5.92,
+     "end": 6.24,
+     "text": "Thor"
+    },
+    {
+     "start": 6.32,
+     "end": 6.48,
+     "text": "as"
+    },
+    {
+     "start": 6.56,
+     "end": 7.28,
+     "text": "king."
+    }
+   ]
+  },
+  {
+   "start": 179.63999999999996,
+   "duration": 9.95,
+   "voice": "series/thor/voice/b1544d4700bd.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "But"
+    },
+    {
+     "start": 0.24,
+     "end": 0.56,
+     "text": "Frost"
+    },
+    {
+     "start": 0.64,
+     "end": 0.96,
+     "text": "Giants"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "sneak"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "into"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "the"
+    },
+    {
+     "start": 2.08,
+     "end": 2.56,
+     "text": "vault."
+    },
+    {
+     "start": 2.88,
+     "end": 3.24,
+     "text": "Thor,"
+    },
+    {
+     "start": 3.28,
+     "end": 3.6,
+     "text": "angry"
+    },
+    {
+     "start": 3.72,
+     "end": 3.84,
+     "text": "and"
+    },
+    {
+     "start": 3.88,
+     "end": 4.52,
+     "text": "proud,"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "takes"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "his"
+    },
+    {
+     "start": 4.96,
+     "end": 5.2,
+     "text": "brother"
+    },
+    {
+     "start": 5.28,
+     "end": 5.6,
+     "text": "Loki"
+    },
+    {
+     "start": 5.64,
+     "end": 5.68,
+     "text": "and"
+    },
+    {
+     "start": 5.76,
+     "end": 5.92,
+     "text": "their"
+    },
+    {
+     "start": 6,
+     "end": 6.32,
+     "text": "friends"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "to"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "the"
+    },
+    {
+     "start": 6.68,
+     "end": 7.04,
+     "text": "frozen"
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "world"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "of"
+    },
+    {
+     "start": 7.56,
+     "end": 8.453,
+     "text": "Jotunheim,"
+    },
+    {
+     "start": 8.507,
+     "end": 8.56,
+     "text": "to"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "pick"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "a"
+    },
+    {
+     "start": 9.24,
+     "end": 9.68,
+     "text": "fight."
+    }
+   ]
+  },
+  {
+   "start": 189.58999999999995,
+   "duration": 9.07,
+   "voice": "series/thor/voice/1d7d5ebc4c99.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Odin"
+    },
+    {
+     "start": 0.52,
+     "end": 0.64,
+     "text": "has"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "to"
+    },
+    {
+     "start": 0.92,
+     "end": 1.2,
+     "text": "rescue"
+    },
+    {
+     "start": 1.28,
+     "end": 1.96,
+     "text": "them."
+    },
+    {
+     "start": 2,
+     "end": 2.84,
+     "text": "Furious,"
+    },
+    {
+     "start": 2.88,
+     "end": 3.04,
+     "text": "he"
+    },
+    {
+     "start": 3.12,
+     "end": 3.44,
+     "text": "strips"
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "Thor"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "of"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "his"
+    },
+    {
+     "start": 4.08,
+     "end": 4.48,
+     "text": "power"
+    },
+    {
+     "start": 4.6,
+     "end": 4.72,
+     "text": "and"
+    },
+    {
+     "start": 4.8,
+     "end": 5.2,
+     "text": "banishes"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "him"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "to"
+    },
+    {
+     "start": 5.6,
+     "end": 6.36,
+     "text": "Earth."
+    },
+    {
+     "start": 6.4,
+     "end": 6.64,
+     "text": "Then"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "he"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "puts"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "a"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "spell"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "on"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "the"
+    },
+    {
+     "start": 8.28,
+     "end": 8.8,
+     "text": "hammer."
+    }
+   ]
+  },
+  {
+   "start": 198.65999999999994,
+   "duration": 5.949999999999999,
+   "voice": "series/thor/voice/8d1156c87cbc.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "In"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "New"
+    },
+    {
+     "start": 0.84,
+     "end": 1.387,
+     "text": "Mexico,"
+    },
+    {
+     "start": 1.493,
+     "end": 1.84,
+     "text": "scientist"
+    },
+    {
+     "start": 2,
+     "end": 2.16,
+     "text": "Jane"
+    },
+    {
+     "start": 2.24,
+     "end": 2.72,
+     "text": "Foster"
+    },
+    {
+     "start": 2.84,
+     "end": 3,
+     "text": "finds"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "him"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "the"
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "hard"
+    },
+    {
+     "start": 4,
+     "end": 4.373,
+     "text": "way."
+    },
+    {
+     "start": 4.427,
+     "end": 4.48,
+     "text": "With"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "her"
+    },
+    {
+     "start": 4.72,
+     "end": 5.6,
+     "text": "van."
+    }
+   ]
+  },
+  {
+   "start": 204.60999999999993,
+   "duration": 5.2999999999999545
+  },
+  {
+   "start": 209.90999999999988,
+   "duration": 10.35,
+   "voice": "series/thor/voice/a96b8bac8b69.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Now"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "Thor"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "is"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "a"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "god"
+    },
+    {
+     "start": 1.32,
+     "end": 1.44,
+     "text": "with"
+    },
+    {
+     "start": 1.52,
+     "end": 1.76,
+     "text": "no"
+    },
+    {
+     "start": 2.2,
+     "end": 2.667,
+     "text": "powers,"
+    },
+    {
+     "start": 2.693,
+     "end": 2.72,
+     "text": "in"
+    },
+    {
+     "start": 2.88,
+     "end": 3.013,
+     "text": "a"
+    },
+    {
+     "start": 3.147,
+     "end": 3.28,
+     "text": "small"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "desert"
+    },
+    {
+     "start": 3.68,
+     "end": 4.52,
+     "text": "town."
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "At"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "the"
+    },
+    {
+     "start": 4.84,
+     "end": 5.493,
+     "text": "diner,"
+    },
+    {
+     "start": 5.547,
+     "end": 5.6,
+     "text": "he"
+    },
+    {
+     "start": 5.68,
+     "end": 5.84,
+     "text": "loves"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "his"
+    },
+    {
+     "start": 6.32,
+     "end": 6.56,
+     "text": "coffee"
+    },
+    {
+     "start": 6.64,
+     "end": 6.88,
+     "text": "so"
+    },
+    {
+     "start": 7.04,
+     "end": 7.2,
+     "text": "much"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "that"
+    },
+    {
+     "start": 7.48,
+     "end": 7.6,
+     "text": "he"
+    },
+    {
+     "start": 7.68,
+     "end": 8.08,
+     "text": "smashes"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "the"
+    },
+    {
+     "start": 8.32,
+     "end": 8.56,
+     "text": "mug"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "and"
+    },
+    {
+     "start": 8.84,
+     "end": 9.2,
+     "text": "demands"
+    },
+    {
+     "start": 9.6,
+     "end": 10.08,
+     "text": "another."
+    }
+   ]
+  },
+  {
+   "start": 220.25999999999988,
+   "duration": 4.5
+  },
+  {
+   "start": 224.75999999999988,
+   "duration": 5.31,
+   "voice": "series/thor/voice/758f79f861c0.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "When"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "he"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "hears"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "where"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "his"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "hammer"
+    },
+    {
+     "start": 1.44,
+     "end": 2.12,
+     "text": "landed,"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "he"
+    },
+    {
+     "start": 2.32,
+     "end": 2.52,
+     "text": "walks"
+    },
+    {
+     "start": 2.56,
+     "end": 2.8,
+     "text": "into"
+    },
+    {
+     "start": 2.88,
+     "end": 2.92,
+     "text": "a"
+    },
+    {
+     "start": 2.96,
+     "end": 3.12,
+     "text": "pet"
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "shop"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "to"
+    },
+    {
+     "start": 3.68,
+     "end": 3.84,
+     "text": "ask"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "for"
+    },
+    {
+     "start": 4.04,
+     "end": 4.08,
+     "text": "a"
+    },
+    {
+     "start": 4.16,
+     "end": 5.04,
+     "text": "ride."
+    }
+   ]
+  },
+  {
+   "start": 230.06999999999988,
+   "duration": 6.5
+  },
+  {
+   "start": 236.56999999999988,
+   "duration": 10.27,
+   "voice": "series/thor/voice/4e0beaf1a82f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "hammer"
+    },
+    {
+     "start": 0.6,
+     "end": 0.72,
+     "text": "has"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "drawn"
+    },
+    {
+     "start": 1,
+     "end": 1.04,
+     "text": "a"
+    },
+    {
+     "start": 1.12,
+     "end": 2.16,
+     "text": "crowd."
+    },
+    {
+     "start": 2.24,
+     "end": 2.64,
+     "text": "Locals"
+    },
+    {
+     "start": 2.72,
+     "end": 2.88,
+     "text": "tie"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "it"
+    },
+    {
+     "start": 3.08,
+     "end": 3.12,
+     "text": "to"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "a"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "pickup"
+    },
+    {
+     "start": 3.68,
+     "end": 4,
+     "text": "truck"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "and"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "try"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "to"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "pull"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "it"
+    },
+    {
+     "start": 4.96,
+     "end": 5.72,
+     "text": "out."
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "Even"
+    },
+    {
+     "start": 6.16,
+     "end": 6.4,
+     "text": "Stan"
+    },
+    {
+     "start": 6.48,
+     "end": 6.72,
+     "text": "Lee"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "has"
+    },
+    {
+     "start": 6.96,
+     "end": 7,
+     "text": "a"
+    },
+    {
+     "start": 7.04,
+     "end": 7.88,
+     "text": "go."
+    },
+    {
+     "start": 7.92,
+     "end": 8.16,
+     "text": "Then"
+    },
+    {
+     "start": 8.24,
+     "end": 8.56,
+     "text": "Shield"
+    },
+    {
+     "start": 8.64,
+     "end": 8.96,
+     "text": "fences"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "it"
+    },
+    {
+     "start": 9.2,
+     "end": 10,
+     "text": "off."
+    }
+   ]
+  },
+  {
+   "start": 246.8399999999999,
+   "duration": 7.869999999999999,
+   "voice": "series/thor/voice/cc92da9b9c11.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Thor"
+    },
+    {
+     "start": 0.48,
+     "end": 0.68,
+     "text": "breaks"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "into"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "the"
+    },
+    {
+     "start": 1.24,
+     "end": 1.44,
+     "text": "base"
+    },
+    {
+     "start": 1.56,
+     "end": 1.68,
+     "text": "and"
+    },
+    {
+     "start": 1.72,
+     "end": 2,
+     "text": "fights"
+    },
+    {
+     "start": 2.12,
+     "end": 2.24,
+     "text": "through"
+    },
+    {
+     "start": 2.28,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.4,
+     "end": 3.32,
+     "text": "guards."
+    },
+    {
+     "start": 3.36,
+     "end": 3.52,
+     "text": "Up"
+    },
+    {
+     "start": 3.56,
+     "end": 3.6,
+     "text": "on"
+    },
+    {
+     "start": 3.64,
+     "end": 3.68,
+     "text": "a"
+    },
+    {
+     "start": 3.76,
+     "end": 4.373,
+     "text": "crane,"
+    },
+    {
+     "start": 4.427,
+     "end": 4.48,
+     "text": "an"
+    },
+    {
+     "start": 4.56,
+     "end": 4.88,
+     "text": "agent"
+    },
+    {
+     "start": 5.04,
+     "end": 5.2,
+     "text": "named"
+    },
+    {
+     "start": 5.28,
+     "end": 5.68,
+     "text": "Barton"
+    },
+    {
+     "start": 5.76,
+     "end": 5.92,
+     "text": "is"
+    },
+    {
+     "start": 6.04,
+     "end": 6.587,
+     "text": "watching,"
+    },
+    {
+     "start": 6.613,
+     "end": 6.64,
+     "text": "with"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "a"
+    },
+    {
+     "start": 7.28,
+     "end": 7.6,
+     "text": "bow."
+    }
+   ]
+  },
+  {
+   "start": 254.7099999999999,
+   "duration": 5.800000000000182
+  },
+  {
+   "start": 260.5100000000001,
+   "duration": 4.600000000000364
+  },
+  {
+   "start": 265.11000000000047,
+   "duration": 6.43,
+   "voice": "series/thor/voice/49603260595a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "He"
+    },
+    {
+     "start": 0.16,
+     "end": 0.56,
+     "text": "reaches"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "the"
+    },
+    {
+     "start": 1.04,
+     "end": 1.4,
+     "text": "hammer,"
+    },
+    {
+     "start": 1.44,
+     "end": 1.76,
+     "text": "grabs"
+    },
+    {
+     "start": 1.84,
+     "end": 2.16,
+     "text": "it,"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "and"
+    },
+    {
+     "start": 2.4,
+     "end": 3.44,
+     "text": "pulls."
+    },
+    {
+     "start": 3.52,
+     "end": 4.44,
+     "text": "Nothing."
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "He"
+    },
+    {
+     "start": 4.64,
+     "end": 4.88,
+     "text": "is"
+    },
+    {
+     "start": 5.04,
+     "end": 5.2,
+     "text": "not"
+    },
+    {
+     "start": 5.64,
+     "end": 6.16,
+     "text": "worthy."
+    }
+   ]
+  },
+  {
+   "start": 271.5400000000005,
+   "duration": 9.07,
+   "voice": "series/thor/voice/4941fc2e6bfe.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.72,
+     "text": "Meanwhile,"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "in"
+    },
+    {
+     "start": 0.96,
+     "end": 1.84,
+     "text": "Asgard,"
+    },
+    {
+     "start": 1.92,
+     "end": 2.24,
+     "text": "Loki"
+    },
+    {
+     "start": 2.32,
+     "end": 2.64,
+     "text": "learns"
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "the"
+    },
+    {
+     "start": 3.24,
+     "end": 3.72,
+     "text": "truth."
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "He"
+    },
+    {
+     "start": 3.96,
+     "end": 4.08,
+     "text": "is"
+    },
+    {
+     "start": 4.16,
+     "end": 4.4,
+     "text": "not"
+    },
+    {
+     "start": 4.48,
+     "end": 4.8,
+     "text": "Odin's"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "son"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "at"
+    },
+    {
+     "start": 5.2,
+     "end": 5.8,
+     "text": "all."
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "He"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "is"
+    },
+    {
+     "start": 6.24,
+     "end": 6.267,
+     "text": "a"
+    },
+    {
+     "start": 6.293,
+     "end": 6.64,
+     "text": "Frost"
+    },
+    {
+     "start": 6.72,
+     "end": 7.307,
+     "text": "Giant,"
+    },
+    {
+     "start": 7.413,
+     "end": 7.52,
+     "text": "taken"
+    },
+    {
+     "start": 7.56,
+     "end": 7.6,
+     "text": "as"
+    },
+    {
+     "start": 7.76,
+     "end": 8.08,
+     "text": "a"
+    },
+    {
+     "start": 8.4,
+     "end": 8.8,
+     "text": "baby."
+    }
+   ]
+  },
+  {
+   "start": 280.61000000000047,
+   "duration": 6.399999999999636
+  },
+  {
+   "start": 287.0100000000001,
+   "duration": 12.75,
+   "voice": "series/thor/voice/e0f4f3aa0f62.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Odin"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "falls"
+    },
+    {
+     "start": 0.84,
+     "end": 0.96,
+     "text": "into"
+    },
+    {
+     "start": 1.08,
+     "end": 1.2,
+     "text": "a"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "deep"
+    },
+    {
+     "start": 1.6,
+     "end": 2.293,
+     "text": "sleep,"
+    },
+    {
+     "start": 2.347,
+     "end": 2.4,
+     "text": "and"
+    },
+    {
+     "start": 2.48,
+     "end": 2.8,
+     "text": "Loki"
+    },
+    {
+     "start": 2.88,
+     "end": 3.12,
+     "text": "takes"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "the"
+    },
+    {
+     "start": 3.4,
+     "end": 4.36,
+     "text": "throne."
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "He"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "sends"
+    },
+    {
+     "start": 4.96,
+     "end": 5.013,
+     "text": "a"
+    },
+    {
+     "start": 5.067,
+     "end": 5.36,
+     "text": "giant"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "metal"
+    },
+    {
+     "start": 5.8,
+     "end": 6.347,
+     "text": "guardian,"
+    },
+    {
+     "start": 6.373,
+     "end": 6.4,
+     "text": "the"
+    },
+    {
+     "start": 6.68,
+     "end": 7.333,
+     "text": "Destroyer,"
+    },
+    {
+     "start": 7.387,
+     "end": 7.44,
+     "text": "to"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "kill"
+    },
+    {
+     "start": 7.76,
+     "end": 7.92,
+     "text": "his"
+    },
+    {
+     "start": 8,
+     "end": 9.08,
+     "text": "brother."
+    },
+    {
+     "start": 9.12,
+     "end": 9.44,
+     "text": "Thor's"
+    },
+    {
+     "start": 9.6,
+     "end": 9.76,
+     "text": "friends"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "from"
+    },
+    {
+     "start": 10,
+     "end": 10.48,
+     "text": "Asgard"
+    },
+    {
+     "start": 10.56,
+     "end": 10.8,
+     "text": "race"
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "to"
+    },
+    {
+     "start": 11.04,
+     "end": 11.28,
+     "text": "Earth"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "to"
+    },
+    {
+     "start": 11.56,
+     "end": 11.68,
+     "text": "help"
+    },
+    {
+     "start": 12.04,
+     "end": 12.48,
+     "text": "him."
+    }
+   ]
+  },
+  {
+   "start": 299.7600000000001,
+   "duration": 10.27,
+   "voice": "series/thor/voice/b06ebbee012e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Thor"
+    },
+    {
+     "start": 0.4,
+     "end": 0.72,
+     "text": "offers"
+    },
+    {
+     "start": 0.84,
+     "end": 0.96,
+     "text": "his"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "own"
+    },
+    {
+     "start": 1.28,
+     "end": 1.6,
+     "text": "life"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "to"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "save"
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "his"
+    },
+    {
+     "start": 2.72,
+     "end": 3.24,
+     "text": "friends."
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "The"
+    },
+    {
+     "start": 3.6,
+     "end": 4,
+     "text": "Destroyer"
+    },
+    {
+     "start": 4.08,
+     "end": 4.48,
+     "text": "strikes"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "him"
+    },
+    {
+     "start": 4.72,
+     "end": 5.333,
+     "text": "down,"
+    },
+    {
+     "start": 5.387,
+     "end": 5.44,
+     "text": "and"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "that"
+    },
+    {
+     "start": 5.76,
+     "end": 6.4,
+     "text": "sacrifice"
+    },
+    {
+     "start": 6.52,
+     "end": 6.64,
+     "text": "makes"
+    },
+    {
+     "start": 6.76,
+     "end": 6.88,
+     "text": "him"
+    },
+    {
+     "start": 6.96,
+     "end": 7.88,
+     "text": "worthy."
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "The"
+    },
+    {
+     "start": 8.08,
+     "end": 8.4,
+     "text": "hammer"
+    },
+    {
+     "start": 8.48,
+     "end": 8.88,
+     "text": "flies"
+    },
+    {
+     "start": 9,
+     "end": 9.12,
+     "text": "back"
+    },
+    {
+     "start": 9.16,
+     "end": 9.2,
+     "text": "to"
+    },
+    {
+     "start": 9.28,
+     "end": 10,
+     "text": "him."
+    }
+   ]
+  },
+  {
+   "start": 310.0300000000001,
+   "duration": 17.950000000000003,
+   "voice": "series/thor/voice/3dfe1d785e06.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Back"
+    },
+    {
+     "start": 0.32,
+     "end": 1.04,
+     "text": "home,"
+    },
+    {
+     "start": 1.12,
+     "end": 1.44,
+     "text": "Loki"
+    },
+    {
+     "start": 1.52,
+     "end": 1.8,
+     "text": "turns"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "the"
+    },
+    {
+     "start": 2,
+     "end": 2.32,
+     "text": "Rainbow"
+    },
+    {
+     "start": 2.4,
+     "end": 2.72,
+     "text": "Bridge"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "on"
+    },
+    {
+     "start": 2.92,
+     "end": 2.96,
+     "text": "the"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "Frost"
+    },
+    {
+     "start": 3.36,
+     "end": 3.72,
+     "text": "Giants'"
+    },
+    {
+     "start": 3.76,
+     "end": 4.32,
+     "text": "world,"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "to"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "wipe"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "it"
+    },
+    {
+     "start": 4.96,
+     "end": 5.76,
+     "text": "out."
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "Thor"
+    },
+    {
+     "start": 6.16,
+     "end": 6.64,
+     "text": "smashes"
+    },
+    {
+     "start": 6.68,
+     "end": 6.72,
+     "text": "the"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "bridge"
+    },
+    {
+     "start": 7.12,
+     "end": 7.28,
+     "text": "to"
+    },
+    {
+     "start": 7.4,
+     "end": 7.52,
+     "text": "stop"
+    },
+    {
+     "start": 7.6,
+     "end": 8.12,
+     "text": "him,"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "even"
+    },
+    {
+     "start": 8.52,
+     "end": 8.64,
+     "text": "though"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "it"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "is"
+    },
+    {
+     "start": 9.08,
+     "end": 9.2,
+     "text": "his"
+    },
+    {
+     "start": 9.28,
+     "end": 9.6,
+     "text": "only"
+    },
+    {
+     "start": 9.68,
+     "end": 9.92,
+     "text": "way"
+    },
+    {
+     "start": 10.04,
+     "end": 10.16,
+     "text": "back"
+    },
+    {
+     "start": 10.24,
+     "end": 10.32,
+     "text": "to"
+    },
+    {
+     "start": 10.76,
+     "end": 11.24,
+     "text": "Jane."
+    },
+    {
+     "start": 11.28,
+     "end": 11.6,
+     "text": "Odin"
+    },
+    {
+     "start": 11.64,
+     "end": 12,
+     "text": "wakes"
+    },
+    {
+     "start": 12.08,
+     "end": 12.24,
+     "text": "just"
+    },
+    {
+     "start": 12.32,
+     "end": 12.48,
+     "text": "in"
+    },
+    {
+     "start": 12.64,
+     "end": 12.8,
+     "text": "time"
+    },
+    {
+     "start": 12.88,
+     "end": 12.96,
+     "text": "to"
+    },
+    {
+     "start": 13.08,
+     "end": 13.2,
+     "text": "catch"
+    },
+    {
+     "start": 13.28,
+     "end": 13.36,
+     "text": "his"
+    },
+    {
+     "start": 13.44,
+     "end": 14.12,
+     "text": "sons,"
+    },
+    {
+     "start": 14.16,
+     "end": 14.32,
+     "text": "and"
+    },
+    {
+     "start": 14.36,
+     "end": 15.08,
+     "text": "Loki,"
+    },
+    {
+     "start": 15.12,
+     "end": 15.36,
+     "text": "hanging"
+    },
+    {
+     "start": 15.44,
+     "end": 15.6,
+     "text": "over"
+    },
+    {
+     "start": 15.68,
+     "end": 15.76,
+     "text": "the"
+    },
+    {
+     "start": 15.84,
+     "end": 16.28,
+     "text": "edge,"
+    },
+    {
+     "start": 16.32,
+     "end": 16.6,
+     "text": "begs"
+    },
+    {
+     "start": 16.64,
+     "end": 16.8,
+     "text": "his"
+    },
+    {
+     "start": 16.88,
+     "end": 17.68,
+     "text": "father."
+    }
+   ]
+  },
+  {
+   "start": 327.9800000000001,
+   "duration": 6.5
+  },
+  {
+   "start": 334.4800000000001,
+   "duration": 7.47,
+   "voice": "series/thor/voice/478a2afb0013.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Loki"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "lets"
+    },
+    {
+     "start": 0.72,
+     "end": 1.28,
+     "text": "go,"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "and"
+    },
+    {
+     "start": 1.52,
+     "end": 1.76,
+     "text": "falls"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "into"
+    },
+    {
+     "start": 2.12,
+     "end": 2.16,
+     "text": "the"
+    },
+    {
+     "start": 2.24,
+     "end": 3.16,
+     "text": "void."
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "Thor"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "is"
+    },
+    {
+     "start": 3.92,
+     "end": 4.28,
+     "text": "home,"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "a"
+    },
+    {
+     "start": 4.48,
+     "end": 4.88,
+     "text": "wiser"
+    },
+    {
+     "start": 5.16,
+     "end": 5.48,
+     "text": "god,"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "but"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "cut"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "off"
+    },
+    {
+     "start": 6.2,
+     "end": 6.32,
+     "text": "from"
+    },
+    {
+     "start": 6.4,
+     "end": 7.2,
+     "text": "Earth."
+    }
+   ]
+  },
+  {
+   "start": 341.9500000000001,
+   "duration": 7.63,
+   "voice": "series/thor/voice/2564324e546c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Quick"
+    },
+    {
+     "start": 0.36,
+     "end": 0.88,
+     "text": "one."
+    },
+    {
+     "start": 0.92,
+     "end": 0.96,
+     "text": "If"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "you're"
+    },
+    {
+     "start": 1.2,
+     "end": 1.52,
+     "text": "enjoying"
+    },
+    {
+     "start": 1.56,
+     "end": 1.6,
+     "text": "the"
+    },
+    {
+     "start": 1.68,
+     "end": 2.24,
+     "text": "ride,"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "hit"
+    },
+    {
+     "start": 2.48,
+     "end": 3.04,
+     "text": "subscribe"
+    },
+    {
+     "start": 3.12,
+     "end": 3.28,
+     "text": "and"
+    },
+    {
+     "start": 3.32,
+     "end": 3.36,
+     "text": "the"
+    },
+    {
+     "start": 3.44,
+     "end": 3.92,
+     "text": "bell,"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "so"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "you"
+    },
+    {
+     "start": 4.32,
+     "end": 4.48,
+     "text": "don't"
+    },
+    {
+     "start": 4.6,
+     "end": 4.72,
+     "text": "miss"
+    },
+    {
+     "start": 4.76,
+     "end": 4.8,
+     "text": "the"
+    },
+    {
+     "start": 4.88,
+     "end": 5.04,
+     "text": "next"
+    },
+    {
+     "start": 5.12,
+     "end": 5.44,
+     "text": "stop"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "on"
+    },
+    {
+     "start": 5.64,
+     "end": 5.68,
+     "text": "the"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "road"
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "to"
+    },
+    {
+     "start": 6.2,
+     "end": 7.28,
+     "text": "Doomsday."
+    }
+   ]
+  },
+  {
+   "start": 349.5800000000001,
+   "duration": 11.95,
+   "voice": "series/thor/voice/16871956964a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Behind"
+    },
+    {
+     "start": 0.36,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.48,
+     "end": 1.36,
+     "text": "scenes,"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "that"
+    },
+    {
+     "start": 1.72,
+     "end": 1.84,
+     "text": "little"
+    },
+    {
+     "start": 1.92,
+     "end": 2.24,
+     "text": "desert"
+    },
+    {
+     "start": 2.44,
+     "end": 2.64,
+     "text": "town"
+    },
+    {
+     "start": 2.72,
+     "end": 2.96,
+     "text": "never"
+    },
+    {
+     "start": 3.04,
+     "end": 4.12,
+     "text": "existed."
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "The"
+    },
+    {
+     "start": 4.32,
+     "end": 4.56,
+     "text": "whole"
+    },
+    {
+     "start": 4.64,
+     "end": 4.88,
+     "text": "town"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "was"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "built"
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "from"
+    },
+    {
+     "start": 5.6,
+     "end": 6.08,
+     "text": "scratch"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "on"
+    },
+    {
+     "start": 6.28,
+     "end": 6.32,
+     "text": "a"
+    },
+    {
+     "start": 6.4,
+     "end": 6.64,
+     "text": "ranch"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "near"
+    },
+    {
+     "start": 6.96,
+     "end": 7.64,
+     "text": "Galisteo,"
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "New"
+    },
+    {
+     "start": 7.84,
+     "end": 8.68,
+     "text": "Mexico,"
+    },
+    {
+     "start": 8.72,
+     "end": 8.96,
+     "text": "about"
+    },
+    {
+     "start": 9.08,
+     "end": 9.2,
+     "text": "twenty"
+    },
+    {
+     "start": 9.28,
+     "end": 9.44,
+     "text": "five"
+    },
+    {
+     "start": 9.52,
+     "end": 9.84,
+     "text": "miles"
+    },
+    {
+     "start": 9.92,
+     "end": 10.16,
+     "text": "south"
+    },
+    {
+     "start": 10.24,
+     "end": 10.32,
+     "text": "of"
+    },
+    {
+     "start": 10.48,
+     "end": 10.64,
+     "text": "Santa"
+    },
+    {
+     "start": 11.12,
+     "end": 11.68,
+     "text": "Fe."
+    }
+   ]
+  },
+  {
+   "start": 361.5300000000001,
+   "duration": 14.83,
+   "voice": "series/thor/voice/aff38c5c9271.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Asgard"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "and"
+    },
+    {
+     "start": 0.76,
+     "end": 1.36,
+     "text": "Jotunheim"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "were"
+    },
+    {
+     "start": 1.72,
+     "end": 1.84,
+     "text": "sets"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "in"
+    },
+    {
+     "start": 2.12,
+     "end": 2.24,
+     "text": "Los"
+    },
+    {
+     "start": 2.32,
+     "end": 3.08,
+     "text": "Angeles,"
+    },
+    {
+     "start": 3.12,
+     "end": 3.6,
+     "text": "extended"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "with"
+    },
+    {
+     "start": 3.96,
+     "end": 4.16,
+     "text": "computer"
+    },
+    {
+     "start": 4.64,
+     "end": 5.16,
+     "text": "effects."
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "The"
+    },
+    {
+     "start": 5.4,
+     "end": 5.6,
+     "text": "Rainbow"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "Bridge"
+    },
+    {
+     "start": 6.16,
+     "end": 6.4,
+     "text": "effects"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "took"
+    },
+    {
+     "start": 6.64,
+     "end": 7.28,
+     "text": "inspiration"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "from"
+    },
+    {
+     "start": 7.6,
+     "end": 7.84,
+     "text": "Hubble"
+    },
+    {
+     "start": 8,
+     "end": 8.24,
+     "text": "space"
+    },
+    {
+     "start": 8.32,
+     "end": 9.24,
+     "text": "photos."
+    },
+    {
+     "start": 9.28,
+     "end": 9.44,
+     "text": "And"
+    },
+    {
+     "start": 9.48,
+     "end": 9.52,
+     "text": "for"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "the"
+    },
+    {
+     "start": 9.72,
+     "end": 10.08,
+     "text": "frozen"
+    },
+    {
+     "start": 10.36,
+     "end": 10.68,
+     "text": "world,"
+    },
+    {
+     "start": 10.72,
+     "end": 10.8,
+     "text": "he"
+    },
+    {
+     "start": 10.88,
+     "end": 11.04,
+     "text": "sent"
+    },
+    {
+     "start": 11.08,
+     "end": 11.12,
+     "text": "the"
+    },
+    {
+     "start": 11.32,
+     "end": 11.52,
+     "text": "effects"
+    },
+    {
+     "start": 11.6,
+     "end": 11.84,
+     "text": "team"
+    },
+    {
+     "start": 12,
+     "end": 12.4,
+     "text": "paintings"
+    },
+    {
+     "start": 12.48,
+     "end": 12.64,
+     "text": "by"
+    },
+    {
+     "start": 12.72,
+     "end": 12.88,
+     "text": "J"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "M"
+    },
+    {
+     "start": 13.36,
+     "end": 13.52,
+     "text": "W"
+    },
+    {
+     "start": 13.6,
+     "end": 14.56,
+     "text": "Turner."
+    }
+   ]
+  },
+  {
+   "start": 376.36000000000007,
+   "duration": 8.03,
+   "voice": "series/thor/voice/f9344b0f0690.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "all"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "those"
+    },
+    {
+     "start": 0.76,
+     "end": 1.04,
+     "text": "tilted"
+    },
+    {
+     "start": 1.12,
+     "end": 1.44,
+     "text": "camera"
+    },
+    {
+     "start": 1.52,
+     "end": 2.4,
+     "text": "angles?"
+    },
+    {
+     "start": 2.44,
+     "end": 2.72,
+     "text": "Branagh"
+    },
+    {
+     "start": 2.84,
+     "end": 3.36,
+     "text": "said,"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "I"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "read"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "the"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "comic"
+    },
+    {
+     "start": 4.36,
+     "end": 4.64,
+     "text": "books,"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "and"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "all"
+    },
+    {
+     "start": 5.28,
+     "end": 5.307,
+     "text": "I"
+    },
+    {
+     "start": 5.333,
+     "end": 5.52,
+     "text": "saw"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "were"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "the"
+    },
+    {
+     "start": 6.04,
+     "end": 6.24,
+     "text": "images"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "in"
+    },
+    {
+     "start": 6.52,
+     "end": 6.64,
+     "text": "those"
+    },
+    {
+     "start": 6.72,
+     "end": 7.68,
+     "text": "angles."
+    }
+   ]
+  },
+  {
+   "start": 384.39000000000004,
+   "duration": 11.709999999999999,
+   "voice": "series/thor/voice/fa9e776f2624.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Plus"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "some"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "fun"
+    },
+    {
+     "start": 0.88,
+     "end": 2,
+     "text": "cameos."
+    },
+    {
+     "start": 2.12,
+     "end": 2.4,
+     "text": "Comics"
+    },
+    {
+     "start": 2.6,
+     "end": 2.8,
+     "text": "writer"
+    },
+    {
+     "start": 2.96,
+     "end": 3.12,
+     "text": "J"
+    },
+    {
+     "start": 3.28,
+     "end": 3.44,
+     "text": "Michael"
+    },
+    {
+     "start": 3.52,
+     "end": 4.24,
+     "text": "Straczynski"
+    },
+    {
+     "start": 4.32,
+     "end": 4.56,
+     "text": "drives"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "one"
+    },
+    {
+     "start": 4.76,
+     "end": 4.8,
+     "text": "of"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "the"
+    },
+    {
+     "start": 5.12,
+     "end": 5.28,
+     "text": "pickup"
+    },
+    {
+     "start": 5.32,
+     "end": 6.12,
+     "text": "trucks."
+    },
+    {
+     "start": 6.16,
+     "end": 6.32,
+     "text": "And"
+    },
+    {
+     "start": 6.48,
+     "end": 6.64,
+     "text": "Jeremy"
+    },
+    {
+     "start": 6.72,
+     "end": 7.12,
+     "text": "Renner's"
+    },
+    {
+     "start": 7.2,
+     "end": 7.44,
+     "text": "very"
+    },
+    {
+     "start": 7.52,
+     "end": 7.76,
+     "text": "first"
+    },
+    {
+     "start": 7.88,
+     "end": 8,
+     "text": "scene"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "as"
+    },
+    {
+     "start": 8.2,
+     "end": 8.8,
+     "text": "Hawkeye"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "was"
+    },
+    {
+     "start": 9.04,
+     "end": 9.2,
+     "text": "shot"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "in"
+    },
+    {
+     "start": 9.44,
+     "end": 9.48,
+     "text": "a"
+    },
+    {
+     "start": 9.52,
+     "end": 9.92,
+     "text": "grocery"
+    },
+    {
+     "start": 10,
+     "end": 10.24,
+     "text": "store"
+    },
+    {
+     "start": 10.36,
+     "end": 10.56,
+     "text": "parking"
+    },
+    {
+     "start": 10.64,
+     "end": 11.44,
+     "text": "lot."
+    }
+   ]
+  },
+  {
+   "start": 396.1,
+   "duration": 12.19,
+   "voice": "series/thor/voice/758bcedcca81.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "So,"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "what"
+    },
+    {
+     "start": 0.76,
+     "end": 0.8,
+     "text": "do"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "we"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "love"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "about"
+    },
+    {
+     "start": 1.76,
+     "end": 2.48,
+     "text": "Thor?"
+    },
+    {
+     "start": 2.68,
+     "end": 3.28,
+     "text": "First,"
+    },
+    {
+     "start": 3.4,
+     "end": 3.52,
+     "text": "Tom"
+    },
+    {
+     "start": 3.56,
+     "end": 4.16,
+     "text": "Hiddleston's"
+    },
+    {
+     "start": 4.24,
+     "end": 5.12,
+     "text": "Loki."
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "A"
+    },
+    {
+     "start": 5.36,
+     "end": 5.68,
+     "text": "villain"
+    },
+    {
+     "start": 5.8,
+     "end": 5.92,
+     "text": "you"
+    },
+    {
+     "start": 6,
+     "end": 6.4,
+     "text": "actually"
+    },
+    {
+     "start": 6.56,
+     "end": 6.8,
+     "text": "feel"
+    },
+    {
+     "start": 6.88,
+     "end": 7.56,
+     "text": "for."
+    },
+    {
+     "start": 7.6,
+     "end": 8.32,
+     "text": "Hurt,"
+    },
+    {
+     "start": 8.4,
+     "end": 9.12,
+     "text": "jealous,"
+    },
+    {
+     "start": 9.24,
+     "end": 9.36,
+     "text": "and"
+    },
+    {
+     "start": 9.44,
+     "end": 9.76,
+     "text": "still"
+    },
+    {
+     "start": 9.84,
+     "end": 10.24,
+     "text": "desperate"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "for"
+    },
+    {
+     "start": 10.48,
+     "end": 10.56,
+     "text": "his"
+    },
+    {
+     "start": 10.72,
+     "end": 10.96,
+     "text": "father's"
+    },
+    {
+     "start": 11.04,
+     "end": 11.92,
+     "text": "love."
+    }
+   ]
+  },
+  {
+   "start": 408.29,
+   "duration": 8.51,
+   "voice": "series/thor/voice/3e0b29d0c020.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.88,
+     "text": "Second,"
+    },
+    {
+     "start": 0.96,
+     "end": 1.28,
+     "text": "Thor"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "on"
+    },
+    {
+     "start": 1.6,
+     "end": 2.4,
+     "text": "Earth."
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 2.96,
+     "end": 3.2,
+     "text": "is"
+    },
+    {
+     "start": 3.28,
+     "end": 3.84,
+     "text": "genuinely"
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "funny"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "as"
+    },
+    {
+     "start": 4.36,
+     "end": 4.4,
+     "text": "a"
+    },
+    {
+     "start": 4.48,
+     "end": 4.72,
+     "text": "god"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "who"
+    },
+    {
+     "start": 4.96,
+     "end": 5.2,
+     "text": "has"
+    },
+    {
+     "start": 5.28,
+     "end": 5.44,
+     "text": "no"
+    },
+    {
+     "start": 5.52,
+     "end": 5.92,
+     "text": "idea"
+    },
+    {
+     "start": 6.04,
+     "end": 6.16,
+     "text": "how"
+    },
+    {
+     "start": 6.2,
+     "end": 6.64,
+     "text": "diners"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "or"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "pet"
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "shops"
+    },
+    {
+     "start": 7.44,
+     "end": 8.24,
+     "text": "work."
+    }
+   ]
+  },
+  {
+   "start": 416.8,
+   "duration": 8.59,
+   "voice": "series/thor/voice/292f94237b26.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.8,
+     "text": "Third,"
+    },
+    {
+     "start": 0.88,
+     "end": 1.28,
+     "text": "Asgard"
+    },
+    {
+     "start": 1.4,
+     "end": 2.4,
+     "text": "itself."
+    },
+    {
+     "start": 2.48,
+     "end": 2.8,
+     "text": "Golden"
+    },
+    {
+     "start": 2.88,
+     "end": 3.6,
+     "text": "towers,"
+    },
+    {
+     "start": 3.64,
+     "end": 3.68,
+     "text": "a"
+    },
+    {
+     "start": 3.76,
+     "end": 4.16,
+     "text": "rainbow"
+    },
+    {
+     "start": 4.24,
+     "end": 4.853,
+     "text": "bridge,"
+    },
+    {
+     "start": 4.907,
+     "end": 4.96,
+     "text": "and"
+    },
+    {
+     "start": 5.04,
+     "end": 5.44,
+     "text": "Branagh"
+    },
+    {
+     "start": 5.52,
+     "end": 5.76,
+     "text": "treating"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "it"
+    },
+    {
+     "start": 6,
+     "end": 6.16,
+     "text": "all"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "like"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "a"
+    },
+    {
+     "start": 6.64,
+     "end": 6.88,
+     "text": "royal"
+    },
+    {
+     "start": 7.08,
+     "end": 7.28,
+     "text": "family"
+    },
+    {
+     "start": 7.32,
+     "end": 8.32,
+     "text": "drama."
+    }
+   ]
+  },
+  {
+   "start": 425.39,
+   "duration": 21.310000000000002,
+   "voice": "series/thor/voice/0d2473936eec.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Here's"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "my"
+    },
+    {
+     "start": 0.52,
+     "end": 0.88,
+     "text": "honest"
+    },
+    {
+     "start": 1.04,
+     "end": 1.68,
+     "text": "take."
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "I"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "really"
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "like"
+    },
+    {
+     "start": 2.64,
+     "end": 2.8,
+     "text": "the"
+    },
+    {
+     "start": 3.04,
+     "end": 3.32,
+     "text": "serious,"
+    },
+    {
+     "start": 3.36,
+     "end": 4.08,
+     "text": "Shakespearean"
+    },
+    {
+     "start": 4.16,
+     "end": 4.84,
+     "text": "drama,"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "and"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "the"
+    },
+    {
+     "start": 5.2,
+     "end": 5.92,
+     "text": "fish-out-of-water"
+    },
+    {
+     "start": 6,
+     "end": 6.32,
+     "text": "story"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "on"
+    },
+    {
+     "start": 6.92,
+     "end": 7.4,
+     "text": "Earth."
+    },
+    {
+     "start": 7.44,
+     "end": 7.68,
+     "text": "Jane"
+    },
+    {
+     "start": 7.76,
+     "end": 8.16,
+     "text": "Foster"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "can"
+    },
+    {
+     "start": 8.56,
+     "end": 8.64,
+     "text": "be"
+    },
+    {
+     "start": 8.72,
+     "end": 9.64,
+     "text": "bland."
+    },
+    {
+     "start": 9.68,
+     "end": 9.84,
+     "text": "But"
+    },
+    {
+     "start": 9.88,
+     "end": 10.32,
+     "text": "Loki"
+    },
+    {
+     "start": 10.36,
+     "end": 10.72,
+     "text": "feels"
+    },
+    {
+     "start": 10.8,
+     "end": 11.12,
+     "text": "really"
+    },
+    {
+     "start": 11.2,
+     "end": 12.053,
+     "text": "nuanced."
+    },
+    {
+     "start": 12.107,
+     "end": 12.16,
+     "text": "And"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "this"
+    },
+    {
+     "start": 12.4,
+     "end": 12.48,
+     "text": "one"
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "is"
+    },
+    {
+     "start": 12.72,
+     "end": 13.12,
+     "text": "connected"
+    },
+    {
+     "start": 13.16,
+     "end": 13.2,
+     "text": "to"
+    },
+    {
+     "start": 13.28,
+     "end": 13.36,
+     "text": "the"
+    },
+    {
+     "start": 13.44,
+     "end": 13.68,
+     "text": "bigger"
+    },
+    {
+     "start": 13.84,
+     "end": 14.32,
+     "text": "MCU"
+    },
+    {
+     "start": 14.4,
+     "end": 14.56,
+     "text": "in"
+    },
+    {
+     "start": 14.64,
+     "end": 14.88,
+     "text": "subtle"
+    },
+    {
+     "start": 14.96,
+     "end": 15.627,
+     "text": "ways,"
+    },
+    {
+     "start": 15.733,
+     "end": 15.84,
+     "text": "without"
+    },
+    {
+     "start": 15.92,
+     "end": 16.48,
+     "text": "overpowering"
+    },
+    {
+     "start": 16.56,
+     "end": 16.72,
+     "text": "its"
+    },
+    {
+     "start": 16.84,
+     "end": 16.96,
+     "text": "own"
+    },
+    {
+     "start": 17.04,
+     "end": 17.96,
+     "text": "story."
+    },
+    {
+     "start": 18,
+     "end": 18.16,
+     "text": "My"
+    },
+    {
+     "start": 18.24,
+     "end": 18.92,
+     "text": "score:"
+    },
+    {
+     "start": 18.96,
+     "end": 19.12,
+     "text": "seven"
+    },
+    {
+     "start": 19.28,
+     "end": 19.52,
+     "text": "point"
+    },
+    {
+     "start": 19.6,
+     "end": 19.84,
+     "text": "five"
+    },
+    {
+     "start": 19.92,
+     "end": 20.08,
+     "text": "out"
+    },
+    {
+     "start": 20.16,
+     "end": 20.24,
+     "text": "of"
+    },
+    {
+     "start": 20.32,
+     "end": 21.04,
+     "text": "ten."
+    }
+   ]
+  },
+  {
+   "start": 446.7,
+   "duration": 13.15,
+   "voice": "series/thor/voice/4afaf21714f6.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Thor"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "cost"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "about"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "a"
+    },
+    {
+     "start": 1.08,
+     "end": 1.36,
+     "text": "hundred"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "and"
+    },
+    {
+     "start": 1.56,
+     "end": 1.84,
+     "text": "fifty"
+    },
+    {
+     "start": 2,
+     "end": 2.32,
+     "text": "million"
+    },
+    {
+     "start": 2.4,
+     "end": 3.12,
+     "text": "dollars,"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "and"
+    },
+    {
+     "start": 3.4,
+     "end": 3.52,
+     "text": "made"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "more"
+    },
+    {
+     "start": 3.8,
+     "end": 3.92,
+     "text": "than"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "four"
+    },
+    {
+     "start": 4.24,
+     "end": 4.48,
+     "text": "hundred"
+    },
+    {
+     "start": 4.6,
+     "end": 4.72,
+     "text": "and"
+    },
+    {
+     "start": 4.84,
+     "end": 5.04,
+     "text": "forty"
+    },
+    {
+     "start": 5.12,
+     "end": 5.36,
+     "text": "nine"
+    },
+    {
+     "start": 5.44,
+     "end": 5.76,
+     "text": "million"
+    },
+    {
+     "start": 5.84,
+     "end": 6.96,
+     "text": "worldwide."
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "And"
+    },
+    {
+     "start": 7.2,
+     "end": 7.36,
+     "text": "Tom"
+    },
+    {
+     "start": 7.4,
+     "end": 7.92,
+     "text": "Hiddleston"
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "won"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "the"
+    },
+    {
+     "start": 8.4,
+     "end": 8.8,
+     "text": "Empire"
+    },
+    {
+     "start": 8.88,
+     "end": 9.28,
+     "text": "Award,"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "from"
+    },
+    {
+     "start": 9.52,
+     "end": 9.6,
+     "text": "the"
+    },
+    {
+     "start": 9.76,
+     "end": 9.92,
+     "text": "British"
+    },
+    {
+     "start": 10,
+     "end": 10.16,
+     "text": "film"
+    },
+    {
+     "start": 10.28,
+     "end": 10.92,
+     "text": "magazine,"
+    },
+    {
+     "start": 10.96,
+     "end": 11.12,
+     "text": "for"
+    },
+    {
+     "start": 11.28,
+     "end": 11.44,
+     "text": "best"
+    },
+    {
+     "start": 11.52,
+     "end": 11.76,
+     "text": "male"
+    },
+    {
+     "start": 11.84,
+     "end": 12.88,
+     "text": "newcomer."
+    }
+   ]
+  },
+  {
+   "start": 459.84999999999997,
+   "duration": 6.75,
+   "voice": "series/thor/voice/3064d1fa500b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "after"
+    },
+    {
+     "start": 0.52,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.64,
+     "end": 1.36,
+     "text": "credits,"
+    },
+    {
+     "start": 1.48,
+     "end": 1.6,
+     "text": "Nick"
+    },
+    {
+     "start": 1.68,
+     "end": 2,
+     "text": "Fury"
+    },
+    {
+     "start": 2.08,
+     "end": 2.4,
+     "text": "shows"
+    },
+    {
+     "start": 2.48,
+     "end": 2.8,
+     "text": "Jane's"
+    },
+    {
+     "start": 2.88,
+     "end": 3.36,
+     "text": "mentor,"
+    },
+    {
+     "start": 3.48,
+     "end": 3.6,
+     "text": "Doctor"
+    },
+    {
+     "start": 3.76,
+     "end": 4.48,
+     "text": "Selvig,"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "a"
+    },
+    {
+     "start": 4.72,
+     "end": 5.12,
+     "text": "glowing"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "blue"
+    },
+    {
+     "start": 5.52,
+     "end": 6.4,
+     "text": "cube."
+    }
+   ]
+  },
+  {
+   "start": 466.59999999999997,
+   "duration": 3
+  },
+  {
+   "start": 469.59999999999997,
+   "duration": 8.43,
+   "voice": "series/thor/voice/f1f946fe1f70.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "That"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "scene"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "was"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "directed"
+    },
+    {
+     "start": 1.28,
+     "end": 1.44,
+     "text": "by"
+    },
+    {
+     "start": 1.48,
+     "end": 1.76,
+     "text": "Joss"
+    },
+    {
+     "start": 1.8,
+     "end": 2.427,
+     "text": "Whedon,"
+    },
+    {
+     "start": 2.453,
+     "end": 2.48,
+     "text": "who"
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "was"
+    },
+    {
+     "start": 2.8,
+     "end": 2.96,
+     "text": "making"
+    },
+    {
+     "start": 3,
+     "end": 3.04,
+     "text": "The"
+    },
+    {
+     "start": 3.12,
+     "end": 4.133,
+     "text": "Avengers."
+    },
+    {
+     "start": 4.187,
+     "end": 4.24,
+     "text": "And"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "look"
+    },
+    {
+     "start": 4.48,
+     "end": 5.32,
+     "text": "closely."
+    },
+    {
+     "start": 5.36,
+     "end": 5.68,
+     "text": "Loki"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "is"
+    },
+    {
+     "start": 6.08,
+     "end": 6.32,
+     "text": "right"
+    },
+    {
+     "start": 6.4,
+     "end": 6.84,
+     "text": "there,"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "in"
+    },
+    {
+     "start": 7,
+     "end": 7.04,
+     "text": "the"
+    },
+    {
+     "start": 7.56,
+     "end": 8.16,
+     "text": "reflection."
+    }
+   ]
+  },
+  {
+   "start": 478.03,
+   "duration": 7.869999999999999,
+   "voice": "series/thor/voice/e34ffadd88c6.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "That"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "road"
+    },
+    {
+     "start": 0.76,
+     "end": 0.96,
+     "text": "leads"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "all"
+    },
+    {
+     "start": 1.24,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "way"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "to"
+    },
+    {
+     "start": 1.76,
+     "end": 2.32,
+     "text": "Avengers:"
+    },
+    {
+     "start": 2.36,
+     "end": 3.36,
+     "text": "Doomsday."
+    },
+    {
+     "start": 3.48,
+     "end": 3.6,
+     "text": "Chris"
+    },
+    {
+     "start": 3.64,
+     "end": 4.08,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 4.2,
+     "end": 4.32,
+     "text": "is"
+    },
+    {
+     "start": 4.44,
+     "end": 4.56,
+     "text": "back"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "as"
+    },
+    {
+     "start": 4.8,
+     "end": 5.333,
+     "text": "Thor,"
+    },
+    {
+     "start": 5.387,
+     "end": 5.44,
+     "text": "and"
+    },
+    {
+     "start": 5.56,
+     "end": 5.68,
+     "text": "Tom"
+    },
+    {
+     "start": 5.72,
+     "end": 6.16,
+     "text": "Hiddleston"
+    },
+    {
+     "start": 6.28,
+     "end": 6.4,
+     "text": "is"
+    },
+    {
+     "start": 6.48,
+     "end": 6.64,
+     "text": "back"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "as"
+    },
+    {
+     "start": 6.84,
+     "end": 7.6,
+     "text": "Loki."
+    }
+   ]
+  },
+  {
+   "start": 485.9,
+   "duration": 8.03,
+   "voice": "series/thor/voice/25970ce5646f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Next"
+    },
+    {
+     "start": 0.4,
+     "end": 0.88,
+     "text": "up,"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "Captain"
+    },
+    {
+     "start": 1.28,
+     "end": 1.92,
+     "text": "America:"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "The"
+    },
+    {
+     "start": 2.16,
+     "end": 2.4,
+     "text": "First"
+    },
+    {
+     "start": 2.48,
+     "end": 3.44,
+     "text": "Avenger."
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "A"
+    },
+    {
+     "start": 3.72,
+     "end": 3.92,
+     "text": "skinny"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "kid"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "from"
+    },
+    {
+     "start": 4.4,
+     "end": 5.04,
+     "text": "Brooklyn,"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "a"
+    },
+    {
+     "start": 5.28,
+     "end": 5.52,
+     "text": "super"
+    },
+    {
+     "start": 5.6,
+     "end": 5.92,
+     "text": "soldier"
+    },
+    {
+     "start": 6.04,
+     "end": 6.56,
+     "text": "serum,"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "and"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "a"
+    },
+    {
+     "start": 7.08,
+     "end": 7.68,
+     "text": "shield."
+    }
+   ]
+  },
+  {
+   "start": 493.92999999999995,
+   "duration": 8.67,
+   "voice": "series/thor/voice/bdd50e52a74b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "you"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "liked"
+    },
+    {
+     "start": 0.68,
+     "end": 0.8,
+     "text": "this"
+    },
+    {
+     "start": 0.88,
+     "end": 1.44,
+     "text": "one,"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "hit"
+    },
+    {
+     "start": 1.92,
+     "end": 2.28,
+     "text": "like,"
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "share"
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "it"
+    },
+    {
+     "start": 2.68,
+     "end": 2.72,
+     "text": "with"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "the"
+    },
+    {
+     "start": 2.96,
+     "end": 3.2,
+     "text": "friend"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "who"
+    },
+    {
+     "start": 3.6,
+     "end": 3.84,
+     "text": "still"
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "thinks"
+    },
+    {
+     "start": 4.2,
+     "end": 4.48,
+     "text": "Loki"
+    },
+    {
+     "start": 4.6,
+     "end": 4.72,
+     "text": "did"
+    },
+    {
+     "start": 4.92,
+     "end": 5.12,
+     "text": "nothing"
+    },
+    {
+     "start": 5.44,
+     "end": 5.8,
+     "text": "wrong,"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "and"
+    },
+    {
+     "start": 6,
+     "end": 7,
+     "text": "subscribe."
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "See"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "you"
+    },
+    {
+     "start": 7.32,
+     "end": 7.36,
+     "text": "on"
+    },
+    {
+     "start": 7.4,
+     "end": 7.44,
+     "text": "the"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "next"
+    },
+    {
+     "start": 7.76,
+     "end": 8.4,
+     "text": "stop."
+    }
+   ]
+  },
+  {
+   "start": 502.59999999999997,
+   "duration": 20
+  }
+ ],
+ "total": 522.5999999999999
+}

@@ -1,0 +1,6071 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 5
+  },
+  {
+   "start": 5,
+   "duration": 9.549999999999999,
+   "voice": "series/captain-america/voice/dc95423fec2e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "A"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "skinny"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "kid"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "from"
+    },
+    {
+     "start": 0.96,
+     "end": 1.44,
+     "text": "Brooklyn"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "who"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "never"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "knows"
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "when"
+    },
+    {
+     "start": 2.6,
+     "end": 2.64,
+     "text": "to"
+    },
+    {
+     "start": 2.72,
+     "end": 3.32,
+     "text": "quit."
+    },
+    {
+     "start": 3.6,
+     "end": 3.84,
+     "text": "Before"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "the"
+    },
+    {
+     "start": 4.08,
+     "end": 4.72,
+     "text": "shield,"
+    },
+    {
+     "start": 4.88,
+     "end": 5.04,
+     "text": "before"
+    },
+    {
+     "start": 5.08,
+     "end": 5.12,
+     "text": "the"
+    },
+    {
+     "start": 5.2,
+     "end": 6.16,
+     "text": "Avengers,"
+    },
+    {
+     "start": 6.24,
+     "end": 6.48,
+     "text": "Steve"
+    },
+    {
+     "start": 6.56,
+     "end": 6.88,
+     "text": "Rogers"
+    },
+    {
+     "start": 7,
+     "end": 7.12,
+     "text": "was"
+    },
+    {
+     "start": 7.2,
+     "end": 7.36,
+     "text": "just"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "a"
+    },
+    {
+     "start": 7.56,
+     "end": 7.76,
+     "text": "guy"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "who"
+    },
+    {
+     "start": 8.08,
+     "end": 8.24,
+     "text": "didn't"
+    },
+    {
+     "start": 8.32,
+     "end": 8.48,
+     "text": "like"
+    },
+    {
+     "start": 8.56,
+     "end": 9.2,
+     "text": "bullies."
+    }
+   ]
+  },
+  {
+   "start": 14.549999999999999,
+   "duration": 9.23,
+   "voice": "series/captain-america/voice/f28c72c6ccbd.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Think"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "about"
+    },
+    {
+     "start": 0.64,
+     "end": 1.12,
+     "text": "it."
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "A"
+    },
+    {
+     "start": 1.48,
+     "end": 1.68,
+     "text": "hero"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "in"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "a"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "flag"
+    },
+    {
+     "start": 2.4,
+     "end": 3.36,
+     "text": "costume."
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "A"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "war"
+    },
+    {
+     "start": 3.84,
+     "end": 4.24,
+     "text": "story"
+    },
+    {
+     "start": 4.36,
+     "end": 4.48,
+     "text": "set"
+    },
+    {
+     "start": 4.52,
+     "end": 4.56,
+     "text": "in"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "the"
+    },
+    {
+     "start": 4.76,
+     "end": 5.2,
+     "text": "nineteen"
+    },
+    {
+     "start": 5.28,
+     "end": 6.12,
+     "text": "forties."
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "And"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "a"
+    },
+    {
+     "start": 6.52,
+     "end": 6.64,
+     "text": "lead"
+    },
+    {
+     "start": 6.72,
+     "end": 7.12,
+     "text": "actor"
+    },
+    {
+     "start": 7.24,
+     "end": 7.36,
+     "text": "who"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "kept"
+    },
+    {
+     "start": 7.76,
+     "end": 8.08,
+     "text": "saying"
+    },
+    {
+     "start": 8.16,
+     "end": 8.96,
+     "text": "no."
+    }
+   ]
+  },
+  {
+   "start": 23.78,
+   "duration": 6.67,
+   "voice": "series/captain-america/voice/3e5bf49f10e3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "So"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "how"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "did"
+    },
+    {
+     "start": 0.76,
+     "end": 0.96,
+     "text": "Marvel"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "make"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "its"
+    },
+    {
+     "start": 1.64,
+     "end": 1.84,
+     "text": "most"
+    },
+    {
+     "start": 1.92,
+     "end": 2.56,
+     "text": "old-fashioned"
+    },
+    {
+     "start": 2.72,
+     "end": 2.88,
+     "text": "hero"
+    },
+    {
+     "start": 2.96,
+     "end": 3.76,
+     "text": "work?"
+    },
+    {
+     "start": 3.84,
+     "end": 4,
+     "text": "Grab"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "your"
+    },
+    {
+     "start": 4.28,
+     "end": 5.04,
+     "text": "popcorn."
+    },
+    {
+     "start": 5.08,
+     "end": 5.12,
+     "text": "We"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "are"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "going"
+    },
+    {
+     "start": 5.68,
+     "end": 6.4,
+     "text": "back."
+    }
+   ]
+  },
+  {
+   "start": 30.450000000000003,
+   "duration": 2.75,
+   "voice": "series/captain-america/voice/d35210faf3d3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Captain"
+    },
+    {
+     "start": 0.4,
+     "end": 1.12,
+     "text": "America:"
+    },
+    {
+     "start": 1.16,
+     "end": 1.2,
+     "text": "The"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "First"
+    },
+    {
+     "start": 1.68,
+     "end": 2.4,
+     "text": "Avenger."
+    }
+   ]
+  },
+  {
+   "start": 33.2,
+   "duration": 11.549999999999999,
+   "voice": "series/captain-america/voice/c0134e4ec954.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Captain"
+    },
+    {
+     "start": 0.4,
+     "end": 0.88,
+     "text": "America"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "first"
+    },
+    {
+     "start": 1.36,
+     "end": 1.68,
+     "text": "appeared"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "in"
+    },
+    {
+     "start": 1.96,
+     "end": 2.32,
+     "text": "comics"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "in"
+    },
+    {
+     "start": 2.56,
+     "end": 4.12,
+     "text": "1941,"
+    },
+    {
+     "start": 4.16,
+     "end": 4.56,
+     "text": "created"
+    },
+    {
+     "start": 4.64,
+     "end": 4.8,
+     "text": "by"
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "Joe"
+    },
+    {
+     "start": 5.2,
+     "end": 5.6,
+     "text": "Simon"
+    },
+    {
+     "start": 5.72,
+     "end": 5.84,
+     "text": "and"
+    },
+    {
+     "start": 5.96,
+     "end": 6.08,
+     "text": "Jack"
+    },
+    {
+     "start": 6.16,
+     "end": 7.16,
+     "text": "Kirby."
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "On"
+    },
+    {
+     "start": 7.4,
+     "end": 7.52,
+     "text": "his"
+    },
+    {
+     "start": 7.68,
+     "end": 7.84,
+     "text": "very"
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "first"
+    },
+    {
+     "start": 8.24,
+     "end": 8.76,
+     "text": "cover,"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "he"
+    },
+    {
+     "start": 9.04,
+     "end": 9.44,
+     "text": "punches"
+    },
+    {
+     "start": 9.52,
+     "end": 9.84,
+     "text": "Hitler"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "in"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "the"
+    },
+    {
+     "start": 10.24,
+     "end": 11.28,
+     "text": "face."
+    }
+   ]
+  },
+  {
+   "start": 44.75,
+   "duration": 11.31,
+   "voice": "series/captain-america/voice/eccc44582efa.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "His"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "first"
+    },
+    {
+     "start": 0.64,
+     "end": 1.12,
+     "text": "big-screen"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "movie"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "in"
+    },
+    {
+     "start": 1.84,
+     "end": 2.44,
+     "text": "decades,"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "in"
+    },
+    {
+     "start": 2.64,
+     "end": 3.813,
+     "text": "1990,"
+    },
+    {
+     "start": 3.867,
+     "end": 3.92,
+     "text": "did"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "not"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "go"
+    },
+    {
+     "start": 4.4,
+     "end": 5.16,
+     "text": "well."
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "It"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "was"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "shot"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "in"
+    },
+    {
+     "start": 5.84,
+     "end": 6.56,
+     "text": "Yugoslavia"
+    },
+    {
+     "start": 6.64,
+     "end": 6.8,
+     "text": "for"
+    },
+    {
+     "start": 6.88,
+     "end": 7.12,
+     "text": "three"
+    },
+    {
+     "start": 7.32,
+     "end": 7.52,
+     "text": "million"
+    },
+    {
+     "start": 7.6,
+     "end": 8.28,
+     "text": "dollars,"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "and"
+    },
+    {
+     "start": 8.44,
+     "end": 8.48,
+     "text": "in"
+    },
+    {
+     "start": 8.56,
+     "end": 9.12,
+     "text": "America"
+    },
+    {
+     "start": 9.2,
+     "end": 9.28,
+     "text": "it"
+    },
+    {
+     "start": 9.4,
+     "end": 9.52,
+     "text": "went"
+    },
+    {
+     "start": 9.6,
+     "end": 9.84,
+     "text": "straight"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "to"
+    },
+    {
+     "start": 10.48,
+     "end": 11.04,
+     "text": "video."
+    }
+   ]
+  },
+  {
+   "start": 56.06,
+   "duration": 12.75,
+   "voice": "series/captain-america/voice/8377d86a4058.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "Joe"
+    },
+    {
+     "start": 0.64,
+     "end": 1.04,
+     "text": "Simon"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "sued"
+    },
+    {
+     "start": 1.52,
+     "end": 1.84,
+     "text": "Marvel"
+    },
+    {
+     "start": 1.96,
+     "end": 2.08,
+     "text": "over"
+    },
+    {
+     "start": 2.12,
+     "end": 2.16,
+     "text": "the"
+    },
+    {
+     "start": 2.24,
+     "end": 2.8,
+     "text": "rights,"
+    },
+    {
+     "start": 2.92,
+     "end": 3.04,
+     "text": "and"
+    },
+    {
+     "start": 3.12,
+     "end": 3.52,
+     "text": "everything"
+    },
+    {
+     "start": 3.6,
+     "end": 4.08,
+     "text": "stalled"
+    },
+    {
+     "start": 4.2,
+     "end": 4.32,
+     "text": "until"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "a"
+    },
+    {
+     "start": 4.56,
+     "end": 4.96,
+     "text": "settlement"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "in"
+    },
+    {
+     "start": 5.2,
+     "end": 6.613,
+     "text": "2003."
+    },
+    {
+     "start": 6.667,
+     "end": 6.72,
+     "text": "A"
+    },
+    {
+     "start": 6.76,
+     "end": 6.88,
+     "text": "couple"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "of"
+    },
+    {
+     "start": 7.16,
+     "end": 7.28,
+     "text": "years"
+    },
+    {
+     "start": 7.36,
+     "end": 8.053,
+     "text": "later,"
+    },
+    {
+     "start": 8.187,
+     "end": 8.32,
+     "text": "Marvel"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "raised"
+    },
+    {
+     "start": 8.68,
+     "end": 8.72,
+     "text": "the"
+    },
+    {
+     "start": 8.8,
+     "end": 9.04,
+     "text": "money"
+    },
+    {
+     "start": 9.08,
+     "end": 9.12,
+     "text": "to"
+    },
+    {
+     "start": 9.2,
+     "end": 9.28,
+     "text": "make"
+    },
+    {
+     "start": 9.36,
+     "end": 9.6,
+     "text": "its"
+    },
+    {
+     "start": 9.72,
+     "end": 9.84,
+     "text": "own"
+    },
+    {
+     "start": 10.16,
+     "end": 10.56,
+     "text": "movies,"
+    },
+    {
+     "start": 10.64,
+     "end": 10.72,
+     "text": "and"
+    },
+    {
+     "start": 10.92,
+     "end": 11.12,
+     "text": "Cap"
+    },
+    {
+     "start": 11.2,
+     "end": 11.36,
+     "text": "was"
+    },
+    {
+     "start": 11.44,
+     "end": 11.52,
+     "text": "on"
+    },
+    {
+     "start": 11.56,
+     "end": 11.6,
+     "text": "the"
+    },
+    {
+     "start": 11.68,
+     "end": 12.48,
+     "text": "list."
+    }
+   ]
+  },
+  {
+   "start": 68.81,
+   "duration": 12.83,
+   "voice": "series/captain-america/voice/20c906cf747a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Jon"
+    },
+    {
+     "start": 0.4,
+     "end": 0.88,
+     "text": "Favreau"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "once"
+    },
+    {
+     "start": 1.36,
+     "end": 1.68,
+     "text": "suggested"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "a"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "comedy"
+    },
+    {
+     "start": 2.24,
+     "end": 3.387,
+     "text": "version."
+    },
+    {
+     "start": 3.653,
+     "end": 3.973,
+     "text": "Instead,"
+    },
+    {
+     "start": 4.027,
+     "end": 4.08,
+     "text": "he"
+    },
+    {
+     "start": 4.2,
+     "end": 4.32,
+     "text": "made"
+    },
+    {
+     "start": 4.4,
+     "end": 4.64,
+     "text": "Iron"
+    },
+    {
+     "start": 4.72,
+     "end": 5.48,
+     "text": "Man."
+    },
+    {
+     "start": 5.52,
+     "end": 5.76,
+     "text": "Then"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "Marvel"
+    },
+    {
+     "start": 6.16,
+     "end": 6.48,
+     "text": "hired"
+    },
+    {
+     "start": 6.56,
+     "end": 6.8,
+     "text": "Joe"
+    },
+    {
+     "start": 6.88,
+     "end": 7.627,
+     "text": "Johnston,"
+    },
+    {
+     "start": 7.653,
+     "end": 7.68,
+     "text": "the"
+    },
+    {
+     "start": 7.92,
+     "end": 8.16,
+     "text": "director"
+    },
+    {
+     "start": 8.2,
+     "end": 8.24,
+     "text": "of"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "The"
+    },
+    {
+     "start": 8.6,
+     "end": 9.387,
+     "text": "Rocketeer,"
+    },
+    {
+     "start": 9.413,
+     "end": 9.44,
+     "text": "who"
+    },
+    {
+     "start": 9.48,
+     "end": 9.52,
+     "text": "had"
+    },
+    {
+     "start": 9.6,
+     "end": 9.92,
+     "text": "also"
+    },
+    {
+     "start": 10,
+     "end": 10.24,
+     "text": "worked"
+    },
+    {
+     "start": 10.28,
+     "end": 10.32,
+     "text": "on"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "the"
+    },
+    {
+     "start": 10.72,
+     "end": 10.96,
+     "text": "original"
+    },
+    {
+     "start": 11.12,
+     "end": 11.28,
+     "text": "Star"
+    },
+    {
+     "start": 11.36,
+     "end": 11.6,
+     "text": "Wars"
+    },
+    {
+     "start": 12.04,
+     "end": 12.56,
+     "text": "films."
+    }
+   ]
+  },
+  {
+   "start": 81.64,
+   "duration": 12.91,
+   "voice": "series/captain-america/voice/9d63db329e58.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Writers"
+    },
+    {
+     "start": 0.56,
+     "end": 0.96,
+     "text": "Christopher"
+    },
+    {
+     "start": 1.04,
+     "end": 1.52,
+     "text": "Markus"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "and"
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "Stephen"
+    },
+    {
+     "start": 2.2,
+     "end": 2.72,
+     "text": "McFeely"
+    },
+    {
+     "start": 2.8,
+     "end": 3.2,
+     "text": "rewrote"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "the"
+    },
+    {
+     "start": 3.68,
+     "end": 4.04,
+     "text": "script,"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "and"
+    },
+    {
+     "start": 4.28,
+     "end": 4.56,
+     "text": "Raiders"
+    },
+    {
+     "start": 4.6,
+     "end": 4.64,
+     "text": "of"
+    },
+    {
+     "start": 4.72,
+     "end": 4.76,
+     "text": "the"
+    },
+    {
+     "start": 4.8,
+     "end": 5.04,
+     "text": "Lost"
+    },
+    {
+     "start": 5.12,
+     "end": 5.44,
+     "text": "Ark"
+    },
+    {
+     "start": 5.52,
+     "end": 5.76,
+     "text": "shaped"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "the"
+    },
+    {
+     "start": 6,
+     "end": 6.92,
+     "text": "tone."
+    },
+    {
+     "start": 6.96,
+     "end": 7.2,
+     "text": "Joss"
+    },
+    {
+     "start": 7.24,
+     "end": 7.6,
+     "text": "Whedon"
+    },
+    {
+     "start": 7.68,
+     "end": 8,
+     "text": "also"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "did"
+    },
+    {
+     "start": 8.24,
+     "end": 8.4,
+     "text": "an"
+    },
+    {
+     "start": 8.48,
+     "end": 9.12,
+     "text": "uncredited"
+    },
+    {
+     "start": 9.48,
+     "end": 9.893,
+     "text": "rewrite,"
+    },
+    {
+     "start": 9.947,
+     "end": 10,
+     "text": "as"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "part"
+    },
+    {
+     "start": 10.24,
+     "end": 10.32,
+     "text": "of"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "his"
+    },
+    {
+     "start": 10.56,
+     "end": 10.8,
+     "text": "deal"
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "to"
+    },
+    {
+     "start": 11.12,
+     "end": 11.28,
+     "text": "direct"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "The"
+    },
+    {
+     "start": 11.52,
+     "end": 12.64,
+     "text": "Avengers."
+    }
+   ]
+  },
+  {
+   "start": 94.55,
+   "duration": 9.95,
+   "voice": "series/captain-america/voice/cfbc8a39ffa3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Marvel"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "looked"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "at"
+    },
+    {
+     "start": 0.92,
+     "end": 1.04,
+     "text": "John"
+    },
+    {
+     "start": 1.08,
+     "end": 1.92,
+     "text": "Krasinski,"
+    },
+    {
+     "start": 2,
+     "end": 2.32,
+     "text": "Channing"
+    },
+    {
+     "start": 2.36,
+     "end": 2.96,
+     "text": "Tatum,"
+    },
+    {
+     "start": 3.08,
+     "end": 3.2,
+     "text": "Chris"
+    },
+    {
+     "start": 3.28,
+     "end": 3.72,
+     "text": "Pratt,"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "and"
+    },
+    {
+     "start": 4.36,
+     "end": 4.84,
+     "text": "more."
+    },
+    {
+     "start": 4.88,
+     "end": 5.36,
+     "text": "Sebastian"
+    },
+    {
+     "start": 5.52,
+     "end": 5.76,
+     "text": "Stan"
+    },
+    {
+     "start": 5.84,
+     "end": 6,
+     "text": "tried"
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "out"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "for"
+    },
+    {
+     "start": 6.4,
+     "end": 6.72,
+     "text": "Steve"
+    },
+    {
+     "start": 6.96,
+     "end": 7.24,
+     "text": "too,"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "and"
+    },
+    {
+     "start": 7.44,
+     "end": 7.6,
+     "text": "ended"
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "up"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "as"
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "his"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "best"
+    },
+    {
+     "start": 8.56,
+     "end": 8.747,
+     "text": "friend,"
+    },
+    {
+     "start": 8.773,
+     "end": 9.68,
+     "text": "Bucky."
+    }
+   ]
+  },
+  {
+   "start": 104.5,
+   "duration": 5.1499999999999995,
+   "voice": "series/captain-america/voice/debbb565e7a9.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Their"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "pick"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "was"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "Chris"
+    },
+    {
+     "start": 1.2,
+     "end": 2.08,
+     "text": "Evans."
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "And"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "he"
+    },
+    {
+     "start": 2.52,
+     "end": 2.64,
+     "text": "said"
+    },
+    {
+     "start": 2.72,
+     "end": 3.44,
+     "text": "no."
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "More"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "than"
+    },
+    {
+     "start": 4,
+     "end": 4.88,
+     "text": "once."
+    }
+   ]
+  },
+  {
+   "start": 109.65,
+   "duration": 9.709999999999999,
+   "voice": "series/captain-america/voice/1827f2ebeb46.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Marvel's"
+    },
+    {
+     "start": 0.56,
+     "end": 0.96,
+     "text": "standard"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "deal"
+    },
+    {
+     "start": 1.4,
+     "end": 1.52,
+     "text": "had"
+    },
+    {
+     "start": 1.6,
+     "end": 1.92,
+     "text": "options"
+    },
+    {
+     "start": 2,
+     "end": 2.16,
+     "text": "for"
+    },
+    {
+     "start": 2.24,
+     "end": 2.56,
+     "text": "nine"
+    },
+    {
+     "start": 2.92,
+     "end": 3.36,
+     "text": "films,"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "and"
+    },
+    {
+     "start": 3.6,
+     "end": 3.84,
+     "text": "Evans"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "was"
+    },
+    {
+     "start": 4.16,
+     "end": 5.16,
+     "text": "scared."
+    },
+    {
+     "start": 5.2,
+     "end": 5.627,
+     "text": "Later,"
+    },
+    {
+     "start": 5.653,
+     "end": 5.68,
+     "text": "he"
+    },
+    {
+     "start": 5.76,
+     "end": 6.56,
+     "text": "admitted,"
+    },
+    {
+     "start": 6.64,
+     "end": 6.693,
+     "text": "I"
+    },
+    {
+     "start": 6.747,
+     "end": 6.8,
+     "text": "was"
+    },
+    {
+     "start": 6.88,
+     "end": 7.12,
+     "text": "saying"
+    },
+    {
+     "start": 7.2,
+     "end": 7.44,
+     "text": "no"
+    },
+    {
+     "start": 7.48,
+     "end": 7.52,
+     "text": "out"
+    },
+    {
+     "start": 7.6,
+     "end": 7.76,
+     "text": "of"
+    },
+    {
+     "start": 7.84,
+     "end": 8.36,
+     "text": "fear,"
+    },
+    {
+     "start": 8.4,
+     "end": 9.44,
+     "text": "really."
+    }
+   ]
+  },
+  {
+   "start": 119.36,
+   "duration": 7.55,
+   "voice": "series/captain-america/voice/5eb4b58aed52.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "Robert"
+    },
+    {
+     "start": 0.76,
+     "end": 0.96,
+     "text": "Downey"
+    },
+    {
+     "start": 1.04,
+     "end": 1.36,
+     "text": "Junior"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "called"
+    },
+    {
+     "start": 1.84,
+     "end": 2.04,
+     "text": "him,"
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "and"
+    },
+    {
+     "start": 2.36,
+     "end": 2.56,
+     "text": "helped"
+    },
+    {
+     "start": 2.64,
+     "end": 2.88,
+     "text": "change"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "his"
+    },
+    {
+     "start": 3.12,
+     "end": 3.96,
+     "text": "mind."
+    },
+    {
+     "start": 4,
+     "end": 4.24,
+     "text": "Evans"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "got"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "the"
+    },
+    {
+     "start": 4.68,
+     "end": 4.8,
+     "text": "deal"
+    },
+    {
+     "start": 4.92,
+     "end": 5.04,
+     "text": "down"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "to"
+    },
+    {
+     "start": 5.28,
+     "end": 5.52,
+     "text": "six"
+    },
+    {
+     "start": 5.84,
+     "end": 6.24,
+     "text": "films,"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "and"
+    },
+    {
+     "start": 6.8,
+     "end": 7.28,
+     "text": "signed."
+    }
+   ]
+  },
+  {
+   "start": 126.91,
+   "duration": 14.67,
+   "voice": "series/captain-america/voice/463e579486d5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Hayley"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "Atwell"
+    },
+    {
+     "start": 0.92,
+     "end": 1.2,
+     "text": "became"
+    },
+    {
+     "start": 1.28,
+     "end": 1.52,
+     "text": "Peggy"
+    },
+    {
+     "start": 1.6,
+     "end": 2.6,
+     "text": "Carter."
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "Hugo"
+    },
+    {
+     "start": 3.04,
+     "end": 3.44,
+     "text": "Weaving"
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "became"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "the"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "Red"
+    },
+    {
+     "start": 4.24,
+     "end": 4.773,
+     "text": "Skull,"
+    },
+    {
+     "start": 4.827,
+     "end": 4.88,
+     "text": "with"
+    },
+    {
+     "start": 4.92,
+     "end": 4.96,
+     "text": "an"
+    },
+    {
+     "start": 5.04,
+     "end": 5.36,
+     "text": "accent"
+    },
+    {
+     "start": 5.44,
+     "end": 5.92,
+     "text": "inspired"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "by"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "the"
+    },
+    {
+     "start": 6.48,
+     "end": 6.72,
+     "text": "director"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "Werner"
+    },
+    {
+     "start": 7.12,
+     "end": 8.12,
+     "text": "Herzog."
+    },
+    {
+     "start": 8.16,
+     "end": 8.56,
+     "text": "Stanley"
+    },
+    {
+     "start": 8.64,
+     "end": 9.04,
+     "text": "Tucci"
+    },
+    {
+     "start": 9.12,
+     "end": 9.36,
+     "text": "became"
+    },
+    {
+     "start": 9.44,
+     "end": 9.76,
+     "text": "Doctor"
+    },
+    {
+     "start": 9.84,
+     "end": 10.24,
+     "text": "Abraham"
+    },
+    {
+     "start": 10.32,
+     "end": 11.253,
+     "text": "Erskine."
+    },
+    {
+     "start": 11.307,
+     "end": 11.36,
+     "text": "And"
+    },
+    {
+     "start": 11.44,
+     "end": 11.6,
+     "text": "Tommy"
+    },
+    {
+     "start": 11.72,
+     "end": 11.84,
+     "text": "Lee"
+    },
+    {
+     "start": 12.04,
+     "end": 12.24,
+     "text": "Jones"
+    },
+    {
+     "start": 12.32,
+     "end": 12.48,
+     "text": "played"
+    },
+    {
+     "start": 12.56,
+     "end": 12.72,
+     "text": "the"
+    },
+    {
+     "start": 12.76,
+     "end": 13.04,
+     "text": "tough"
+    },
+    {
+     "start": 13.12,
+     "end": 13.52,
+     "text": "Colonel"
+    },
+    {
+     "start": 13.6,
+     "end": 14.4,
+     "text": "Phillips."
+    }
+   ]
+  },
+  {
+   "start": 141.57999999999998,
+   "duration": 4.51,
+   "voice": "series/captain-america/voice/d02c2188cd16.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "Dominic"
+    },
+    {
+     "start": 0.64,
+     "end": 1.04,
+     "text": "Cooper"
+    },
+    {
+     "start": 1.12,
+     "end": 1.36,
+     "text": "played"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "a"
+    },
+    {
+     "start": 1.64,
+     "end": 1.76,
+     "text": "young"
+    },
+    {
+     "start": 1.84,
+     "end": 2.16,
+     "text": "Howard"
+    },
+    {
+     "start": 2.24,
+     "end": 2.92,
+     "text": "Stark,"
+    },
+    {
+     "start": 2.96,
+     "end": 3.36,
+     "text": "Tony's"
+    },
+    {
+     "start": 3.76,
+     "end": 4.24,
+     "text": "father."
+    }
+   ]
+  },
+  {
+   "start": 146.08999999999997,
+   "duration": 9.469999999999999,
+   "voice": "series/captain-america/voice/4eef7535ac33.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Here"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "is"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "the"
+    },
+    {
+     "start": 0.56,
+     "end": 1.28,
+     "text": "story,"
+    },
+    {
+     "start": 1.36,
+     "end": 2.28,
+     "text": "fast."
+    },
+    {
+     "start": 2.32,
+     "end": 2.56,
+     "text": "During"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "the"
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "Second"
+    },
+    {
+     "start": 3.12,
+     "end": 3.36,
+     "text": "World"
+    },
+    {
+     "start": 3.44,
+     "end": 3.96,
+     "text": "War,"
+    },
+    {
+     "start": 4,
+     "end": 4.24,
+     "text": "Steve"
+    },
+    {
+     "start": 4.32,
+     "end": 4.72,
+     "text": "Rogers"
+    },
+    {
+     "start": 4.84,
+     "end": 4.96,
+     "text": "is"
+    },
+    {
+     "start": 5.04,
+     "end": 5.2,
+     "text": "too"
+    },
+    {
+     "start": 5.36,
+     "end": 5.68,
+     "text": "small"
+    },
+    {
+     "start": 5.8,
+     "end": 5.92,
+     "text": "and"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "too"
+    },
+    {
+     "start": 6.32,
+     "end": 6.56,
+     "text": "sick"
+    },
+    {
+     "start": 6.6,
+     "end": 6.64,
+     "text": "for"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "the"
+    },
+    {
+     "start": 6.88,
+     "end": 7.627,
+     "text": "army."
+    },
+    {
+     "start": 7.653,
+     "end": 7.68,
+     "text": "But"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "he"
+    },
+    {
+     "start": 7.92,
+     "end": 8.24,
+     "text": "keeps"
+    },
+    {
+     "start": 8.32,
+     "end": 9.2,
+     "text": "trying."
+    }
+   ]
+  },
+  {
+   "start": 155.55999999999997,
+   "duration": 9.95,
+   "voice": "series/captain-america/voice/40c6d034e3ed.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "At"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "the"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "Stark"
+    },
+    {
+     "start": 0.72,
+     "end": 1.4,
+     "text": "Expo,"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "a"
+    },
+    {
+     "start": 1.64,
+     "end": 1.84,
+     "text": "world's"
+    },
+    {
+     "start": 1.92,
+     "end": 2.08,
+     "text": "fair"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "in"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "New"
+    },
+    {
+     "start": 2.48,
+     "end": 3.093,
+     "text": "York,"
+    },
+    {
+     "start": 3.147,
+     "end": 3.2,
+     "text": "he"
+    },
+    {
+     "start": 3.36,
+     "end": 3.52,
+     "text": "tries"
+    },
+    {
+     "start": 3.56,
+     "end": 3.6,
+     "text": "to"
+    },
+    {
+     "start": 3.68,
+     "end": 4,
+     "text": "enlist"
+    },
+    {
+     "start": 4.08,
+     "end": 4.827,
+     "text": "again,"
+    },
+    {
+     "start": 4.853,
+     "end": 4.88,
+     "text": "and"
+    },
+    {
+     "start": 5.04,
+     "end": 5.173,
+     "text": "a"
+    },
+    {
+     "start": 5.307,
+     "end": 5.68,
+     "text": "scientist"
+    },
+    {
+     "start": 5.84,
+     "end": 6,
+     "text": "named"
+    },
+    {
+     "start": 6.08,
+     "end": 6.48,
+     "text": "Abraham"
+    },
+    {
+     "start": 6.56,
+     "end": 7.28,
+     "text": "Erskine"
+    },
+    {
+     "start": 7.36,
+     "end": 7.6,
+     "text": "asks"
+    },
+    {
+     "start": 7.68,
+     "end": 7.92,
+     "text": "him"
+    },
+    {
+     "start": 8.04,
+     "end": 8.16,
+     "text": "why"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "he"
+    },
+    {
+     "start": 8.4,
+     "end": 8.56,
+     "text": "wants"
+    },
+    {
+     "start": 8.64,
+     "end": 8.8,
+     "text": "to"
+    },
+    {
+     "start": 9.2,
+     "end": 9.68,
+     "text": "fight."
+    }
+   ]
+  },
+  {
+   "start": 165.50999999999996,
+   "duration": 6.2999999999999545
+  },
+  {
+   "start": 171.80999999999992,
+   "duration": 13.31,
+   "voice": "series/captain-america/voice/753deee6381f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Erskine"
+    },
+    {
+     "start": 0.6,
+     "end": 0.72,
+     "text": "gets"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "him"
+    },
+    {
+     "start": 1,
+     "end": 1.12,
+     "text": "into"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "a"
+    },
+    {
+     "start": 1.48,
+     "end": 1.68,
+     "text": "secret"
+    },
+    {
+     "start": 1.76,
+     "end": 2.76,
+     "text": "program."
+    },
+    {
+     "start": 2.8,
+     "end": 2.96,
+     "text": "At"
+    },
+    {
+     "start": 3.16,
+     "end": 3.36,
+     "text": "training"
+    },
+    {
+     "start": 3.68,
+     "end": 4.04,
+     "text": "camp,"
+    },
+    {
+     "start": 4.08,
+     "end": 4.32,
+     "text": "Steve"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "is"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "the"
+    },
+    {
+     "start": 4.76,
+     "end": 5.12,
+     "text": "weakest"
+    },
+    {
+     "start": 5.2,
+     "end": 6.107,
+     "text": "recruit."
+    },
+    {
+     "start": 6.133,
+     "end": 6.16,
+     "text": "But"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "when"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "a"
+    },
+    {
+     "start": 6.64,
+     "end": 6.88,
+     "text": "grenade"
+    },
+    {
+     "start": 6.96,
+     "end": 7.2,
+     "text": "lands"
+    },
+    {
+     "start": 7.28,
+     "end": 7.52,
+     "text": "among"
+    },
+    {
+     "start": 7.76,
+     "end": 8.04,
+     "text": "them,"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "he"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "is"
+    },
+    {
+     "start": 8.4,
+     "end": 8.64,
+     "text": "the"
+    },
+    {
+     "start": 8.72,
+     "end": 8.96,
+     "text": "only"
+    },
+    {
+     "start": 9.12,
+     "end": 9.28,
+     "text": "one"
+    },
+    {
+     "start": 9.36,
+     "end": 9.52,
+     "text": "who"
+    },
+    {
+     "start": 9.56,
+     "end": 9.76,
+     "text": "jumps"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "on"
+    },
+    {
+     "start": 10,
+     "end": 10.6,
+     "text": "it."
+    },
+    {
+     "start": 10.64,
+     "end": 10.72,
+     "text": "It"
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "was"
+    },
+    {
+     "start": 11.04,
+     "end": 11.28,
+     "text": "a"
+    },
+    {
+     "start": 11.52,
+     "end": 11.813,
+     "text": "dummy,"
+    },
+    {
+     "start": 11.867,
+     "end": 11.92,
+     "text": "and"
+    },
+    {
+     "start": 12.08,
+     "end": 12.373,
+     "text": "a"
+    },
+    {
+     "start": 12.667,
+     "end": 13.04,
+     "text": "test."
+    }
+   ]
+  },
+  {
+   "start": 185.11999999999992,
+   "duration": 23.71,
+   "voice": "series/captain-america/voice/4524a6f32f7f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "night"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "before"
+    },
+    {
+     "start": 0.76,
+     "end": 0.8,
+     "text": "the"
+    },
+    {
+     "start": 1.28,
+     "end": 1.84,
+     "text": "procedure,"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "Erskine"
+    },
+    {
+     "start": 2.24,
+     "end": 2.8,
+     "text": "explains"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "that"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "an"
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "early"
+    },
+    {
+     "start": 3.52,
+     "end": 3.84,
+     "text": "version"
+    },
+    {
+     "start": 3.88,
+     "end": 3.92,
+     "text": "of"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "his"
+    },
+    {
+     "start": 4.28,
+     "end": 4.56,
+     "text": "serum"
+    },
+    {
+     "start": 4.64,
+     "end": 4.8,
+     "text": "was"
+    },
+    {
+     "start": 4.88,
+     "end": 5.04,
+     "text": "used"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "on"
+    },
+    {
+     "start": 5.28,
+     "end": 5.68,
+     "text": "Johann"
+    },
+    {
+     "start": 5.76,
+     "end": 6.44,
+     "text": "Schmidt,"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "the"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "head"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "of"
+    },
+    {
+     "start": 7,
+     "end": 7.64,
+     "text": "Hydra,"
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "the"
+    },
+    {
+     "start": 7.92,
+     "end": 8.28,
+     "text": "Nazis'"
+    },
+    {
+     "start": 8.32,
+     "end": 8.64,
+     "text": "science"
+    },
+    {
+     "start": 9.16,
+     "end": 9.72,
+     "text": "division."
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "It"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "made"
+    },
+    {
+     "start": 10.12,
+     "end": 10.24,
+     "text": "him"
+    },
+    {
+     "start": 10.32,
+     "end": 11.067,
+     "text": "stronger,"
+    },
+    {
+     "start": 11.093,
+     "end": 11.12,
+     "text": "and"
+    },
+    {
+     "start": 11.2,
+     "end": 11.36,
+     "text": "it"
+    },
+    {
+     "start": 11.48,
+     "end": 11.6,
+     "text": "turned"
+    },
+    {
+     "start": 11.68,
+     "end": 11.92,
+     "text": "him"
+    },
+    {
+     "start": 12.04,
+     "end": 12.16,
+     "text": "into"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "the"
+    },
+    {
+     "start": 12.44,
+     "end": 12.56,
+     "text": "Red"
+    },
+    {
+     "start": 12.64,
+     "end": 13.8,
+     "text": "Skull."
+    },
+    {
+     "start": 13.84,
+     "end": 14,
+     "text": "Then"
+    },
+    {
+     "start": 14.04,
+     "end": 14.08,
+     "text": "he"
+    },
+    {
+     "start": 14.16,
+     "end": 14.4,
+     "text": "tells"
+    },
+    {
+     "start": 14.48,
+     "end": 14.88,
+     "text": "Steve"
+    },
+    {
+     "start": 14.96,
+     "end": 15.2,
+     "text": "why"
+    },
+    {
+     "start": 15.28,
+     "end": 15.36,
+     "text": "he"
+    },
+    {
+     "start": 15.44,
+     "end": 15.6,
+     "text": "was"
+    },
+    {
+     "start": 16.12,
+     "end": 16.693,
+     "text": "chosen."
+    },
+    {
+     "start": 16.747,
+     "end": 16.8,
+     "text": "The"
+    },
+    {
+     "start": 16.92,
+     "end": 17.2,
+     "text": "serum"
+    },
+    {
+     "start": 17.28,
+     "end": 17.6,
+     "text": "makes"
+    },
+    {
+     "start": 17.68,
+     "end": 18.08,
+     "text": "everything"
+    },
+    {
+     "start": 18.32,
+     "end": 18.56,
+     "text": "inside"
+    },
+    {
+     "start": 18.64,
+     "end": 18.72,
+     "text": "you"
+    },
+    {
+     "start": 18.88,
+     "end": 19.8,
+     "text": "stronger."
+    },
+    {
+     "start": 19.84,
+     "end": 20.24,
+     "text": "Good"
+    },
+    {
+     "start": 20.32,
+     "end": 20.64,
+     "text": "becomes"
+    },
+    {
+     "start": 20.72,
+     "end": 21.52,
+     "text": "great."
+    },
+    {
+     "start": 21.76,
+     "end": 22,
+     "text": "Bad"
+    },
+    {
+     "start": 22.08,
+     "end": 22.4,
+     "text": "becomes"
+    },
+    {
+     "start": 22.48,
+     "end": 23.44,
+     "text": "worse."
+    }
+   ]
+  },
+  {
+   "start": 208.82999999999993,
+   "duration": 6.5
+  },
+  {
+   "start": 215.32999999999993,
+   "duration": 5.949999999999999,
+   "voice": "series/captain-america/voice/93660654a9f1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "next"
+    },
+    {
+     "start": 0.48,
+     "end": 0.96,
+     "text": "day,"
+    },
+    {
+     "start": 1,
+     "end": 1.04,
+     "text": "in"
+    },
+    {
+     "start": 1.12,
+     "end": 1.2,
+     "text": "a"
+    },
+    {
+     "start": 1.4,
+     "end": 1.6,
+     "text": "secret"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "lab"
+    },
+    {
+     "start": 2,
+     "end": 2.24,
+     "text": "under"
+    },
+    {
+     "start": 2.28,
+     "end": 2.32,
+     "text": "a"
+    },
+    {
+     "start": 2.4,
+     "end": 2.72,
+     "text": "Brooklyn"
+    },
+    {
+     "start": 2.8,
+     "end": 3.52,
+     "text": "shop,"
+    },
+    {
+     "start": 3.6,
+     "end": 3.92,
+     "text": "Steve"
+    },
+    {
+     "start": 4,
+     "end": 4.32,
+     "text": "steps"
+    },
+    {
+     "start": 4.44,
+     "end": 4.56,
+     "text": "into"
+    },
+    {
+     "start": 4.6,
+     "end": 4.64,
+     "text": "the"
+    },
+    {
+     "start": 4.88,
+     "end": 5.6,
+     "text": "machine."
+    }
+   ]
+  },
+  {
+   "start": 221.27999999999992,
+   "duration": 3.300000000000182
+  },
+  {
+   "start": 224.5800000000001,
+   "duration": 7.47,
+   "voice": "series/captain-america/voice/f2be2ca40cb9.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "He"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "comes"
+    },
+    {
+     "start": 0.48,
+     "end": 0.72,
+     "text": "out"
+    },
+    {
+     "start": 0.8,
+     "end": 1.12,
+     "text": "tall"
+    },
+    {
+     "start": 1.24,
+     "end": 1.36,
+     "text": "and"
+    },
+    {
+     "start": 1.52,
+     "end": 2.347,
+     "text": "strong."
+    },
+    {
+     "start": 2.373,
+     "end": 2.4,
+     "text": "But"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "a"
+    },
+    {
+     "start": 2.68,
+     "end": 2.96,
+     "text": "Hydra"
+    },
+    {
+     "start": 3.04,
+     "end": 3.44,
+     "text": "spy"
+    },
+    {
+     "start": 3.56,
+     "end": 3.76,
+     "text": "shoots"
+    },
+    {
+     "start": 3.84,
+     "end": 4.587,
+     "text": "Erskine,"
+    },
+    {
+     "start": 4.613,
+     "end": 4.64,
+     "text": "and"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "the"
+    },
+    {
+     "start": 4.88,
+     "end": 5.2,
+     "text": "secret"
+    },
+    {
+     "start": 5.24,
+     "end": 5.28,
+     "text": "of"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "the"
+    },
+    {
+     "start": 5.52,
+     "end": 6,
+     "text": "serum"
+    },
+    {
+     "start": 6.04,
+     "end": 6.32,
+     "text": "dies"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "with"
+    },
+    {
+     "start": 6.8,
+     "end": 7.2,
+     "text": "him."
+    }
+   ]
+  },
+  {
+   "start": 232.0500000000001,
+   "duration": 7.069999999999999,
+   "voice": "series/captain-america/voice/5ee0dc6320e2.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "So"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "instead"
+    },
+    {
+     "start": 0.6,
+     "end": 0.64,
+     "text": "of"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "a"
+    },
+    {
+     "start": 0.88,
+     "end": 1.6,
+     "text": "soldier,"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "Steve"
+    },
+    {
+     "start": 2,
+     "end": 2.24,
+     "text": "becomes"
+    },
+    {
+     "start": 2.4,
+     "end": 2.44,
+     "text": "a"
+    },
+    {
+     "start": 2.48,
+     "end": 3.387,
+     "text": "mascot,"
+    },
+    {
+     "start": 3.493,
+     "end": 3.6,
+     "text": "selling"
+    },
+    {
+     "start": 3.68,
+     "end": 3.84,
+     "text": "war"
+    },
+    {
+     "start": 3.88,
+     "end": 4.16,
+     "text": "bonds"
+    },
+    {
+     "start": 4.28,
+     "end": 4.4,
+     "text": "on"
+    },
+    {
+     "start": 4.48,
+     "end": 4.8,
+     "text": "stage"
+    },
+    {
+     "start": 4.84,
+     "end": 4.88,
+     "text": "in"
+    },
+    {
+     "start": 5.04,
+     "end": 5.08,
+     "text": "a"
+    },
+    {
+     "start": 5.12,
+     "end": 5.84,
+     "text": "star-spangled"
+    },
+    {
+     "start": 6,
+     "end": 6.8,
+     "text": "costume."
+    }
+   ]
+  },
+  {
+   "start": 239.1200000000001,
+   "duration": 6.5
+  },
+  {
+   "start": 245.6200000000001,
+   "duration": 8.11,
+   "voice": "series/captain-america/voice/1371adf2fb24.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Then"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "he"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "hears"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "that"
+    },
+    {
+     "start": 1.08,
+     "end": 1.2,
+     "text": "his"
+    },
+    {
+     "start": 1.32,
+     "end": 1.44,
+     "text": "best"
+    },
+    {
+     "start": 1.56,
+     "end": 1.68,
+     "text": "friend"
+    },
+    {
+     "start": 1.76,
+     "end": 2.24,
+     "text": "Bucky's"
+    },
+    {
+     "start": 2.32,
+     "end": 2.56,
+     "text": "unit"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "has"
+    },
+    {
+     "start": 2.84,
+     "end": 2.96,
+     "text": "been"
+    },
+    {
+     "start": 3.12,
+     "end": 4.027,
+     "text": "captured."
+    },
+    {
+     "start": 4.133,
+     "end": 4.24,
+     "text": "Steve"
+    },
+    {
+     "start": 4.32,
+     "end": 4.48,
+     "text": "goes"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "in"
+    },
+    {
+     "start": 4.96,
+     "end": 5.36,
+     "text": "alone,"
+    },
+    {
+     "start": 5.44,
+     "end": 5.76,
+     "text": "behind"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "enemy"
+    },
+    {
+     "start": 6.36,
+     "end": 6.72,
+     "text": "lines,"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "and"
+    },
+    {
+     "start": 7.04,
+     "end": 7.387,
+     "text": "finds"
+    },
+    {
+     "start": 7.573,
+     "end": 7.84,
+     "text": "him."
+    }
+   ]
+  },
+  {
+   "start": 253.73000000000008,
+   "duration": 4.200000000000273
+  },
+  {
+   "start": 257.93000000000035,
+   "duration": 7.2299999999999995,
+   "voice": "series/captain-america/voice/065ba13df6b8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "He"
+    },
+    {
+     "start": 0.2,
+     "end": 0.48,
+     "text": "brings"
+    },
+    {
+     "start": 0.56,
+     "end": 0.64,
+     "text": "the"
+    },
+    {
+     "start": 0.68,
+     "end": 1.04,
+     "text": "prisoners"
+    },
+    {
+     "start": 1.12,
+     "end": 1.68,
+     "text": "home,"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "and"
+    },
+    {
+     "start": 1.92,
+     "end": 2.32,
+     "text": "finally"
+    },
+    {
+     "start": 2.4,
+     "end": 2.8,
+     "text": "becomes"
+    },
+    {
+     "start": 3,
+     "end": 3.2,
+     "text": "Captain"
+    },
+    {
+     "start": 3.64,
+     "end": 4.133,
+     "text": "America,"
+    },
+    {
+     "start": 4.187,
+     "end": 4.24,
+     "text": "with"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "a"
+    },
+    {
+     "start": 4.52,
+     "end": 4.64,
+     "text": "new"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "round"
+    },
+    {
+     "start": 5.04,
+     "end": 5.36,
+     "text": "shield"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "from"
+    },
+    {
+     "start": 5.76,
+     "end": 5.92,
+     "text": "Howard"
+    },
+    {
+     "start": 6,
+     "end": 6.96,
+     "text": "Stark."
+    }
+   ]
+  },
+  {
+   "start": 265.16000000000037,
+   "duration": 11.31,
+   "voice": "series/captain-america/voice/f7ec3e3633be.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "With"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "his"
+    },
+    {
+     "start": 0.48,
+     "end": 0.96,
+     "text": "team,"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "the"
+    },
+    {
+     "start": 1.24,
+     "end": 1.52,
+     "text": "Howling"
+    },
+    {
+     "start": 1.76,
+     "end": 2.52,
+     "text": "Commandos,"
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "he"
+    },
+    {
+     "start": 2.72,
+     "end": 2.96,
+     "text": "hunts"
+    },
+    {
+     "start": 3.04,
+     "end": 3.52,
+     "text": "Hydra"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "and"
+    },
+    {
+     "start": 3.8,
+     "end": 3.92,
+     "text": "its"
+    },
+    {
+     "start": 4.16,
+     "end": 4.453,
+     "text": "leader,"
+    },
+    {
+     "start": 4.507,
+     "end": 4.56,
+     "text": "the"
+    },
+    {
+     "start": 4.68,
+     "end": 4.8,
+     "text": "Red"
+    },
+    {
+     "start": 4.88,
+     "end": 5.64,
+     "text": "Skull."
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "On"
+    },
+    {
+     "start": 5.8,
+     "end": 5.84,
+     "text": "a"
+    },
+    {
+     "start": 6.04,
+     "end": 6.24,
+     "text": "mission"
+    },
+    {
+     "start": 6.28,
+     "end": 6.32,
+     "text": "to"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "a"
+    },
+    {
+     "start": 6.56,
+     "end": 6.96,
+     "text": "speeding"
+    },
+    {
+     "start": 7.04,
+     "end": 7.64,
+     "text": "train,"
+    },
+    {
+     "start": 7.68,
+     "end": 8,
+     "text": "Bucky"
+    },
+    {
+     "start": 8.08,
+     "end": 9.04,
+     "text": "falls."
+    },
+    {
+     "start": 9.12,
+     "end": 9.36,
+     "text": "Steve"
+    },
+    {
+     "start": 9.44,
+     "end": 9.84,
+     "text": "believes"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "he"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "is"
+    },
+    {
+     "start": 10.6,
+     "end": 11.04,
+     "text": "dead."
+    }
+   ]
+  },
+  {
+   "start": 276.47000000000037,
+   "duration": 10.83,
+   "voice": "series/captain-america/voice/bcb11d94a755.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.88,
+     "text": "Finally,"
+    },
+    {
+     "start": 0.96,
+     "end": 1.28,
+     "text": "Steve"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "takes"
+    },
+    {
+     "start": 1.72,
+     "end": 1.84,
+     "text": "over"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "the"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "Red"
+    },
+    {
+     "start": 2.24,
+     "end": 2.64,
+     "text": "Skull's"
+    },
+    {
+     "start": 2.72,
+     "end": 3.04,
+     "text": "giant"
+    },
+    {
+     "start": 3.12,
+     "end": 3.72,
+     "text": "bomber,"
+    },
+    {
+     "start": 3.76,
+     "end": 4,
+     "text": "headed"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "for"
+    },
+    {
+     "start": 4.24,
+     "end": 5.32,
+     "text": "America."
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "There"
+    },
+    {
+     "start": 5.56,
+     "end": 5.68,
+     "text": "is"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "no"
+    },
+    {
+     "start": 6.08,
+     "end": 6.32,
+     "text": "safe"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "way"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "to"
+    },
+    {
+     "start": 6.72,
+     "end": 6.96,
+     "text": "land"
+    },
+    {
+     "start": 7.28,
+     "end": 7.64,
+     "text": "it."
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "On"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "the"
+    },
+    {
+     "start": 8.24,
+     "end": 8.613,
+     "text": "radio,"
+    },
+    {
+     "start": 8.667,
+     "end": 8.72,
+     "text": "he"
+    },
+    {
+     "start": 8.84,
+     "end": 8.96,
+     "text": "makes"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "a"
+    },
+    {
+     "start": 9.24,
+     "end": 9.36,
+     "text": "date"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "with"
+    },
+    {
+     "start": 9.6,
+     "end": 10.56,
+     "text": "Peggy."
+    }
+   ]
+  },
+  {
+   "start": 287.30000000000035,
+   "duration": 3.5
+  },
+  {
+   "start": 290.80000000000035,
+   "duration": 3.15,
+   "voice": "series/captain-america/voice/9b7d663a930e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Then"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "he"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "flies"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "it"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "into"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "the"
+    },
+    {
+     "start": 1.44,
+     "end": 1.76,
+     "text": "Arctic"
+    },
+    {
+     "start": 1.92,
+     "end": 2.8,
+     "text": "ice."
+    }
+   ]
+  },
+  {
+   "start": 293.95000000000033,
+   "duration": 10.11,
+   "voice": "series/captain-america/voice/da4d50dcf672.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "He"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "wakes"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "up"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "in"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "an"
+    },
+    {
+     "start": 1.04,
+     "end": 1.68,
+     "text": "old-fashioned"
+    },
+    {
+     "start": 1.76,
+     "end": 2.533,
+     "text": "room."
+    },
+    {
+     "start": 2.587,
+     "end": 2.64,
+     "text": "But"
+    },
+    {
+     "start": 2.68,
+     "end": 2.72,
+     "text": "the"
+    },
+    {
+     "start": 2.8,
+     "end": 3.2,
+     "text": "baseball"
+    },
+    {
+     "start": 3.28,
+     "end": 3.44,
+     "text": "game"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "on"
+    },
+    {
+     "start": 3.64,
+     "end": 3.68,
+     "text": "the"
+    },
+    {
+     "start": 3.76,
+     "end": 4.24,
+     "text": "radio"
+    },
+    {
+     "start": 4.32,
+     "end": 4.48,
+     "text": "is"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "one"
+    },
+    {
+     "start": 4.76,
+     "end": 4.8,
+     "text": "he"
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "has"
+    },
+    {
+     "start": 5.2,
+     "end": 5.6,
+     "text": "already"
+    },
+    {
+     "start": 5.68,
+     "end": 6.44,
+     "text": "seen."
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "He"
+    },
+    {
+     "start": 6.64,
+     "end": 6.88,
+     "text": "runs"
+    },
+    {
+     "start": 6.96,
+     "end": 7.867,
+     "text": "outside,"
+    },
+    {
+     "start": 7.973,
+     "end": 8.08,
+     "text": "into"
+    },
+    {
+     "start": 8.28,
+     "end": 8.48,
+     "text": "modern"
+    },
+    {
+     "start": 8.64,
+     "end": 8.8,
+     "text": "Times"
+    },
+    {
+     "start": 9.28,
+     "end": 9.84,
+     "text": "Square."
+    }
+   ]
+  },
+  {
+   "start": 304.06000000000034,
+   "duration": 4.799999999999272
+  },
+  {
+   "start": 308.8599999999996,
+   "duration": 3.699999999999818
+  },
+  {
+   "start": 312.55999999999943,
+   "duration": 9.549999999999999,
+   "voice": "series/captain-america/voice/36f66a6fa399.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "That"
+    },
+    {
+     "start": 0.32,
+     "end": 0.72,
+     "text": "ending"
+    },
+    {
+     "start": 0.88,
+     "end": 1.2,
+     "text": "still"
+    },
+    {
+     "start": 1.28,
+     "end": 2.2,
+     "text": "hurts."
+    },
+    {
+     "start": 2.24,
+     "end": 2.4,
+     "text": "Quick"
+    },
+    {
+     "start": 2.48,
+     "end": 3,
+     "text": "one."
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "If"
+    },
+    {
+     "start": 3.16,
+     "end": 3.24,
+     "text": "you're"
+    },
+    {
+     "start": 3.28,
+     "end": 3.68,
+     "text": "enjoying"
+    },
+    {
+     "start": 3.72,
+     "end": 3.76,
+     "text": "the"
+    },
+    {
+     "start": 3.84,
+     "end": 4.36,
+     "text": "ride,"
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "hit"
+    },
+    {
+     "start": 4.88,
+     "end": 5.2,
+     "text": "subscribe"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "and"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "the"
+    },
+    {
+     "start": 5.76,
+     "end": 6.053,
+     "text": "bell,"
+    },
+    {
+     "start": 6.107,
+     "end": 6.16,
+     "text": "so"
+    },
+    {
+     "start": 6.2,
+     "end": 6.24,
+     "text": "you"
+    },
+    {
+     "start": 6.28,
+     "end": 6.4,
+     "text": "don't"
+    },
+    {
+     "start": 6.52,
+     "end": 6.64,
+     "text": "miss"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "the"
+    },
+    {
+     "start": 6.92,
+     "end": 7.04,
+     "text": "next"
+    },
+    {
+     "start": 7.12,
+     "end": 7.44,
+     "text": "stop"
+    },
+    {
+     "start": 7.48,
+     "end": 7.52,
+     "text": "on"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "the"
+    },
+    {
+     "start": 7.76,
+     "end": 8,
+     "text": "road"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "to"
+    },
+    {
+     "start": 8.2,
+     "end": 9.28,
+     "text": "Doomsday."
+    }
+   ]
+  },
+  {
+   "start": 322.10999999999945,
+   "duration": 15.23,
+   "voice": "series/captain-america/voice/8e2bb0e85026.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "So"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "how"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "did"
+    },
+    {
+     "start": 0.56,
+     "end": 0.64,
+     "text": "they"
+    },
+    {
+     "start": 0.76,
+     "end": 0.88,
+     "text": "make"
+    },
+    {
+     "start": 1,
+     "end": 1.12,
+     "text": "Chris"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "Evans"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "look"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "so"
+    },
+    {
+     "start": 2,
+     "end": 2.92,
+     "text": "small?"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "With"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "a"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "mix"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "of"
+    },
+    {
+     "start": 3.68,
+     "end": 4.52,
+     "text": "tricks."
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "Lola"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "Visual"
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "Effects"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "shrank"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "him"
+    },
+    {
+     "start": 6.4,
+     "end": 7.093,
+     "text": "digitally,"
+    },
+    {
+     "start": 7.147,
+     "end": 7.2,
+     "text": "and"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "for"
+    },
+    {
+     "start": 7.48,
+     "end": 7.6,
+     "text": "some"
+    },
+    {
+     "start": 7.8,
+     "end": 8,
+     "text": "shots"
+    },
+    {
+     "start": 8.08,
+     "end": 8.24,
+     "text": "they"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "put"
+    },
+    {
+     "start": 8.52,
+     "end": 8.64,
+     "text": "his"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "head"
+    },
+    {
+     "start": 9,
+     "end": 9.04,
+     "text": "on"
+    },
+    {
+     "start": 9.12,
+     "end": 9.2,
+     "text": "the"
+    },
+    {
+     "start": 9.32,
+     "end": 9.44,
+     "text": "body"
+    },
+    {
+     "start": 9.52,
+     "end": 9.56,
+     "text": "of"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "a"
+    },
+    {
+     "start": 9.76,
+     "end": 10.08,
+     "text": "slimmer"
+    },
+    {
+     "start": 10.16,
+     "end": 10.6,
+     "text": "actor,"
+    },
+    {
+     "start": 10.64,
+     "end": 11.04,
+     "text": "Leander"
+    },
+    {
+     "start": 11.12,
+     "end": 11.8,
+     "text": "Deeny."
+    },
+    {
+     "start": 11.84,
+     "end": 12.08,
+     "text": "Each"
+    },
+    {
+     "start": 12.16,
+     "end": 12.48,
+     "text": "skinny"
+    },
+    {
+     "start": 12.56,
+     "end": 12.8,
+     "text": "Steve"
+    },
+    {
+     "start": 12.88,
+     "end": 13.12,
+     "text": "scene"
+    },
+    {
+     "start": 13.2,
+     "end": 13.28,
+     "text": "was"
+    },
+    {
+     "start": 13.44,
+     "end": 13.6,
+     "text": "shot"
+    },
+    {
+     "start": 13.68,
+     "end": 14.08,
+     "text": "several"
+    },
+    {
+     "start": 14.48,
+     "end": 14.96,
+     "text": "times."
+    }
+   ]
+  },
+  {
+   "start": 337.33999999999946,
+   "duration": 16.830000000000002,
+   "voice": "series/captain-america/voice/6b2bf398b624.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "It"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "was"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "filmed"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "in"
+    },
+    {
+     "start": 1.24,
+     "end": 1.72,
+     "text": "Britain."
+    },
+    {
+     "start": 1.76,
+     "end": 2.32,
+     "text": "Manchester"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "and"
+    },
+    {
+     "start": 2.56,
+     "end": 3.12,
+     "text": "Liverpool"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "stood"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "in"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "for"
+    },
+    {
+     "start": 3.84,
+     "end": 4.24,
+     "text": "nineteen"
+    },
+    {
+     "start": 4.36,
+     "end": 4.64,
+     "text": "forties"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "New"
+    },
+    {
+     "start": 5.24,
+     "end": 5.627,
+     "text": "York,"
+    },
+    {
+     "start": 5.653,
+     "end": 5.68,
+     "text": "and"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "the"
+    },
+    {
+     "start": 5.92,
+     "end": 6.24,
+     "text": "studio"
+    },
+    {
+     "start": 6.32,
+     "end": 6.56,
+     "text": "work"
+    },
+    {
+     "start": 6.64,
+     "end": 6.96,
+     "text": "filled"
+    },
+    {
+     "start": 7.12,
+     "end": 7.28,
+     "text": "nine"
+    },
+    {
+     "start": 7.36,
+     "end": 7.76,
+     "text": "stages"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "at"
+    },
+    {
+     "start": 8,
+     "end": 9.04,
+     "text": "Shepperton."
+    },
+    {
+     "start": 9.12,
+     "end": 9.2,
+     "text": "That"
+    },
+    {
+     "start": 9.36,
+     "end": 9.52,
+     "text": "Times"
+    },
+    {
+     "start": 9.6,
+     "end": 9.84,
+     "text": "Square"
+    },
+    {
+     "start": 10,
+     "end": 10.16,
+     "text": "ending"
+    },
+    {
+     "start": 10.24,
+     "end": 10.4,
+     "text": "came"
+    },
+    {
+     "start": 10.52,
+     "end": 10.64,
+     "text": "from"
+    },
+    {
+     "start": 10.72,
+     "end": 11.52,
+     "text": "reshoots,"
+    },
+    {
+     "start": 11.6,
+     "end": 11.68,
+     "text": "just"
+    },
+    {
+     "start": 11.76,
+     "end": 12,
+     "text": "three"
+    },
+    {
+     "start": 12.08,
+     "end": 12.32,
+     "text": "months"
+    },
+    {
+     "start": 12.4,
+     "end": 12.64,
+     "text": "before"
+    },
+    {
+     "start": 13.12,
+     "end": 13.627,
+     "text": "release."
+    },
+    {
+     "start": 13.653,
+     "end": 13.68,
+     "text": "And"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "the"
+    },
+    {
+     "start": 14,
+     "end": 14.16,
+     "text": "secret"
+    },
+    {
+     "start": 14.32,
+     "end": 14.48,
+     "text": "working"
+    },
+    {
+     "start": 14.56,
+     "end": 15.36,
+     "text": "title?"
+    },
+    {
+     "start": 15.44,
+     "end": 16.56,
+     "text": "Frostbite."
+    }
+   ]
+  },
+  {
+   "start": 354.16999999999945,
+   "duration": 20.75,
+   "voice": "series/captain-america/voice/8a305d31e5db.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "There"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "were"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "almost"
+    },
+    {
+     "start": 0.96,
+     "end": 1.36,
+     "text": "sixteen"
+    },
+    {
+     "start": 1.44,
+     "end": 1.84,
+     "text": "hundred"
+    },
+    {
+     "start": 2.04,
+     "end": 2.24,
+     "text": "effects"
+    },
+    {
+     "start": 2.44,
+     "end": 2.8,
+     "text": "shots,"
+    },
+    {
+     "start": 2.92,
+     "end": 3.04,
+     "text": "from"
+    },
+    {
+     "start": 3.12,
+     "end": 3.68,
+     "text": "thirteen"
+    },
+    {
+     "start": 4,
+     "end": 4.72,
+     "text": "companies."
+    },
+    {
+     "start": 4.76,
+     "end": 4.8,
+     "text": "They"
+    },
+    {
+     "start": 4.88,
+     "end": 5.2,
+     "text": "made"
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "four"
+    },
+    {
+     "start": 5.6,
+     "end": 6.4,
+     "text": "shields:"
+    },
+    {
+     "start": 6.72,
+     "end": 7.08,
+     "text": "metal,"
+    },
+    {
+     "start": 7.12,
+     "end": 8.08,
+     "text": "fibreglass,"
+    },
+    {
+     "start": 8.16,
+     "end": 8.68,
+     "text": "rubber,"
+    },
+    {
+     "start": 8.72,
+     "end": 8.88,
+     "text": "and"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "a"
+    },
+    {
+     "start": 9.24,
+     "end": 9.44,
+     "text": "digital"
+    },
+    {
+     "start": 9.52,
+     "end": 10.16,
+     "text": "one."
+    },
+    {
+     "start": 10.24,
+     "end": 10.56,
+     "text": "Johnston"
+    },
+    {
+     "start": 10.68,
+     "end": 10.8,
+     "text": "called"
+    },
+    {
+     "start": 10.92,
+     "end": 11.04,
+     "text": "his"
+    },
+    {
+     "start": 11.12,
+     "end": 11.52,
+     "text": "one-day"
+    },
+    {
+     "start": 11.64,
+     "end": 11.76,
+     "text": "three"
+    },
+    {
+     "start": 11.88,
+     "end": 12,
+     "text": "D"
+    },
+    {
+     "start": 12.16,
+     "end": 12.32,
+     "text": "test"
+    },
+    {
+     "start": 12.4,
+     "end": 12.56,
+     "text": "a"
+    },
+    {
+     "start": 12.64,
+     "end": 13.467,
+     "text": "nightmare,"
+    },
+    {
+     "start": 13.493,
+     "end": 13.52,
+     "text": "but"
+    },
+    {
+     "start": 13.6,
+     "end": 13.68,
+     "text": "the"
+    },
+    {
+     "start": 13.84,
+     "end": 14,
+     "text": "film"
+    },
+    {
+     "start": 14.08,
+     "end": 14.32,
+     "text": "still"
+    },
+    {
+     "start": 14.4,
+     "end": 14.48,
+     "text": "came"
+    },
+    {
+     "start": 14.56,
+     "end": 14.72,
+     "text": "out"
+    },
+    {
+     "start": 14.8,
+     "end": 14.88,
+     "text": "in"
+    },
+    {
+     "start": 15,
+     "end": 15.12,
+     "text": "three"
+    },
+    {
+     "start": 15.48,
+     "end": 15.893,
+     "text": "D."
+    },
+    {
+     "start": 15.947,
+     "end": 16,
+     "text": "And"
+    },
+    {
+     "start": 16.04,
+     "end": 16.32,
+     "text": "Hugo"
+    },
+    {
+     "start": 16.4,
+     "end": 16.88,
+     "text": "Weaving"
+    },
+    {
+     "start": 16.92,
+     "end": 17.04,
+     "text": "wore"
+    },
+    {
+     "start": 17.12,
+     "end": 17.2,
+     "text": "a"
+    },
+    {
+     "start": 17.44,
+     "end": 17.68,
+     "text": "latex"
+    },
+    {
+     "start": 17.76,
+     "end": 18.28,
+     "text": "mask,"
+    },
+    {
+     "start": 18.32,
+     "end": 18.4,
+     "text": "with"
+    },
+    {
+     "start": 18.52,
+     "end": 18.64,
+     "text": "his"
+    },
+    {
+     "start": 18.68,
+     "end": 18.96,
+     "text": "nose"
+    },
+    {
+     "start": 19.2,
+     "end": 19.44,
+     "text": "removed"
+    },
+    {
+     "start": 19.6,
+     "end": 20.48,
+     "text": "digitally."
+    }
+   ]
+  },
+  {
+   "start": 374.91999999999945,
+   "duration": 11.07,
+   "voice": "series/captain-america/voice/1f8229f8a9c5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "The"
+    },
+    {
+     "start": 0.36,
+     "end": 0.56,
+     "text": "stage"
+    },
+    {
+     "start": 0.72,
+     "end": 1.12,
+     "text": "song,"
+    },
+    {
+     "start": 1.28,
+     "end": 1.44,
+     "text": "Star"
+    },
+    {
+     "start": 1.52,
+     "end": 1.92,
+     "text": "Spangled"
+    },
+    {
+     "start": 2,
+     "end": 2.56,
+     "text": "Man,"
+    },
+    {
+     "start": 2.68,
+     "end": 2.8,
+     "text": "has"
+    },
+    {
+     "start": 2.88,
+     "end": 3.2,
+     "text": "music"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "by"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "Alan"
+    },
+    {
+     "start": 3.88,
+     "end": 4.56,
+     "text": "Menken,"
+    },
+    {
+     "start": 4.6,
+     "end": 4.64,
+     "text": "the"
+    },
+    {
+     "start": 4.92,
+     "end": 5.2,
+     "text": "composer"
+    },
+    {
+     "start": 5.28,
+     "end": 5.6,
+     "text": "behind"
+    },
+    {
+     "start": 5.68,
+     "end": 6.24,
+     "text": "Aladdin"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "and"
+    },
+    {
+     "start": 6.48,
+     "end": 6.72,
+     "text": "Beauty"
+    },
+    {
+     "start": 6.76,
+     "end": 6.8,
+     "text": "and"
+    },
+    {
+     "start": 6.88,
+     "end": 6.92,
+     "text": "the"
+    },
+    {
+     "start": 6.96,
+     "end": 7.84,
+     "text": "Beast."
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "And"
+    },
+    {
+     "start": 8.08,
+     "end": 8.32,
+     "text": "Stan"
+    },
+    {
+     "start": 8.4,
+     "end": 8.64,
+     "text": "Lee"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "has"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "a"
+    },
+    {
+     "start": 9.12,
+     "end": 9.56,
+     "text": "cameo,"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "as"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "a"
+    },
+    {
+     "start": 10.28,
+     "end": 10.8,
+     "text": "general."
+    }
+   ]
+  },
+  {
+   "start": 385.98999999999944,
+   "duration": 10.43,
+   "voice": "series/captain-america/voice/6e1713a652e3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "So,"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "what"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "do"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "we"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "love"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "about"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "The"
+    },
+    {
+     "start": 1.8,
+     "end": 1.92,
+     "text": "First"
+    },
+    {
+     "start": 2,
+     "end": 3,
+     "text": "Avenger?"
+    },
+    {
+     "start": 3.04,
+     "end": 3.8,
+     "text": "First,"
+    },
+    {
+     "start": 3.84,
+     "end": 4.16,
+     "text": "Steve"
+    },
+    {
+     "start": 4.24,
+     "end": 4.64,
+     "text": "before"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "the"
+    },
+    {
+     "start": 4.92,
+     "end": 5.733,
+     "text": "serum."
+    },
+    {
+     "start": 5.787,
+     "end": 5.84,
+     "text": "The"
+    },
+    {
+     "start": 5.96,
+     "end": 6.08,
+     "text": "film"
+    },
+    {
+     "start": 6.2,
+     "end": 6.32,
+     "text": "makes"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "you"
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "love"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "the"
+    },
+    {
+     "start": 6.96,
+     "end": 7.28,
+     "text": "skinny"
+    },
+    {
+     "start": 7.4,
+     "end": 7.52,
+     "text": "kid"
+    },
+    {
+     "start": 7.6,
+     "end": 8.28,
+     "text": "first,"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "so"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "the"
+    },
+    {
+     "start": 8.72,
+     "end": 8.88,
+     "text": "hero"
+    },
+    {
+     "start": 8.96,
+     "end": 9.2,
+     "text": "means"
+    },
+    {
+     "start": 9.28,
+     "end": 10.16,
+     "text": "something."
+    }
+   ]
+  },
+  {
+   "start": 396.41999999999945,
+   "duration": 7.1499999999999995,
+   "voice": "series/captain-america/voice/6f6eb9138adf.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.88,
+     "text": "Second,"
+    },
+    {
+     "start": 0.92,
+     "end": 1.2,
+     "text": "Peggy"
+    },
+    {
+     "start": 1.28,
+     "end": 2.32,
+     "text": "Carter."
+    },
+    {
+     "start": 2.4,
+     "end": 2.64,
+     "text": "Hayley"
+    },
+    {
+     "start": 2.76,
+     "end": 3.04,
+     "text": "Atwell"
+    },
+    {
+     "start": 3.12,
+     "end": 3.28,
+     "text": "makes"
+    },
+    {
+     "start": 3.36,
+     "end": 3.52,
+     "text": "her"
+    },
+    {
+     "start": 3.6,
+     "end": 4.16,
+     "text": "tough,"
+    },
+    {
+     "start": 4.24,
+     "end": 4.64,
+     "text": "funny,"
+    },
+    {
+     "start": 4.76,
+     "end": 4.88,
+     "text": "and"
+    },
+    {
+     "start": 4.96,
+     "end": 5.2,
+     "text": "never"
+    },
+    {
+     "start": 5.44,
+     "end": 5.68,
+     "text": "just"
+    },
+    {
+     "start": 5.72,
+     "end": 5.76,
+     "text": "the"
+    },
+    {
+     "start": 5.84,
+     "end": 6.8,
+     "text": "girlfriend."
+    }
+   ]
+  },
+  {
+   "start": 403.5699999999994,
+   "duration": 9.31,
+   "voice": "series/captain-america/voice/26e594edc621.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.72,
+     "text": "Third,"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "the"
+    },
+    {
+     "start": 0.96,
+     "end": 1.52,
+     "text": "old-school"
+    },
+    {
+     "start": 1.6,
+     "end": 2.72,
+     "text": "adventure."
+    },
+    {
+     "start": 2.8,
+     "end": 3.2,
+     "text": "Johnston"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "makes"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "it"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "feel"
+    },
+    {
+     "start": 3.84,
+     "end": 4,
+     "text": "like"
+    },
+    {
+     "start": 4.16,
+     "end": 4.32,
+     "text": "a"
+    },
+    {
+     "start": 4.48,
+     "end": 4.64,
+     "text": "classic"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "war"
+    },
+    {
+     "start": 5.28,
+     "end": 5.68,
+     "text": "serial,"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "with"
+    },
+    {
+     "start": 6,
+     "end": 6.64,
+     "text": "motorbikes,"
+    },
+    {
+     "start": 6.72,
+     "end": 7.28,
+     "text": "trains,"
+    },
+    {
+     "start": 7.32,
+     "end": 7.36,
+     "text": "and"
+    },
+    {
+     "start": 7.6,
+     "end": 7.653,
+     "text": "a"
+    },
+    {
+     "start": 7.707,
+     "end": 8,
+     "text": "giant"
+    },
+    {
+     "start": 8.04,
+     "end": 9.04,
+     "text": "bomber."
+    }
+   ]
+  },
+  {
+   "start": 412.8799999999994,
+   "duration": 14.59,
+   "voice": "series/captain-america/voice/dcee5aaf1a9e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Here's"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "my"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "honest"
+    },
+    {
+     "start": 0.96,
+     "end": 1.68,
+     "text": "take."
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "This"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "is"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "a"
+    },
+    {
+     "start": 2.24,
+     "end": 2.56,
+     "text": "solid"
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "origin"
+    },
+    {
+     "start": 3.12,
+     "end": 3.6,
+     "text": "story,"
+    },
+    {
+     "start": 3.64,
+     "end": 3.68,
+     "text": "and"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "a"
+    },
+    {
+     "start": 4,
+     "end": 4.4,
+     "text": "brilliant"
+    },
+    {
+     "start": 4.48,
+     "end": 4.8,
+     "text": "opening"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "for"
+    },
+    {
+     "start": 5.44,
+     "end": 5.96,
+     "text": "Cap."
+    },
+    {
+     "start": 6,
+     "end": 6.16,
+     "text": "Even"
+    },
+    {
+     "start": 6.2,
+     "end": 6.24,
+     "text": "the"
+    },
+    {
+     "start": 6.32,
+     "end": 6.8,
+     "text": "supporting"
+    },
+    {
+     "start": 6.96,
+     "end": 7.12,
+     "text": "cast"
+    },
+    {
+     "start": 7.2,
+     "end": 7.44,
+     "text": "is"
+    },
+    {
+     "start": 7.52,
+     "end": 7.76,
+     "text": "really"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "pulling"
+    },
+    {
+     "start": 8.08,
+     "end": 8.24,
+     "text": "its"
+    },
+    {
+     "start": 8.6,
+     "end": 9,
+     "text": "weight."
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "And"
+    },
+    {
+     "start": 9.2,
+     "end": 9.28,
+     "text": "the"
+    },
+    {
+     "start": 9.36,
+     "end": 9.76,
+     "text": "ending"
+    },
+    {
+     "start": 9.92,
+     "end": 10.08,
+     "text": "is"
+    },
+    {
+     "start": 10.16,
+     "end": 10.48,
+     "text": "really"
+    },
+    {
+     "start": 10.52,
+     "end": 11.4,
+     "text": "brilliant."
+    },
+    {
+     "start": 11.44,
+     "end": 11.6,
+     "text": "My"
+    },
+    {
+     "start": 11.68,
+     "end": 12.36,
+     "text": "score:"
+    },
+    {
+     "start": 12.4,
+     "end": 12.56,
+     "text": "eight"
+    },
+    {
+     "start": 12.72,
+     "end": 12.88,
+     "text": "point"
+    },
+    {
+     "start": 13,
+     "end": 13.12,
+     "text": "five"
+    },
+    {
+     "start": 13.28,
+     "end": 13.36,
+     "text": "out"
+    },
+    {
+     "start": 13.44,
+     "end": 13.52,
+     "text": "of"
+    },
+    {
+     "start": 13.6,
+     "end": 14.32,
+     "text": "ten."
+    }
+   ]
+  },
+  {
+   "start": 427.4699999999994,
+   "duration": 14.35,
+   "voice": "series/captain-america/voice/733faf70d572.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Its"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "opening"
+    },
+    {
+     "start": 0.64,
+     "end": 1.32,
+     "text": "weekend,"
+    },
+    {
+     "start": 1.36,
+     "end": 1.68,
+     "text": "about"
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "sixty"
+    },
+    {
+     "start": 2.144,
+     "end": 2.4,
+     "text": "five"
+    },
+    {
+     "start": 2.48,
+     "end": 2.8,
+     "text": "million"
+    },
+    {
+     "start": 2.92,
+     "end": 3.56,
+     "text": "dollars,"
+    },
+    {
+     "start": 3.6,
+     "end": 4,
+     "text": "landed"
+    },
+    {
+     "start": 4.08,
+     "end": 4.32,
+     "text": "just"
+    },
+    {
+     "start": 4.4,
+     "end": 4.72,
+     "text": "behind"
+    },
+    {
+     "start": 4.8,
+     "end": 5.64,
+     "text": "Thor."
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "In"
+    },
+    {
+     "start": 5.8,
+     "end": 5.84,
+     "text": "the"
+    },
+    {
+     "start": 5.92,
+     "end": 6.427,
+     "text": "end,"
+    },
+    {
+     "start": 6.453,
+     "end": 6.48,
+     "text": "The"
+    },
+    {
+     "start": 6.56,
+     "end": 6.8,
+     "text": "First"
+    },
+    {
+     "start": 6.88,
+     "end": 7.2,
+     "text": "Avenger"
+    },
+    {
+     "start": 7.28,
+     "end": 7.52,
+     "text": "made"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "more"
+    },
+    {
+     "start": 7.8,
+     "end": 7.92,
+     "text": "than"
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "three"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "hundred"
+    },
+    {
+     "start": 8.6,
+     "end": 8.72,
+     "text": "and"
+    },
+    {
+     "start": 8.8,
+     "end": 9.16,
+     "text": "seventy"
+    },
+    {
+     "start": 9.2,
+     "end": 9.52,
+     "text": "million"
+    },
+    {
+     "start": 9.6,
+     "end": 9.84,
+     "text": "dollars"
+    },
+    {
+     "start": 9.92,
+     "end": 10.84,
+     "text": "worldwide,"
+    },
+    {
+     "start": 10.88,
+     "end": 11.04,
+     "text": "and"
+    },
+    {
+     "start": 11.12,
+     "end": 11.68,
+     "text": "audiences"
+    },
+    {
+     "start": 11.72,
+     "end": 11.84,
+     "text": "gave"
+    },
+    {
+     "start": 11.88,
+     "end": 11.92,
+     "text": "it"
+    },
+    {
+     "start": 12,
+     "end": 12.16,
+     "text": "an"
+    },
+    {
+     "start": 12.32,
+     "end": 12.4,
+     "text": "A"
+    },
+    {
+     "start": 12.48,
+     "end": 12.88,
+     "text": "minus"
+    },
+    {
+     "start": 12.92,
+     "end": 14.08,
+     "text": "CinemaScore."
+    }
+   ]
+  },
+  {
+   "start": 441.8199999999994,
+   "duration": 6.029999999999999,
+   "voice": "series/captain-america/voice/df595c073db7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "In"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "Russia,"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "South"
+    },
+    {
+     "start": 1.2,
+     "end": 1.6,
+     "text": "Korea"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "and"
+    },
+    {
+     "start": 1.84,
+     "end": 2.6,
+     "text": "Ukraine,"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "it"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "was"
+    },
+    {
+     "start": 3.12,
+     "end": 3.36,
+     "text": "released"
+    },
+    {
+     "start": 3.44,
+     "end": 3.84,
+     "text": "simply"
+    },
+    {
+     "start": 4,
+     "end": 4.24,
+     "text": "as"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "The"
+    },
+    {
+     "start": 4.52,
+     "end": 4.64,
+     "text": "First"
+    },
+    {
+     "start": 4.72,
+     "end": 5.76,
+     "text": "Avenger."
+    }
+   ]
+  },
+  {
+   "start": 447.8499999999994,
+   "duration": 6.67,
+   "voice": "series/captain-america/voice/aec9a86fb2aa.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "after"
+    },
+    {
+     "start": 0.52,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.64,
+     "end": 1.28,
+     "text": "credits,"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "Nick"
+    },
+    {
+     "start": 1.6,
+     "end": 1.92,
+     "text": "Fury"
+    },
+    {
+     "start": 2.08,
+     "end": 2.28,
+     "text": "finds"
+    },
+    {
+     "start": 2.32,
+     "end": 2.64,
+     "text": "Steve"
+    },
+    {
+     "start": 2.68,
+     "end": 2.72,
+     "text": "in"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "a"
+    },
+    {
+     "start": 2.92,
+     "end": 3.6,
+     "text": "gym,"
+    },
+    {
+     "start": 3.64,
+     "end": 3.68,
+     "text": "and"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "we"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "get"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "a"
+    },
+    {
+     "start": 4.24,
+     "end": 4.48,
+     "text": "first"
+    },
+    {
+     "start": 4.56,
+     "end": 4.96,
+     "text": "teaser"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "for"
+    },
+    {
+     "start": 5.16,
+     "end": 5.2,
+     "text": "The"
+    },
+    {
+     "start": 5.28,
+     "end": 6.32,
+     "text": "Avengers."
+    }
+   ]
+  },
+  {
+   "start": 454.5199999999994,
+   "duration": 15.87,
+   "voice": "series/captain-america/voice/a198dd3c63a9.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "That"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "road"
+    },
+    {
+     "start": 0.64,
+     "end": 0.96,
+     "text": "leads"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "all"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "the"
+    },
+    {
+     "start": 1.48,
+     "end": 1.6,
+     "text": "way"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "to"
+    },
+    {
+     "start": 1.84,
+     "end": 2.4,
+     "text": "Avengers:"
+    },
+    {
+     "start": 2.44,
+     "end": 3.44,
+     "text": "Doomsday."
+    },
+    {
+     "start": 3.56,
+     "end": 3.68,
+     "text": "Chris"
+    },
+    {
+     "start": 3.76,
+     "end": 4,
+     "text": "Evans"
+    },
+    {
+     "start": 4.08,
+     "end": 4.32,
+     "text": "is"
+    },
+    {
+     "start": 4.52,
+     "end": 5.2,
+     "text": "back."
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "A"
+    },
+    {
+     "start": 5.4,
+     "end": 5.76,
+     "text": "teaser"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "ended"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "with"
+    },
+    {
+     "start": 6.4,
+     "end": 6.533,
+     "text": "a"
+    },
+    {
+     "start": 6.667,
+     "end": 6.8,
+     "text": "simple"
+    },
+    {
+     "start": 7.28,
+     "end": 7.8,
+     "text": "promise."
+    },
+    {
+     "start": 7.84,
+     "end": 8.08,
+     "text": "Steve"
+    },
+    {
+     "start": 8.16,
+     "end": 8.56,
+     "text": "Rogers"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "will"
+    },
+    {
+     "start": 9,
+     "end": 9.28,
+     "text": "return"
+    },
+    {
+     "start": 9.32,
+     "end": 9.36,
+     "text": "in"
+    },
+    {
+     "start": 9.44,
+     "end": 10,
+     "text": "Avengers:"
+    },
+    {
+     "start": 10.04,
+     "end": 11.067,
+     "text": "Doomsday."
+    },
+    {
+     "start": 11.093,
+     "end": 11.12,
+     "text": "And"
+    },
+    {
+     "start": 11.2,
+     "end": 11.28,
+     "text": "the"
+    },
+    {
+     "start": 11.4,
+     "end": 11.52,
+     "text": "film"
+    },
+    {
+     "start": 11.6,
+     "end": 11.76,
+     "text": "is"
+    },
+    {
+     "start": 11.84,
+     "end": 12.32,
+     "text": "co-written"
+    },
+    {
+     "start": 12.4,
+     "end": 12.56,
+     "text": "by"
+    },
+    {
+     "start": 12.76,
+     "end": 12.96,
+     "text": "Stephen"
+    },
+    {
+     "start": 13.08,
+     "end": 13.813,
+     "text": "McFeely,"
+    },
+    {
+     "start": 13.867,
+     "end": 13.92,
+     "text": "who"
+    },
+    {
+     "start": 14,
+     "end": 14.32,
+     "text": "also"
+    },
+    {
+     "start": 14.4,
+     "end": 14.72,
+     "text": "co-wrote"
+    },
+    {
+     "start": 14.8,
+     "end": 14.96,
+     "text": "this"
+    },
+    {
+     "start": 15.04,
+     "end": 15.6,
+     "text": "one."
+    }
+   ]
+  },
+  {
+   "start": 470.3899999999994,
+   "duration": 8.75,
+   "voice": "series/captain-america/voice/cc1861a631d0.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Next"
+    },
+    {
+     "start": 0.4,
+     "end": 0.88,
+     "text": "up,"
+    },
+    {
+     "start": 0.92,
+     "end": 0.96,
+     "text": "The"
+    },
+    {
+     "start": 1.04,
+     "end": 2.24,
+     "text": "Avengers."
+    },
+    {
+     "start": 2.32,
+     "end": 2.56,
+     "text": "Iron"
+    },
+    {
+     "start": 2.64,
+     "end": 3.12,
+     "text": "Man,"
+    },
+    {
+     "start": 3.32,
+     "end": 3.76,
+     "text": "Thor,"
+    },
+    {
+     "start": 3.84,
+     "end": 4.4,
+     "text": "Hulk,"
+    },
+    {
+     "start": 4.48,
+     "end": 4.72,
+     "text": "Black"
+    },
+    {
+     "start": 4.8,
+     "end": 5.28,
+     "text": "Widow,"
+    },
+    {
+     "start": 5.32,
+     "end": 5.92,
+     "text": "Hawkeye,"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "and"
+    },
+    {
+     "start": 6.16,
+     "end": 6.8,
+     "text": "Cap,"
+    },
+    {
+     "start": 6.96,
+     "end": 7.44,
+     "text": "finally"
+    },
+    {
+     "start": 7.52,
+     "end": 8.4,
+     "text": "together."
+    }
+   ]
+  },
+  {
+   "start": 479.1399999999994,
+   "duration": 7.869999999999999,
+   "voice": "series/captain-america/voice/3ccb85beb1aa.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "If"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "you"
+    },
+    {
+     "start": 0.36,
+     "end": 0.48,
+     "text": "liked"
+    },
+    {
+     "start": 0.6,
+     "end": 0.72,
+     "text": "this"
+    },
+    {
+     "start": 0.8,
+     "end": 1.28,
+     "text": "one,"
+    },
+    {
+     "start": 1.4,
+     "end": 1.52,
+     "text": "hit"
+    },
+    {
+     "start": 1.6,
+     "end": 2.32,
+     "text": "like,"
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "share"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "it"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "with"
+    },
+    {
+     "start": 2.92,
+     "end": 2.96,
+     "text": "the"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "friend"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "who"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "can"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "do"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "this"
+    },
+    {
+     "start": 4.16,
+     "end": 4.4,
+     "text": "all"
+    },
+    {
+     "start": 4.52,
+     "end": 5.04,
+     "text": "day,"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "and"
+    },
+    {
+     "start": 5.68,
+     "end": 6.24,
+     "text": "subscribe."
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "See"
+    },
+    {
+     "start": 6.44,
+     "end": 6.48,
+     "text": "you"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "on"
+    },
+    {
+     "start": 6.68,
+     "end": 6.72,
+     "text": "the"
+    },
+    {
+     "start": 6.84,
+     "end": 6.96,
+     "text": "next"
+    },
+    {
+     "start": 7.12,
+     "end": 7.6,
+     "text": "stop."
+    }
+   ]
+  },
+  {
+   "start": 487.0099999999994,
+   "duration": 20
+  }
+ ],
+ "total": 507.0099999999994
+}

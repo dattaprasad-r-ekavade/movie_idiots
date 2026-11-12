@@ -1,6 +1,6 @@
 import path from 'node:path';
 import {mkdir, readFile, writeFile, stat} from 'node:fs/promises';
-import {bundle} from '@remotion/bundler';
+import {cachedBundle} from './bundle';
 import {renderMedia, renderStill, selectComposition} from '@remotion/renderer';
 import {channel, loadProject, localAsset, projectDir, PUBLIC, ROOT} from './paths';
 import {ffmpeg, ffprobe, probe, run} from './process';
@@ -17,8 +17,8 @@ async function composition(id:string,captions=true) {
     for(const shot of s.shots)for(const asset of [shot.asset,shot.secondary])if(asset)await localAsset(id,asset);
     if(s.audio){const meta=await probe(await localAsset(id,s.audio));if(!meta.streams.some((t:{codec_type:string})=>t.codec_type==='audio'))throw new Error(`Scene ${s.id}: narration asset has no audio track`);if(Number(meta.format.duration)>framesFor(s.duration,c.fps)/c.fps+.05)throw new Error(`Scene ${s.id}: narration is longer than the scene. Measure narration or extend the duration.`);}
   }
-  // Re-bundle so narration/assets added after an earlier preview are included.
-  const serveUrl=await bundle({entryPoint:path.join(ROOT,'src/video/index.tsx'),publicDir:PUBLIC,onProgress:()=>{}});
+  // Cached bundle with public/ linked in, so narration/assets added after an earlier preview are included (src/bundle.ts).
+  const serveUrl=await cachedBundle('video',path.join(ROOT,'src/video/index.tsx'));
   const inputProps={project,channel:c,captions};
   const config=await selectComposition({serveUrl,id:'FilmEssay',inputProps,logLevel:'error'});
   return {project,c,serveUrl,inputProps,config};

@@ -1,0 +1,24 @@
+[
+  {
+    "file": "shorts/jailer2-600/stills/poster.jpg",
+    "label": "Jailer 2 (2026): theatrical poster",
+    "credit": "Sun Pictures (poster via TMDB)",
+    "sourceUrl": "https://www.themoviedb.org/movie/1234139-2",
+    "imageUrl": "https://image.tmdb.org/t/p/original/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+    "width": 2000,
+    "height": 3000,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-10-31T20:23:27.268Z"
+  },
+  {
+    "file": "shorts/jailer2-600/stills/rajini.jpg",
+    "label": "Rajinikanth: MGR statue inauguration",
+    "credit": "Dani Charles, Silverscreen Media / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rajinikanth_at_the_Inauguration_of_MGR_Statue.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Rajinikanth_at_the_Inauguration_of_MGR_Statue.jpg",
+    "width": 1200,
+    "height": 1800,
+    "rights": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
+    "retrievedAt": "2026-10-31T20:23:30.049Z"
+  }
+]

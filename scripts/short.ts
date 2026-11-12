@@ -6,6 +6,7 @@
 //   tsx scripts/short.ts speed SLUG [--percent 8]  upload copy: video.mp4 → video-fast8.mp4 (pitch kept)
 //   tsx scripts/short.ts say SLUG                 print the Devanagari text each voice will speak
 //   tsx scripts/short.ts lint SLUG                check script structure (fun-facts) and pronunciation gaps
+//   tsx scripts/short.ts variety [SLUG]           shape, hook, turn, ending and voice arc of the last Shorts; what SLUG repeats
 //   tsx scripts/short.ts still SLUG --url IMG --source PAGE --credit WHO --label "Film (Year): what it shows" [--name file]
 //                                                 download a film still into public/shorts/SLUG/stills + stills.json ledger
 //   tsx scripts/short.ts stills SLUG [--every 0.5] contact sheets for review
@@ -20,14 +21,15 @@
 import path from 'node:path';
 import {existsSync, readFileSync} from 'node:fs';
 import {mkdir, readFile, readdir, rm, writeFile} from 'node:fs/promises';
-import {bundle} from '@remotion/bundler';
 import {renderFrames, renderMedia, selectComposition} from '@remotion/renderer';
 import {ROOT, PUBLIC} from '../src/paths';
+import {cachedBundle, chromiumOptions, renderConcurrency} from '../src/bundle';
 import {ffmpeg, probe, run} from '../src/process';
-import {elevenLabsModel, speakElevenLabs} from '../src/elevenlabs';
+import {elevenLabsModel, OWNER_VOICE, speakElevenLabs} from '../src/elevenlabs';
 import {displayCues, toSpoken, type SpokenWord} from '../src/speech';
 import {fetchImage} from '../src/web-assets';
 import {lintFunFacts, lintPlan, type LedgerEntry} from '../src/collage/formats/fun-facts';
+import {fingerprint, lintVariety, SHAPES, takeApproved} from '../src/collage/formats/shapes';
 import {describeDelivery, edgeProsody, elevenDelivery, resolveDelivery, tagsSupported, windowsRate} from '../src/delivery';
 import {SHORTS, type ShortEntry} from '../src/collage/shorts';
 import {channel, login, recentUploads, upload} from '../src/youtube';
@@ -175,6 +177,11 @@ function withCues(line: {text: string; say?: string}, cues: {word: string; tag: 
 async function elevenlabsVoice() {
   if (!flag('elevenlabs')) throw new Error('Pass --elevenlabs to confirm sending the script to ElevenLabs.');
   const short = entry();
+  // The take is the owner's opinion: no paid voice until they have picked or edited it (docs/channel-voice.md).
+  if (short.shape && !takeApproved(short.lines)) throw new Error('The take line is not approved by the owner. Set `approved: true` on it once they pick or edit it; use --edge for a draft voice.');
+  // --voice clone: the owner's cloned voice. Any other value is an ElevenLabs voice ID. Default: ELEVENLABS_VOICE_ID / ELEVENLABS_VOICE_NAME.
+  const voice = option('voice', '');
+  if (voice) process.env.ELEVENLABS_VOICE_ID = voice === 'clone' ? OWNER_VOICE : voice;
   await mkdir(voiceDir(), {recursive: true});
   for (const [index, line] of short.lines.entries()) {
     const previous = short.lines[index - 1];
@@ -209,18 +216,13 @@ async function windowsVoice() {
   await measure();
 }
 
-// Each render bundles the composition into %TEMP% (~50 MB). Delete them when the command ends,
-// or they pile up until the disk is full.
-const bundles: string[] = [];
-const cleanBundles = () => Promise.all(bundles.map((dir) => rm(dir, {recursive: true, force: true}).catch(() => {})));
-
 async function prepare(captions = true, music = true) {
   const short = entry();
   await ensureSoundKit();
   // Re-measure every time: script edits (pauses, music cues) and new recordings both re-time the edit.
   const timing: Timing = await measure();
-  const serveUrl = await bundle({entryPoint: path.join(ROOT, 'src/collage/index.tsx'), publicDir: PUBLIC, onProgress: () => {}});
-  bundles.push(serveUrl);
+  // Reused while src/ is unchanged; public/ is linked into it, not copied (src/bundle.ts).
+  const serveUrl = await cachedBundle('collage', path.join(ROOT, 'src/collage/index.tsx'));
   const inputProps = {timing, captions, music, track: short.music};
   const browser = browserExecutable();
   const composition = await selectComposition({serveUrl, id: slug, inputProps, browserExecutable: browser, logLevel: 'error'});
@@ -233,7 +235,7 @@ async function stills() {
   const dir = path.join(outDir(), 'stills');
   await rm(dir, {recursive: true, force: true});
   await mkdir(dir, {recursive: true});
-  await renderFrames({serveUrl, composition, inputProps, outputDir: dir, imageFormat: 'jpeg', jpegQuality: 80, scale: 0.4, everyNthFrame: every, browserExecutable: browser, concurrency: 4, logLevel: 'error', onStart: () => {}, onFrameUpdate: () => {}});
+  await renderFrames({serveUrl, composition, inputProps, outputDir: dir, imageFormat: 'jpeg', jpegQuality: 80, scale: 0.4, everyNthFrame: every, browserExecutable: browser, concurrency: renderConcurrency(), chromiumOptions: chromiumOptions(), logLevel: 'error', onStart: () => {}, onFrameUpdate: () => {}});
   const frames = (await readdir(dir)).filter((f) => f.endsWith('.jpeg')).sort();
   // 6×2 sheets: 12 samples per sheet, sample i is at i*every frames.
   const perSheet = 12;
@@ -255,7 +257,7 @@ async function render() {
   let last = -1;
   await renderMedia({
     serveUrl, composition, inputProps, codec: 'h264', audioCodec: 'aac', outputLocation: raw, crf: draft ? 26 : 17, scale: draft ? 0.5 : 1,
-    concurrency: Number(process.env.RENDER_CONCURRENCY || 4), browserExecutable: browser, overwrite: true, logLevel: 'error', enforceAudioTrack: true,
+    concurrency: renderConcurrency(), chromiumOptions: chromiumOptions(), browserExecutable: browser, overwrite: true, logLevel: 'error', enforceAudioTrack: true,
     onProgress: ({progress}) => {
       const pct = Math.floor(progress * 10) * 10;
       if (pct !== last) console.log(`render ${pct}%`), (last = pct);
@@ -368,6 +370,7 @@ async function logUpload(s: ShortEntry, title: string, id: string, when?: Date) 
   set('slug', s.slug);
   set('title', title);
   set('format', s.format ?? '');
+  if (s.format === 'fun-facts') set('shape', fingerprint(s).shape);
   set('video_id', id);
   if (when) set('uploaded', when.toLocaleDateString('en-CA', {timeZone: 'Asia/Kolkata'}));
   const note = `uploaded via API ${new Date().toISOString().slice(0, 10)}${when ? `, scheduled ${ist(when)} IST` : ', private'}`;
@@ -440,13 +443,43 @@ async function youtubeLogin() {
   console.log(`Signed in. Uploads will go to: ${ch.title} (${ch.id})`);
 }
 
+/** Fun-facts Shorts in production order (the registry order), without the starter. */
+const produced = () => SHORTS.filter((s) => s.format === 'fun-facts' && s.slug !== 'fun-facts-template');
+/** The Shorts made just before this one, newest first. */
+function recentShorts(short: ShortEntry, count = 3) {
+  const list = produced();
+  const at = list.findIndex((s) => s.slug === short.slug);
+  return (at < 0 ? list : list.slice(0, at)).slice(-count).reverse().map(fingerprint);
+}
+
+/** variety [SLUG]: what the last ten Shorts have in common, and what SLUG repeats. */
+async function variety() {
+  const list = produced();
+  const at = slug ? list.findIndex((s) => s.slug === slug) : list.length - 1;
+  if (at < 0) throw new Error(`Unknown fun-facts short "${slug}"`);
+  const rows = list.slice(Math.max(0, at - 9), at + 1).map(fingerprint);
+  const table = [['slug', 'shape', 'hook', 'turn', 'payoff', 'ending', 'voice arc'], ...rows.map((f) => [f.slug, f.shape, f.hookForm === 'question' ? `? ${f.hookWord}` : 'statement', f.turn || '-', f.payoffOpener || '-', f.ending, f.arc || '-'])];
+  const width = table[0].map((_, i) => Math.max(...table.map((r) => [...r[i]].length)));
+  for (const r of table) console.log(r.map((v, i) => v + ' '.repeat(width[i] - [...v].length)).join('  '));
+  if (slug) {
+    const issues = lintVariety(fingerprint(list[at]), recentShorts(list[at]));
+    console.log(issues.length ? `\n${issues.map((i) => `WARN ${i.message}`).join('\n')}` : `\n${slug} repeats nothing from the three Shorts before it.`);
+  }
+  console.log(`\nShapes (export const shape = …):${Object.entries(SHAPES).map(([k, v]) => `\n  ${k.padEnd(10)}${v.use}\n  ${' '.repeat(10)}${v.lines}`).join('')}`);
+}
+
 /** Print issues; returns true when any is an error. */
 function lint() {
   const short = entry();
   const ledgerFile = path.join(PUBLIC, 'shorts', slug, 'stills', 'stills.json');
   const ledger: LedgerEntry[] = existsSync(ledgerFile) ? JSON.parse(readFileSync(ledgerFile, 'utf8')) : [];
+  const options = {honorific: short.honorific, tribute: short.tribute, shape: short.shape, ending: short.ending, text: {title: short.youtube?.title ?? short.title, description: short.youtube?.description}};
   const issues = short.format === 'fun-facts'
-    ? [...lintFunFacts(short.lines, short.sources, short.lexicon, {honorific: short.honorific, tribute: short.tribute}), ...(short.plan ? lintPlan(short.plan, short.lines, ledger, {honorific: short.honorific, tribute: short.tribute}) : [])]
+    ? [
+        ...lintFunFacts(short.lines, short.sources, short.lexicon, options),
+        ...(short.plan ? lintPlan(short.plan, short.lines, ledger, options) : []),
+        ...(short.shape && short.slug !== 'fun-facts-template' ? lintVariety(fingerprint(short), recentShorts(short)) : []),
+      ]
     : short.lines.flatMap((l) => spoken(l).unknown.map((w) => ({level: 'warn' as const, line: l.id, message: `Voice will guess at: ${w}`})));
   for (const i of issues) console.log(`${i.level.toUpperCase()}${i.line ? ` [${i.line}]` : ''} ${i.message}`);
   if (!issues.length) console.log('Script lint: clean');
@@ -491,6 +524,7 @@ const commands: Record<string, () => Promise<unknown>> = {
   },
   still,
   list: async () => console.log(SHORTS.map((s) => `${s.slug}\t${s.title}`).join('\n')),
+  variety,
   timing: measure,
   voice: async () => {
     if (flag('elevenlabs') && flag('edge')) throw new Error('Choose one voice flag: --edge or --elevenlabs');
@@ -509,13 +543,11 @@ const commands: Record<string, () => Promise<unknown>> = {
 };
 const fn = commands[command];
 if (!fn) {
-  console.error('Usage: short.ts list | say SLUG | lint SLUG | still SLUG --url … --source … --credit … --label … | timing SLUG | voice SLUG [--voice NAME] [--edge|--elevenlabs] | stills SLUG [--every s] | render SLUG [--draft] | speed SLUG [--percent 8] [--draft | --from NAME] | package SLUG | youtube-login | status [--count 30] | upload SLUG [--at "YYYY-MM-DD HH:mm"] [--confirm] | schedule SLUG… --start YYYY-MM-DD [--slots 12:00,19:00] [--confirm]');
+  console.error('Usage: short.ts list | say SLUG | lint SLUG | variety [SLUG] | still SLUG --url … --source … --credit … --label … | timing SLUG | voice SLUG [--voice NAME] [--edge|--elevenlabs] | stills SLUG [--every s] | render SLUG [--draft] | speed SLUG [--percent 8] [--draft | --from NAME] | package SLUG | youtube-login | status [--count 30] | upload SLUG [--at "YYYY-MM-DD HH:mm"] [--confirm] | schedule SLUG… --start YYYY-MM-DD [--slots 12:00,19:00] [--confirm]');
   process.exit(1);
 }
 fn()
-  .then(cleanBundles)
   .catch(async (e) => {
-    await cleanBundles();
     const message = e instanceof Error ? e.message : String(e);
     // The OAuth app is in "Testing": Google ends the sign-in after 7 days.
     console.error(/invalid_grant/.test(message) ? 'YouTube sign-in expired (Testing apps last 7 days). Run: npm run short -- youtube-login' : message);

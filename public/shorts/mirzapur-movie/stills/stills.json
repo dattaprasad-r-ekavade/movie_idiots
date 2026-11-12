@@ -1,0 +1,24 @@
+[
+  {
+    "file": "shorts/mirzapur-movie/stills/poster.jpg",
+    "label": "Mirzapur: The Movie (2026): theatrical poster",
+    "credit": "Mirzapur: The Movie poster (via TMDB)",
+    "sourceUrl": "https://www.themoviedb.org/movie/1378537",
+    "imageUrl": "https://image.tmdb.org/t/p/original/cdDKdCRyq6BYuNblpKUYqRPWvEg.jpg",
+    "width": 900,
+    "height": 1350,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-10-31T20:23:33.310Z"
+  },
+  {
+    "file": "shorts/mirzapur-movie/stills/pankaj.jpg",
+    "label": "Pankaj Tripathi (2017): at the Berlinale",
+    "credit": "Maximilian Bühn / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pankaj_Tripathi_World_Premiere_Newton_Zoopalast_Berlinale_2017_06.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Pankaj_Tripathi_World_Premiere_Newton_Zoopalast_Berlinale_2017_06.jpg",
+    "width": 853,
+    "height": 1280,
+    "rights": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+    "retrievedAt": "2026-10-31T20:23:35.992Z"
+  }
+]

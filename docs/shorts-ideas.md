@@ -44,6 +44,9 @@ Updated 12 October 2026. **Uploads and their stats are logged in [uploads.csv](u
 | `lagaan-oscar` | done (18 Oct, batch 4) | done (29.3s Edge) | done (ElevenLabs v4, 15%: 25 s) | done. Upload `projects/shorts/lagaan-oscar/video-fast15.mp4`. Music: sandhya |
 | `kaho-naa-awards` | done (18 Oct, batch 4) | done (27.7s Edge) | done (ElevenLabs v4, 15%: 25 s) | done. Upload `projects/shorts/kaho-naa-awards/video-fast15.mp4`. Music: golden-hour |
 | `kgf-kannada` | done (18 Oct, batch 4) | done (37.3s Edge) | done (ElevenLabs v4, 15%: 31 s) | done. Upload `projects/shorts/kgf-kannada/video-fast15.mp4`. Music: neon-bhairav |
+| `ramayana-kgf` | done (12 Nov, batch 6; shape statement, ending ask) | done (ElevenLabs clone, 15% fast copy 32.5 s) | uploaded z0PGN3trP7c, scheduled 16 Nov 19:00 IST. The Week + Khaleej Times (9 Nov) |
+| `ramayana-overseas` | done (12 Nov, batch 6; shape myth, ending twist) | done (ElevenLabs clone, 15% fast copy 30.5 s) | uploaded o9PksuiwfRs, scheduled 18 Nov 19:00 IST. Overseas ₹214-222 cr of ₹499-507 cr (≈43%) |
+| `varanasi-rights` | done (12 Nov, batch 6; shape story, ending echo) | done (ElevenLabs clone, 15% fast copy 32.8 s) | uploaded d3x05MqlevM, scheduled 17 Nov 19:00 IST. ₹290 cr (Sacnilk, unconfirmed) / ₹300 cr (123Telugu) |
 | `fun-facts-template` | done | n/a | n/a | n/a. Starter only |
 
 Batch 4 finals ready to upload (19 Oct): `pushpa-voice`, `naatu-naatu-ukraine`, `dangal-china`, `hera-pheri-remake`, `drishyam-china`, `bahubali-kattappa`, `three-idiots-age`, `lagaan-oscar`, `kaho-naa-awards`, `kgf-kannada`. Ready to upload (finals 17 Oct): `the-lady-killer` (redo), `kantara`, `budget-vs-box-office`, `flop-fee`, `best-roi`, `saiyaara`. Scheduled: `om-shanti-om`, `12th-fail`. The backlog needs batch 4.
@@ -290,3 +293,20 @@ Rule from the owner: topics come from recent film news (last 2–4 weeks), not e
 | 31 Oct 19:00 | `arjun-deepfake` | Arjun Kapoor ने AI के ख़िलाफ़ case जीत लिया? |
 
 Single-source or softened claims: the IMA letter (`suryaa-doctors`, "Reports के मुताबिक"), the "500+ titles" figure (`cbfc-leak`, all outlets trace to The Hindu), and the suspense reason (`drishyam3-stories`, said as a consequence, not as the makers' stated reason).
+
+## Batch 6: fresh news with a number in the hook (1 Nov 2026)
+
+Rule from the 31 Oct analytics: a big name plus a surprising number in the hook; no court/procedure angles. All ElevenLabs, 15 % faster copy, scheduled private.
+
+| Slot (IST) | Slug | Video ID | Notes |
+|---|---|---|---|
+| 2 Nov 12:00 | ramayana-runtime | EDoK3hmgvb4 | U, 195 min, no cuts (3 sources); Yash ~65 min is one source, said as "reports" |
+| 2 Nov 19:00 | mirzapur-movie | pQuLe2jp1vM | ~₹336–340 cr worldwide; ₹90 cr budget one source |
+| 3 Nov 12:00 | drishyam3-580 | LalH1sILDXY | ₹580 cr is Sacnilk only (others ₹550–575 cr); payoff names Sacnilk |
+| 3 Nov 19:00 | janhvi-peddi | eB7R2tLY32Y | Koffee with Karan 9 remarks |
+| 4 Nov 12:00 | ramayana-roles | PL70poXR-ks | Ram + Parshuram confirmed in Apr 2026, framed on the 5 Nov release |
+| 4 Nov 19:00 | udta-teer | ZYmtOOfPkKM | ~₹38 cr net in 9 days; ₹65 cr budget reported |
+| 5 Nov 12:00 | mookuthi-diwali | z7eoK0_pFz4 | ₹100 cr budget reported |
+| 5 Nov 19:00 | satluj-diljit | ZhvP0o2cXcA | Removal reason softened ("reports के मुताबिक"); no Khalistan mention |
+| 6 Nov 12:00 | peddi-scenes | 1mKJFoWCx_4 | Re-edit was June 2026; hook is Janhvi's recent comments |
+| 6 Nov 19:00 | jailer2-600 | vcs_LRjcmrs | Now past ₹700 cr; payoff says so |

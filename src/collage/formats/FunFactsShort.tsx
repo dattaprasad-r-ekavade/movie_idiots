@@ -47,12 +47,17 @@ export type FactBeat = {
 export type FunFactsPlan = {
   kicker?: string;
   /** Hook still is sharp from the first frame (channel rule). `blur` > 0 hides it until the payoff; avoid. */
-  hook: {lines: string[]; headline: string; accent?: string[]; still?: StillRef; pop?: Pop; blur?: number; react?: React_};
+  hook: {lines: string[]; headline: string; accent?: string[]; still?: StillRef; pop?: Pop; blur?: number; react?: React_; /** v2: prints that replace the hook still on spoken words, so the opening is not one held picture. The loop shows `still` again. */ cuts?: Cut[]};
   facts: FactBeat[];
   /** Closes the hook's loop. Reuses the hook still, now sharp, unless it brings its own. */
   payoff: {lines: string[]; headline: string; accent?: string[]; still?: StillRef; pop?: Pop; react?: React_; /** v2: prints that replace the payoff still on spoken words. */ cuts?: Cut[]};
-  /** The loop line(s): the hook frame returns so the restart feels continuous. */
-  loop: {lines: string[]};
+  /**
+   * v2: the owner's opinion (script role `take`), on its own beat with a "My take" kicker. It reuses the payoff
+   * still unless it brings its own. `after: 'hook'` puts it second (script shape `take`); default is after the payoff.
+   */
+  take?: {lines: string[]; headline: string; accent?: string[]; still?: StillRef; pop?: Pop; react?: React_; cuts?: Cut[]; kicker?: string; after?: 'hook' | 'payoff'};
+  /** The last line(s): the hook frame returns so the restart feels continuous. v2: `headline` replaces the hook headline there (endings other than an echo). */
+  loop: {lines: string[]; headline?: string; accent?: string[]};
   /** Mascot cameo on the hook and the payoff. */
   mascot?: boolean;
   /** Show "2/4" on fact beats (v1 only; v2 has no counters). */

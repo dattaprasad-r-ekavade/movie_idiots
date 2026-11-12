@@ -1,0 +1,24 @@
+[
+  {
+    "file": "shorts/peddi-scenes/stills/poster.jpg",
+    "label": "Peddi (2026): theatrical poster",
+    "credit": "Vriddhi Cinemas",
+    "sourceUrl": "https://www.themoviedb.org/movie/1057265",
+    "imageUrl": "https://image.tmdb.org/t/p/original/kJAJNNBYlbqAcpTDxBNnaILSMTy.jpg",
+    "width": 2000,
+    "height": 3000,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-10-31T20:23:47.600Z"
+  },
+  {
+    "file": "shorts/peddi-scenes/stills/ramcharan.jpg",
+    "label": "Ram Charan (2024): portrait",
+    "credit": "Bollywood Hungama / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ram_Charan_2024_(cropped).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ram_Charan_2024_%28cropped%29.jpg",
+    "width": 930,
+    "height": 1152,
+    "rights": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
+    "retrievedAt": "2026-10-31T20:24:04.324Z"
+  }
+]

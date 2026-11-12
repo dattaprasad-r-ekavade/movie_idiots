@@ -12,3 +12,8 @@ public/shorts/*/timing.json
 
 # OAuth client and tokens (YouTube upload)
 secrets/
+public/series/*/clips/
+public/series/*/voice/
+
+# Mixed series music beds (90-130 MB each, rebuilt from music-maker/out)
+public/series/*/music.wav

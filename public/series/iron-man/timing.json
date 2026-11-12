@@ -1,0 +1,5808 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 5.299999999999272
+  },
+  {
+   "start": 5.299999999999272,
+   "duration": 9.07,
+   "voice": "series/iron-man/voice/25e2d68c3566.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "That"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "line"
+    },
+    {
+     "start": 0.64,
+     "end": 0.96,
+     "text": "wasn't"
+    },
+    {
+     "start": 1,
+     "end": 1.04,
+     "text": "in"
+    },
+    {
+     "start": 1.12,
+     "end": 1.16,
+     "text": "the"
+    },
+    {
+     "start": 1.2,
+     "end": 1.92,
+     "text": "script."
+    },
+    {
+     "start": 2.16,
+     "end": 2.88,
+     "text": "Honestly,"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "there"
+    },
+    {
+     "start": 3.16,
+     "end": 3.28,
+     "text": "was"
+    },
+    {
+     "start": 3.36,
+     "end": 3.68,
+     "text": "barely"
+    },
+    {
+     "start": 3.72,
+     "end": 3.76,
+     "text": "a"
+    },
+    {
+     "start": 3.96,
+     "end": 4.24,
+     "text": "script."
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "And"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "the"
+    },
+    {
+     "start": 5.04,
+     "end": 5.28,
+     "text": "whole"
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "movie"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "was"
+    },
+    {
+     "start": 5.8,
+     "end": 5.84,
+     "text": "a"
+    },
+    {
+     "start": 5.92,
+     "end": 6.16,
+     "text": "bet"
+    },
+    {
+     "start": 6.28,
+     "end": 6.4,
+     "text": "that"
+    },
+    {
+     "start": 6.56,
+     "end": 6.8,
+     "text": "most"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "of"
+    },
+    {
+     "start": 7,
+     "end": 7.44,
+     "text": "Hollywood"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "would"
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "have"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "walked"
+    },
+    {
+     "start": 8.12,
+     "end": 8.24,
+     "text": "away"
+    },
+    {
+     "start": 8.32,
+     "end": 8.72,
+     "text": "from."
+    }
+   ]
+  },
+  {
+   "start": 14.369999999999273,
+   "duration": 10.91,
+   "voice": "series/iron-man/voice/a10124ce4a23.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Think"
+    },
+    {
+     "start": 0.36,
+     "end": 0.48,
+     "text": "about"
+    },
+    {
+     "start": 0.56,
+     "end": 1.12,
+     "text": "it."
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "A"
+    },
+    {
+     "start": 1.52,
+     "end": 1.76,
+     "text": "studio"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "paying"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "for"
+    },
+    {
+     "start": 2.32,
+     "end": 2.56,
+     "text": "its"
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "very"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "first"
+    },
+    {
+     "start": 3.36,
+     "end": 4.133,
+     "text": "film."
+    },
+    {
+     "start": 4.187,
+     "end": 4.24,
+     "text": "A"
+    },
+    {
+     "start": 4.32,
+     "end": 4.64,
+     "text": "star"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "the"
+    },
+    {
+     "start": 4.92,
+     "end": 5.2,
+     "text": "bosses"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "said"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "they"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "wouldn't"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "hire"
+    },
+    {
+     "start": 6.32,
+     "end": 6.56,
+     "text": "at"
+    },
+    {
+     "start": 6.64,
+     "end": 6.88,
+     "text": "any"
+    },
+    {
+     "start": 7.28,
+     "end": 7.707,
+     "text": "price."
+    },
+    {
+     "start": 7.733,
+     "end": 7.76,
+     "text": "And"
+    },
+    {
+     "start": 7.92,
+     "end": 7.96,
+     "text": "a"
+    },
+    {
+     "start": 8,
+     "end": 8.48,
+     "text": "cast"
+    },
+    {
+     "start": 8.64,
+     "end": 8.8,
+     "text": "making"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "up"
+    },
+    {
+     "start": 9.04,
+     "end": 9.36,
+     "text": "scenes"
+    },
+    {
+     "start": 9.44,
+     "end": 9.6,
+     "text": "on"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "the"
+    },
+    {
+     "start": 9.84,
+     "end": 10.64,
+     "text": "day."
+    }
+   ]
+  },
+  {
+   "start": 25.279999999999273,
+   "duration": 6.1899999999999995,
+   "voice": "series/iron-man/voice/27d634258eaf.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "So"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "how"
+    },
+    {
+     "start": 0.52,
+     "end": 0.64,
+     "text": "did"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "this"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "become"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "the"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "movie"
+    },
+    {
+     "start": 1.8,
+     "end": 1.92,
+     "text": "that"
+    },
+    {
+     "start": 2,
+     "end": 2.4,
+     "text": "started"
+    },
+    {
+     "start": 2.48,
+     "end": 3.48,
+     "text": "everything?"
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "Grab"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "your"
+    },
+    {
+     "start": 3.96,
+     "end": 4.667,
+     "text": "popcorn."
+    },
+    {
+     "start": 4.693,
+     "end": 4.72,
+     "text": "We"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "are"
+    },
+    {
+     "start": 5,
+     "end": 5.12,
+     "text": "going"
+    },
+    {
+     "start": 5.2,
+     "end": 5.92,
+     "text": "back."
+    }
+   ]
+  },
+  {
+   "start": 31.469999999999274,
+   "duration": 1.5499999999999998,
+   "voice": "series/iron-man/voice/44ecae5e59b0.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Iron"
+    },
+    {
+     "start": 0.52,
+     "end": 1.2,
+     "text": "Man."
+    }
+   ]
+  },
+  {
+   "start": 33.01999999999927,
+   "duration": 17.470000000000002,
+   "voice": "series/iron-man/voice/6139bb789d3a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Iron"
+    },
+    {
+     "start": 0.44,
+     "end": 0.56,
+     "text": "Man"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "first"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "showed"
+    },
+    {
+     "start": 1.24,
+     "end": 1.28,
+     "text": "up"
+    },
+    {
+     "start": 1.36,
+     "end": 1.4,
+     "text": "in"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "the"
+    },
+    {
+     "start": 1.6,
+     "end": 2,
+     "text": "comics"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "in"
+    },
+    {
+     "start": 2.24,
+     "end": 3.8,
+     "text": "1963,"
+    },
+    {
+     "start": 3.84,
+     "end": 4,
+     "text": "in"
+    },
+    {
+     "start": 4.04,
+     "end": 4.32,
+     "text": "Tales"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "of"
+    },
+    {
+     "start": 4.64,
+     "end": 5.04,
+     "text": "Suspense"
+    },
+    {
+     "start": 5.2,
+     "end": 5.36,
+     "text": "number"
+    },
+    {
+     "start": 5.4,
+     "end": 6.68,
+     "text": "thirty-nine."
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "A"
+    },
+    {
+     "start": 7,
+     "end": 7.2,
+     "text": "weapons"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "maker"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "is"
+    },
+    {
+     "start": 7.76,
+     "end": 8.08,
+     "text": "captured"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "in"
+    },
+    {
+     "start": 8.28,
+     "end": 8.32,
+     "text": "the"
+    },
+    {
+     "start": 8.4,
+     "end": 8.88,
+     "text": "Vietnam"
+    },
+    {
+     "start": 8.96,
+     "end": 9.493,
+     "text": "War,"
+    },
+    {
+     "start": 9.547,
+     "end": 9.6,
+     "text": "and"
+    },
+    {
+     "start": 9.68,
+     "end": 9.92,
+     "text": "builds"
+    },
+    {
+     "start": 10,
+     "end": 10.04,
+     "text": "a"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "suit"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "of"
+    },
+    {
+     "start": 10.48,
+     "end": 10.72,
+     "text": "armour"
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "to"
+    },
+    {
+     "start": 11.44,
+     "end": 12.04,
+     "text": "escape."
+    },
+    {
+     "start": 12.08,
+     "end": 12.24,
+     "text": "Sound"
+    },
+    {
+     "start": 12.28,
+     "end": 13.24,
+     "text": "familiar?"
+    },
+    {
+     "start": 13.28,
+     "end": 13.36,
+     "text": "The"
+    },
+    {
+     "start": 13.52,
+     "end": 13.68,
+     "text": "movie"
+    },
+    {
+     "start": 13.76,
+     "end": 14.24,
+     "text": "basically"
+    },
+    {
+     "start": 14.32,
+     "end": 14.56,
+     "text": "kept"
+    },
+    {
+     "start": 14.64,
+     "end": 14.933,
+     "text": "that,"
+    },
+    {
+     "start": 14.987,
+     "end": 15.04,
+     "text": "and"
+    },
+    {
+     "start": 15.16,
+     "end": 15.28,
+     "text": "moved"
+    },
+    {
+     "start": 15.32,
+     "end": 15.36,
+     "text": "the"
+    },
+    {
+     "start": 15.44,
+     "end": 15.68,
+     "text": "cave"
+    },
+    {
+     "start": 15.72,
+     "end": 15.76,
+     "text": "to"
+    },
+    {
+     "start": 15.84,
+     "end": 17.2,
+     "text": "Afghanistan."
+    }
+   ]
+  },
+  {
+   "start": 50.48999999999927,
+   "duration": 19.630000000000003,
+   "voice": "series/iron-man/voice/2ff2167a9cb1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Hollywood"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "chased"
+    },
+    {
+     "start": 1,
+     "end": 1.12,
+     "text": "this"
+    },
+    {
+     "start": 1.24,
+     "end": 1.36,
+     "text": "film"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "for"
+    },
+    {
+     "start": 1.68,
+     "end": 2.24,
+     "text": "fifteen"
+    },
+    {
+     "start": 2.32,
+     "end": 3.24,
+     "text": "years."
+    },
+    {
+     "start": 3.28,
+     "end": 3.76,
+     "text": "Universal"
+    },
+    {
+     "start": 3.84,
+     "end": 4,
+     "text": "bought"
+    },
+    {
+     "start": 4.04,
+     "end": 4.08,
+     "text": "the"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "rights"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "in"
+    },
+    {
+     "start": 4.64,
+     "end": 5.88,
+     "text": "1990."
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "Then"
+    },
+    {
+     "start": 6.16,
+     "end": 6.4,
+     "text": "Fox"
+    },
+    {
+     "start": 6.48,
+     "end": 6.64,
+     "text": "had"
+    },
+    {
+     "start": 6.72,
+     "end": 7.16,
+     "text": "them,"
+    },
+    {
+     "start": 7.2,
+     "end": 7.36,
+     "text": "and"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "in"
+    },
+    {
+     "start": 7.56,
+     "end": 7.6,
+     "text": "the"
+    },
+    {
+     "start": 7.68,
+     "end": 7.84,
+     "text": "late"
+    },
+    {
+     "start": 7.92,
+     "end": 8.68,
+     "text": "nineties,"
+    },
+    {
+     "start": 8.72,
+     "end": 9.04,
+     "text": "Nicolas"
+    },
+    {
+     "start": 9.12,
+     "end": 9.36,
+     "text": "Cage"
+    },
+    {
+     "start": 9.44,
+     "end": 9.6,
+     "text": "and"
+    },
+    {
+     "start": 9.72,
+     "end": 9.84,
+     "text": "Tom"
+    },
+    {
+     "start": 9.88,
+     "end": 10.16,
+     "text": "Cruise"
+    },
+    {
+     "start": 10.24,
+     "end": 10.4,
+     "text": "were"
+    },
+    {
+     "start": 10.48,
+     "end": 10.64,
+     "text": "both"
+    },
+    {
+     "start": 10.72,
+     "end": 11.12,
+     "text": "interested"
+    },
+    {
+     "start": 11.2,
+     "end": 11.28,
+     "text": "in"
+    },
+    {
+     "start": 11.4,
+     "end": 11.52,
+     "text": "playing"
+    },
+    {
+     "start": 11.64,
+     "end": 11.76,
+     "text": "Tony"
+    },
+    {
+     "start": 11.84,
+     "end": 12.68,
+     "text": "Stark."
+    },
+    {
+     "start": 12.72,
+     "end": 12.96,
+     "text": "Even"
+    },
+    {
+     "start": 13,
+     "end": 13.28,
+     "text": "Quentin"
+    },
+    {
+     "start": 13.36,
+     "end": 13.92,
+     "text": "Tarantino"
+    },
+    {
+     "start": 14,
+     "end": 14.08,
+     "text": "was"
+    },
+    {
+     "start": 14.2,
+     "end": 15.08,
+     "text": "approached."
+    },
+    {
+     "start": 15.12,
+     "end": 15.28,
+     "text": "Then"
+    },
+    {
+     "start": 15.36,
+     "end": 15.6,
+     "text": "Fox"
+    },
+    {
+     "start": 15.72,
+     "end": 15.84,
+     "text": "sold"
+    },
+    {
+     "start": 15.88,
+     "end": 15.92,
+     "text": "it"
+    },
+    {
+     "start": 16,
+     "end": 16.08,
+     "text": "to"
+    },
+    {
+     "start": 16.16,
+     "end": 16.24,
+     "text": "New"
+    },
+    {
+     "start": 16.32,
+     "end": 16.773,
+     "text": "Line,"
+    },
+    {
+     "start": 16.827,
+     "end": 17.12,
+     "text": "basically"
+    },
+    {
+     "start": 17.2,
+     "end": 17.733,
+     "text": "saying,"
+    },
+    {
+     "start": 17.787,
+     "end": 17.84,
+     "text": "we"
+    },
+    {
+     "start": 18,
+     "end": 18.16,
+     "text": "cannot"
+    },
+    {
+     "start": 18.24,
+     "end": 18.32,
+     "text": "make"
+    },
+    {
+     "start": 18.4,
+     "end": 18.56,
+     "text": "them"
+    },
+    {
+     "start": 18.64,
+     "end": 19.36,
+     "text": "all."
+    }
+   ]
+  },
+  {
+   "start": 70.11999999999927,
+   "duration": 11.389999999999999,
+   "voice": "series/iron-man/voice/817f55551962.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "New"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "Line"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "tried"
+    },
+    {
+     "start": 1.04,
+     "end": 1.68,
+     "text": "too."
+    },
+    {
+     "start": 1.92,
+     "end": 2.4,
+     "text": "Drafts,"
+    },
+    {
+     "start": 2.6,
+     "end": 3.44,
+     "text": "directors,"
+    },
+    {
+     "start": 3.52,
+     "end": 4.48,
+     "text": "nothing."
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "So"
+    },
+    {
+     "start": 4.68,
+     "end": 4.72,
+     "text": "the"
+    },
+    {
+     "start": 4.8,
+     "end": 5.04,
+     "text": "rights"
+    },
+    {
+     "start": 5.16,
+     "end": 5.28,
+     "text": "went"
+    },
+    {
+     "start": 5.4,
+     "end": 5.52,
+     "text": "back"
+    },
+    {
+     "start": 5.64,
+     "end": 5.76,
+     "text": "home"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "to"
+    },
+    {
+     "start": 6.28,
+     "end": 6.68,
+     "text": "Marvel,"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "and"
+    },
+    {
+     "start": 7.08,
+     "end": 7.28,
+     "text": "Marvel"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "made"
+    },
+    {
+     "start": 7.76,
+     "end": 7.867,
+     "text": "a"
+    },
+    {
+     "start": 7.973,
+     "end": 8.08,
+     "text": "bold"
+    },
+    {
+     "start": 8.16,
+     "end": 9,
+     "text": "call."
+    },
+    {
+     "start": 9.04,
+     "end": 9.2,
+     "text": "We"
+    },
+    {
+     "start": 9.32,
+     "end": 9.44,
+     "text": "will"
+    },
+    {
+     "start": 9.52,
+     "end": 9.6,
+     "text": "make"
+    },
+    {
+     "start": 9.68,
+     "end": 9.84,
+     "text": "it"
+    },
+    {
+     "start": 9.92,
+     "end": 11.12,
+     "text": "ourselves."
+    }
+   ]
+  },
+  {
+   "start": 81.50999999999927,
+   "duration": 17.790000000000003,
+   "voice": "series/iron-man/voice/8c998ca3286d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Here"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "is"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.64,
+     "end": 0.96,
+     "text": "wild"
+    },
+    {
+     "start": 1.04,
+     "end": 1.813,
+     "text": "part."
+    },
+    {
+     "start": 1.867,
+     "end": 1.92,
+     "text": "To"
+    },
+    {
+     "start": 2.04,
+     "end": 2.16,
+     "text": "pay"
+    },
+    {
+     "start": 2.2,
+     "end": 2.24,
+     "text": "for"
+    },
+    {
+     "start": 2.32,
+     "end": 2.56,
+     "text": "its"
+    },
+    {
+     "start": 2.64,
+     "end": 2.8,
+     "text": "own"
+    },
+    {
+     "start": 3.16,
+     "end": 3.627,
+     "text": "movies,"
+    },
+    {
+     "start": 3.733,
+     "end": 3.84,
+     "text": "Marvel"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "took"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "a"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "five"
+    },
+    {
+     "start": 4.64,
+     "end": 4.88,
+     "text": "hundred"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "and"
+    },
+    {
+     "start": 5.24,
+     "end": 5.44,
+     "text": "twenty"
+    },
+    {
+     "start": 5.52,
+     "end": 5.84,
+     "text": "five"
+    },
+    {
+     "start": 5.92,
+     "end": 6.24,
+     "text": "million"
+    },
+    {
+     "start": 6.32,
+     "end": 6.56,
+     "text": "dollar"
+    },
+    {
+     "start": 6.64,
+     "end": 7.333,
+     "text": "deal,"
+    },
+    {
+     "start": 7.387,
+     "end": 7.44,
+     "text": "and"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "put"
+    },
+    {
+     "start": 7.64,
+     "end": 7.68,
+     "text": "up"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "the"
+    },
+    {
+     "start": 7.92,
+     "end": 8.08,
+     "text": "film"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "rights"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "to"
+    },
+    {
+     "start": 8.72,
+     "end": 8.88,
+     "text": "ten"
+    },
+    {
+     "start": 8.92,
+     "end": 8.96,
+     "text": "of"
+    },
+    {
+     "start": 9.04,
+     "end": 9.2,
+     "text": "its"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "heroes"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "as"
+    },
+    {
+     "start": 9.92,
+     "end": 11,
+     "text": "collateral."
+    },
+    {
+     "start": 11.04,
+     "end": 11.28,
+     "text": "Captain"
+    },
+    {
+     "start": 11.36,
+     "end": 12.12,
+     "text": "America."
+    },
+    {
+     "start": 12.16,
+     "end": 12.4,
+     "text": "Black"
+    },
+    {
+     "start": 12.48,
+     "end": 13.16,
+     "text": "Panther."
+    },
+    {
+     "start": 13.2,
+     "end": 13.52,
+     "text": "Doctor"
+    },
+    {
+     "start": 13.6,
+     "end": 14.6,
+     "text": "Strange."
+    },
+    {
+     "start": 14.64,
+     "end": 14.72,
+     "text": "If"
+    },
+    {
+     "start": 14.76,
+     "end": 14.8,
+     "text": "the"
+    },
+    {
+     "start": 15,
+     "end": 15.2,
+     "text": "movies"
+    },
+    {
+     "start": 15.28,
+     "end": 15.867,
+     "text": "flopped,"
+    },
+    {
+     "start": 15.893,
+     "end": 15.92,
+     "text": "the"
+    },
+    {
+     "start": 16,
+     "end": 16.32,
+     "text": "lender"
+    },
+    {
+     "start": 16.4,
+     "end": 16.48,
+     "text": "could"
+    },
+    {
+     "start": 16.56,
+     "end": 16.72,
+     "text": "keep"
+    },
+    {
+     "start": 16.8,
+     "end": 17.52,
+     "text": "them."
+    }
+   ]
+  },
+  {
+   "start": 99.29999999999927,
+   "duration": 7.869999999999999,
+   "voice": "series/iron-man/voice/ac5bb82ed02d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "And"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "Iron"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "Man"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "was"
+    },
+    {
+     "start": 1.16,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "first"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "film"
+    },
+    {
+     "start": 2,
+     "end": 2.32,
+     "text": "Marvel"
+    },
+    {
+     "start": 2.4,
+     "end": 2.64,
+     "text": "paid"
+    },
+    {
+     "start": 2.72,
+     "end": 2.88,
+     "text": "for"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "on"
+    },
+    {
+     "start": 3.16,
+     "end": 3.28,
+     "text": "its"
+    },
+    {
+     "start": 3.36,
+     "end": 4.12,
+     "text": "own."
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "If"
+    },
+    {
+     "start": 4.28,
+     "end": 4.32,
+     "text": "it"
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "had"
+    },
+    {
+     "start": 4.64,
+     "end": 5.413,
+     "text": "crashed,"
+    },
+    {
+     "start": 5.467,
+     "end": 5.52,
+     "text": "there"
+    },
+    {
+     "start": 5.68,
+     "end": 5.84,
+     "text": "might"
+    },
+    {
+     "start": 5.92,
+     "end": 6.16,
+     "text": "never"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "have"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "been"
+    },
+    {
+     "start": 6.52,
+     "end": 6.56,
+     "text": "a"
+    },
+    {
+     "start": 6.64,
+     "end": 7.6,
+     "text": "second."
+    }
+   ]
+  },
+  {
+   "start": 107.16999999999928,
+   "duration": 9.709999999999999,
+   "voice": "series/iron-man/voice/75f23f14efea.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "came"
+    },
+    {
+     "start": 0.68,
+     "end": 0.8,
+     "text": "the"
+    },
+    {
+     "start": 0.88,
+     "end": 1.2,
+     "text": "biggest"
+    },
+    {
+     "start": 1.28,
+     "end": 1.52,
+     "text": "gamble"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "of"
+    },
+    {
+     "start": 1.76,
+     "end": 2.56,
+     "text": "all."
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "Director"
+    },
+    {
+     "start": 3.16,
+     "end": 3.28,
+     "text": "Jon"
+    },
+    {
+     "start": 3.36,
+     "end": 3.84,
+     "text": "Favreau"
+    },
+    {
+     "start": 4.04,
+     "end": 4.24,
+     "text": "wanted"
+    },
+    {
+     "start": 4.32,
+     "end": 4.64,
+     "text": "Robert"
+    },
+    {
+     "start": 4.76,
+     "end": 4.96,
+     "text": "Downey"
+    },
+    {
+     "start": 5.04,
+     "end": 5.96,
+     "text": "Junior."
+    },
+    {
+     "start": 6,
+     "end": 6.16,
+     "text": "Not"
+    },
+    {
+     "start": 6.2,
+     "end": 6.24,
+     "text": "as"
+    },
+    {
+     "start": 6.4,
+     "end": 6.693,
+     "text": "a"
+    },
+    {
+     "start": 6.987,
+     "end": 7.32,
+     "text": "backup."
+    },
+    {
+     "start": 7.36,
+     "end": 8,
+     "text": "Him,"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "and"
+    },
+    {
+     "start": 8.32,
+     "end": 8.64,
+     "text": "only"
+    },
+    {
+     "start": 8.72,
+     "end": 9.44,
+     "text": "him."
+    }
+   ]
+  },
+  {
+   "start": 116.87999999999927,
+   "duration": 12.99,
+   "voice": "series/iron-man/voice/664a0d58e40a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "bosses"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "were"
+    },
+    {
+     "start": 0.76,
+     "end": 1.12,
+     "text": "nervous"
+    },
+    {
+     "start": 1.28,
+     "end": 1.44,
+     "text": "about"
+    },
+    {
+     "start": 1.56,
+     "end": 1.92,
+     "text": "Downey's"
+    },
+    {
+     "start": 1.96,
+     "end": 2.32,
+     "text": "troubled"
+    },
+    {
+     "start": 2.4,
+     "end": 3.32,
+     "text": "past."
+    },
+    {
+     "start": 3.36,
+     "end": 3.76,
+     "text": "Favreau"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "says"
+    },
+    {
+     "start": 4.12,
+     "end": 4.16,
+     "text": "the"
+    },
+    {
+     "start": 4.24,
+     "end": 4.48,
+     "text": "answer"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "from"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "New"
+    },
+    {
+     "start": 4.96,
+     "end": 5.28,
+     "text": "York"
+    },
+    {
+     "start": 5.36,
+     "end": 6.053,
+     "text": "was,"
+    },
+    {
+     "start": 6.267,
+     "end": 6.58,
+     "text": "quote,"
+    },
+    {
+     "start": 6.68,
+     "end": 6.88,
+     "text": "'Under"
+    },
+    {
+     "start": 7,
+     "end": 7.12,
+     "text": "no"
+    },
+    {
+     "start": 7.2,
+     "end": 8,
+     "text": "circumstances"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "are"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "we"
+    },
+    {
+     "start": 8.52,
+     "end": 8.72,
+     "text": "prepared"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "to"
+    },
+    {
+     "start": 9,
+     "end": 9.12,
+     "text": "hire"
+    },
+    {
+     "start": 9.2,
+     "end": 9.36,
+     "text": "him"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "for"
+    },
+    {
+     "start": 9.76,
+     "end": 10,
+     "text": "any"
+    },
+    {
+     "start": 10.44,
+     "end": 10.92,
+     "text": "price.'"
+    },
+    {
+     "start": 10.96,
+     "end": 11.12,
+     "text": "That"
+    },
+    {
+     "start": 11.2,
+     "end": 11.44,
+     "text": "is"
+    },
+    {
+     "start": 11.56,
+     "end": 11.68,
+     "text": "not"
+    },
+    {
+     "start": 11.76,
+     "end": 11.84,
+     "text": "a"
+    },
+    {
+     "start": 11.92,
+     "end": 12.72,
+     "text": "maybe."
+    }
+   ]
+  },
+  {
+   "start": 129.86999999999927,
+   "duration": 17.23,
+   "voice": "series/iron-man/voice/8a57866778cb.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "So"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "Favreau"
+    },
+    {
+     "start": 0.92,
+     "end": 1.04,
+     "text": "got"
+    },
+    {
+     "start": 1.12,
+     "end": 2,
+     "text": "sneaky."
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "He"
+    },
+    {
+     "start": 2.24,
+     "end": 2.48,
+     "text": "leaked"
+    },
+    {
+     "start": 2.52,
+     "end": 2.56,
+     "text": "to"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "the"
+    },
+    {
+     "start": 2.88,
+     "end": 3.04,
+     "text": "press"
+    },
+    {
+     "start": 3.16,
+     "end": 3.28,
+     "text": "that"
+    },
+    {
+     "start": 3.4,
+     "end": 3.6,
+     "text": "Downey"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "was"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "in"
+    },
+    {
+     "start": 4,
+     "end": 4.667,
+     "text": "talks,"
+    },
+    {
+     "start": 4.693,
+     "end": 4.72,
+     "text": "and"
+    },
+    {
+     "start": 4.8,
+     "end": 4.96,
+     "text": "the"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "fans"
+    },
+    {
+     "start": 5.52,
+     "end": 5.76,
+     "text": "loved"
+    },
+    {
+     "start": 5.84,
+     "end": 6.44,
+     "text": "it."
+    },
+    {
+     "start": 6.48,
+     "end": 6.8,
+     "text": "Then"
+    },
+    {
+     "start": 6.88,
+     "end": 7.04,
+     "text": "he"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "and"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "Kevin"
+    },
+    {
+     "start": 7.6,
+     "end": 7.92,
+     "text": "Feige"
+    },
+    {
+     "start": 8.04,
+     "end": 8.16,
+     "text": "got"
+    },
+    {
+     "start": 8.28,
+     "end": 8.44,
+     "text": "Downey"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "a"
+    },
+    {
+     "start": 8.64,
+     "end": 8.88,
+     "text": "screen"
+    },
+    {
+     "start": 9.28,
+     "end": 9.72,
+     "text": "test."
+    },
+    {
+     "start": 9.76,
+     "end": 10,
+     "text": "Downey"
+    },
+    {
+     "start": 10.08,
+     "end": 10.32,
+     "text": "had"
+    },
+    {
+     "start": 10.44,
+     "end": 10.56,
+     "text": "three"
+    },
+    {
+     "start": 10.64,
+     "end": 10.88,
+     "text": "weeks"
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "to"
+    },
+    {
+     "start": 11.28,
+     "end": 11.52,
+     "text": "prepare"
+    },
+    {
+     "start": 11.68,
+     "end": 11.84,
+     "text": "three"
+    },
+    {
+     "start": 12.16,
+     "end": 12.52,
+     "text": "scenes,"
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "and"
+    },
+    {
+     "start": 12.72,
+     "end": 12.96,
+     "text": "he"
+    },
+    {
+     "start": 13.04,
+     "end": 13.28,
+     "text": "nailed"
+    },
+    {
+     "start": 13.36,
+     "end": 13.88,
+     "text": "it."
+    },
+    {
+     "start": 13.92,
+     "end": 14,
+     "text": "And"
+    },
+    {
+     "start": 14.08,
+     "end": 14.773,
+     "text": "honestly,"
+    },
+    {
+     "start": 14.827,
+     "end": 14.88,
+     "text": "who"
+    },
+    {
+     "start": 14.96,
+     "end": 15.12,
+     "text": "else"
+    },
+    {
+     "start": 15.2,
+     "end": 15.36,
+     "text": "could"
+    },
+    {
+     "start": 15.44,
+     "end": 15.52,
+     "text": "say"
+    },
+    {
+     "start": 15.56,
+     "end": 15.6,
+     "text": "a"
+    },
+    {
+     "start": 15.72,
+     "end": 15.84,
+     "text": "line"
+    },
+    {
+     "start": 15.96,
+     "end": 16.08,
+     "text": "like"
+    },
+    {
+     "start": 16.16,
+     "end": 16.96,
+     "text": "this?"
+    }
+   ]
+  },
+  {
+   "start": 147.09999999999926,
+   "duration": 3.509999999999991
+  },
+  {
+   "start": 150.60999999999925,
+   "duration": 8.67,
+   "voice": "series/iron-man/voice/2c2204f067e3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Here"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "is"
+    },
+    {
+     "start": 0.36,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.48,
+     "end": 1.12,
+     "text": "story,"
+    },
+    {
+     "start": 1.2,
+     "end": 2.08,
+     "text": "fast."
+    },
+    {
+     "start": 2.2,
+     "end": 2.32,
+     "text": "Tony"
+    },
+    {
+     "start": 2.4,
+     "end": 2.64,
+     "text": "Stark"
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "is"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "a"
+    },
+    {
+     "start": 3.08,
+     "end": 3.36,
+     "text": "genius"
+    },
+    {
+     "start": 3.44,
+     "end": 3.92,
+     "text": "billionaire"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "who"
+    },
+    {
+     "start": 4.16,
+     "end": 4.4,
+     "text": "sells"
+    },
+    {
+     "start": 4.64,
+     "end": 5.12,
+     "text": "weapons,"
+    },
+    {
+     "start": 5.16,
+     "end": 5.36,
+     "text": "drinks"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "on"
+    },
+    {
+     "start": 5.6,
+     "end": 5.92,
+     "text": "private"
+    },
+    {
+     "start": 6.08,
+     "end": 6.32,
+     "text": "jets,"
+    },
+    {
+     "start": 6.36,
+     "end": 6.4,
+     "text": "and"
+    },
+    {
+     "start": 6.48,
+     "end": 7.04,
+     "text": "enjoys"
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "every"
+    },
+    {
+     "start": 7.44,
+     "end": 7.68,
+     "text": "minute"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "of"
+    },
+    {
+     "start": 8.08,
+     "end": 8.4,
+     "text": "it."
+    }
+   ]
+  },
+  {
+   "start": 159.27999999999923,
+   "duration": 9.79,
+   "voice": "series/iron-man/voice/3c12c9c9cad6.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "On"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "a"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "sales"
+    },
+    {
+     "start": 0.68,
+     "end": 0.8,
+     "text": "trip"
+    },
+    {
+     "start": 0.84,
+     "end": 0.88,
+     "text": "to"
+    },
+    {
+     "start": 0.96,
+     "end": 1.8,
+     "text": "Afghanistan,"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "his"
+    },
+    {
+     "start": 2.08,
+     "end": 2.4,
+     "text": "convoy"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "is"
+    },
+    {
+     "start": 2.68,
+     "end": 3.227,
+     "text": "attacked,"
+    },
+    {
+     "start": 3.253,
+     "end": 3.28,
+     "text": "and"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "the"
+    },
+    {
+     "start": 3.56,
+     "end": 3.68,
+     "text": "bomb"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "that"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "lands"
+    },
+    {
+     "start": 4.32,
+     "end": 4.48,
+     "text": "next"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "to"
+    },
+    {
+     "start": 4.84,
+     "end": 5.04,
+     "text": "him"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "has"
+    },
+    {
+     "start": 5.32,
+     "end": 5.44,
+     "text": "his"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "own"
+    },
+    {
+     "start": 5.76,
+     "end": 6.24,
+     "text": "company's"
+    },
+    {
+     "start": 6.36,
+     "end": 6.48,
+     "text": "name"
+    },
+    {
+     "start": 6.52,
+     "end": 6.56,
+     "text": "on"
+    },
+    {
+     "start": 6.64,
+     "end": 7.32,
+     "text": "it."
+    },
+    {
+     "start": 7.36,
+     "end": 7.6,
+     "text": "That's"
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "what"
+    },
+    {
+     "start": 7.8,
+     "end": 7.84,
+     "text": "you"
+    },
+    {
+     "start": 7.92,
+     "end": 8.16,
+     "text": "call"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "bad"
+    },
+    {
+     "start": 8.96,
+     "end": 9.52,
+     "text": "marketing."
+    }
+   ]
+  },
+  {
+   "start": 169.06999999999923,
+   "duration": 6.43,
+   "voice": "series/iron-man/voice/b3977f50aade.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "He"
+    },
+    {
+     "start": 0.2,
+     "end": 0.4,
+     "text": "wakes"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "up"
+    },
+    {
+     "start": 0.6,
+     "end": 0.64,
+     "text": "in"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "a"
+    },
+    {
+     "start": 0.88,
+     "end": 1.48,
+     "text": "cave,"
+    },
+    {
+     "start": 1.52,
+     "end": 1.76,
+     "text": "held"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "by"
+    },
+    {
+     "start": 1.96,
+     "end": 2,
+     "text": "a"
+    },
+    {
+     "start": 2.08,
+     "end": 2.32,
+     "text": "group"
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "called"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "the"
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "Ten"
+    },
+    {
+     "start": 3.12,
+     "end": 3.84,
+     "text": "Rings,"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "with"
+    },
+    {
+     "start": 4.04,
+     "end": 4.56,
+     "text": "shrapnel"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "moving"
+    },
+    {
+     "start": 4.92,
+     "end": 5.12,
+     "text": "toward"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "his"
+    },
+    {
+     "start": 5.36,
+     "end": 6.16,
+     "text": "heart."
+    }
+   ]
+  },
+  {
+   "start": 175.49999999999923,
+   "duration": 6.2000000000000455
+  },
+  {
+   "start": 181.69999999999928,
+   "duration": 9.31,
+   "voice": "series/iron-man/voice/c91891a2fcd1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "His"
+    },
+    {
+     "start": 0.4,
+     "end": 0.72,
+     "text": "captors"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "want"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "him"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "to"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "build"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "them"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "a"
+    },
+    {
+     "start": 1.96,
+     "end": 2.76,
+     "text": "missile."
+    },
+    {
+     "start": 2.8,
+     "end": 3.653,
+     "text": "Instead,"
+    },
+    {
+     "start": 3.707,
+     "end": 3.76,
+     "text": "with"
+    },
+    {
+     "start": 3.8,
+     "end": 3.84,
+     "text": "a"
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "fellow"
+    },
+    {
+     "start": 4.24,
+     "end": 4.56,
+     "text": "prisoner"
+    },
+    {
+     "start": 4.64,
+     "end": 4.88,
+     "text": "named"
+    },
+    {
+     "start": 4.96,
+     "end": 5.8,
+     "text": "Yinsen,"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "he"
+    },
+    {
+     "start": 6.04,
+     "end": 6.24,
+     "text": "builds"
+    },
+    {
+     "start": 6.32,
+     "end": 6.36,
+     "text": "a"
+    },
+    {
+     "start": 6.4,
+     "end": 6.72,
+     "text": "tiny"
+    },
+    {
+     "start": 6.8,
+     "end": 7.28,
+     "text": "reactor"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "to"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "keep"
+    },
+    {
+     "start": 7.76,
+     "end": 8.08,
+     "text": "himself"
+    },
+    {
+     "start": 8.52,
+     "end": 9.04,
+     "text": "alive."
+    }
+   ]
+  },
+  {
+   "start": 191.00999999999928,
+   "duration": 6.400000000000091
+  },
+  {
+   "start": 197.40999999999937,
+   "duration": 4.83,
+   "voice": "series/iron-man/voice/8fa1ca13f685.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "And"
+    },
+    {
+     "start": 0.52,
+     "end": 0.84,
+     "text": "then,"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "out"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "of"
+    },
+    {
+     "start": 1.28,
+     "end": 1.52,
+     "text": "scrap"
+    },
+    {
+     "start": 1.84,
+     "end": 2.213,
+     "text": "metal,"
+    },
+    {
+     "start": 2.267,
+     "end": 2.32,
+     "text": "a"
+    },
+    {
+     "start": 2.44,
+     "end": 2.56,
+     "text": "suit"
+    },
+    {
+     "start": 2.68,
+     "end": 2.8,
+     "text": "of"
+    },
+    {
+     "start": 2.88,
+     "end": 3.2,
+     "text": "iron"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "to"
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "break"
+    },
+    {
+     "start": 3.76,
+     "end": 4.56,
+     "text": "out."
+    }
+   ]
+  },
+  {
+   "start": 202.23999999999938,
+   "duration": 4.599999999999909
+  },
+  {
+   "start": 206.8399999999993,
+   "duration": 4.900000000000091
+  },
+  {
+   "start": 211.73999999999938,
+   "duration": 7.1499999999999995,
+   "voice": "series/iron-man/voice/df071bb0a0c2.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Back"
+    },
+    {
+     "start": 0.48,
+     "end": 0.96,
+     "text": "home,"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "Tony"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "shuts"
+    },
+    {
+     "start": 1.68,
+     "end": 1.84,
+     "text": "down"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "his"
+    },
+    {
+     "start": 2.08,
+     "end": 2.4,
+     "text": "weapons"
+    },
+    {
+     "start": 2.48,
+     "end": 3.44,
+     "text": "business."
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "The"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "press"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "is"
+    },
+    {
+     "start": 4.28,
+     "end": 4.96,
+     "text": "stunned,"
+    },
+    {
+     "start": 5,
+     "end": 5.04,
+     "text": "and"
+    },
+    {
+     "start": 5.12,
+     "end": 5.28,
+     "text": "his"
+    },
+    {
+     "start": 5.36,
+     "end": 5.68,
+     "text": "board"
+    },
+    {
+     "start": 5.76,
+     "end": 6.8,
+     "text": "panics."
+    }
+   ]
+  },
+  {
+   "start": 218.8899999999994,
+   "duration": 6.200000000000273
+  },
+  {
+   "start": 225.08999999999966,
+   "duration": 6.83,
+   "voice": "series/iron-man/voice/6a38991f35c8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "He"
+    },
+    {
+     "start": 0.28,
+     "end": 0.44,
+     "text": "builds"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "a"
+    },
+    {
+     "start": 0.68,
+     "end": 1.12,
+     "text": "sleeker"
+    },
+    {
+     "start": 1.24,
+     "end": 1.36,
+     "text": "suit"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "in"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "his"
+    },
+    {
+     "start": 1.8,
+     "end": 2.4,
+     "text": "garage,"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "and"
+    },
+    {
+     "start": 2.6,
+     "end": 2.88,
+     "text": "teaches"
+    },
+    {
+     "start": 2.96,
+     "end": 3.28,
+     "text": "himself"
+    },
+    {
+     "start": 3.36,
+     "end": 3.52,
+     "text": "to"
+    },
+    {
+     "start": 3.84,
+     "end": 4.2,
+     "text": "fly,"
+    },
+    {
+     "start": 4.24,
+     "end": 4.56,
+     "text": "grinning"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "like"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "a"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "kid"
+    },
+    {
+     "start": 5.28,
+     "end": 5.44,
+     "text": "the"
+    },
+    {
+     "start": 5.52,
+     "end": 5.76,
+     "text": "whole"
+    },
+    {
+     "start": 6.12,
+     "end": 6.56,
+     "text": "way."
+    }
+   ]
+  },
+  {
+   "start": 231.91999999999967,
+   "duration": 5.900000000000091
+  },
+  {
+   "start": 237.81999999999977,
+   "duration": 15.15,
+   "voice": "series/iron-man/voice/658d5e373e77.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "But"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "his"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "business"
+    },
+    {
+     "start": 0.8,
+     "end": 1.44,
+     "text": "partner,"
+    },
+    {
+     "start": 1.52,
+     "end": 1.92,
+     "text": "Obadiah"
+    },
+    {
+     "start": 2,
+     "end": 2.64,
+     "text": "Stane,"
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "has"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "been"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "selling"
+    },
+    {
+     "start": 3.36,
+     "end": 3.76,
+     "text": "weapons"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "behind"
+    },
+    {
+     "start": 4.2,
+     "end": 4.32,
+     "text": "his"
+    },
+    {
+     "start": 4.64,
+     "end": 5.013,
+     "text": "back,"
+    },
+    {
+     "start": 5.067,
+     "end": 5.12,
+     "text": "to"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "the"
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "same"
+    },
+    {
+     "start": 5.68,
+     "end": 6,
+     "text": "people"
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "who"
+    },
+    {
+     "start": 6.24,
+     "end": 6.4,
+     "text": "held"
+    },
+    {
+     "start": 6.44,
+     "end": 6.48,
+     "text": "him"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "in"
+    },
+    {
+     "start": 6.68,
+     "end": 6.72,
+     "text": "the"
+    },
+    {
+     "start": 6.8,
+     "end": 7.64,
+     "text": "cave."
+    },
+    {
+     "start": 7.68,
+     "end": 8.08,
+     "text": "Stane"
+    },
+    {
+     "start": 8.16,
+     "end": 8.48,
+     "text": "steals"
+    },
+    {
+     "start": 8.52,
+     "end": 8.56,
+     "text": "the"
+    },
+    {
+     "start": 8.64,
+     "end": 9.2,
+     "text": "reactor"
+    },
+    {
+     "start": 9.28,
+     "end": 9.44,
+     "text": "right"
+    },
+    {
+     "start": 9.48,
+     "end": 9.52,
+     "text": "out"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "of"
+    },
+    {
+     "start": 9.76,
+     "end": 10.16,
+     "text": "Tony's"
+    },
+    {
+     "start": 10.48,
+     "end": 10.84,
+     "text": "chest,"
+    },
+    {
+     "start": 10.88,
+     "end": 11.16,
+     "text": "builds"
+    },
+    {
+     "start": 11.28,
+     "end": 11.333,
+     "text": "a"
+    },
+    {
+     "start": 11.387,
+     "end": 11.68,
+     "text": "giant"
+    },
+    {
+     "start": 11.76,
+     "end": 11.84,
+     "text": "suit"
+    },
+    {
+     "start": 11.88,
+     "end": 11.92,
+     "text": "of"
+    },
+    {
+     "start": 12,
+     "end": 12.08,
+     "text": "his"
+    },
+    {
+     "start": 12.16,
+     "end": 12.68,
+     "text": "own,"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "and"
+    },
+    {
+     "start": 12.88,
+     "end": 12.96,
+     "text": "the"
+    },
+    {
+     "start": 13.12,
+     "end": 13.28,
+     "text": "two"
+    },
+    {
+     "start": 13.36,
+     "end": 13.76,
+     "text": "finally"
+    },
+    {
+     "start": 13.84,
+     "end": 14,
+     "text": "fight"
+    },
+    {
+     "start": 14.04,
+     "end": 14.08,
+     "text": "it"
+    },
+    {
+     "start": 14.16,
+     "end": 14.88,
+     "text": "out."
+    }
+   ]
+  },
+  {
+   "start": 252.96999999999977,
+   "duration": 8.11,
+   "voice": "series/iron-man/voice/f10efe8b4595.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "comes"
+    },
+    {
+     "start": 0.56,
+     "end": 0.64,
+     "text": "the"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "press"
+    },
+    {
+     "start": 0.96,
+     "end": 2.04,
+     "text": "conference."
+    },
+    {
+     "start": 2.08,
+     "end": 2.32,
+     "text": "Tony"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "is"
+    },
+    {
+     "start": 2.52,
+     "end": 2.8,
+     "text": "handed"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "a"
+    },
+    {
+     "start": 3,
+     "end": 3.2,
+     "text": "neat"
+    },
+    {
+     "start": 3.28,
+     "end": 3.52,
+     "text": "cover"
+    },
+    {
+     "start": 3.6,
+     "end": 3.84,
+     "text": "story"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "on"
+    },
+    {
+     "start": 4.08,
+     "end": 4.4,
+     "text": "index"
+    },
+    {
+     "start": 4.48,
+     "end": 5.24,
+     "text": "cards."
+    },
+    {
+     "start": 5.28,
+     "end": 5.44,
+     "text": "And"
+    },
+    {
+     "start": 5.48,
+     "end": 5.52,
+     "text": "you"
+    },
+    {
+     "start": 5.6,
+     "end": 5.76,
+     "text": "know"
+    },
+    {
+     "start": 6,
+     "end": 6.48,
+     "text": "exactly"
+    },
+    {
+     "start": 6.52,
+     "end": 6.56,
+     "text": "what"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "he"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "does"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "with"
+    },
+    {
+     "start": 7.12,
+     "end": 7.84,
+     "text": "it."
+    }
+   ]
+  },
+  {
+   "start": 261.07999999999976,
+   "duration": 7.79,
+   "voice": "series/iron-man/voice/2564324e546c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Quick"
+    },
+    {
+     "start": 0.36,
+     "end": 0.88,
+     "text": "one."
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "If"
+    },
+    {
+     "start": 1.067,
+     "end": 1.12,
+     "text": "you're"
+    },
+    {
+     "start": 1.2,
+     "end": 1.6,
+     "text": "enjoying"
+    },
+    {
+     "start": 1.64,
+     "end": 1.68,
+     "text": "the"
+    },
+    {
+     "start": 1.84,
+     "end": 2.32,
+     "text": "ride,"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "hit"
+    },
+    {
+     "start": 2.8,
+     "end": 3.12,
+     "text": "subscribe"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "and"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "the"
+    },
+    {
+     "start": 3.72,
+     "end": 4.053,
+     "text": "bell,"
+    },
+    {
+     "start": 4.107,
+     "end": 4.16,
+     "text": "so"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "you"
+    },
+    {
+     "start": 4.36,
+     "end": 4.56,
+     "text": "don't"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "miss"
+    },
+    {
+     "start": 4.8,
+     "end": 4.96,
+     "text": "the"
+    },
+    {
+     "start": 5.04,
+     "end": 5.2,
+     "text": "next"
+    },
+    {
+     "start": 5.28,
+     "end": 5.52,
+     "text": "stop"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "on"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "the"
+    },
+    {
+     "start": 5.96,
+     "end": 6.08,
+     "text": "road"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "to"
+    },
+    {
+     "start": 6.28,
+     "end": 7.52,
+     "text": "Doomsday."
+    }
+   ]
+  },
+  {
+   "start": 268.8699999999998,
+   "duration": 5.069999999999999,
+   "voice": "series/iron-man/voice/968c3ee04223.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Now,"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.44,
+     "end": 0.88,
+     "text": "crazy"
+    },
+    {
+     "start": 1.04,
+     "end": 1.68,
+     "text": "part."
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "A"
+    },
+    {
+     "start": 1.92,
+     "end": 2.08,
+     "text": "lot"
+    },
+    {
+     "start": 2.12,
+     "end": 2.16,
+     "text": "of"
+    },
+    {
+     "start": 2.28,
+     "end": 2.4,
+     "text": "this"
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "movie"
+    },
+    {
+     "start": 2.8,
+     "end": 2.96,
+     "text": "was"
+    },
+    {
+     "start": 3,
+     "end": 3.2,
+     "text": "figured"
+    },
+    {
+     "start": 3.28,
+     "end": 3.52,
+     "text": "out"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "on"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "the"
+    },
+    {
+     "start": 4.32,
+     "end": 4.8,
+     "text": "day."
+    }
+   ]
+  },
+  {
+   "start": 273.93999999999977,
+   "duration": 18.19,
+   "voice": "series/iron-man/voice/245a9742366c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Jeff"
+    },
+    {
+     "start": 0.32,
+     "end": 0.96,
+     "text": "Bridges,"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "who"
+    },
+    {
+     "start": 1.28,
+     "end": 1.44,
+     "text": "played"
+    },
+    {
+     "start": 1.52,
+     "end": 2.08,
+     "text": "Stane,"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "put"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "it"
+    },
+    {
+     "start": 2.6,
+     "end": 3.28,
+     "text": "best."
+    },
+    {
+     "start": 3.44,
+     "end": 4.08,
+     "text": "Quote,"
+    },
+    {
+     "start": 4.12,
+     "end": 4.24,
+     "text": "'They"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "had"
+    },
+    {
+     "start": 4.48,
+     "end": 4.64,
+     "text": "no"
+    },
+    {
+     "start": 4.84,
+     "end": 5.08,
+     "text": "script,"
+    },
+    {
+     "start": 5.12,
+     "end": 5.653,
+     "text": "man."
+    },
+    {
+     "start": 5.707,
+     "end": 5.76,
+     "text": "They"
+    },
+    {
+     "start": 5.8,
+     "end": 5.84,
+     "text": "had"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "an"
+    },
+    {
+     "start": 6.16,
+     "end": 7.24,
+     "text": "outline.'"
+    },
+    {
+     "start": 7.28,
+     "end": 7.44,
+     "text": "Some"
+    },
+    {
+     "start": 7.52,
+     "end": 7.88,
+     "text": "days,"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "the"
+    },
+    {
+     "start": 8.08,
+     "end": 8.4,
+     "text": "actors"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "showed"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "up"
+    },
+    {
+     "start": 8.92,
+     "end": 9.04,
+     "text": "for"
+    },
+    {
+     "start": 9.16,
+     "end": 9.28,
+     "text": "big"
+    },
+    {
+     "start": 9.52,
+     "end": 9.76,
+     "text": "scenes"
+    },
+    {
+     "start": 9.88,
+     "end": 10,
+     "text": "not"
+    },
+    {
+     "start": 10.08,
+     "end": 10.32,
+     "text": "knowing"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "what"
+    },
+    {
+     "start": 10.52,
+     "end": 10.56,
+     "text": "they"
+    },
+    {
+     "start": 10.64,
+     "end": 10.8,
+     "text": "would"
+    },
+    {
+     "start": 10.88,
+     "end": 11.64,
+     "text": "say."
+    },
+    {
+     "start": 11.68,
+     "end": 11.92,
+     "text": "Bridges"
+    },
+    {
+     "start": 12.04,
+     "end": 12.16,
+     "text": "says"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "he"
+    },
+    {
+     "start": 12.4,
+     "end": 12.64,
+     "text": "calmed"
+    },
+    {
+     "start": 12.72,
+     "end": 12.96,
+     "text": "down"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "by"
+    },
+    {
+     "start": 13.16,
+     "end": 13.36,
+     "text": "telling"
+    },
+    {
+     "start": 13.48,
+     "end": 14.16,
+     "text": "himself,"
+    },
+    {
+     "start": 14.28,
+     "end": 14.9,
+     "text": "relax,"
+    },
+    {
+     "start": 14.92,
+     "end": 14.96,
+     "text": "you're"
+    },
+    {
+     "start": 15.04,
+     "end": 15.28,
+     "text": "making"
+    },
+    {
+     "start": 15.44,
+     "end": 15.48,
+     "text": "a"
+    },
+    {
+     "start": 15.52,
+     "end": 15.68,
+     "text": "two"
+    },
+    {
+     "start": 15.76,
+     "end": 16,
+     "text": "hundred"
+    },
+    {
+     "start": 16.08,
+     "end": 16.4,
+     "text": "million"
+    },
+    {
+     "start": 16.44,
+     "end": 16.64,
+     "text": "dollar"
+    },
+    {
+     "start": 16.72,
+     "end": 17.12,
+     "text": "student"
+    },
+    {
+     "start": 17.2,
+     "end": 17.92,
+     "text": "film."
+    }
+   ]
+  },
+  {
+   "start": 292.12999999999977,
+   "duration": 15.629999999999999,
+   "voice": "series/iron-man/voice/db3cf4298b9d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "So"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "they"
+    },
+    {
+     "start": 0.72,
+     "end": 1.84,
+     "text": "improvised."
+    },
+    {
+     "start": 1.88,
+     "end": 1.92,
+     "text": "A"
+    },
+    {
+     "start": 2.08,
+     "end": 3.04,
+     "text": "lot."
+    },
+    {
+     "start": 3.12,
+     "end": 3.24,
+     "text": "That's"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "a"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "big"
+    },
+    {
+     "start": 3.68,
+     "end": 4,
+     "text": "reason"
+    },
+    {
+     "start": 4.08,
+     "end": 4.48,
+     "text": "Tony's"
+    },
+    {
+     "start": 4.6,
+     "end": 4.88,
+     "text": "banter"
+    },
+    {
+     "start": 4.96,
+     "end": 5.2,
+     "text": "feels"
+    },
+    {
+     "start": 5.28,
+     "end": 5.52,
+     "text": "so"
+    },
+    {
+     "start": 5.6,
+     "end": 5.92,
+     "text": "loose"
+    },
+    {
+     "start": 5.96,
+     "end": 6,
+     "text": "and"
+    },
+    {
+     "start": 6.08,
+     "end": 7.067,
+     "text": "alive."
+    },
+    {
+     "start": 7.093,
+     "end": 7.52,
+     "text": "Favreau"
+    },
+    {
+     "start": 7.68,
+     "end": 7.84,
+     "text": "even"
+    },
+    {
+     "start": 7.92,
+     "end": 8.12,
+     "text": "jumped"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "in"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "front"
+    },
+    {
+     "start": 8.44,
+     "end": 8.48,
+     "text": "of"
+    },
+    {
+     "start": 8.52,
+     "end": 8.56,
+     "text": "the"
+    },
+    {
+     "start": 8.64,
+     "end": 8.96,
+     "text": "camera"
+    },
+    {
+     "start": 9.12,
+     "end": 9.72,
+     "text": "himself,"
+    },
+    {
+     "start": 9.76,
+     "end": 9.92,
+     "text": "as"
+    },
+    {
+     "start": 10,
+     "end": 10.32,
+     "text": "Tony's"
+    },
+    {
+     "start": 10.4,
+     "end": 10.88,
+     "text": "driver,"
+    },
+    {
+     "start": 11.32,
+     "end": 11.8,
+     "text": "Happy."
+    },
+    {
+     "start": 11.84,
+     "end": 11.92,
+     "text": "And"
+    },
+    {
+     "start": 12,
+     "end": 12.08,
+     "text": "look"
+    },
+    {
+     "start": 12.16,
+     "end": 12.24,
+     "text": "out"
+    },
+    {
+     "start": 12.32,
+     "end": 12.4,
+     "text": "for"
+    },
+    {
+     "start": 12.48,
+     "end": 12.72,
+     "text": "Stan"
+    },
+    {
+     "start": 12.8,
+     "end": 13.253,
+     "text": "Lee,"
+    },
+    {
+     "start": 13.307,
+     "end": 13.36,
+     "text": "who"
+    },
+    {
+     "start": 13.48,
+     "end": 13.6,
+     "text": "Tony"
+    },
+    {
+     "start": 13.68,
+     "end": 14.08,
+     "text": "mistakes"
+    },
+    {
+     "start": 14.16,
+     "end": 14.24,
+     "text": "for"
+    },
+    {
+     "start": 14.36,
+     "end": 14.48,
+     "text": "Hugh"
+    },
+    {
+     "start": 14.52,
+     "end": 15.36,
+     "text": "Hefner."
+    }
+   ]
+  },
+  {
+   "start": 307.75999999999976,
+   "duration": 12.03,
+   "voice": "series/iron-man/voice/22196782c940.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "armour"
+    },
+    {
+     "start": 0.6,
+     "end": 0.8,
+     "text": "wasn't"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "all"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "computer"
+    },
+    {
+     "start": 1.52,
+     "end": 1.88,
+     "text": "effects,"
+    },
+    {
+     "start": 1.92,
+     "end": 2.92,
+     "text": "either."
+    },
+    {
+     "start": 2.96,
+     "end": 3.2,
+     "text": "Stan"
+    },
+    {
+     "start": 3.28,
+     "end": 3.68,
+     "text": "Winston's"
+    },
+    {
+     "start": 3.76,
+     "end": 4.16,
+     "text": "studio"
+    },
+    {
+     "start": 4.24,
+     "end": 4.48,
+     "text": "built"
+    },
+    {
+     "start": 4.56,
+     "end": 4.88,
+     "text": "real"
+    },
+    {
+     "start": 4.96,
+     "end": 5.28,
+     "text": "metal"
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "and"
+    },
+    {
+     "start": 5.6,
+     "end": 5.84,
+     "text": "rubber"
+    },
+    {
+     "start": 5.92,
+     "end": 6.587,
+     "text": "suits,"
+    },
+    {
+     "start": 6.613,
+     "end": 6.64,
+     "text": "and"
+    },
+    {
+     "start": 6.68,
+     "end": 6.72,
+     "text": "the"
+    },
+    {
+     "start": 6.92,
+     "end": 7.12,
+     "text": "effects"
+    },
+    {
+     "start": 7.28,
+     "end": 7.44,
+     "text": "team"
+    },
+    {
+     "start": 7.48,
+     "end": 7.84,
+     "text": "blended"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "them"
+    },
+    {
+     "start": 8.08,
+     "end": 8.24,
+     "text": "with"
+    },
+    {
+     "start": 8.44,
+     "end": 8.64,
+     "text": "digital"
+    },
+    {
+     "start": 8.72,
+     "end": 9.56,
+     "text": "shots."
+    },
+    {
+     "start": 9.6,
+     "end": 9.84,
+     "text": "That's"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "why"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "the"
+    },
+    {
+     "start": 10.28,
+     "end": 10.4,
+     "text": "suit"
+    },
+    {
+     "start": 10.48,
+     "end": 10.72,
+     "text": "feels"
+    },
+    {
+     "start": 10.8,
+     "end": 11.76,
+     "text": "heavy."
+    }
+   ]
+  },
+  {
+   "start": 319.78999999999974,
+   "duration": 15.87,
+   "voice": "series/iron-man/voice/e353f858a4b7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "And"
+    },
+    {
+     "start": 0.16,
+     "end": 0.32,
+     "text": "that"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "last"
+    },
+    {
+     "start": 0.8,
+     "end": 1.44,
+     "text": "line?"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "'I"
+    },
+    {
+     "start": 1.68,
+     "end": 1.84,
+     "text": "am"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "Iron"
+    },
+    {
+     "start": 2.24,
+     "end": 2.8,
+     "text": "Man'"
+    },
+    {
+     "start": 2.88,
+     "end": 3.04,
+     "text": "was"
+    },
+    {
+     "start": 3.16,
+     "end": 3.52,
+     "text": "Downey's"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "own"
+    },
+    {
+     "start": 3.84,
+     "end": 5.16,
+     "text": "improvisation."
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "Kevin"
+    },
+    {
+     "start": 5.52,
+     "end": 5.84,
+     "text": "Feige"
+    },
+    {
+     "start": 6.04,
+     "end": 6.24,
+     "text": "said"
+    },
+    {
+     "start": 6.36,
+     "end": 6.56,
+     "text": "blurting"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "it"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "out"
+    },
+    {
+     "start": 7.16,
+     "end": 7.28,
+     "text": "felt"
+    },
+    {
+     "start": 7.36,
+     "end": 7.92,
+     "text": "exactly"
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "like"
+    },
+    {
+     "start": 8.52,
+     "end": 8.92,
+     "text": "Tony,"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "and"
+    },
+    {
+     "start": 9.08,
+     "end": 9.12,
+     "text": "it"
+    },
+    {
+     "start": 9.2,
+     "end": 9.36,
+     "text": "had"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "never"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "been"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "done"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "in"
+    },
+    {
+     "start": 10.2,
+     "end": 10.24,
+     "text": "the"
+    },
+    {
+     "start": 10.32,
+     "end": 10.56,
+     "text": "comics"
+    },
+    {
+     "start": 10.64,
+     "end": 11.48,
+     "text": "before."
+    },
+    {
+     "start": 11.52,
+     "end": 11.6,
+     "text": "So"
+    },
+    {
+     "start": 11.68,
+     "end": 11.76,
+     "text": "it"
+    },
+    {
+     "start": 11.84,
+     "end": 12.667,
+     "text": "stayed."
+    },
+    {
+     "start": 12.693,
+     "end": 12.72,
+     "text": "And"
+    },
+    {
+     "start": 12.8,
+     "end": 12.88,
+     "text": "it"
+    },
+    {
+     "start": 12.96,
+     "end": 13.36,
+     "text": "changed"
+    },
+    {
+     "start": 13.44,
+     "end": 13.52,
+     "text": "what"
+    },
+    {
+     "start": 13.6,
+     "end": 13.68,
+     "text": "a"
+    },
+    {
+     "start": 13.84,
+     "end": 14.24,
+     "text": "superhero"
+    },
+    {
+     "start": 14.4,
+     "end": 14.56,
+     "text": "ending"
+    },
+    {
+     "start": 14.68,
+     "end": 14.8,
+     "text": "could"
+    },
+    {
+     "start": 15.16,
+     "end": 15.6,
+     "text": "be."
+    }
+   ]
+  },
+  {
+   "start": 335.65999999999974,
+   "duration": 10.91,
+   "voice": "series/iron-man/voice/28dfaa38f1b2.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "So,"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "what"
+    },
+    {
+     "start": 0.84,
+     "end": 0.88,
+     "text": "do"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "we"
+    },
+    {
+     "start": 1.12,
+     "end": 1.36,
+     "text": "still"
+    },
+    {
+     "start": 1.48,
+     "end": 1.6,
+     "text": "love"
+    },
+    {
+     "start": 1.68,
+     "end": 1.84,
+     "text": "about"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "Iron"
+    },
+    {
+     "start": 2.28,
+     "end": 2.96,
+     "text": "Man?"
+    },
+    {
+     "start": 3.28,
+     "end": 3.64,
+     "text": "First,"
+    },
+    {
+     "start": 3.68,
+     "end": 4.533,
+     "text": "Downey."
+    },
+    {
+     "start": 4.587,
+     "end": 4.64,
+     "text": "He"
+    },
+    {
+     "start": 4.8,
+     "end": 4.96,
+     "text": "plays"
+    },
+    {
+     "start": 5.12,
+     "end": 5.28,
+     "text": "Tony"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "like"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "his"
+    },
+    {
+     "start": 5.8,
+     "end": 5.92,
+     "text": "mouth"
+    },
+    {
+     "start": 6.04,
+     "end": 6.16,
+     "text": "is"
+    },
+    {
+     "start": 6.24,
+     "end": 6.64,
+     "text": "always"
+    },
+    {
+     "start": 6.76,
+     "end": 6.88,
+     "text": "three"
+    },
+    {
+     "start": 6.96,
+     "end": 7.2,
+     "text": "steps"
+    },
+    {
+     "start": 7.28,
+     "end": 7.44,
+     "text": "ahead"
+    },
+    {
+     "start": 7.48,
+     "end": 7.52,
+     "text": "of"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "his"
+    },
+    {
+     "start": 7.76,
+     "end": 8.32,
+     "text": "brain,"
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "and"
+    },
+    {
+     "start": 8.6,
+     "end": 9.12,
+     "text": "somehow"
+    },
+    {
+     "start": 9.24,
+     "end": 9.36,
+     "text": "he"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "never"
+    },
+    {
+     "start": 9.76,
+     "end": 10.64,
+     "text": "trips."
+    }
+   ]
+  },
+  {
+   "start": 346.56999999999977,
+   "duration": 12.35,
+   "voice": "series/iron-man/voice/9051535c0721.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.8,
+     "text": "Second,"
+    },
+    {
+     "start": 0.84,
+     "end": 0.88,
+     "text": "the"
+    },
+    {
+     "start": 1.04,
+     "end": 2,
+     "text": "cave."
+    },
+    {
+     "start": 2.08,
+     "end": 2.32,
+     "text": "It's"
+    },
+    {
+     "start": 2.36,
+     "end": 3.04,
+     "text": "dusty,"
+    },
+    {
+     "start": 3.12,
+     "end": 3.52,
+     "text": "cramped"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "and"
+    },
+    {
+     "start": 3.84,
+     "end": 4.72,
+     "text": "clunky,"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "so"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "the"
+    },
+    {
+     "start": 5.16,
+     "end": 5.28,
+     "text": "first"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "suit"
+    },
+    {
+     "start": 5.64,
+     "end": 5.92,
+     "text": "feels"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "built"
+    },
+    {
+     "start": 6.2,
+     "end": 6.32,
+     "text": "with"
+    },
+    {
+     "start": 6.4,
+     "end": 6.96,
+     "text": "sweat,"
+    },
+    {
+     "start": 7.04,
+     "end": 7.2,
+     "text": "not"
+    },
+    {
+     "start": 7.28,
+     "end": 8.2,
+     "text": "magic."
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "You"
+    },
+    {
+     "start": 8.4,
+     "end": 8.64,
+     "text": "believe"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "a"
+    },
+    {
+     "start": 8.92,
+     "end": 9.04,
+     "text": "man"
+    },
+    {
+     "start": 9.12,
+     "end": 9.28,
+     "text": "made"
+    },
+    {
+     "start": 9.32,
+     "end": 9.36,
+     "text": "it"
+    },
+    {
+     "start": 9.4,
+     "end": 9.44,
+     "text": "with"
+    },
+    {
+     "start": 9.52,
+     "end": 9.68,
+     "text": "a"
+    },
+    {
+     "start": 9.8,
+     "end": 9.92,
+     "text": "box"
+    },
+    {
+     "start": 10,
+     "end": 10.08,
+     "text": "of"
+    },
+    {
+     "start": 10.16,
+     "end": 10.48,
+     "text": "parts"
+    },
+    {
+     "start": 10.52,
+     "end": 10.56,
+     "text": "and"
+    },
+    {
+     "start": 10.64,
+     "end": 10.72,
+     "text": "a"
+    },
+    {
+     "start": 10.8,
+     "end": 12,
+     "text": "blowtorch."
+    }
+   ]
+  },
+  {
+   "start": 358.9199999999998,
+   "duration": 11.629999999999999,
+   "voice": "series/iron-man/voice/3210327777db.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.88,
+     "text": "Third,"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "the"
+    },
+    {
+     "start": 1.12,
+     "end": 1.44,
+     "text": "first"
+    },
+    {
+     "start": 1.52,
+     "end": 2.56,
+     "text": "flight."
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "No"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "end"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "of"
+    },
+    {
+     "start": 3.08,
+     "end": 3.12,
+     "text": "the"
+    },
+    {
+     "start": 3.2,
+     "end": 3.92,
+     "text": "world,"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "no"
+    },
+    {
+     "start": 4.24,
+     "end": 4.56,
+     "text": "alien"
+    },
+    {
+     "start": 4.64,
+     "end": 5.4,
+     "text": "army."
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "Just"
+    },
+    {
+     "start": 5.68,
+     "end": 5.72,
+     "text": "a"
+    },
+    {
+     "start": 5.76,
+     "end": 6.08,
+     "text": "guy"
+    },
+    {
+     "start": 6.16,
+     "end": 6.48,
+     "text": "figuring"
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "out"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "how"
+    },
+    {
+     "start": 6.96,
+     "end": 7.12,
+     "text": "to"
+    },
+    {
+     "start": 7.24,
+     "end": 7.36,
+     "text": "fly"
+    },
+    {
+     "start": 7.44,
+     "end": 7.6,
+     "text": "over"
+    },
+    {
+     "start": 7.68,
+     "end": 7.84,
+     "text": "his"
+    },
+    {
+     "start": 7.92,
+     "end": 8.16,
+     "text": "own"
+    },
+    {
+     "start": 8.28,
+     "end": 8.4,
+     "text": "city"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "at"
+    },
+    {
+     "start": 8.92,
+     "end": 9.28,
+     "text": "night,"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "and"
+    },
+    {
+     "start": 9.52,
+     "end": 9.92,
+     "text": "loving"
+    },
+    {
+     "start": 10,
+     "end": 10.32,
+     "text": "every"
+    },
+    {
+     "start": 10.8,
+     "end": 11.36,
+     "text": "second."
+    }
+   ]
+  },
+  {
+   "start": 370.5499999999998,
+   "duration": 10.19,
+   "voice": "series/iron-man/voice/6bff1b770d93.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "Is"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "it"
+    },
+    {
+     "start": 0.32,
+     "end": 1.36,
+     "text": "perfect?"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "Not"
+    },
+    {
+     "start": 1.76,
+     "end": 2.52,
+     "text": "quite."
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "The"
+    },
+    {
+     "start": 2.72,
+     "end": 2.96,
+     "text": "final"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "fight"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "is"
+    },
+    {
+     "start": 3.72,
+     "end": 3.84,
+     "text": "two"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "big"
+    },
+    {
+     "start": 4.16,
+     "end": 4.4,
+     "text": "metal"
+    },
+    {
+     "start": 4.48,
+     "end": 4.8,
+     "text": "suits"
+    },
+    {
+     "start": 4.88,
+     "end": 5.2,
+     "text": "punching"
+    },
+    {
+     "start": 5.28,
+     "end": 5.44,
+     "text": "each"
+    },
+    {
+     "start": 5.76,
+     "end": 6.12,
+     "text": "other,"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "and"
+    },
+    {
+     "start": 6.32,
+     "end": 6.56,
+     "text": "next"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "to"
+    },
+    {
+     "start": 6.8,
+     "end": 7.2,
+     "text": "everything"
+    },
+    {
+     "start": 7.4,
+     "end": 7.6,
+     "text": "before"
+    },
+    {
+     "start": 7.8,
+     "end": 8.04,
+     "text": "it,"
+    },
+    {
+     "start": 8.08,
+     "end": 8.32,
+     "text": "that"
+    },
+    {
+     "start": 8.36,
+     "end": 8.56,
+     "text": "feels"
+    },
+    {
+     "start": 8.64,
+     "end": 8.68,
+     "text": "a"
+    },
+    {
+     "start": 8.72,
+     "end": 8.88,
+     "text": "bit"
+    },
+    {
+     "start": 9.36,
+     "end": 9.92,
+     "text": "generic."
+    }
+   ]
+  },
+  {
+   "start": 380.7399999999998,
+   "duration": 19.310000000000002,
+   "voice": "series/iron-man/voice/b5c5603535f1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.28,
+     "text": "Here's"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "my"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "honest"
+    },
+    {
+     "start": 1.04,
+     "end": 1.68,
+     "text": "take."
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "Iron"
+    },
+    {
+     "start": 2,
+     "end": 2.24,
+     "text": "Man"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "is"
+    },
+    {
+     "start": 2.56,
+     "end": 2.6,
+     "text": "a"
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "simple"
+    },
+    {
+     "start": 3.04,
+     "end": 3.733,
+     "text": "story,"
+    },
+    {
+     "start": 3.787,
+     "end": 3.84,
+     "text": "a"
+    },
+    {
+     "start": 3.92,
+     "end": 4.32,
+     "text": "classic"
+    },
+    {
+     "start": 4.4,
+     "end": 4.96,
+     "text": "superhero"
+    },
+    {
+     "start": 5.04,
+     "end": 5.947,
+     "text": "origin."
+    },
+    {
+     "start": 5.973,
+     "end": 6,
+     "text": "But"
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "the"
+    },
+    {
+     "start": 6.24,
+     "end": 6.56,
+     "text": "cast"
+    },
+    {
+     "start": 6.64,
+     "end": 6.88,
+     "text": "is"
+    },
+    {
+     "start": 6.96,
+     "end": 7.2,
+     "text": "really"
+    },
+    {
+     "start": 7.28,
+     "end": 7.707,
+     "text": "good,"
+    },
+    {
+     "start": 7.733,
+     "end": 7.76,
+     "text": "and"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "the"
+    },
+    {
+     "start": 8.04,
+     "end": 8.16,
+     "text": "whole"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "film"
+    },
+    {
+     "start": 8.56,
+     "end": 8.88,
+     "text": "feels"
+    },
+    {
+     "start": 8.96,
+     "end": 9.56,
+     "text": "honest,"
+    },
+    {
+     "start": 9.6,
+     "end": 9.76,
+     "text": "not"
+    },
+    {
+     "start": 10.04,
+     "end": 11,
+     "text": "manufactured."
+    },
+    {
+     "start": 11.04,
+     "end": 11.28,
+     "text": "After"
+    },
+    {
+     "start": 11.44,
+     "end": 11.48,
+     "text": "a"
+    },
+    {
+     "start": 11.52,
+     "end": 11.92,
+     "text": "serious"
+    },
+    {
+     "start": 12.04,
+     "end": 12.16,
+     "text": "case"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "of"
+    },
+    {
+     "start": 12.48,
+     "end": 12.64,
+     "text": "Marvel"
+    },
+    {
+     "start": 12.72,
+     "end": 13.48,
+     "text": "fatigue,"
+    },
+    {
+     "start": 13.52,
+     "end": 14,
+     "text": "rewatching"
+    },
+    {
+     "start": 14.12,
+     "end": 14.24,
+     "text": "it"
+    },
+    {
+     "start": 14.32,
+     "end": 14.64,
+     "text": "actually"
+    },
+    {
+     "start": 14.72,
+     "end": 14.88,
+     "text": "feels"
+    },
+    {
+     "start": 14.96,
+     "end": 16.04,
+     "text": "refreshing."
+    },
+    {
+     "start": 16.08,
+     "end": 16.24,
+     "text": "My"
+    },
+    {
+     "start": 16.32,
+     "end": 17,
+     "text": "score:"
+    },
+    {
+     "start": 17.04,
+     "end": 17.2,
+     "text": "eight"
+    },
+    {
+     "start": 17.36,
+     "end": 17.52,
+     "text": "point"
+    },
+    {
+     "start": 17.68,
+     "end": 17.84,
+     "text": "five"
+    },
+    {
+     "start": 17.92,
+     "end": 18,
+     "text": "out"
+    },
+    {
+     "start": 18.08,
+     "end": 18.24,
+     "text": "of"
+    },
+    {
+     "start": 18.6,
+     "end": 19.04,
+     "text": "ten."
+    }
+   ]
+  },
+  {
+   "start": 400.0499999999998,
+   "duration": 11.95,
+   "voice": "series/iron-man/voice/68a9c89a20e7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.24,
+     "end": 0.72,
+     "text": "audiences"
+    },
+    {
+     "start": 0.88,
+     "end": 1.84,
+     "text": "agreed."
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "Iron"
+    },
+    {
+     "start": 2.28,
+     "end": 2.4,
+     "text": "Man"
+    },
+    {
+     "start": 2.52,
+     "end": 2.64,
+     "text": "cost"
+    },
+    {
+     "start": 2.72,
+     "end": 2.96,
+     "text": "around"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "a"
+    },
+    {
+     "start": 3.16,
+     "end": 3.44,
+     "text": "hundred"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "and"
+    },
+    {
+     "start": 3.64,
+     "end": 3.92,
+     "text": "fifty"
+    },
+    {
+     "start": 4.08,
+     "end": 4.4,
+     "text": "million"
+    },
+    {
+     "start": 4.48,
+     "end": 5.2,
+     "text": "dollars,"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "and"
+    },
+    {
+     "start": 5.48,
+     "end": 5.6,
+     "text": "made"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "more"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "than"
+    },
+    {
+     "start": 6.2,
+     "end": 6.32,
+     "text": "five"
+    },
+    {
+     "start": 6.4,
+     "end": 6.64,
+     "text": "hundred"
+    },
+    {
+     "start": 6.76,
+     "end": 6.88,
+     "text": "and"
+    },
+    {
+     "start": 7,
+     "end": 7.28,
+     "text": "eighty"
+    },
+    {
+     "start": 7.44,
+     "end": 7.6,
+     "text": "five"
+    },
+    {
+     "start": 7.68,
+     "end": 8,
+     "text": "million"
+    },
+    {
+     "start": 8.08,
+     "end": 9.253,
+     "text": "worldwide."
+    },
+    {
+     "start": 9.307,
+     "end": 9.36,
+     "text": "The"
+    },
+    {
+     "start": 9.56,
+     "end": 9.76,
+     "text": "bank"
+    },
+    {
+     "start": 9.84,
+     "end": 10.08,
+     "text": "never"
+    },
+    {
+     "start": 10.16,
+     "end": 10.32,
+     "text": "got"
+    },
+    {
+     "start": 10.4,
+     "end": 10.64,
+     "text": "Captain"
+    },
+    {
+     "start": 10.72,
+     "end": 11.68,
+     "text": "America."
+    }
+   ]
+  },
+  {
+   "start": 411.9999999999998,
+   "duration": 8.91,
+   "voice": "series/iron-man/voice/8ab6d25d7981.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "after"
+    },
+    {
+     "start": 0.52,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.64,
+     "end": 1.36,
+     "text": "credits,"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "a"
+    },
+    {
+     "start": 1.6,
+     "end": 1.76,
+     "text": "man"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "in"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "an"
+    },
+    {
+     "start": 2.16,
+     "end": 2.64,
+     "text": "eyepatch"
+    },
+    {
+     "start": 2.76,
+     "end": 2.88,
+     "text": "was"
+    },
+    {
+     "start": 3.08,
+     "end": 3.28,
+     "text": "waiting"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "with"
+    },
+    {
+     "start": 3.48,
+     "end": 3.52,
+     "text": "an"
+    },
+    {
+     "start": 3.6,
+     "end": 4.64,
+     "text": "idea."
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "That"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "scene"
+    },
+    {
+     "start": 5.2,
+     "end": 5.36,
+     "text": "was"
+    },
+    {
+     "start": 5.48,
+     "end": 5.6,
+     "text": "shot"
+    },
+    {
+     "start": 5.64,
+     "end": 5.68,
+     "text": "with"
+    },
+    {
+     "start": 5.92,
+     "end": 6.053,
+     "text": "a"
+    },
+    {
+     "start": 6.187,
+     "end": 6.32,
+     "text": "tiny"
+    },
+    {
+     "start": 6.4,
+     "end": 6.92,
+     "text": "crew,"
+    },
+    {
+     "start": 6.96,
+     "end": 7.12,
+     "text": "just"
+    },
+    {
+     "start": 7.16,
+     "end": 7.2,
+     "text": "to"
+    },
+    {
+     "start": 7.28,
+     "end": 7.44,
+     "text": "keep"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "it"
+    },
+    {
+     "start": 8.08,
+     "end": 8.64,
+     "text": "secret."
+    }
+   ]
+  },
+  {
+   "start": 420.9099999999998,
+   "duration": 5.699999999999818
+  },
+  {
+   "start": 426.6099999999996,
+   "duration": 3.699999999999818
+  },
+  {
+   "start": 430.30999999999943,
+   "duration": 11.23,
+   "voice": "series/iron-man/voice/b881e353902b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "That"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "idea"
+    },
+    {
+     "start": 0.92,
+     "end": 1.2,
+     "text": "became"
+    },
+    {
+     "start": 1.24,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.36,
+     "end": 2.453,
+     "text": "Avengers."
+    },
+    {
+     "start": 2.507,
+     "end": 2.56,
+     "text": "And"
+    },
+    {
+     "start": 2.6,
+     "end": 2.64,
+     "text": "the"
+    },
+    {
+     "start": 2.72,
+     "end": 3.04,
+     "text": "actor"
+    },
+    {
+     "start": 3.24,
+     "end": 3.44,
+     "text": "Marvel"
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "once"
+    },
+    {
+     "start": 3.76,
+     "end": 4.16,
+     "text": "refused"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "to"
+    },
+    {
+     "start": 4.48,
+     "end": 4.64,
+     "text": "hire"
+    },
+    {
+     "start": 4.76,
+     "end": 4.88,
+     "text": "at"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "any"
+    },
+    {
+     "start": 5.2,
+     "end": 6.04,
+     "text": "price?"
+    },
+    {
+     "start": 6.08,
+     "end": 6.24,
+     "text": "He's"
+    },
+    {
+     "start": 6.32,
+     "end": 6.92,
+     "text": "back,"
+    },
+    {
+     "start": 6.96,
+     "end": 7.12,
+     "text": "this"
+    },
+    {
+     "start": 7.2,
+     "end": 7.44,
+     "text": "time"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "as"
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "the"
+    },
+    {
+     "start": 7.8,
+     "end": 8.24,
+     "text": "villain,"
+    },
+    {
+     "start": 8.4,
+     "end": 8.56,
+     "text": "Doctor"
+    },
+    {
+     "start": 8.64,
+     "end": 9.16,
+     "text": "Doom,"
+    },
+    {
+     "start": 9.2,
+     "end": 9.28,
+     "text": "in"
+    },
+    {
+     "start": 9.36,
+     "end": 9.88,
+     "text": "Avengers:"
+    },
+    {
+     "start": 9.92,
+     "end": 10.96,
+     "text": "Doomsday."
+    }
+   ]
+  },
+  {
+   "start": 441.53999999999945,
+   "duration": 6.51,
+   "voice": "series/iron-man/voice/a50a260fa564.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Next"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "up,"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "The"
+    },
+    {
+     "start": 1.04,
+     "end": 1.68,
+     "text": "Incredible"
+    },
+    {
+     "start": 1.84,
+     "end": 2.64,
+     "text": "Hulk."
+    },
+    {
+     "start": 2.68,
+     "end": 2.72,
+     "text": "The"
+    },
+    {
+     "start": 2.88,
+     "end": 3.2,
+     "text": "Marvel"
+    },
+    {
+     "start": 3.4,
+     "end": 3.6,
+     "text": "movie"
+    },
+    {
+     "start": 3.76,
+     "end": 4.16,
+     "text": "everyone"
+    },
+    {
+     "start": 4.24,
+     "end": 5.253,
+     "text": "forgets."
+    },
+    {
+     "start": 5.307,
+     "end": 5.36,
+     "text": "We"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "did"
+    },
+    {
+     "start": 5.6,
+     "end": 6.24,
+     "text": "not."
+    }
+   ]
+  },
+  {
+   "start": 448.04999999999944,
+   "duration": 8.27,
+   "voice": "series/iron-man/voice/0cec700499bd.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "you"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "liked"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "this"
+    },
+    {
+     "start": 0.8,
+     "end": 1.28,
+     "text": "one,"
+    },
+    {
+     "start": 1.4,
+     "end": 1.52,
+     "text": "hit"
+    },
+    {
+     "start": 1.68,
+     "end": 2.24,
+     "text": "like,"
+    },
+    {
+     "start": 2.36,
+     "end": 2.48,
+     "text": "share"
+    },
+    {
+     "start": 2.52,
+     "end": 2.56,
+     "text": "it"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "with"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "the"
+    },
+    {
+     "start": 3,
+     "end": 3.12,
+     "text": "friend"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "who"
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "still"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "hasn't"
+    },
+    {
+     "start": 4.2,
+     "end": 4.32,
+     "text": "seen"
+    },
+    {
+     "start": 4.4,
+     "end": 4.64,
+     "text": "Iron"
+    },
+    {
+     "start": 4.72,
+     "end": 5.333,
+     "text": "Man,"
+    },
+    {
+     "start": 5.387,
+     "end": 5.44,
+     "text": "and"
+    },
+    {
+     "start": 5.52,
+     "end": 6.56,
+     "text": "subscribe."
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "See"
+    },
+    {
+     "start": 6.76,
+     "end": 6.8,
+     "text": "you"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "on"
+    },
+    {
+     "start": 7,
+     "end": 7.04,
+     "text": "the"
+    },
+    {
+     "start": 7.16,
+     "end": 7.28,
+     "text": "next"
+    },
+    {
+     "start": 7.48,
+     "end": 8,
+     "text": "stop."
+    }
+   ]
+  },
+  {
+   "start": 456.3199999999994,
+   "duration": 29
+  }
+ ],
+ "total": 485.3199999999994
+}

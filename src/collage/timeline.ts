@@ -9,8 +9,9 @@ export type LineRole = Role;
  * `say` overrides the spoken Devanagari; otherwise `toSpoken()` derives it from `text`.
  * `source` indexes the short's `sources` array for the claim this line makes.
  * `delivery` is the audio direction (mood, pause, music, sfx); roles supply defaults.
+ * `approved` is for the `take` line: true once the owner has picked or edited the opinion (docs/channel-voice.md).
  */
-export type ScriptLine = {id: string; text: string; en?: string; say?: string; role?: LineRole; source?: number | number[]; delivery?: Delivery};
+export type ScriptLine = {id: string; text: string; en?: string; say?: string; role?: LineRole; source?: number | number[]; delivery?: Delivery; approved?: boolean};
 
 /**
  * Display text is Hinglish with "." as the only sentence mark. "|" and the Devanagari danda "।"

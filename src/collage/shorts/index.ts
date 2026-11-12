@@ -2,6 +2,7 @@ import type React from 'react';
 import type {ScriptLine} from '../timeline';
 import type {ShortProps} from '../shell';
 import type {FunFactsPlan} from '../formats/FunFactsShort';
+import type {Ending, ShapeId} from '../formats/shapes';
 import {PhalkeShort} from './archive/phalke/Phalke';
 import * as phalke from './archive/phalke/script';
 import {CollegeShort} from './archive/college/College';
@@ -43,17 +44,42 @@ import * as lagaanOscar from './archive/lagaan-oscar/script';
 import * as kahoNaaAwards from './archive/kaho-naa-awards/script';
 import * as kgfKannada from './archive/kgf-kannada/script';
 
-// Batch 5 (in production, 26 Oct). Finished Shorts move to ./archive.
-import * as dhaakadDay8 from './dhaakad-day8/script';
-import * as gadar2Auction from './gadar2-auction/script';
-import * as rajiniConductor from './rajini-conductor/script';
-import * as arjunDeepfake from './arjun-deepfake/script';
-import * as kiranCourt from './kiran-court/script';
-import * as cbfcLeak from './cbfc-leak/script';
-import * as suryaaDoctors from './suryaa-doctors/script';
-import * as gangulyDoosra from './ganguly-doosra/script';
-import * as drishyam3Stories from './drishyam3-stories/script';
-import * as ramayanaTicket from './ramayana-ticket/script';
+// Batch 5 (uploaded 27-31 Oct).
+import * as dhaakadDay8 from './archive/dhaakad-day8/script';
+import * as gadar2Auction from './archive/gadar2-auction/script';
+import * as rajiniConductor from './archive/rajini-conductor/script';
+import * as arjunDeepfake from './archive/arjun-deepfake/script';
+import * as kiranCourt from './archive/kiran-court/script';
+import * as cbfcLeak from './archive/cbfc-leak/script';
+import * as suryaaDoctors from './archive/suryaa-doctors/script';
+import * as gangulyDoosra from './archive/ganguly-doosra/script';
+import * as drishyam3Stories from './archive/drishyam3-stories/script';
+import * as ramayanaTicket from './archive/ramayana-ticket/script';
+
+// Batch 6 (in production, 1 Nov). Finished Shorts move to ./archive.
+import * as ramayanaRuntime from './ramayana-runtime/script';
+import * as mirzapurMovie from './mirzapur-movie/script';
+import * as drishyam3Collection from './drishyam3-580/script';
+import * as janhviPeddi from './janhvi-peddi/script';
+import * as ramayanaRoles from './ramayana-roles/script';
+import * as udtaTeer from './udta-teer/script';
+import * as mookuthiDiwali from './mookuthi-diwali/script';
+import * as satlujDiljit from './satluj-diljit/script';
+import * as peddiScenes from './peddi-scenes/script';
+import * as jailer2Collection from './jailer2-600/script';
+import * as king665 from './king-665/script';
+import * as sceneNetflix from './scene-netflix/script';
+import * as premadaOorali from './premada-oorali/script';
+import * as srkSong from './srk-song/script';
+import * as eetha90 from './eetha-90/script';
+import * as omDhanush from './om-dhanush/script';
+import * as paradiseChiranjeevi from './paradise-chiranjeevi/script';
+import * as diaDiwali from './dia-diwali/script';
+import * as rashmikaKwk from './rashmika-kwk/script';
+import * as king100Clash from './king100-clash/script';
+import * as ramayanaKgf from './ramayana-kgf/script';
+import * as ramayanaOverseas from './ramayana-overseas/script';
+import * as varanasiRights from './varanasi-rights/script';
 
 export type ShortEntry = {
   slug: string;
@@ -69,6 +95,10 @@ export type ShortEntry = {
   honorific?: boolean;
   /** Tribute or tragedy: `lint` flags mascot cameos. */
   tribute?: boolean;
+  /** Script shape (src/collage/formats/shapes.ts). Set: `lint` also checks the shape, the take line, the channel voice and variety against the Shorts before it. */
+  shape?: ShapeId;
+  /** How the last line ends the Short (default `echo`). */
+  ending?: Ending;
   /** Shorts with the same topic (e.g. 'kantara', 'china') are scheduled at least 2 days apart. */
   topic?: string;
   /** Background music: a track name in public/music/tracks.json (e.g. 'mass-entry'). Default: the generated bed. */
@@ -129,4 +159,27 @@ export const SHORTS: ShortEntry[] = [
   gangulyDoosra,
   drishyam3Stories,
   ramayanaTicket,
+  ramayanaRuntime,
+  mirzapurMovie,
+  drishyam3Collection,
+  janhviPeddi,
+  ramayanaRoles,
+  udtaTeer,
+  mookuthiDiwali,
+  satlujDiljit,
+  peddiScenes,
+  jailer2Collection,
+  king665,
+  sceneNetflix,
+  premadaOorali,
+  srkSong,
+  eetha90,
+  omDhanush,
+  paradiseChiranjeevi,
+  diaDiwali,
+  rashmikaKwk,
+  king100Clash,
+  ramayanaKgf,
+  ramayanaOverseas,
+  varanasiRights,
 ];

@@ -1,0 +1,8111 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 5.650000000000091
+  },
+  {
+   "start": 5.650000000000091,
+   "duration": 11.469999999999999,
+   "voice": "series/avengers-age-of-ultron/voice/eba43db11ef4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Tony"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "Stark"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "wanted"
+    },
+    {
+     "start": 1,
+     "end": 1.04,
+     "text": "to"
+    },
+    {
+     "start": 1.16,
+     "end": 1.28,
+     "text": "build"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "a"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "suit"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "of"
+    },
+    {
+     "start": 1.84,
+     "end": 2.16,
+     "text": "armor"
+    },
+    {
+     "start": 2.24,
+     "end": 2.56,
+     "text": "around"
+    },
+    {
+     "start": 2.6,
+     "end": 2.64,
+     "text": "the"
+    },
+    {
+     "start": 2.72,
+     "end": 3.52,
+     "text": "world."
+    },
+    {
+     "start": 3.76,
+     "end": 4.32,
+     "text": "Instead,"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "he"
+    },
+    {
+     "start": 4.6,
+     "end": 4.72,
+     "text": "built"
+    },
+    {
+     "start": 4.76,
+     "end": 4.8,
+     "text": "a"
+    },
+    {
+     "start": 4.88,
+     "end": 5.28,
+     "text": "robot"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "that"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "woke"
+    },
+    {
+     "start": 5.76,
+     "end": 6.24,
+     "text": "up,"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "went"
+    },
+    {
+     "start": 6.48,
+     "end": 7.2,
+     "text": "online,"
+    },
+    {
+     "start": 7.24,
+     "end": 7.28,
+     "text": "and"
+    },
+    {
+     "start": 7.4,
+     "end": 7.76,
+     "text": "decided"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "the"
+    },
+    {
+     "start": 8.04,
+     "end": 8.16,
+     "text": "best"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "way"
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "to"
+    },
+    {
+     "start": 8.56,
+     "end": 8.64,
+     "text": "save"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "the"
+    },
+    {
+     "start": 9,
+     "end": 9.2,
+     "text": "planet"
+    },
+    {
+     "start": 9.28,
+     "end": 9.44,
+     "text": "was"
+    },
+    {
+     "start": 9.52,
+     "end": 9.68,
+     "text": "to"
+    },
+    {
+     "start": 9.8,
+     "end": 9.92,
+     "text": "end"
+    },
+    {
+     "start": 10,
+     "end": 10.08,
+     "text": "the"
+    },
+    {
+     "start": 10.24,
+     "end": 10.4,
+     "text": "human"
+    },
+    {
+     "start": 10.48,
+     "end": 11.12,
+     "text": "race."
+    }
+   ]
+  },
+  {
+   "start": 17.12000000000009,
+   "duration": 11.709999999999999,
+   "voice": "series/avengers-age-of-ultron/voice/e0057df6f031.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "This"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "is"
+    },
+    {
+     "start": 0.48,
+     "end": 1.36,
+     "text": "Avengers:"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "Age"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "of"
+    },
+    {
+     "start": 1.84,
+     "end": 2.747,
+     "text": "Ultron."
+    },
+    {
+     "start": 2.773,
+     "end": 2.8,
+     "text": "One"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "of"
+    },
+    {
+     "start": 3.08,
+     "end": 3.2,
+     "text": "the"
+    },
+    {
+     "start": 3.36,
+     "end": 3.52,
+     "text": "most"
+    },
+    {
+     "start": 3.68,
+     "end": 4.16,
+     "text": "expensive"
+    },
+    {
+     "start": 4.36,
+     "end": 4.56,
+     "text": "movies"
+    },
+    {
+     "start": 4.64,
+     "end": 4.88,
+     "text": "ever"
+    },
+    {
+     "start": 5.2,
+     "end": 5.573,
+     "text": "made,"
+    },
+    {
+     "start": 5.627,
+     "end": 5.68,
+     "text": "and"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "for"
+    },
+    {
+     "start": 6.12,
+     "end": 6.48,
+     "text": "me,"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "the"
+    },
+    {
+     "start": 6.8,
+     "end": 6.96,
+     "text": "first"
+    },
+    {
+     "start": 7.04,
+     "end": 7.28,
+     "text": "time"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "the"
+    },
+    {
+     "start": 7.6,
+     "end": 7.76,
+     "text": "Marvel"
+    },
+    {
+     "start": 7.92,
+     "end": 8.08,
+     "text": "plan"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "started"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "to"
+    },
+    {
+     "start": 8.68,
+     "end": 8.8,
+     "text": "show"
+    },
+    {
+     "start": 8.88,
+     "end": 9.8,
+     "text": "cracks."
+    },
+    {
+     "start": 9.84,
+     "end": 10.24,
+     "text": "So"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "what"
+    },
+    {
+     "start": 10.48,
+     "end": 10.56,
+     "text": "went"
+    },
+    {
+     "start": 10.64,
+     "end": 11.44,
+     "text": "wrong?"
+    }
+   ]
+  },
+  {
+   "start": 28.83000000000009,
+   "duration": 8.11,
+   "voice": "series/avengers-age-of-ultron/voice/1e255d48a1e3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Here's"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "how"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "it"
+    },
+    {
+     "start": 0.68,
+     "end": 0.8,
+     "text": "got"
+    },
+    {
+     "start": 1.08,
+     "end": 1.413,
+     "text": "made,"
+    },
+    {
+     "start": 1.467,
+     "end": 1.52,
+     "text": "the"
+    },
+    {
+     "start": 1.64,
+     "end": 1.76,
+     "text": "whole"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "story"
+    },
+    {
+     "start": 2.16,
+     "end": 2.773,
+     "text": "fast,"
+    },
+    {
+     "start": 2.827,
+     "end": 2.88,
+     "text": "the"
+    },
+    {
+     "start": 2.96,
+     "end": 3.12,
+     "text": "fight"
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "behind"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "the"
+    },
+    {
+     "start": 3.88,
+     "end": 4.213,
+     "text": "scenes,"
+    },
+    {
+     "start": 4.267,
+     "end": 4.32,
+     "text": "and"
+    },
+    {
+     "start": 4.44,
+     "end": 4.56,
+     "text": "my"
+    },
+    {
+     "start": 4.64,
+     "end": 4.96,
+     "text": "honest"
+    },
+    {
+     "start": 5.32,
+     "end": 5.72,
+     "text": "take."
+    },
+    {
+     "start": 5.76,
+     "end": 6.52,
+     "text": "Avengers:"
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "Age"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "of"
+    },
+    {
+     "start": 6.96,
+     "end": 7.84,
+     "text": "Ultron."
+    }
+   ]
+  },
+  {
+   "start": 36.94000000000009,
+   "duration": 19.55,
+   "voice": "series/avengers-age-of-ultron/voice/8cf95ca9c8cb.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "After"
+    },
+    {
+     "start": 0.36,
+     "end": 0.4,
+     "text": "The"
+    },
+    {
+     "start": 0.48,
+     "end": 0.96,
+     "text": "Avengers"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "became"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "a"
+    },
+    {
+     "start": 1.52,
+     "end": 1.92,
+     "text": "giant"
+    },
+    {
+     "start": 2.24,
+     "end": 2.6,
+     "text": "hit,"
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "Disney"
+    },
+    {
+     "start": 3.04,
+     "end": 3.36,
+     "text": "announced"
+    },
+    {
+     "start": 3.44,
+     "end": 3.48,
+     "text": "a"
+    },
+    {
+     "start": 3.52,
+     "end": 4.44,
+     "text": "sequel."
+    },
+    {
+     "start": 4.48,
+     "end": 4.72,
+     "text": "Joss"
+    },
+    {
+     "start": 4.76,
+     "end": 5.12,
+     "text": "Whedon"
+    },
+    {
+     "start": 5.24,
+     "end": 5.36,
+     "text": "came"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "back"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "to"
+    },
+    {
+     "start": 5.88,
+     "end": 6,
+     "text": "write"
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "and"
+    },
+    {
+     "start": 6.36,
+     "end": 6.56,
+     "text": "direct"
+    },
+    {
+     "start": 6.64,
+     "end": 7,
+     "text": "it,"
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "and"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "to"
+    },
+    {
+     "start": 7.44,
+     "end": 7.6,
+     "text": "develop"
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "the"
+    },
+    {
+     "start": 7.84,
+     "end": 8.08,
+     "text": "TV"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "show"
+    },
+    {
+     "start": 8.48,
+     "end": 8.8,
+     "text": "Agents"
+    },
+    {
+     "start": 8.88,
+     "end": 9.04,
+     "text": "of"
+    },
+    {
+     "start": 9.2,
+     "end": 9.36,
+     "text": "Shield"
+    },
+    {
+     "start": 9.4,
+     "end": 9.44,
+     "text": "at"
+    },
+    {
+     "start": 9.52,
+     "end": 9.6,
+     "text": "the"
+    },
+    {
+     "start": 9.72,
+     "end": 9.84,
+     "text": "same"
+    },
+    {
+     "start": 9.92,
+     "end": 10.68,
+     "text": "time."
+    },
+    {
+     "start": 10.72,
+     "end": 10.88,
+     "text": "He"
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "said"
+    },
+    {
+     "start": 11.12,
+     "end": 11.2,
+     "text": "he"
+    },
+    {
+     "start": 11.36,
+     "end": 11.52,
+     "text": "wanted"
+    },
+    {
+     "start": 11.72,
+     "end": 11.92,
+     "text": "something"
+    },
+    {
+     "start": 12,
+     "end": 12.76,
+     "text": "smaller,"
+    },
+    {
+     "start": 12.8,
+     "end": 13.04,
+     "text": "more"
+    },
+    {
+     "start": 13.36,
+     "end": 13.72,
+     "text": "personal,"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "and"
+    },
+    {
+     "start": 13.92,
+     "end": 14.16,
+     "text": "more"
+    },
+    {
+     "start": 14.32,
+     "end": 15.16,
+     "text": "painful."
+    },
+    {
+     "start": 15.2,
+     "end": 15.36,
+     "text": "His"
+    },
+    {
+     "start": 15.56,
+     "end": 15.76,
+     "text": "models"
+    },
+    {
+     "start": 15.84,
+     "end": 15.92,
+     "text": "were"
+    },
+    {
+     "start": 16,
+     "end": 16.08,
+     "text": "The"
+    },
+    {
+     "start": 16.2,
+     "end": 16.48,
+     "text": "Empire"
+    },
+    {
+     "start": 16.56,
+     "end": 16.88,
+     "text": "Strikes"
+    },
+    {
+     "start": 16.96,
+     "end": 17.36,
+     "text": "Back"
+    },
+    {
+     "start": 17.4,
+     "end": 17.44,
+     "text": "and"
+    },
+    {
+     "start": 17.52,
+     "end": 17.56,
+     "text": "The"
+    },
+    {
+     "start": 17.6,
+     "end": 18.16,
+     "text": "Godfather"
+    },
+    {
+     "start": 18.32,
+     "end": 18.48,
+     "text": "Part"
+    },
+    {
+     "start": 18.56,
+     "end": 19.28,
+     "text": "Two."
+    }
+   ]
+  },
+  {
+   "start": 56.490000000000094,
+   "duration": 12.75,
+   "voice": "series/avengers-age-of-ultron/voice/e80c2fb6cfcf.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "There"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "was"
+    },
+    {
+     "start": 0.48,
+     "end": 0.72,
+     "text": "one"
+    },
+    {
+     "start": 1.24,
+     "end": 1.8,
+     "text": "problem."
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "Robert"
+    },
+    {
+     "start": 2.2,
+     "end": 2.4,
+     "text": "Downey"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "Junior's"
+    },
+    {
+     "start": 3.2,
+     "end": 3.52,
+     "text": "contract"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "ran"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "out"
+    },
+    {
+     "start": 4.16,
+     "end": 4.4,
+     "text": "after"
+    },
+    {
+     "start": 4.48,
+     "end": 4.64,
+     "text": "Iron"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "Man"
+    },
+    {
+     "start": 5.04,
+     "end": 6.053,
+     "text": "Three."
+    },
+    {
+     "start": 6.187,
+     "end": 6.32,
+     "text": "Marvel"
+    },
+    {
+     "start": 6.4,
+     "end": 6.8,
+     "text": "needed"
+    },
+    {
+     "start": 6.92,
+     "end": 7.04,
+     "text": "Tony"
+    },
+    {
+     "start": 7.2,
+     "end": 7.52,
+     "text": "Stark"
+    },
+    {
+     "start": 7.84,
+     "end": 8.213,
+     "text": "back,"
+    },
+    {
+     "start": 8.267,
+     "end": 8.32,
+     "text": "and"
+    },
+    {
+     "start": 8.44,
+     "end": 8.72,
+     "text": "Downey"
+    },
+    {
+     "start": 8.88,
+     "end": 9.04,
+     "text": "signed"
+    },
+    {
+     "start": 9.44,
+     "end": 9.88,
+     "text": "again,"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "for"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "this"
+    },
+    {
+     "start": 10.48,
+     "end": 10.72,
+     "text": "film"
+    },
+    {
+     "start": 10.8,
+     "end": 10.96,
+     "text": "and"
+    },
+    {
+     "start": 11.12,
+     "end": 11.2,
+     "text": "a"
+    },
+    {
+     "start": 11.28,
+     "end": 11.36,
+     "text": "third"
+    },
+    {
+     "start": 11.44,
+     "end": 12.48,
+     "text": "Avengers."
+    }
+   ]
+  },
+  {
+   "start": 69.2400000000001,
+   "duration": 15.389999999999999,
+   "voice": "series/avengers-age-of-ultron/voice/83459dbaa82b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "The"
+    },
+    {
+     "start": 0.36,
+     "end": 0.56,
+     "text": "title"
+    },
+    {
+     "start": 0.68,
+     "end": 0.8,
+     "text": "came"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "from"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "a"
+    },
+    {
+     "start": 1.32,
+     "end": 1.52,
+     "text": "comic"
+    },
+    {
+     "start": 1.72,
+     "end": 1.92,
+     "text": "called"
+    },
+    {
+     "start": 2,
+     "end": 2.16,
+     "text": "Age"
+    },
+    {
+     "start": 2.24,
+     "end": 2.4,
+     "text": "of"
+    },
+    {
+     "start": 2.52,
+     "end": 3.32,
+     "text": "Ultron,"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "but"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "the"
+    },
+    {
+     "start": 3.68,
+     "end": 4,
+     "text": "story"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "did"
+    },
+    {
+     "start": 4.6,
+     "end": 5,
+     "text": "not."
+    },
+    {
+     "start": 5.04,
+     "end": 5.36,
+     "text": "Marvel"
+    },
+    {
+     "start": 5.48,
+     "end": 5.6,
+     "text": "just"
+    },
+    {
+     "start": 5.72,
+     "end": 5.84,
+     "text": "liked"
+    },
+    {
+     "start": 5.88,
+     "end": 5.92,
+     "text": "the"
+    },
+    {
+     "start": 6,
+     "end": 6.92,
+     "text": "name."
+    },
+    {
+     "start": 6.96,
+     "end": 7.28,
+     "text": "Fans"
+    },
+    {
+     "start": 7.32,
+     "end": 7.36,
+     "text": "who"
+    },
+    {
+     "start": 7.44,
+     "end": 8,
+     "text": "expected"
+    },
+    {
+     "start": 8.12,
+     "end": 8.48,
+     "text": "Thanos"
+    },
+    {
+     "start": 8.56,
+     "end": 8.64,
+     "text": "as"
+    },
+    {
+     "start": 8.72,
+     "end": 8.88,
+     "text": "the"
+    },
+    {
+     "start": 9.04,
+     "end": 9.2,
+     "text": "next"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "big"
+    },
+    {
+     "start": 9.44,
+     "end": 9.92,
+     "text": "villain"
+    },
+    {
+     "start": 10,
+     "end": 10.08,
+     "text": "got"
+    },
+    {
+     "start": 10.16,
+     "end": 10.2,
+     "text": "a"
+    },
+    {
+     "start": 10.24,
+     "end": 10.64,
+     "text": "robot"
+    },
+    {
+     "start": 11.16,
+     "end": 11.72,
+     "text": "instead."
+    },
+    {
+     "start": 11.76,
+     "end": 12.08,
+     "text": "Whedon"
+    },
+    {
+     "start": 12.24,
+     "end": 12.4,
+     "text": "said"
+    },
+    {
+     "start": 12.52,
+     "end": 12.8,
+     "text": "Thanos"
+    },
+    {
+     "start": 12.88,
+     "end": 13.12,
+     "text": "was"
+    },
+    {
+     "start": 13.28,
+     "end": 13.44,
+     "text": "never"
+    },
+    {
+     "start": 13.48,
+     "end": 13.68,
+     "text": "meant"
+    },
+    {
+     "start": 13.72,
+     "end": 13.76,
+     "text": "to"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "be"
+    },
+    {
+     "start": 13.96,
+     "end": 14,
+     "text": "the"
+    },
+    {
+     "start": 14.12,
+     "end": 14.24,
+     "text": "next"
+    },
+    {
+     "start": 14.32,
+     "end": 15.12,
+     "text": "villain."
+    }
+   ]
+  },
+  {
+   "start": 84.6300000000001,
+   "duration": 16.990000000000002,
+   "voice": "series/avengers-age-of-ultron/voice/a7ab764ee826.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "In"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.36,
+     "end": 0.92,
+     "text": "comics,"
+    },
+    {
+     "start": 0.96,
+     "end": 1.36,
+     "text": "Ultron"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "is"
+    },
+    {
+     "start": 1.6,
+     "end": 1.76,
+     "text": "built"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "by"
+    },
+    {
+     "start": 2.08,
+     "end": 2.4,
+     "text": "Hank"
+    },
+    {
+     "start": 2.44,
+     "end": 2.987,
+     "text": "Pym,"
+    },
+    {
+     "start": 3.013,
+     "end": 3.04,
+     "text": "the"
+    },
+    {
+     "start": 3.12,
+     "end": 3.6,
+     "text": "original"
+    },
+    {
+     "start": 3.68,
+     "end": 4.68,
+     "text": "Ant-Man."
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "But"
+    },
+    {
+     "start": 4.92,
+     "end": 5.12,
+     "text": "Pym"
+    },
+    {
+     "start": 5.2,
+     "end": 5.52,
+     "text": "belonged"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "to"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "Edgar"
+    },
+    {
+     "start": 6.08,
+     "end": 6.32,
+     "text": "Wright's"
+    },
+    {
+     "start": 6.4,
+     "end": 6.8,
+     "text": "Ant-Man"
+    },
+    {
+     "start": 7,
+     "end": 7.28,
+     "text": "movie,"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "which"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "was"
+    },
+    {
+     "start": 7.76,
+     "end": 8.16,
+     "text": "already"
+    },
+    {
+     "start": 8.2,
+     "end": 8.24,
+     "text": "in"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "the"
+    },
+    {
+     "start": 8.84,
+     "end": 9.32,
+     "text": "works."
+    },
+    {
+     "start": 9.36,
+     "end": 9.52,
+     "text": "So"
+    },
+    {
+     "start": 9.56,
+     "end": 9.84,
+     "text": "Whedon"
+    },
+    {
+     "start": 9.88,
+     "end": 10.08,
+     "text": "gave"
+    },
+    {
+     "start": 10.16,
+     "end": 10.64,
+     "text": "Ultron"
+    },
+    {
+     "start": 10.72,
+     "end": 10.96,
+     "text": "two"
+    },
+    {
+     "start": 11.04,
+     "end": 11.28,
+     "text": "new"
+    },
+    {
+     "start": 11.32,
+     "end": 12.16,
+     "text": "fathers,"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "Tony"
+    },
+    {
+     "start": 12.4,
+     "end": 12.88,
+     "text": "Stark"
+    },
+    {
+     "start": 12.96,
+     "end": 13.04,
+     "text": "and"
+    },
+    {
+     "start": 13.2,
+     "end": 13.36,
+     "text": "Bruce"
+    },
+    {
+     "start": 13.88,
+     "end": 14.44,
+     "text": "Banner."
+    },
+    {
+     "start": 14.48,
+     "end": 14.72,
+     "text": "Now"
+    },
+    {
+     "start": 14.76,
+     "end": 14.8,
+     "text": "the"
+    },
+    {
+     "start": 14.88,
+     "end": 15.28,
+     "text": "robot"
+    },
+    {
+     "start": 15.36,
+     "end": 15.6,
+     "text": "needed"
+    },
+    {
+     "start": 15.68,
+     "end": 15.76,
+     "text": "a"
+    },
+    {
+     "start": 16.2,
+     "end": 16.72,
+     "text": "voice."
+    }
+   ]
+  },
+  {
+   "start": 101.62000000000009,
+   "duration": 18.110000000000003,
+   "voice": "series/avengers-age-of-ultron/voice/6a6fea9c2d2f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Whedon"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "said"
+    },
+    {
+     "start": 0.88,
+     "end": 1.2,
+     "text": "James"
+    },
+    {
+     "start": 1.28,
+     "end": 1.6,
+     "text": "Spader"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "was"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "his"
+    },
+    {
+     "start": 2.16,
+     "end": 2.48,
+     "text": "first"
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "and"
+    },
+    {
+     "start": 2.8,
+     "end": 3.12,
+     "text": "only"
+    },
+    {
+     "start": 3.2,
+     "end": 3.96,
+     "text": "choice,"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "for"
+    },
+    {
+     "start": 4.12,
+     "end": 4.16,
+     "text": "a"
+    },
+    {
+     "start": 4.28,
+     "end": 4.72,
+     "text": "hypnotic"
+    },
+    {
+     "start": 4.8,
+     "end": 5.12,
+     "text": "voice"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "that"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "could"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "be"
+    },
+    {
+     "start": 5.76,
+     "end": 6.44,
+     "text": "calm,"
+    },
+    {
+     "start": 6.48,
+     "end": 7.2,
+     "text": "creepy,"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "and"
+    },
+    {
+     "start": 7.44,
+     "end": 8.187,
+     "text": "funny."
+    },
+    {
+     "start": 8.213,
+     "end": 8.24,
+     "text": "And"
+    },
+    {
+     "start": 8.28,
+     "end": 8.32,
+     "text": "it"
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "was"
+    },
+    {
+     "start": 8.6,
+     "end": 8.72,
+     "text": "not"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "just"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "a"
+    },
+    {
+     "start": 9.52,
+     "end": 10.04,
+     "text": "voice."
+    },
+    {
+     "start": 10.08,
+     "end": 10.56,
+     "text": "Spader's"
+    },
+    {
+     "start": 10.72,
+     "end": 10.88,
+     "text": "face"
+    },
+    {
+     "start": 10.96,
+     "end": 11.12,
+     "text": "and"
+    },
+    {
+     "start": 11.2,
+     "end": 11.44,
+     "text": "body"
+    },
+    {
+     "start": 11.52,
+     "end": 11.68,
+     "text": "were"
+    },
+    {
+     "start": 11.84,
+     "end": 12,
+     "text": "motion"
+    },
+    {
+     "start": 12.08,
+     "end": 13.08,
+     "text": "captured."
+    },
+    {
+     "start": 13.12,
+     "end": 13.2,
+     "text": "As"
+    },
+    {
+     "start": 13.28,
+     "end": 13.52,
+     "text": "Kevin"
+    },
+    {
+     "start": 13.6,
+     "end": 13.92,
+     "text": "Feige"
+    },
+    {
+     "start": 14,
+     "end": 14.08,
+     "text": "put"
+    },
+    {
+     "start": 14.16,
+     "end": 14.68,
+     "text": "it,"
+    },
+    {
+     "start": 14.72,
+     "end": 14.8,
+     "text": "they"
+    },
+    {
+     "start": 14.88,
+     "end": 14.96,
+     "text": "did"
+    },
+    {
+     "start": 15.08,
+     "end": 15.2,
+     "text": "not"
+    },
+    {
+     "start": 15.36,
+     "end": 15.52,
+     "text": "hire"
+    },
+    {
+     "start": 15.68,
+     "end": 15.84,
+     "text": "James"
+    },
+    {
+     "start": 15.92,
+     "end": 16.16,
+     "text": "Spader"
+    },
+    {
+     "start": 16.24,
+     "end": 16.32,
+     "text": "to"
+    },
+    {
+     "start": 16.36,
+     "end": 16.4,
+     "text": "do"
+    },
+    {
+     "start": 16.56,
+     "end": 16.693,
+     "text": "a"
+    },
+    {
+     "start": 16.827,
+     "end": 16.96,
+     "text": "robot"
+    },
+    {
+     "start": 17.04,
+     "end": 17.84,
+     "text": "voice."
+    }
+   ]
+  },
+  {
+   "start": 119.73000000000009,
+   "duration": 15.31,
+   "voice": "series/avengers-age-of-ultron/voice/4f9bdc0fae93.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Whedon"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "also"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "added"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "a"
+    },
+    {
+     "start": 1.32,
+     "end": 1.6,
+     "text": "brother"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "and"
+    },
+    {
+     "start": 1.84,
+     "end": 2.16,
+     "text": "sister"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "from"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "the"
+    },
+    {
+     "start": 2.6,
+     "end": 3.24,
+     "text": "comics,"
+    },
+    {
+     "start": 3.28,
+     "end": 3.84,
+     "text": "Pietro"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "and"
+    },
+    {
+     "start": 4.12,
+     "end": 4.4,
+     "text": "Wanda"
+    },
+    {
+     "start": 4.52,
+     "end": 5.653,
+     "text": "Maximoff."
+    },
+    {
+     "start": 5.787,
+     "end": 5.92,
+     "text": "Marvel"
+    },
+    {
+     "start": 6.04,
+     "end": 6.16,
+     "text": "shared"
+    },
+    {
+     "start": 6.2,
+     "end": 6.24,
+     "text": "the"
+    },
+    {
+     "start": 6.32,
+     "end": 6.56,
+     "text": "rights"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "to"
+    },
+    {
+     "start": 6.8,
+     "end": 6.96,
+     "text": "these"
+    },
+    {
+     "start": 7.04,
+     "end": 7.2,
+     "text": "two"
+    },
+    {
+     "start": 7.32,
+     "end": 7.44,
+     "text": "with"
+    },
+    {
+     "start": 7.76,
+     "end": 8.12,
+     "text": "Fox,"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "the"
+    },
+    {
+     "start": 8.32,
+     "end": 8.64,
+     "text": "studio"
+    },
+    {
+     "start": 8.72,
+     "end": 8.96,
+     "text": "behind"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "the"
+    },
+    {
+     "start": 9.28,
+     "end": 9.6,
+     "text": "X-Men"
+    },
+    {
+     "start": 10,
+     "end": 10.453,
+     "text": "films."
+    },
+    {
+     "start": 10.507,
+     "end": 10.56,
+     "text": "So"
+    },
+    {
+     "start": 10.64,
+     "end": 11.067,
+     "text": "here,"
+    },
+    {
+     "start": 11.093,
+     "end": 11.12,
+     "text": "they"
+    },
+    {
+     "start": 11.2,
+     "end": 11.28,
+     "text": "are"
+    },
+    {
+     "start": 11.36,
+     "end": 11.6,
+     "text": "not"
+    },
+    {
+     "start": 11.72,
+     "end": 12.453,
+     "text": "mutants."
+    },
+    {
+     "start": 12.507,
+     "end": 12.56,
+     "text": "Their"
+    },
+    {
+     "start": 12.64,
+     "end": 13.04,
+     "text": "powers"
+    },
+    {
+     "start": 13.12,
+     "end": 13.2,
+     "text": "come"
+    },
+    {
+     "start": 13.28,
+     "end": 13.44,
+     "text": "from"
+    },
+    {
+     "start": 13.52,
+     "end": 13.84,
+     "text": "Hydra's"
+    },
+    {
+     "start": 13.96,
+     "end": 15.04,
+     "text": "experiments."
+    }
+   ]
+  },
+  {
+   "start": 135.04000000000008,
+   "duration": 12.99,
+   "voice": "series/avengers-age-of-ultron/voice/e8c2ffb71f89.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Aaron"
+    },
+    {
+     "start": 0.48,
+     "end": 1.2,
+     "text": "Taylor-Johnson"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "played"
+    },
+    {
+     "start": 1.56,
+     "end": 2.373,
+     "text": "Pietro,"
+    },
+    {
+     "start": 2.427,
+     "end": 2.48,
+     "text": "the"
+    },
+    {
+     "start": 2.64,
+     "end": 2.8,
+     "text": "fast"
+    },
+    {
+     "start": 2.88,
+     "end": 3.413,
+     "text": "one,"
+    },
+    {
+     "start": 3.467,
+     "end": 3.52,
+     "text": "and"
+    },
+    {
+     "start": 3.64,
+     "end": 3.76,
+     "text": "shot"
+    },
+    {
+     "start": 3.88,
+     "end": 4,
+     "text": "most"
+    },
+    {
+     "start": 4.08,
+     "end": 4.12,
+     "text": "of"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "his"
+    },
+    {
+     "start": 4.32,
+     "end": 4.56,
+     "text": "runs"
+    },
+    {
+     "start": 4.64,
+     "end": 5.493,
+     "text": "outdoors,"
+    },
+    {
+     "start": 5.547,
+     "end": 5.6,
+     "text": "not"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "on"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "a"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "green"
+    },
+    {
+     "start": 6.16,
+     "end": 7.08,
+     "text": "screen."
+    },
+    {
+     "start": 7.12,
+     "end": 7.6,
+     "text": "Elizabeth"
+    },
+    {
+     "start": 7.68,
+     "end": 8.08,
+     "text": "Olsen"
+    },
+    {
+     "start": 8.24,
+     "end": 8.4,
+     "text": "played"
+    },
+    {
+     "start": 8.44,
+     "end": 9.08,
+     "text": "Wanda,"
+    },
+    {
+     "start": 9.12,
+     "end": 9.28,
+     "text": "and"
+    },
+    {
+     "start": 9.4,
+     "end": 9.52,
+     "text": "trained"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "with"
+    },
+    {
+     "start": 9.84,
+     "end": 9.867,
+     "text": "a"
+    },
+    {
+     "start": 9.893,
+     "end": 10.4,
+     "text": "dancer"
+    },
+    {
+     "start": 10.48,
+     "end": 10.8,
+     "text": "instead"
+    },
+    {
+     "start": 10.84,
+     "end": 10.88,
+     "text": "of"
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "the"
+    },
+    {
+     "start": 11.2,
+     "end": 11.52,
+     "text": "usual"
+    },
+    {
+     "start": 11.6,
+     "end": 11.84,
+     "text": "stunt"
+    },
+    {
+     "start": 12.24,
+     "end": 12.72,
+     "text": "training."
+    }
+   ]
+  },
+  {
+   "start": 148.0300000000001,
+   "duration": 13.95,
+   "voice": "series/avengers-age-of-ultron/voice/9dcd428db6de.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Paul"
+    },
+    {
+     "start": 0.32,
+     "end": 1.04,
+     "text": "Bettany,"
+    },
+    {
+     "start": 1.12,
+     "end": 1.2,
+     "text": "the"
+    },
+    {
+     "start": 1.32,
+     "end": 1.44,
+     "text": "voice"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "of"
+    },
+    {
+     "start": 1.68,
+     "end": 2.08,
+     "text": "Jarvis"
+    },
+    {
+     "start": 2.12,
+     "end": 2.16,
+     "text": "in"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.4,
+     "end": 2.72,
+     "text": "earlier"
+    },
+    {
+     "start": 3.04,
+     "end": 3.387,
+     "text": "films,"
+    },
+    {
+     "start": 3.413,
+     "end": 3.44,
+     "text": "got"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "a"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "body"
+    },
+    {
+     "start": 3.88,
+     "end": 3.92,
+     "text": "of"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "his"
+    },
+    {
+     "start": 4.28,
+     "end": 4.4,
+     "text": "own"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "as"
+    },
+    {
+     "start": 4.6,
+     "end": 4.64,
+     "text": "the"
+    },
+    {
+     "start": 4.72,
+     "end": 5.76,
+     "text": "Vision."
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "Even"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "he"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "was"
+    },
+    {
+     "start": 6.32,
+     "end": 7.147,
+     "text": "surprised,"
+    },
+    {
+     "start": 7.253,
+     "end": 7.36,
+     "text": "because"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "Marvel"
+    },
+    {
+     "start": 7.76,
+     "end": 8.16,
+     "text": "almost"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "never"
+    },
+    {
+     "start": 8.56,
+     "end": 8.8,
+     "text": "casts"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "an"
+    },
+    {
+     "start": 9.12,
+     "end": 9.28,
+     "text": "actor"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "as"
+    },
+    {
+     "start": 9.6,
+     "end": 9.707,
+     "text": "a"
+    },
+    {
+     "start": 9.813,
+     "end": 9.92,
+     "text": "second"
+    },
+    {
+     "start": 10,
+     "end": 11,
+     "text": "character."
+    },
+    {
+     "start": 11.04,
+     "end": 11.2,
+     "text": "His"
+    },
+    {
+     "start": 11.32,
+     "end": 11.68,
+     "text": "makeup"
+    },
+    {
+     "start": 11.8,
+     "end": 11.92,
+     "text": "took"
+    },
+    {
+     "start": 12,
+     "end": 12.24,
+     "text": "two"
+    },
+    {
+     "start": 12.32,
+     "end": 12.56,
+     "text": "hours"
+    },
+    {
+     "start": 12.64,
+     "end": 12.72,
+     "text": "to"
+    },
+    {
+     "start": 12.8,
+     "end": 12.88,
+     "text": "put"
+    },
+    {
+     "start": 12.96,
+     "end": 13.68,
+     "text": "on."
+    }
+   ]
+  },
+  {
+   "start": 161.98000000000008,
+   "duration": 11.389999999999999,
+   "voice": "series/avengers-age-of-ultron/voice/12533c74214c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "And"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "Andy"
+    },
+    {
+     "start": 0.64,
+     "end": 1.36,
+     "text": "Serkis,"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "a"
+    },
+    {
+     "start": 1.56,
+     "end": 1.92,
+     "text": "motion"
+    },
+    {
+     "start": 1.96,
+     "end": 2.32,
+     "text": "capture"
+    },
+    {
+     "start": 2.36,
+     "end": 3.16,
+     "text": "legend,"
+    },
+    {
+     "start": 3.2,
+     "end": 3.4,
+     "text": "played"
+    },
+    {
+     "start": 3.44,
+     "end": 3.72,
+     "text": "the"
+    },
+    {
+     "start": 3.76,
+     "end": 3.96,
+     "text": "arms"
+    },
+    {
+     "start": 4,
+     "end": 4.4,
+     "text": "dealer"
+    },
+    {
+     "start": 4.44,
+     "end": 4.96,
+     "text": "Ulysses"
+    },
+    {
+     "start": 4.987,
+     "end": 5.88,
+     "text": "Klaue."
+    },
+    {
+     "start": 5.92,
+     "end": 6.12,
+     "text": "Mark"
+    },
+    {
+     "start": 6.16,
+     "end": 6.72,
+     "text": "Ruffalo"
+    },
+    {
+     "start": 6.8,
+     "end": 7.08,
+     "text": "even"
+    },
+    {
+     "start": 7.12,
+     "end": 7.4,
+     "text": "worked"
+    },
+    {
+     "start": 7.44,
+     "end": 7.56,
+     "text": "with"
+    },
+    {
+     "start": 7.6,
+     "end": 8.08,
+     "text": "Serkis's"
+    },
+    {
+     "start": 8.12,
+     "end": 8.507,
+     "text": "motion"
+    },
+    {
+     "start": 8.56,
+     "end": 8.88,
+     "text": "capture"
+    },
+    {
+     "start": 8.907,
+     "end": 9.44,
+     "text": "studio"
+    },
+    {
+     "start": 9.52,
+     "end": 9.6,
+     "text": "to"
+    },
+    {
+     "start": 9.653,
+     "end": 10,
+     "text": "prepare"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "for"
+    },
+    {
+     "start": 10.2,
+     "end": 10.24,
+     "text": "the"
+    },
+    {
+     "start": 10.32,
+     "end": 11.12,
+     "text": "Hulk."
+    }
+   ]
+  },
+  {
+   "start": 173.37000000000006,
+   "duration": 11.23,
+   "voice": "series/avengers-age-of-ultron/voice/178025173f4a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Here's"
+    },
+    {
+     "start": 0.28,
+     "end": 0.32,
+     "text": "the"
+    },
+    {
+     "start": 0.4,
+     "end": 1.12,
+     "text": "story,"
+    },
+    {
+     "start": 1.36,
+     "end": 2.08,
+     "text": "fast."
+    },
+    {
+     "start": 2.16,
+     "end": 2.2,
+     "text": "In"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "small"
+    },
+    {
+     "start": 2.8,
+     "end": 2.96,
+     "text": "country"
+    },
+    {
+     "start": 3,
+     "end": 3.04,
+     "text": "of"
+    },
+    {
+     "start": 3.12,
+     "end": 3.947,
+     "text": "Sokovia,"
+    },
+    {
+     "start": 3.973,
+     "end": 4,
+     "text": "the"
+    },
+    {
+     "start": 4.08,
+     "end": 4.56,
+     "text": "Avengers"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "raid"
+    },
+    {
+     "start": 4.8,
+     "end": 4.84,
+     "text": "a"
+    },
+    {
+     "start": 4.88,
+     "end": 5.2,
+     "text": "Hydra"
+    },
+    {
+     "start": 5.28,
+     "end": 5.52,
+     "text": "base"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "to"
+    },
+    {
+     "start": 5.8,
+     "end": 5.92,
+     "text": "take"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "back"
+    },
+    {
+     "start": 6.16,
+     "end": 6.48,
+     "text": "Loki's"
+    },
+    {
+     "start": 6.56,
+     "end": 7.48,
+     "text": "scepter."
+    },
+    {
+     "start": 7.52,
+     "end": 7.76,
+     "text": "Things"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "get"
+    },
+    {
+     "start": 7.96,
+     "end": 8.533,
+     "text": "heated,"
+    },
+    {
+     "start": 8.587,
+     "end": 8.64,
+     "text": "and"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "Captain"
+    },
+    {
+     "start": 9.2,
+     "end": 9.44,
+     "text": "America"
+    },
+    {
+     "start": 9.56,
+     "end": 9.68,
+     "text": "lets"
+    },
+    {
+     "start": 9.88,
+     "end": 10.08,
+     "text": "something"
+    },
+    {
+     "start": 10.16,
+     "end": 10.96,
+     "text": "slip."
+    }
+   ]
+  },
+  {
+   "start": 184.60000000000005,
+   "duration": 5.549999999999983
+  },
+  {
+   "start": 190.15000000000003,
+   "duration": 13.389999999999999,
+   "voice": "series/avengers-age-of-ultron/voice/7e611da15754.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "They"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "also"
+    },
+    {
+     "start": 0.6,
+     "end": 0.72,
+     "text": "meet"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "two"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "new"
+    },
+    {
+     "start": 1.28,
+     "end": 2.053,
+     "text": "enemies,"
+    },
+    {
+     "start": 2.107,
+     "end": 2.16,
+     "text": "the"
+    },
+    {
+     "start": 2.28,
+     "end": 2.72,
+     "text": "Maximoff"
+    },
+    {
+     "start": 2.76,
+     "end": 3.72,
+     "text": "twins."
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "Back"
+    },
+    {
+     "start": 4,
+     "end": 4.52,
+     "text": "home,"
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "Tony"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "and"
+    },
+    {
+     "start": 5.12,
+     "end": 5.28,
+     "text": "Bruce"
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "find"
+    },
+    {
+     "start": 5.76,
+     "end": 5.92,
+     "text": "something"
+    },
+    {
+     "start": 6,
+     "end": 6.4,
+     "text": "alive"
+    },
+    {
+     "start": 6.6,
+     "end": 6.8,
+     "text": "inside"
+    },
+    {
+     "start": 6.84,
+     "end": 6.88,
+     "text": "the"
+    },
+    {
+     "start": 6.92,
+     "end": 7.44,
+     "text": "scepter's"
+    },
+    {
+     "start": 7.76,
+     "end": 8.12,
+     "text": "gem,"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "a"
+    },
+    {
+     "start": 8.52,
+     "end": 8.8,
+     "text": "computer"
+    },
+    {
+     "start": 9.2,
+     "end": 9.64,
+     "text": "mind."
+    },
+    {
+     "start": 9.68,
+     "end": 9.92,
+     "text": "Tony"
+    },
+    {
+     "start": 10,
+     "end": 10.16,
+     "text": "wants"
+    },
+    {
+     "start": 10.24,
+     "end": 10.32,
+     "text": "it"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "for"
+    },
+    {
+     "start": 10.6,
+     "end": 10.72,
+     "text": "his"
+    },
+    {
+     "start": 10.84,
+     "end": 11.28,
+     "text": "peacekeeping"
+    },
+    {
+     "start": 11.36,
+     "end": 12.12,
+     "text": "program,"
+    },
+    {
+     "start": 12.16,
+     "end": 13.12,
+     "text": "Ultron."
+    }
+   ]
+  },
+  {
+   "start": 203.54000000000002,
+   "duration": 5.100000000000136
+  },
+  {
+   "start": 208.64000000000016,
+   "duration": 9.709999999999999,
+   "voice": "series/avengers-age-of-ultron/voice/63ab9b3a0242.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "They"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "don't"
+    },
+    {
+     "start": 0.52,
+     "end": 0.64,
+     "text": "tell"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "the"
+    },
+    {
+     "start": 1,
+     "end": 1.68,
+     "text": "team."
+    },
+    {
+     "start": 1.76,
+     "end": 2,
+     "text": "Then"
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "comes"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "the"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "party"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "at"
+    },
+    {
+     "start": 2.92,
+     "end": 2.96,
+     "text": "the"
+    },
+    {
+     "start": 3.04,
+     "end": 3.52,
+     "text": "Avengers'"
+    },
+    {
+     "start": 3.84,
+     "end": 4.2,
+     "text": "tower,"
+    },
+    {
+     "start": 4.24,
+     "end": 4.48,
+     "text": "where"
+    },
+    {
+     "start": 4.56,
+     "end": 4.96,
+     "text": "everyone"
+    },
+    {
+     "start": 5.04,
+     "end": 5.28,
+     "text": "tries"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "to"
+    },
+    {
+     "start": 5.56,
+     "end": 5.68,
+     "text": "lift"
+    },
+    {
+     "start": 5.76,
+     "end": 6.08,
+     "text": "Thor's"
+    },
+    {
+     "start": 6.52,
+     "end": 7.04,
+     "text": "hammer."
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "Steve"
+    },
+    {
+     "start": 7.44,
+     "end": 7.68,
+     "text": "moves"
+    },
+    {
+     "start": 7.76,
+     "end": 8.2,
+     "text": "it,"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "just"
+    },
+    {
+     "start": 8.56,
+     "end": 8.6,
+     "text": "a"
+    },
+    {
+     "start": 8.64,
+     "end": 9.44,
+     "text": "little."
+    }
+   ]
+  },
+  {
+   "start": 218.35000000000016,
+   "duration": 5
+  },
+  {
+   "start": 223.35000000000016,
+   "duration": 2.75,
+   "voice": "series/avengers-age-of-ultron/voice/f18ed31f0897.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "And"
+    },
+    {
+     "start": 0.52,
+     "end": 0.853,
+     "text": "then,"
+    },
+    {
+     "start": 0.907,
+     "end": 0.96,
+     "text": "a"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "guest"
+    },
+    {
+     "start": 1.36,
+     "end": 1.64,
+     "text": "walks"
+    },
+    {
+     "start": 1.68,
+     "end": 2.48,
+     "text": "in."
+    }
+   ]
+  },
+  {
+   "start": 226.10000000000016,
+   "duration": 6.399999999999864
+  },
+  {
+   "start": 232.50000000000003,
+   "duration": 12.43,
+   "voice": "series/avengers-age-of-ultron/voice/c7abb26c46a4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Ultron"
+    },
+    {
+     "start": 0.56,
+     "end": 0.96,
+     "text": "escapes"
+    },
+    {
+     "start": 1.08,
+     "end": 1.2,
+     "text": "into"
+    },
+    {
+     "start": 1.24,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.36,
+     "end": 2.187,
+     "text": "internet,"
+    },
+    {
+     "start": 2.213,
+     "end": 2.4,
+     "text": "seems"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "to"
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "destroy"
+    },
+    {
+     "start": 3.16,
+     "end": 3.733,
+     "text": "Jarvis,"
+    },
+    {
+     "start": 3.787,
+     "end": 3.84,
+     "text": "and"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "takes"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "the"
+    },
+    {
+     "start": 4.28,
+     "end": 5.307,
+     "text": "scepter."
+    },
+    {
+     "start": 5.333,
+     "end": 5.36,
+     "text": "In"
+    },
+    {
+     "start": 5.52,
+     "end": 5.56,
+     "text": "a"
+    },
+    {
+     "start": 5.6,
+     "end": 5.84,
+     "text": "church"
+    },
+    {
+     "start": 5.92,
+     "end": 6,
+     "text": "in"
+    },
+    {
+     "start": 6.04,
+     "end": 6.827,
+     "text": "Sokovia,"
+    },
+    {
+     "start": 6.853,
+     "end": 6.88,
+     "text": "he"
+    },
+    {
+     "start": 6.96,
+     "end": 7.36,
+     "text": "recruits"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "the"
+    },
+    {
+     "start": 7.6,
+     "end": 8.52,
+     "text": "twins."
+    },
+    {
+     "start": 8.56,
+     "end": 8.64,
+     "text": "They"
+    },
+    {
+     "start": 8.76,
+     "end": 8.88,
+     "text": "lost"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "their"
+    },
+    {
+     "start": 9.24,
+     "end": 9.44,
+     "text": "parents"
+    },
+    {
+     "start": 9.52,
+     "end": 9.6,
+     "text": "to"
+    },
+    {
+     "start": 9.76,
+     "end": 9.92,
+     "text": "a"
+    },
+    {
+     "start": 10.08,
+     "end": 10.28,
+     "text": "bomb,"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "and"
+    },
+    {
+     "start": 10.48,
+     "end": 10.56,
+     "text": "they"
+    },
+    {
+     "start": 10.64,
+     "end": 10.88,
+     "text": "blame"
+    },
+    {
+     "start": 11,
+     "end": 11.12,
+     "text": "Tony"
+    },
+    {
+     "start": 11.28,
+     "end": 12.16,
+     "text": "Stark."
+    }
+   ]
+  },
+  {
+   "start": 244.93000000000004,
+   "duration": 5.150000000000091
+  },
+  {
+   "start": 250.08000000000013,
+   "duration": 3.31,
+   "voice": "series/avengers-age-of-ultron/voice/a05f47059e37.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.44,
+     "text": "Ultron"
+    },
+    {
+     "start": 0.48,
+     "end": 0.6,
+     "text": "has"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "a"
+    },
+    {
+     "start": 0.8,
+     "end": 1.56,
+     "text": "plan,"
+    },
+    {
+     "start": 1.6,
+     "end": 1.787,
+     "text": "and"
+    },
+    {
+     "start": 1.813,
+     "end": 1.84,
+     "text": "a"
+    },
+    {
+     "start": 1.88,
+     "end": 3.04,
+     "text": "philosophy."
+    }
+   ]
+  },
+  {
+   "start": 253.39000000000013,
+   "duration": 6
+  },
+  {
+   "start": 259.3900000000001,
+   "duration": 6.59,
+   "voice": "series/avengers-age-of-ultron/voice/9aed8c4ba3bf.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "To"
+    },
+    {
+     "start": 0.16,
+     "end": 0.32,
+     "text": "build"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "a"
+    },
+    {
+     "start": 0.56,
+     "end": 0.96,
+     "text": "stronger"
+    },
+    {
+     "start": 1.04,
+     "end": 1.653,
+     "text": "body,"
+    },
+    {
+     "start": 1.707,
+     "end": 1.76,
+     "text": "he"
+    },
+    {
+     "start": 1.88,
+     "end": 2,
+     "text": "needs"
+    },
+    {
+     "start": 2.08,
+     "end": 3.253,
+     "text": "vibranium."
+    },
+    {
+     "start": 3.307,
+     "end": 3.36,
+     "text": "So"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "he"
+    },
+    {
+     "start": 3.6,
+     "end": 3.84,
+     "text": "visits"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "the"
+    },
+    {
+     "start": 4.08,
+     "end": 4.32,
+     "text": "arms"
+    },
+    {
+     "start": 4.4,
+     "end": 4.8,
+     "text": "dealer"
+    },
+    {
+     "start": 4.88,
+     "end": 5.36,
+     "text": "Ulysses"
+    },
+    {
+     "start": 5.44,
+     "end": 6.32,
+     "text": "Klaue."
+    }
+   ]
+  },
+  {
+   "start": 265.9800000000001,
+   "duration": 3.800000000000182
+  },
+  {
+   "start": 269.78000000000026,
+   "duration": 4.67,
+   "voice": "series/avengers-age-of-ultron/voice/556ca21ccc65.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "It"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "ends"
+    },
+    {
+     "start": 0.56,
+     "end": 0.96,
+     "text": "badly"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "for"
+    },
+    {
+     "start": 1.2,
+     "end": 1.6,
+     "text": "Klaue's"
+    },
+    {
+     "start": 1.68,
+     "end": 2.48,
+     "text": "arm."
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "Then"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "the"
+    },
+    {
+     "start": 2.96,
+     "end": 3.44,
+     "text": "Avengers"
+    },
+    {
+     "start": 3.56,
+     "end": 3.68,
+     "text": "walk"
+    },
+    {
+     "start": 3.76,
+     "end": 4.4,
+     "text": "in."
+    }
+   ]
+  },
+  {
+   "start": 274.4500000000003,
+   "duration": 5.900000000000091
+  },
+  {
+   "start": 280.35000000000036,
+   "duration": 12.59,
+   "voice": "series/avengers-age-of-ultron/voice/1bbe2fb3df25.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Wanda"
+    },
+    {
+     "start": 0.48,
+     "end": 0.667,
+     "text": "gets"
+    },
+    {
+     "start": 0.693,
+     "end": 1.12,
+     "text": "inside"
+    },
+    {
+     "start": 1.16,
+     "end": 1.32,
+     "text": "their"
+    },
+    {
+     "start": 1.36,
+     "end": 2.32,
+     "text": "heads."
+    },
+    {
+     "start": 2.36,
+     "end": 2.72,
+     "text": "Steve"
+    },
+    {
+     "start": 2.8,
+     "end": 3.056,
+     "text": "sees"
+    },
+    {
+     "start": 3.088,
+     "end": 3.12,
+     "text": "a"
+    },
+    {
+     "start": 3.2,
+     "end": 3.52,
+     "text": "dance"
+    },
+    {
+     "start": 3.6,
+     "end": 3.653,
+     "text": "at"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "the"
+    },
+    {
+     "start": 3.84,
+     "end": 3.947,
+     "text": "end"
+    },
+    {
+     "start": 3.973,
+     "end": 4.04,
+     "text": "of"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "the"
+    },
+    {
+     "start": 4.24,
+     "end": 5.08,
+     "text": "war."
+    },
+    {
+     "start": 5.12,
+     "end": 5.48,
+     "text": "Wanda"
+    },
+    {
+     "start": 5.52,
+     "end": 5.72,
+     "text": "sets"
+    },
+    {
+     "start": 5.76,
+     "end": 5.92,
+     "text": "off"
+    },
+    {
+     "start": 5.96,
+     "end": 6.68,
+     "text": "Bruce,"
+    },
+    {
+     "start": 6.72,
+     "end": 6.853,
+     "text": "and"
+    },
+    {
+     "start": 6.907,
+     "end": 6.96,
+     "text": "the"
+    },
+    {
+     "start": 7.04,
+     "end": 7.36,
+     "text": "Hulk"
+    },
+    {
+     "start": 7.44,
+     "end": 7.8,
+     "text": "tears"
+    },
+    {
+     "start": 7.84,
+     "end": 8.027,
+     "text": "through"
+    },
+    {
+     "start": 8.08,
+     "end": 9.147,
+     "text": "Johannesburg,"
+    },
+    {
+     "start": 9.173,
+     "end": 9.48,
+     "text": "until"
+    },
+    {
+     "start": 9.52,
+     "end": 9.84,
+     "text": "Tony"
+    },
+    {
+     "start": 9.893,
+     "end": 10.2,
+     "text": "drops"
+    },
+    {
+     "start": 10.24,
+     "end": 10.36,
+     "text": "in"
+    },
+    {
+     "start": 10.4,
+     "end": 10.52,
+     "text": "with"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "the"
+    },
+    {
+     "start": 10.72,
+     "end": 11.4,
+     "text": "Hulkbuster"
+    },
+    {
+     "start": 11.44,
+     "end": 12.32,
+     "text": "armor."
+    }
+   ]
+  },
+  {
+   "start": 292.94000000000034,
+   "duration": 9.15,
+   "voice": "series/avengers-age-of-ultron/voice/585962043fad.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Beaten"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "and"
+    },
+    {
+     "start": 0.64,
+     "end": 1.52,
+     "text": "embarrassed,"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "the"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "team"
+    },
+    {
+     "start": 2.04,
+     "end": 2.32,
+     "text": "hides"
+    },
+    {
+     "start": 2.36,
+     "end": 2.4,
+     "text": "at"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "a"
+    },
+    {
+     "start": 2.68,
+     "end": 2.8,
+     "text": "safe"
+    },
+    {
+     "start": 2.88,
+     "end": 3.6,
+     "text": "house."
+    },
+    {
+     "start": 3.68,
+     "end": 4.56,
+     "text": "Surprise."
+    },
+    {
+     "start": 4.64,
+     "end": 4.8,
+     "text": "It's"
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "Clint"
+    },
+    {
+     "start": 5.16,
+     "end": 5.6,
+     "text": "Barton's"
+    },
+    {
+     "start": 5.8,
+     "end": 6.16,
+     "text": "farm,"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "with"
+    },
+    {
+     "start": 6.4,
+     "end": 6.44,
+     "text": "a"
+    },
+    {
+     "start": 6.48,
+     "end": 6.72,
+     "text": "wife"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "and"
+    },
+    {
+     "start": 6.96,
+     "end": 7.28,
+     "text": "kids"
+    },
+    {
+     "start": 7.44,
+     "end": 7.76,
+     "text": "nobody"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "knew"
+    },
+    {
+     "start": 8.08,
+     "end": 8.88,
+     "text": "about."
+    }
+   ]
+  },
+  {
+   "start": 302.0900000000003,
+   "duration": 14.51,
+   "voice": "series/avengers-age-of-ultron/voice/f3092c41b102.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "In"
+    },
+    {
+     "start": 0.28,
+     "end": 1.04,
+     "text": "Seoul,"
+    },
+    {
+     "start": 1.12,
+     "end": 1.52,
+     "text": "Ultron"
+    },
+    {
+     "start": 1.6,
+     "end": 2,
+     "text": "forces"
+    },
+    {
+     "start": 2.04,
+     "end": 2.32,
+     "text": "Doctor"
+    },
+    {
+     "start": 2.4,
+     "end": 2.72,
+     "text": "Helen"
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "Cho"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "to"
+    },
+    {
+     "start": 3.28,
+     "end": 3.44,
+     "text": "grow"
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "him"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "a"
+    },
+    {
+     "start": 3.92,
+     "end": 4.373,
+     "text": "perfect"
+    },
+    {
+     "start": 4.4,
+     "end": 4.64,
+     "text": "new"
+    },
+    {
+     "start": 4.68,
+     "end": 5.48,
+     "text": "body."
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "But"
+    },
+    {
+     "start": 5.7,
+     "end": 5.8,
+     "text": "when"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "he"
+    },
+    {
+     "start": 6,
+     "end": 6.4,
+     "text": "uploads"
+    },
+    {
+     "start": 6.453,
+     "end": 6.853,
+     "text": "himself"
+    },
+    {
+     "start": 6.907,
+     "end": 7.093,
+     "text": "into"
+    },
+    {
+     "start": 7.12,
+     "end": 7.573,
+     "text": "it,"
+    },
+    {
+     "start": 7.6,
+     "end": 7.96,
+     "text": "Wanda"
+    },
+    {
+     "start": 8,
+     "end": 8.293,
+     "text": "reads"
+    },
+    {
+     "start": 8.32,
+     "end": 8.533,
+     "text": "his"
+    },
+    {
+     "start": 8.56,
+     "end": 9.16,
+     "text": "mind,"
+    },
+    {
+     "start": 9.2,
+     "end": 9.387,
+     "text": "and"
+    },
+    {
+     "start": 9.413,
+     "end": 9.733,
+     "text": "sees"
+    },
+    {
+     "start": 9.76,
+     "end": 9.9,
+     "text": "that"
+    },
+    {
+     "start": 9.92,
+     "end": 10.08,
+     "text": "he"
+    },
+    {
+     "start": 10.12,
+     "end": 10.373,
+     "text": "wants"
+    },
+    {
+     "start": 10.427,
+     "end": 10.52,
+     "text": "to"
+    },
+    {
+     "start": 10.54,
+     "end": 10.76,
+     "text": "wipe"
+    },
+    {
+     "start": 10.8,
+     "end": 10.96,
+     "text": "out"
+    },
+    {
+     "start": 10.98,
+     "end": 12.12,
+     "text": "humanity."
+    },
+    {
+     "start": 12.16,
+     "end": 12.347,
+     "text": "The"
+    },
+    {
+     "start": 12.373,
+     "end": 12.8,
+     "text": "twins"
+    },
+    {
+     "start": 12.88,
+     "end": 13.2,
+     "text": "switch"
+    },
+    {
+     "start": 13.28,
+     "end": 14.24,
+     "text": "sides."
+    }
+   ]
+  },
+  {
+   "start": 316.6000000000003,
+   "duration": 12.27,
+   "voice": "series/avengers-age-of-ultron/voice/9253144ba82c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "After"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "a"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "chase"
+    },
+    {
+     "start": 0.92,
+     "end": 1.04,
+     "text": "through"
+    },
+    {
+     "start": 1.12,
+     "end": 1.72,
+     "text": "Seoul,"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "the"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "team"
+    },
+    {
+     "start": 2.24,
+     "end": 2.48,
+     "text": "takes"
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "the"
+    },
+    {
+     "start": 3.04,
+     "end": 3.48,
+     "text": "body."
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "Tony"
+    },
+    {
+     "start": 3.84,
+     "end": 4.24,
+     "text": "uploads"
+    },
+    {
+     "start": 4.32,
+     "end": 4.72,
+     "text": "Jarvis"
+    },
+    {
+     "start": 4.8,
+     "end": 5.04,
+     "text": "into"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "it,"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "and"
+    },
+    {
+     "start": 5.76,
+     "end": 5.92,
+     "text": "Thor"
+    },
+    {
+     "start": 5.96,
+     "end": 6.24,
+     "text": "brings"
+    },
+    {
+     "start": 6.28,
+     "end": 6.32,
+     "text": "the"
+    },
+    {
+     "start": 6.4,
+     "end": 7.32,
+     "text": "lightning."
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "Out"
+    },
+    {
+     "start": 7.6,
+     "end": 7.84,
+     "text": "comes"
+    },
+    {
+     "start": 8.04,
+     "end": 8.24,
+     "text": "something"
+    },
+    {
+     "start": 8.32,
+     "end": 9.013,
+     "text": "new,"
+    },
+    {
+     "start": 9.067,
+     "end": 9.12,
+     "text": "the"
+    },
+    {
+     "start": 9.56,
+     "end": 10.027,
+     "text": "Vision."
+    },
+    {
+     "start": 10.053,
+     "end": 10.08,
+     "text": "He"
+    },
+    {
+     "start": 10.16,
+     "end": 10.4,
+     "text": "even"
+    },
+    {
+     "start": 10.52,
+     "end": 10.72,
+     "text": "lifts"
+    },
+    {
+     "start": 10.8,
+     "end": 11.12,
+     "text": "Thor's"
+    },
+    {
+     "start": 11.52,
+     "end": 12,
+     "text": "hammer."
+    }
+   ]
+  },
+  {
+   "start": 328.8700000000003,
+   "duration": 4.100000000000364
+  },
+  {
+   "start": 332.97000000000065,
+   "duration": 9.07,
+   "voice": "series/avengers-age-of-ultron/voice/69f4ab39b63d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.28,
+     "text": "Back"
+    },
+    {
+     "start": 0.32,
+     "end": 0.44,
+     "text": "in"
+    },
+    {
+     "start": 0.48,
+     "end": 1.4,
+     "text": "Sokovia,"
+    },
+    {
+     "start": 1.44,
+     "end": 1.84,
+     "text": "Ultron"
+    },
+    {
+     "start": 1.88,
+     "end": 2.12,
+     "text": "tears"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "a"
+    },
+    {
+     "start": 2.4,
+     "end": 2.8,
+     "text": "huge"
+    },
+    {
+     "start": 2.88,
+     "end": 3.08,
+     "text": "chunk"
+    },
+    {
+     "start": 3.12,
+     "end": 3.253,
+     "text": "of"
+    },
+    {
+     "start": 3.307,
+     "end": 3.36,
+     "text": "the"
+    },
+    {
+     "start": 3.4,
+     "end": 3.64,
+     "text": "city"
+    },
+    {
+     "start": 3.68,
+     "end": 3.813,
+     "text": "out"
+    },
+    {
+     "start": 3.84,
+     "end": 3.893,
+     "text": "of"
+    },
+    {
+     "start": 3.92,
+     "end": 4.107,
+     "text": "the"
+    },
+    {
+     "start": 4.133,
+     "end": 4.907,
+     "text": "ground."
+    },
+    {
+     "start": 4.933,
+     "end": 5,
+     "text": "He"
+    },
+    {
+     "start": 5.04,
+     "end": 5.26,
+     "text": "wants"
+    },
+    {
+     "start": 5.28,
+     "end": 5.44,
+     "text": "to"
+    },
+    {
+     "start": 5.467,
+     "end": 5.68,
+     "text": "drop"
+    },
+    {
+     "start": 5.72,
+     "end": 5.8,
+     "text": "it"
+    },
+    {
+     "start": 5.84,
+     "end": 5.96,
+     "text": "like"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "a"
+    },
+    {
+     "start": 6.16,
+     "end": 6.76,
+     "text": "meteor,"
+    },
+    {
+     "start": 6.8,
+     "end": 7.16,
+     "text": "and"
+    },
+    {
+     "start": 7.2,
+     "end": 7.413,
+     "text": "end"
+    },
+    {
+     "start": 7.467,
+     "end": 7.56,
+     "text": "the"
+    },
+    {
+     "start": 7.58,
+     "end": 7.84,
+     "text": "human"
+    },
+    {
+     "start": 7.92,
+     "end": 8.8,
+     "text": "race."
+    }
+   ]
+  },
+  {
+   "start": 342.04000000000065,
+   "duration": 2.03,
+   "voice": "series/avengers-age-of-ultron/voice/8b66e5c92788.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Steve"
+    },
+    {
+     "start": 0.48,
+     "end": 0.88,
+     "text": "rallies"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "the"
+    },
+    {
+     "start": 1.36,
+     "end": 1.76,
+     "text": "team."
+    }
+   ]
+  },
+  {
+   "start": 344.0700000000006,
+   "duration": 5
+  },
+  {
+   "start": 349.0700000000006,
+   "duration": 3.71,
+   "voice": "series/avengers-age-of-ultron/voice/9b7bfe227227.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.24,
+     "end": 0.56,
+     "text": "Hawkeye"
+    },
+    {
+     "start": 0.6,
+     "end": 0.8,
+     "text": "gives"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "Wanda"
+    },
+    {
+     "start": 1.28,
+     "end": 1.52,
+     "text": "the"
+    },
+    {
+     "start": 1.6,
+     "end": 1.76,
+     "text": "best"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "pep"
+    },
+    {
+     "start": 2.08,
+     "end": 2.267,
+     "text": "talk"
+    },
+    {
+     "start": 2.293,
+     "end": 2.36,
+     "text": "in"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "the"
+    },
+    {
+     "start": 2.52,
+     "end": 3.36,
+     "text": "movie."
+    }
+   ]
+  },
+  {
+   "start": 352.7800000000006,
+   "duration": 6.449999999999818
+  },
+  {
+   "start": 359.2300000000004,
+   "duration": 4.25
+  },
+  {
+   "start": 363.4800000000004,
+   "duration": 8.11,
+   "voice": "series/avengers-age-of-ultron/voice/94a70c4fb47b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.347,
+     "text": "Nick"
+    },
+    {
+     "start": 0.373,
+     "end": 0.64,
+     "text": "Fury"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "shows"
+    },
+    {
+     "start": 1.04,
+     "end": 1.16,
+     "text": "up"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "with"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "an"
+    },
+    {
+     "start": 1.6,
+     "end": 1.8,
+     "text": "old"
+    },
+    {
+     "start": 1.84,
+     "end": 2.56,
+     "text": "Helicarrier"
+    },
+    {
+     "start": 2.6,
+     "end": 2.72,
+     "text": "to"
+    },
+    {
+     "start": 2.76,
+     "end": 2.96,
+     "text": "carry"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "the"
+    },
+    {
+     "start": 3.16,
+     "end": 3.44,
+     "text": "people"
+    },
+    {
+     "start": 3.48,
+     "end": 3.6,
+     "text": "to"
+    },
+    {
+     "start": 3.64,
+     "end": 4.6,
+     "text": "safety."
+    },
+    {
+     "start": 4.64,
+     "end": 4.827,
+     "text": "And"
+    },
+    {
+     "start": 4.853,
+     "end": 5.36,
+     "text": "Pietro"
+    },
+    {
+     "start": 5.44,
+     "end": 5.64,
+     "text": "gives"
+    },
+    {
+     "start": 5.68,
+     "end": 5.9,
+     "text": "his"
+    },
+    {
+     "start": 5.92,
+     "end": 6.32,
+     "text": "life"
+    },
+    {
+     "start": 6.36,
+     "end": 6.48,
+     "text": "to"
+    },
+    {
+     "start": 6.56,
+     "end": 6.84,
+     "text": "shield"
+    },
+    {
+     "start": 6.88,
+     "end": 7.84,
+     "text": "Hawkeye."
+    }
+   ]
+  },
+  {
+   "start": 371.59000000000043,
+   "duration": 2.5
+  },
+  {
+   "start": 374.09000000000043,
+   "duration": 12.27,
+   "voice": "series/avengers-age-of-ultron/voice/fa7843d5211a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Wanda"
+    },
+    {
+     "start": 0.56,
+     "end": 1.04,
+     "text": "destroys"
+    },
+    {
+     "start": 1.12,
+     "end": 1.68,
+     "text": "Ultron's"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "main"
+    },
+    {
+     "start": 2.48,
+     "end": 3,
+     "text": "body."
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "As"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "the"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "city"
+    },
+    {
+     "start": 3.68,
+     "end": 4.36,
+     "text": "drops,"
+    },
+    {
+     "start": 4.4,
+     "end": 4.72,
+     "text": "Tony"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "and"
+    },
+    {
+     "start": 4.96,
+     "end": 5.36,
+     "text": "Thor"
+    },
+    {
+     "start": 5.44,
+     "end": 5.76,
+     "text": "shatter"
+    },
+    {
+     "start": 5.84,
+     "end": 6.427,
+     "text": "it."
+    },
+    {
+     "start": 6.453,
+     "end": 6.48,
+     "text": "The"
+    },
+    {
+     "start": 6.56,
+     "end": 6.96,
+     "text": "Hulk"
+    },
+    {
+     "start": 7.12,
+     "end": 7.28,
+     "text": "flies"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "away"
+    },
+    {
+     "start": 7.6,
+     "end": 8.36,
+     "text": "alone."
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "And"
+    },
+    {
+     "start": 8.56,
+     "end": 8.64,
+     "text": "in"
+    },
+    {
+     "start": 8.72,
+     "end": 8.76,
+     "text": "a"
+    },
+    {
+     "start": 8.8,
+     "end": 9.48,
+     "text": "forest,"
+    },
+    {
+     "start": 9.52,
+     "end": 9.6,
+     "text": "the"
+    },
+    {
+     "start": 9.68,
+     "end": 10,
+     "text": "Vision"
+    },
+    {
+     "start": 10.08,
+     "end": 10.44,
+     "text": "finds"
+    },
+    {
+     "start": 10.48,
+     "end": 10.64,
+     "text": "the"
+    },
+    {
+     "start": 10.8,
+     "end": 10.96,
+     "text": "last"
+    },
+    {
+     "start": 11.04,
+     "end": 12,
+     "text": "Ultron."
+    }
+   ]
+  },
+  {
+   "start": 386.3600000000004,
+   "duration": 4.599999999999454
+  },
+  {
+   "start": 390.95999999999987,
+   "duration": 3.5
+  },
+  {
+   "start": 394.45999999999987,
+   "duration": 4.800000000000182
+  },
+  {
+   "start": 399.26000000000005,
+   "duration": 10.91,
+   "voice": "series/avengers-age-of-ultron/voice/00fce2948aeb.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "In"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.32,
+     "end": 0.88,
+     "text": "end,"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "Tony"
+    },
+    {
+     "start": 1.28,
+     "end": 1.52,
+     "text": "steps"
+    },
+    {
+     "start": 1.6,
+     "end": 2.32,
+     "text": "away,"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "Thor"
+    },
+    {
+     "start": 2.72,
+     "end": 2.96,
+     "text": "heads"
+    },
+    {
+     "start": 3.08,
+     "end": 3.2,
+     "text": "home"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "to"
+    },
+    {
+     "start": 3.44,
+     "end": 3.84,
+     "text": "Asgard"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "to"
+    },
+    {
+     "start": 4.08,
+     "end": 4.56,
+     "text": "understand"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "his"
+    },
+    {
+     "start": 4.8,
+     "end": 5.52,
+     "text": "vision,"
+    },
+    {
+     "start": 5.6,
+     "end": 5.84,
+     "text": "Clint"
+    },
+    {
+     "start": 5.96,
+     "end": 6.773,
+     "text": "retires,"
+    },
+    {
+     "start": 6.827,
+     "end": 6.88,
+     "text": "and"
+    },
+    {
+     "start": 6.96,
+     "end": 7.2,
+     "text": "Steve"
+    },
+    {
+     "start": 7.24,
+     "end": 7.28,
+     "text": "and"
+    },
+    {
+     "start": 7.36,
+     "end": 7.92,
+     "text": "Natasha"
+    },
+    {
+     "start": 8.08,
+     "end": 8.24,
+     "text": "start"
+    },
+    {
+     "start": 8.44,
+     "end": 8.64,
+     "text": "training"
+    },
+    {
+     "start": 8.72,
+     "end": 8.88,
+     "text": "a"
+    },
+    {
+     "start": 9,
+     "end": 9.12,
+     "text": "new"
+    },
+    {
+     "start": 9.24,
+     "end": 9.36,
+     "text": "team"
+    },
+    {
+     "start": 9.4,
+     "end": 9.44,
+     "text": "of"
+    },
+    {
+     "start": 9.52,
+     "end": 10.64,
+     "text": "Avengers."
+    }
+   ]
+  },
+  {
+   "start": 410.1700000000001,
+   "duration": 8.75,
+   "voice": "series/avengers-age-of-ultron/voice/7fcca070277e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Quick"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "one"
+    },
+    {
+     "start": 0.48,
+     "end": 0.72,
+     "text": "before"
+    },
+    {
+     "start": 0.76,
+     "end": 0.8,
+     "text": "we"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "go"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "behind"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "the"
+    },
+    {
+     "start": 1.88,
+     "end": 2.36,
+     "text": "scenes."
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "If"
+    },
+    {
+     "start": 2.507,
+     "end": 2.56,
+     "text": "you're"
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "enjoying"
+    },
+    {
+     "start": 3,
+     "end": 3.04,
+     "text": "the"
+    },
+    {
+     "start": 3.12,
+     "end": 3.653,
+     "text": "ride,"
+    },
+    {
+     "start": 3.707,
+     "end": 3.76,
+     "text": "hit"
+    },
+    {
+     "start": 3.84,
+     "end": 4.4,
+     "text": "subscribe"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "and"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "the"
+    },
+    {
+     "start": 4.92,
+     "end": 5.173,
+     "text": "bell,"
+    },
+    {
+     "start": 5.227,
+     "end": 5.28,
+     "text": "so"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "you"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "don't"
+    },
+    {
+     "start": 5.76,
+     "end": 5.92,
+     "text": "miss"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "the"
+    },
+    {
+     "start": 6.16,
+     "end": 6.32,
+     "text": "next"
+    },
+    {
+     "start": 6.4,
+     "end": 6.72,
+     "text": "stop"
+    },
+    {
+     "start": 6.76,
+     "end": 6.8,
+     "text": "on"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "the"
+    },
+    {
+     "start": 7.04,
+     "end": 7.28,
+     "text": "road"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "to"
+    },
+    {
+     "start": 7.48,
+     "end": 8.48,
+     "text": "Doomsday."
+    }
+   ]
+  },
+  {
+   "start": 418.9200000000001,
+   "duration": 14.03,
+   "voice": "series/avengers-age-of-ultron/voice/91d38e9c0cdb.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Filming"
+    },
+    {
+     "start": 0.6,
+     "end": 0.8,
+     "text": "started"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "in"
+    },
+    {
+     "start": 1,
+     "end": 1.72,
+     "text": "Johannesburg,"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "South"
+    },
+    {
+     "start": 2,
+     "end": 2.8,
+     "text": "Africa,"
+    },
+    {
+     "start": 2.92,
+     "end": 3.04,
+     "text": "then"
+    },
+    {
+     "start": 3.16,
+     "end": 3.28,
+     "text": "moved"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "to"
+    },
+    {
+     "start": 3.48,
+     "end": 3.84,
+     "text": "Shepperton"
+    },
+    {
+     "start": 3.92,
+     "end": 4.4,
+     "text": "Studios"
+    },
+    {
+     "start": 4.48,
+     "end": 4.64,
+     "text": "near"
+    },
+    {
+     "start": 4.72,
+     "end": 5.4,
+     "text": "London,"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "under"
+    },
+    {
+     "start": 5.76,
+     "end": 5.8,
+     "text": "a"
+    },
+    {
+     "start": 5.84,
+     "end": 6.08,
+     "text": "fake"
+    },
+    {
+     "start": 6.16,
+     "end": 6.76,
+     "text": "title,"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "After"
+    },
+    {
+     "start": 7.12,
+     "end": 8.12,
+     "text": "Party."
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "A"
+    },
+    {
+     "start": 8.32,
+     "end": 8.56,
+     "text": "fort"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "in"
+    },
+    {
+     "start": 8.76,
+     "end": 8.8,
+     "text": "the"
+    },
+    {
+     "start": 9.04,
+     "end": 9.28,
+     "text": "Italian"
+    },
+    {
+     "start": 9.44,
+     "end": 9.76,
+     "text": "Alps"
+    },
+    {
+     "start": 9.88,
+     "end": 10,
+     "text": "played"
+    },
+    {
+     "start": 10.08,
+     "end": 10.92,
+     "text": "Sokovia,"
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "with"
+    },
+    {
+     "start": 11.12,
+     "end": 11.2,
+     "text": "the"
+    },
+    {
+     "start": 11.32,
+     "end": 11.44,
+     "text": "shop"
+    },
+    {
+     "start": 11.6,
+     "end": 11.84,
+     "text": "signs"
+    },
+    {
+     "start": 11.96,
+     "end": 12.16,
+     "text": "switched"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "to"
+    },
+    {
+     "start": 12.36,
+     "end": 12.72,
+     "text": "Cyrillic"
+    },
+    {
+     "start": 12.8,
+     "end": 13.76,
+     "text": "letters."
+    }
+   ]
+  },
+  {
+   "start": 432.95000000000005,
+   "duration": 8.43,
+   "voice": "series/avengers-age-of-ultron/voice/1677be8725a5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "In"
+    },
+    {
+     "start": 0.28,
+     "end": 0.92,
+     "text": "Seoul,"
+    },
+    {
+     "start": 0.96,
+     "end": 1,
+     "text": "the"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "crew"
+    },
+    {
+     "start": 1.36,
+     "end": 1.72,
+     "text": "strapped"
+    },
+    {
+     "start": 1.76,
+     "end": 2.16,
+     "text": "cameras"
+    },
+    {
+     "start": 2.24,
+     "end": 2.373,
+     "text": "to"
+    },
+    {
+     "start": 2.4,
+     "end": 2.84,
+     "text": "drones"
+    },
+    {
+     "start": 2.88,
+     "end": 3,
+     "text": "and"
+    },
+    {
+     "start": 3.04,
+     "end": 3.36,
+     "text": "race"
+    },
+    {
+     "start": 3.44,
+     "end": 4.12,
+     "text": "cars,"
+    },
+    {
+     "start": 4.16,
+     "end": 4.267,
+     "text": "and"
+    },
+    {
+     "start": 4.293,
+     "end": 4.6,
+     "text": "South"
+    },
+    {
+     "start": 4.64,
+     "end": 4.96,
+     "text": "Korea"
+    },
+    {
+     "start": 5.04,
+     "end": 5.28,
+     "text": "paid"
+    },
+    {
+     "start": 5.32,
+     "end": 5.44,
+     "text": "back"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "up"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "to"
+    },
+    {
+     "start": 5.96,
+     "end": 6.24,
+     "text": "thirty"
+    },
+    {
+     "start": 6.32,
+     "end": 6.68,
+     "text": "percent"
+    },
+    {
+     "start": 6.72,
+     "end": 6.84,
+     "text": "of"
+    },
+    {
+     "start": 6.88,
+     "end": 7.04,
+     "text": "the"
+    },
+    {
+     "start": 7.147,
+     "end": 7.32,
+     "text": "costs"
+    },
+    {
+     "start": 7.36,
+     "end": 8.16,
+     "text": "there."
+    }
+   ]
+  },
+  {
+   "start": 441.38000000000005,
+   "duration": 14.83,
+   "voice": "series/avengers-age-of-ultron/voice/fb8cdf744f66.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Scarlett"
+    },
+    {
+     "start": 0.48,
+     "end": 1.04,
+     "text": "Johansson"
+    },
+    {
+     "start": 1.16,
+     "end": 1.28,
+     "text": "was"
+    },
+    {
+     "start": 1.4,
+     "end": 1.76,
+     "text": "pregnant"
+    },
+    {
+     "start": 1.92,
+     "end": 2.08,
+     "text": "during"
+    },
+    {
+     "start": 2.2,
+     "end": 2.853,
+     "text": "filming,"
+    },
+    {
+     "start": 2.907,
+     "end": 2.96,
+     "text": "so"
+    },
+    {
+     "start": 3,
+     "end": 3.04,
+     "text": "the"
+    },
+    {
+     "start": 3.12,
+     "end": 3.36,
+     "text": "crew"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "hid"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "it"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "with"
+    },
+    {
+     "start": 4,
+     "end": 4.933,
+     "text": "close-ups,"
+    },
+    {
+     "start": 5.067,
+     "end": 5.2,
+     "text": "covering"
+    },
+    {
+     "start": 5.36,
+     "end": 5.96,
+     "text": "costumes,"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "stunt"
+    },
+    {
+     "start": 6.28,
+     "end": 6.773,
+     "text": "doubles,"
+    },
+    {
+     "start": 6.827,
+     "end": 6.88,
+     "text": "and"
+    },
+    {
+     "start": 7.04,
+     "end": 7.2,
+     "text": "visual"
+    },
+    {
+     "start": 7.68,
+     "end": 8.2,
+     "text": "effects."
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "And"
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "for"
+    },
+    {
+     "start": 8.52,
+     "end": 9.12,
+     "text": "Quicksilver's"
+    },
+    {
+     "start": 9.2,
+     "end": 9.813,
+     "text": "speed,"
+    },
+    {
+     "start": 9.867,
+     "end": 9.92,
+     "text": "they"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "mixed"
+    },
+    {
+     "start": 10.32,
+     "end": 10.64,
+     "text": "ultra"
+    },
+    {
+     "start": 10.76,
+     "end": 11.12,
+     "text": "high-speed"
+    },
+    {
+     "start": 11.2,
+     "end": 11.52,
+     "text": "camera"
+    },
+    {
+     "start": 11.68,
+     "end": 11.84,
+     "text": "shots"
+    },
+    {
+     "start": 11.92,
+     "end": 12.08,
+     "text": "with"
+    },
+    {
+     "start": 12.24,
+     "end": 12.88,
+     "text": "Taylor-Johnson"
+    },
+    {
+     "start": 13,
+     "end": 13.12,
+     "text": "moving"
+    },
+    {
+     "start": 13.2,
+     "end": 13.36,
+     "text": "at"
+    },
+    {
+     "start": 13.52,
+     "end": 13.68,
+     "text": "normal"
+    },
+    {
+     "start": 13.84,
+     "end": 14.56,
+     "text": "speed."
+    }
+   ]
+  },
+  {
+   "start": 456.21000000000004,
+   "duration": 13.79,
+   "voice": "series/avengers-age-of-ultron/voice/6664004cd0d3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "In"
+    },
+    {
+     "start": 0.24,
+     "end": 0.84,
+     "text": "total,"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "three"
+    },
+    {
+     "start": 1.2,
+     "end": 1.68,
+     "text": "thousand"
+    },
+    {
+     "start": 1.76,
+     "end": 2.4,
+     "text": "effects"
+    },
+    {
+     "start": 2.44,
+     "end": 2.693,
+     "text": "shots"
+    },
+    {
+     "start": 2.72,
+     "end": 3,
+     "text": "from"
+    },
+    {
+     "start": 3.04,
+     "end": 3.36,
+     "text": "ten"
+    },
+    {
+     "start": 3.44,
+     "end": 4.64,
+     "text": "studios."
+    },
+    {
+     "start": 4.68,
+     "end": 4.88,
+     "text": "One"
+    },
+    {
+     "start": 4.96,
+     "end": 5.24,
+     "text": "report"
+    },
+    {
+     "start": 5.28,
+     "end": 5.4,
+     "text": "put"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "the"
+    },
+    {
+     "start": 5.6,
+     "end": 5.76,
+     "text": "net"
+    },
+    {
+     "start": 5.84,
+     "end": 6.16,
+     "text": "budget"
+    },
+    {
+     "start": 6.24,
+     "end": 6.427,
+     "text": "at"
+    },
+    {
+     "start": 6.453,
+     "end": 6.64,
+     "text": "three"
+    },
+    {
+     "start": 6.72,
+     "end": 6.96,
+     "text": "hundred"
+    },
+    {
+     "start": 7.013,
+     "end": 7.147,
+     "text": "and"
+    },
+    {
+     "start": 7.173,
+     "end": 8,
+     "text": "sixty-five"
+    },
+    {
+     "start": 8.08,
+     "end": 8.48,
+     "text": "million"
+    },
+    {
+     "start": 8.56,
+     "end": 9.48,
+     "text": "dollars."
+    },
+    {
+     "start": 9.52,
+     "end": 9.68,
+     "text": "That"
+    },
+    {
+     "start": 9.707,
+     "end": 9.947,
+     "text": "makes"
+    },
+    {
+     "start": 9.973,
+     "end": 10.08,
+     "text": "it"
+    },
+    {
+     "start": 10.12,
+     "end": 10.2,
+     "text": "one"
+    },
+    {
+     "start": 10.24,
+     "end": 10.293,
+     "text": "of"
+    },
+    {
+     "start": 10.32,
+     "end": 10.56,
+     "text": "the"
+    },
+    {
+     "start": 10.64,
+     "end": 10.96,
+     "text": "most"
+    },
+    {
+     "start": 11.04,
+     "end": 11.6,
+     "text": "expensive"
+    },
+    {
+     "start": 11.68,
+     "end": 12.16,
+     "text": "films"
+    },
+    {
+     "start": 12.24,
+     "end": 12.44,
+     "text": "ever"
+    },
+    {
+     "start": 12.48,
+     "end": 13.52,
+     "text": "made."
+    }
+   ]
+  },
+  {
+   "start": 470.00000000000006,
+   "duration": 10.83,
+   "voice": "series/avengers-age-of-ultron/voice/2b37d4d0ce8b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Here's"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "where"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "it"
+    },
+    {
+     "start": 0.68,
+     "end": 0.8,
+     "text": "gets"
+    },
+    {
+     "start": 0.88,
+     "end": 1.72,
+     "text": "messy."
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "Whedon"
+    },
+    {
+     "start": 2.24,
+     "end": 2.4,
+     "text": "later"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "said"
+    },
+    {
+     "start": 2.84,
+     "end": 2.96,
+     "text": "he"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "fought"
+    },
+    {
+     "start": 3.28,
+     "end": 3.44,
+     "text": "with"
+    },
+    {
+     "start": 3.56,
+     "end": 3.76,
+     "text": "Marvel's"
+    },
+    {
+     "start": 3.84,
+     "end": 4.48,
+     "text": "executives"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "and"
+    },
+    {
+     "start": 4.72,
+     "end": 5.12,
+     "text": "editors"
+    },
+    {
+     "start": 5.2,
+     "end": 5.36,
+     "text": "over"
+    },
+    {
+     "start": 5.48,
+     "end": 5.6,
+     "text": "some"
+    },
+    {
+     "start": 6.04,
+     "end": 6.533,
+     "text": "scenes."
+    },
+    {
+     "start": 6.587,
+     "end": 6.64,
+     "text": "They"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "were"
+    },
+    {
+     "start": 6.92,
+     "end": 7.04,
+     "text": "not"
+    },
+    {
+     "start": 7.12,
+     "end": 7.44,
+     "text": "thrilled"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "with"
+    },
+    {
+     "start": 7.64,
+     "end": 8.08,
+     "text": "Hawkeye's"
+    },
+    {
+     "start": 8.16,
+     "end": 8.76,
+     "text": "farm,"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "or"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "with"
+    },
+    {
+     "start": 9.16,
+     "end": 9.2,
+     "text": "the"
+    },
+    {
+     "start": 9.28,
+     "end": 9.52,
+     "text": "dream"
+    },
+    {
+     "start": 9.6,
+     "end": 10.56,
+     "text": "visions."
+    }
+   ]
+  },
+  {
+   "start": 480.83000000000004,
+   "duration": 14.27,
+   "voice": "series/avengers-age-of-ultron/voice/c8c943210278.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Thor's"
+    },
+    {
+     "start": 0.507,
+     "end": 0.64,
+     "text": "trip"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "to"
+    },
+    {
+     "start": 0.84,
+     "end": 0.88,
+     "text": "a"
+    },
+    {
+     "start": 0.96,
+     "end": 1.36,
+     "text": "magic"
+    },
+    {
+     "start": 1.4,
+     "end": 1.72,
+     "text": "cave"
+    },
+    {
+     "start": 1.76,
+     "end": 1.9,
+     "text": "was"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "cut"
+    },
+    {
+     "start": 2.24,
+     "end": 2.6,
+     "text": "short"
+    },
+    {
+     "start": 2.64,
+     "end": 2.92,
+     "text": "after"
+    },
+    {
+     "start": 2.96,
+     "end": 3.173,
+     "text": "test"
+    },
+    {
+     "start": 3.2,
+     "end": 4.26,
+     "text": "screenings."
+    },
+    {
+     "start": 4.28,
+     "end": 4.4,
+     "text": "And"
+    },
+    {
+     "start": 4.44,
+     "end": 4.76,
+     "text": "Whedon"
+    },
+    {
+     "start": 4.8,
+     "end": 5.36,
+     "text": "himself"
+    },
+    {
+     "start": 5.48,
+     "end": 5.64,
+     "text": "cut"
+    },
+    {
+     "start": 5.68,
+     "end": 5.84,
+     "text": "Tom"
+    },
+    {
+     "start": 5.92,
+     "end": 6.48,
+     "text": "Hiddleston's"
+    },
+    {
+     "start": 6.52,
+     "end": 6.8,
+     "text": "scenes"
+    },
+    {
+     "start": 6.88,
+     "end": 6.94,
+     "text": "as"
+    },
+    {
+     "start": 6.96,
+     "end": 7.96,
+     "text": "Loki."
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "He"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "said"
+    },
+    {
+     "start": 8.44,
+     "end": 8.56,
+     "text": "they"
+    },
+    {
+     "start": 8.587,
+     "end": 8.84,
+     "text": "didn't"
+    },
+    {
+     "start": 8.88,
+     "end": 9.56,
+     "text": "play,"
+    },
+    {
+     "start": 9.6,
+     "end": 9.72,
+     "text": "and"
+    },
+    {
+     "start": 9.76,
+     "end": 10.04,
+     "text": "test"
+    },
+    {
+     "start": 10.08,
+     "end": 10.72,
+     "text": "audiences"
+    },
+    {
+     "start": 10.76,
+     "end": 11.16,
+     "text": "thought"
+    },
+    {
+     "start": 11.2,
+     "end": 11.34,
+     "text": "Loki"
+    },
+    {
+     "start": 11.36,
+     "end": 11.627,
+     "text": "was"
+    },
+    {
+     "start": 11.653,
+     "end": 12.187,
+     "text": "controlling"
+    },
+    {
+     "start": 12.24,
+     "end": 13,
+     "text": "Ultron."
+    },
+    {
+     "start": 13.04,
+     "end": 14,
+     "text": "Gone."
+    }
+   ]
+  },
+  {
+   "start": 495.1,
+   "duration": 21.630000000000003,
+   "voice": "series/avengers-age-of-ultron/voice/2969328e0a26.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Whedon"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "even"
+    },
+    {
+     "start": 0.84,
+     "end": 1.12,
+     "text": "wanted"
+    },
+    {
+     "start": 1.2,
+     "end": 1.56,
+     "text": "Captain"
+    },
+    {
+     "start": 1.6,
+     "end": 2,
+     "text": "Marvel"
+    },
+    {
+     "start": 2.04,
+     "end": 2.2,
+     "text": "and"
+    },
+    {
+     "start": 2.24,
+     "end": 2.84,
+     "text": "Spider-Man"
+    },
+    {
+     "start": 2.88,
+     "end": 2.987,
+     "text": "in"
+    },
+    {
+     "start": 3.04,
+     "end": 3.08,
+     "text": "the"
+    },
+    {
+     "start": 3.12,
+     "end": 3.52,
+     "text": "final"
+    },
+    {
+     "start": 3.56,
+     "end": 4.2,
+     "text": "scene,"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "but"
+    },
+    {
+     "start": 4.373,
+     "end": 4.427,
+     "text": "the"
+    },
+    {
+     "start": 4.48,
+     "end": 4.8,
+     "text": "deals"
+    },
+    {
+     "start": 4.84,
+     "end": 5.093,
+     "text": "weren't"
+    },
+    {
+     "start": 5.147,
+     "end": 5.28,
+     "text": "done"
+    },
+    {
+     "start": 5.36,
+     "end": 5.493,
+     "text": "in"
+    },
+    {
+     "start": 5.547,
+     "end": 6.26,
+     "text": "time."
+    },
+    {
+     "start": 6.28,
+     "end": 6.32,
+     "text": "He"
+    },
+    {
+     "start": 6.4,
+     "end": 6.52,
+     "text": "had"
+    },
+    {
+     "start": 6.56,
+     "end": 6.96,
+     "text": "already"
+    },
+    {
+     "start": 7.04,
+     "end": 7.307,
+     "text": "shot"
+    },
+    {
+     "start": 7.333,
+     "end": 7.68,
+     "text": "plates"
+    },
+    {
+     "start": 7.72,
+     "end": 7.84,
+     "text": "of"
+    },
+    {
+     "start": 7.88,
+     "end": 8.2,
+     "text": "Captain"
+    },
+    {
+     "start": 8.24,
+     "end": 8.64,
+     "text": "Marvel"
+    },
+    {
+     "start": 8.72,
+     "end": 9.04,
+     "text": "flying"
+    },
+    {
+     "start": 9.08,
+     "end": 9.32,
+     "text": "into"
+    },
+    {
+     "start": 9.34,
+     "end": 9.467,
+     "text": "the"
+    },
+    {
+     "start": 9.493,
+     "end": 9.6,
+     "text": "new"
+    },
+    {
+     "start": 9.68,
+     "end": 10.44,
+     "text": "base."
+    },
+    {
+     "start": 10.48,
+     "end": 10.7,
+     "text": "Those"
+    },
+    {
+     "start": 10.72,
+     "end": 11.08,
+     "text": "shots"
+    },
+    {
+     "start": 11.12,
+     "end": 11.333,
+     "text": "went"
+    },
+    {
+     "start": 11.387,
+     "end": 11.48,
+     "text": "to"
+    },
+    {
+     "start": 11.5,
+     "end": 11.8,
+     "text": "Wanda"
+    },
+    {
+     "start": 11.84,
+     "end": 12.76,
+     "text": "instead."
+    },
+    {
+     "start": 12.8,
+     "end": 12.88,
+     "text": "An"
+    },
+    {
+     "start": 12.96,
+     "end": 13.2,
+     "text": "early"
+    },
+    {
+     "start": 13.28,
+     "end": 13.68,
+     "text": "draft"
+    },
+    {
+     "start": 13.76,
+     "end": 14,
+     "text": "even"
+    },
+    {
+     "start": 14.04,
+     "end": 14.2,
+     "text": "had"
+    },
+    {
+     "start": 14.24,
+     "end": 14.28,
+     "text": "the"
+    },
+    {
+     "start": 14.32,
+     "end": 14.768,
+     "text": "Hulk's"
+    },
+    {
+     "start": 14.784,
+     "end": 15.2,
+     "text": "Quinjet"
+    },
+    {
+     "start": 15.28,
+     "end": 15.8,
+     "text": "detected"
+    },
+    {
+     "start": 15.84,
+     "end": 16.04,
+     "text": "near"
+    },
+    {
+     "start": 16.08,
+     "end": 16.92,
+     "text": "Saturn."
+    },
+    {
+     "start": 16.96,
+     "end": 17.28,
+     "text": "Marvel"
+    },
+    {
+     "start": 17.36,
+     "end": 17.52,
+     "text": "cut"
+    },
+    {
+     "start": 17.6,
+     "end": 18.053,
+     "text": "it,"
+    },
+    {
+     "start": 18.107,
+     "end": 18.187,
+     "text": "but"
+    },
+    {
+     "start": 18.213,
+     "end": 18.507,
+     "text": "later"
+    },
+    {
+     "start": 18.533,
+     "end": 18.68,
+     "text": "sent"
+    },
+    {
+     "start": 18.72,
+     "end": 18.76,
+     "text": "the"
+    },
+    {
+     "start": 18.8,
+     "end": 19,
+     "text": "Hulk"
+    },
+    {
+     "start": 19.04,
+     "end": 19.312,
+     "text": "into"
+    },
+    {
+     "start": 19.328,
+     "end": 19.68,
+     "text": "space"
+    },
+    {
+     "start": 19.76,
+     "end": 19.947,
+     "text": "in"
+    },
+    {
+     "start": 19.973,
+     "end": 20.28,
+     "text": "Thor:"
+    },
+    {
+     "start": 20.3,
+     "end": 21.36,
+     "text": "Ragnarok."
+    }
+   ]
+  },
+  {
+   "start": 516.73,
+   "duration": 8.11,
+   "voice": "series/avengers-age-of-ultron/voice/a01287352d27.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Whedon"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "also"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "skipped"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.36,
+     "end": 1.68,
+     "text": "usual"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "scene"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "at"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.4,
+     "end": 2.64,
+     "text": "very"
+    },
+    {
+     "start": 2.72,
+     "end": 2.88,
+     "text": "end"
+    },
+    {
+     "start": 2.92,
+     "end": 2.96,
+     "text": "of"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "the"
+    },
+    {
+     "start": 3.6,
+     "end": 4.12,
+     "text": "credits."
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "He"
+    },
+    {
+     "start": 4.32,
+     "end": 4.64,
+     "text": "said"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "he"
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "couldn't"
+    },
+    {
+     "start": 5.2,
+     "end": 5.36,
+     "text": "top"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "the"
+    },
+    {
+     "start": 5.6,
+     "end": 6,
+     "text": "shawarma"
+    },
+    {
+     "start": 6.08,
+     "end": 6.24,
+     "text": "scene"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "from"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "the"
+    },
+    {
+     "start": 6.64,
+     "end": 6.88,
+     "text": "first"
+    },
+    {
+     "start": 6.96,
+     "end": 7.84,
+     "text": "film."
+    }
+   ]
+  },
+  {
+   "start": 524.84,
+   "duration": 14.27,
+   "voice": "series/avengers-age-of-ultron/voice/baec9e6f6851.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "team"
+    },
+    {
+     "start": 0.56,
+     "end": 0.64,
+     "text": "is"
+    },
+    {
+     "start": 0.76,
+     "end": 0.88,
+     "text": "the"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "best"
+    },
+    {
+     "start": 1.6,
+     "end": 2.053,
+     "text": "part."
+    },
+    {
+     "start": 2.107,
+     "end": 2.16,
+     "text": "The"
+    },
+    {
+     "start": 2.24,
+     "end": 2.48,
+     "text": "cast"
+    },
+    {
+     "start": 2.56,
+     "end": 2.8,
+     "text": "is"
+    },
+    {
+     "start": 2.88,
+     "end": 3.28,
+     "text": "clearly"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "having"
+    },
+    {
+     "start": 3.72,
+     "end": 3.84,
+     "text": "fun"
+    },
+    {
+     "start": 3.88,
+     "end": 4.613,
+     "text": "together,"
+    },
+    {
+     "start": 4.667,
+     "end": 4.72,
+     "text": "and"
+    },
+    {
+     "start": 4.8,
+     "end": 5.12,
+     "text": "critics"
+    },
+    {
+     "start": 5.2,
+     "end": 6.2,
+     "text": "noticed."
+    },
+    {
+     "start": 6.24,
+     "end": 6.72,
+     "text": "Empire"
+    },
+    {
+     "start": 6.8,
+     "end": 7.2,
+     "text": "praised"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "how"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "the"
+    },
+    {
+     "start": 7.8,
+     "end": 8.08,
+     "text": "characters"
+    },
+    {
+     "start": 8.2,
+     "end": 8.32,
+     "text": "play"
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "off"
+    },
+    {
+     "start": 8.6,
+     "end": 8.72,
+     "text": "each"
+    },
+    {
+     "start": 9,
+     "end": 9.333,
+     "text": "other,"
+    },
+    {
+     "start": 9.387,
+     "end": 9.44,
+     "text": "and"
+    },
+    {
+     "start": 9.6,
+     "end": 10,
+     "text": "Variety"
+    },
+    {
+     "start": 10.12,
+     "end": 10.24,
+     "text": "said"
+    },
+    {
+     "start": 10.4,
+     "end": 10.6,
+     "text": "that,"
+    },
+    {
+     "start": 10.64,
+     "end": 10.96,
+     "text": "unlike"
+    },
+    {
+     "start": 11.08,
+     "end": 11.2,
+     "text": "its"
+    },
+    {
+     "start": 11.36,
+     "end": 11.52,
+     "text": "title"
+    },
+    {
+     "start": 11.6,
+     "end": 12.28,
+     "text": "character,"
+    },
+    {
+     "start": 12.32,
+     "end": 12.4,
+     "text": "the"
+    },
+    {
+     "start": 12.48,
+     "end": 12.8,
+     "text": "film"
+    },
+    {
+     "start": 12.96,
+     "end": 13.12,
+     "text": "has"
+    },
+    {
+     "start": 13.2,
+     "end": 14,
+     "text": "soul."
+    }
+   ]
+  },
+  {
+   "start": 539.11,
+   "duration": 12.27,
+   "voice": "series/avengers-age-of-ultron/voice/b621e02996f3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Critics"
+    },
+    {
+     "start": 0.64,
+     "end": 1.04,
+     "text": "mostly"
+    },
+    {
+     "start": 1.12,
+     "end": 1.36,
+     "text": "liked"
+    },
+    {
+     "start": 1.44,
+     "end": 2.08,
+     "text": "it."
+    },
+    {
+     "start": 2.12,
+     "end": 2.4,
+     "text": "Rotten"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "Tomatoes"
+    },
+    {
+     "start": 2.96,
+     "end": 3.2,
+     "text": "called"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "it"
+    },
+    {
+     "start": 3.52,
+     "end": 4.32,
+     "text": "overstuffed,"
+    },
+    {
+     "start": 4.48,
+     "end": 4.64,
+     "text": "but"
+    },
+    {
+     "start": 4.84,
+     "end": 5.04,
+     "text": "mostly"
+    },
+    {
+     "start": 5.08,
+     "end": 6.16,
+     "text": "satisfying."
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "The"
+    },
+    {
+     "start": 6.36,
+     "end": 6.4,
+     "text": "New"
+    },
+    {
+     "start": 6.48,
+     "end": 6.64,
+     "text": "York"
+    },
+    {
+     "start": 6.72,
+     "end": 7.04,
+     "text": "Times"
+    },
+    {
+     "start": 7.16,
+     "end": 7.28,
+     "text": "said"
+    },
+    {
+     "start": 7.36,
+     "end": 7.6,
+     "text": "its"
+    },
+    {
+     "start": 7.64,
+     "end": 7.92,
+     "text": "villain"
+    },
+    {
+     "start": 8,
+     "end": 8.4,
+     "text": "wasn't"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "as"
+    },
+    {
+     "start": 8.72,
+     "end": 9.56,
+     "text": "memorable,"
+    },
+    {
+     "start": 9.6,
+     "end": 10.08,
+     "text": "despite"
+    },
+    {
+     "start": 10.16,
+     "end": 10.64,
+     "text": "Spader's"
+    },
+    {
+     "start": 10.76,
+     "end": 11.04,
+     "text": "silky"
+    },
+    {
+     "start": 11.48,
+     "end": 12,
+     "text": "threat."
+    }
+   ]
+  },
+  {
+   "start": 551.38,
+   "duration": 19.950000000000003,
+   "voice": "series/avengers-age-of-ultron/voice/815a8bdac341.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Here's"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "my"
+    },
+    {
+     "start": 0.52,
+     "end": 0.8,
+     "text": "honest"
+    },
+    {
+     "start": 0.88,
+     "end": 1.76,
+     "text": "take."
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "This"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "was"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "first"
+    },
+    {
+     "start": 2.8,
+     "end": 3.28,
+     "text": "MCU"
+    },
+    {
+     "start": 3.36,
+     "end": 3.68,
+     "text": "movie"
+    },
+    {
+     "start": 3.8,
+     "end": 3.92,
+     "text": "that"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "felt"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "like"
+    },
+    {
+     "start": 4.44,
+     "end": 4.56,
+     "text": "it"
+    },
+    {
+     "start": 4.64,
+     "end": 4.96,
+     "text": "wasn't"
+    },
+    {
+     "start": 5.04,
+     "end": 5.36,
+     "text": "planned"
+    },
+    {
+     "start": 5.44,
+     "end": 6.44,
+     "text": "properly."
+    },
+    {
+     "start": 6.48,
+     "end": 6.8,
+     "text": "Ultron"
+    },
+    {
+     "start": 6.92,
+     "end": 7.04,
+     "text": "was"
+    },
+    {
+     "start": 7.12,
+     "end": 7.44,
+     "text": "barely"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "set"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "up"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "in"
+    },
+    {
+     "start": 8.04,
+     "end": 8.08,
+     "text": "the"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "earlier"
+    },
+    {
+     "start": 8.48,
+     "end": 9.307,
+     "text": "films."
+    },
+    {
+     "start": 9.333,
+     "end": 9.36,
+     "text": "They"
+    },
+    {
+     "start": 9.44,
+     "end": 9.6,
+     "text": "had"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "good"
+    },
+    {
+     "start": 9.84,
+     "end": 10.24,
+     "text": "chances"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "to"
+    },
+    {
+     "start": 10.48,
+     "end": 10.72,
+     "text": "tease"
+    },
+    {
+     "start": 10.92,
+     "end": 11.2,
+     "text": "him,"
+    },
+    {
+     "start": 11.28,
+     "end": 11.36,
+     "text": "in"
+    },
+    {
+     "start": 11.44,
+     "end": 11.6,
+     "text": "Iron"
+    },
+    {
+     "start": 11.72,
+     "end": 11.84,
+     "text": "Man"
+    },
+    {
+     "start": 12.04,
+     "end": 12.24,
+     "text": "Three"
+    },
+    {
+     "start": 12.32,
+     "end": 12.4,
+     "text": "or"
+    },
+    {
+     "start": 12.44,
+     "end": 12.48,
+     "text": "The"
+    },
+    {
+     "start": 12.64,
+     "end": 12.8,
+     "text": "Winter"
+    },
+    {
+     "start": 12.92,
+     "end": 13.48,
+     "text": "Soldier,"
+    },
+    {
+     "start": 13.52,
+     "end": 13.6,
+     "text": "if"
+    },
+    {
+     "start": 13.64,
+     "end": 13.68,
+     "text": "they"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "had"
+    },
+    {
+     "start": 13.88,
+     "end": 14.08,
+     "text": "planned"
+    },
+    {
+     "start": 14.12,
+     "end": 14.16,
+     "text": "it"
+    },
+    {
+     "start": 14.24,
+     "end": 15.307,
+     "text": "ahead."
+    },
+    {
+     "start": 15.413,
+     "end": 15.52,
+     "text": "And"
+    },
+    {
+     "start": 15.6,
+     "end": 15.68,
+     "text": "as"
+    },
+    {
+     "start": 15.84,
+     "end": 15.867,
+     "text": "a"
+    },
+    {
+     "start": 15.893,
+     "end": 16.52,
+     "text": "villain,"
+    },
+    {
+     "start": 16.56,
+     "end": 16.96,
+     "text": "Ultron"
+    },
+    {
+     "start": 17.08,
+     "end": 17.2,
+     "text": "falls"
+    },
+    {
+     "start": 17.36,
+     "end": 17.44,
+     "text": "a"
+    },
+    {
+     "start": 17.52,
+     "end": 17.6,
+     "text": "bit"
+    },
+    {
+     "start": 17.68,
+     "end": 17.92,
+     "text": "short"
+    },
+    {
+     "start": 18,
+     "end": 18.08,
+     "text": "of"
+    },
+    {
+     "start": 18.12,
+     "end": 18.16,
+     "text": "the"
+    },
+    {
+     "start": 18.24,
+     "end": 18.48,
+     "text": "comic"
+    },
+    {
+     "start": 18.56,
+     "end": 18.64,
+     "text": "book"
+    },
+    {
+     "start": 18.72,
+     "end": 19.68,
+     "text": "version."
+    }
+   ]
+  },
+  {
+   "start": 571.33,
+   "duration": 19.150000000000002,
+   "voice": "series/avengers-age-of-ultron/voice/1189a0576b11.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.72,
+     "text": "Still,"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "the"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "action"
+    },
+    {
+     "start": 1.28,
+     "end": 1.44,
+     "text": "is"
+    },
+    {
+     "start": 1.52,
+     "end": 2.04,
+     "text": "decent,"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "and"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "first"
+    },
+    {
+     "start": 2.64,
+     "end": 2.8,
+     "text": "half"
+    },
+    {
+     "start": 2.88,
+     "end": 3.04,
+     "text": "is"
+    },
+    {
+     "start": 3.12,
+     "end": 3.893,
+     "text": "good."
+    },
+    {
+     "start": 3.947,
+     "end": 4,
+     "text": "The"
+    },
+    {
+     "start": 4.12,
+     "end": 4.24,
+     "text": "best"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "it"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "has"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "to"
+    },
+    {
+     "start": 4.8,
+     "end": 5.12,
+     "text": "offer"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "is"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "the"
+    },
+    {
+     "start": 5.52,
+     "end": 5.92,
+     "text": "Avengers"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "just"
+    },
+    {
+     "start": 6.28,
+     "end": 6.64,
+     "text": "talking"
+    },
+    {
+     "start": 6.72,
+     "end": 7.04,
+     "text": "together"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "at"
+    },
+    {
+     "start": 7.28,
+     "end": 7.52,
+     "text": "Stark"
+    },
+    {
+     "start": 7.6,
+     "end": 8.347,
+     "text": "Tower."
+    },
+    {
+     "start": 8.373,
+     "end": 8.4,
+     "text": "But"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "that"
+    },
+    {
+     "start": 8.84,
+     "end": 9.28,
+     "text": "momentum"
+    },
+    {
+     "start": 9.4,
+     "end": 9.6,
+     "text": "doesn't"
+    },
+    {
+     "start": 9.68,
+     "end": 9.92,
+     "text": "carry"
+    },
+    {
+     "start": 10,
+     "end": 10.68,
+     "text": "through."
+    },
+    {
+     "start": 10.72,
+     "end": 10.88,
+     "text": "And"
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "one"
+    },
+    {
+     "start": 11.12,
+     "end": 11.2,
+     "text": "more"
+    },
+    {
+     "start": 11.28,
+     "end": 11.44,
+     "text": "plus"
+    },
+    {
+     "start": 11.52,
+     "end": 11.6,
+     "text": "for"
+    },
+    {
+     "start": 11.68,
+     "end": 12.28,
+     "text": "me:"
+    },
+    {
+     "start": 12.32,
+     "end": 12.64,
+     "text": "Andy"
+    },
+    {
+     "start": 12.72,
+     "end": 13.12,
+     "text": "Serkis"
+    },
+    {
+     "start": 13.2,
+     "end": 13.44,
+     "text": "as"
+    },
+    {
+     "start": 13.48,
+     "end": 13.92,
+     "text": "Ulysses"
+    },
+    {
+     "start": 14,
+     "end": 14.68,
+     "text": "Klaue."
+    },
+    {
+     "start": 14.72,
+     "end": 15.6,
+     "text": "Absolutely"
+    },
+    {
+     "start": 15.68,
+     "end": 16.6,
+     "text": "wild."
+    },
+    {
+     "start": 16.64,
+     "end": 16.8,
+     "text": "My"
+    },
+    {
+     "start": 17.12,
+     "end": 17.48,
+     "text": "score:"
+    },
+    {
+     "start": 17.52,
+     "end": 17.76,
+     "text": "six"
+    },
+    {
+     "start": 17.84,
+     "end": 17.92,
+     "text": "out"
+    },
+    {
+     "start": 18,
+     "end": 18.08,
+     "text": "of"
+    },
+    {
+     "start": 18.16,
+     "end": 18.88,
+     "text": "ten."
+    }
+   ]
+  },
+  {
+   "start": 590.48,
+   "duration": 12.83,
+   "voice": "series/avengers-age-of-ultron/voice/0c9cd0d0dc4a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Fans"
+    },
+    {
+     "start": 0.4,
+     "end": 0.6,
+     "text": "showed"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "up"
+    },
+    {
+     "start": 0.88,
+     "end": 1.813,
+     "text": "anyway."
+    },
+    {
+     "start": 1.867,
+     "end": 1.92,
+     "text": "It"
+    },
+    {
+     "start": 2.04,
+     "end": 2.16,
+     "text": "made"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "more"
+    },
+    {
+     "start": 2.44,
+     "end": 2.56,
+     "text": "than"
+    },
+    {
+     "start": 2.64,
+     "end": 2.8,
+     "text": "one"
+    },
+    {
+     "start": 2.88,
+     "end": 3.12,
+     "text": "point"
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "four"
+    },
+    {
+     "start": 3.52,
+     "end": 3.84,
+     "text": "billion"
+    },
+    {
+     "start": 3.92,
+     "end": 4.24,
+     "text": "dollars"
+    },
+    {
+     "start": 4.32,
+     "end": 5.24,
+     "text": "worldwide,"
+    },
+    {
+     "start": 5.28,
+     "end": 5.44,
+     "text": "the"
+    },
+    {
+     "start": 5.52,
+     "end": 5.84,
+     "text": "fifth"
+    },
+    {
+     "start": 5.88,
+     "end": 6.16,
+     "text": "biggest"
+    },
+    {
+     "start": 6.24,
+     "end": 6.4,
+     "text": "film"
+    },
+    {
+     "start": 6.48,
+     "end": 6.64,
+     "text": "of"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "all"
+    },
+    {
+     "start": 6.96,
+     "end": 7.2,
+     "text": "time"
+    },
+    {
+     "start": 7.32,
+     "end": 7.44,
+     "text": "back"
+    },
+    {
+     "start": 7.72,
+     "end": 8.027,
+     "text": "then,"
+    },
+    {
+     "start": 8.053,
+     "end": 8.08,
+     "text": "with"
+    },
+    {
+     "start": 8.32,
+     "end": 8.347,
+     "text": "a"
+    },
+    {
+     "start": 8.373,
+     "end": 8.64,
+     "text": "hundred"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "and"
+    },
+    {
+     "start": 8.88,
+     "end": 9.44,
+     "text": "ninety-one"
+    },
+    {
+     "start": 9.64,
+     "end": 9.84,
+     "text": "million"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "in"
+    },
+    {
+     "start": 10.12,
+     "end": 10.24,
+     "text": "its"
+    },
+    {
+     "start": 10.36,
+     "end": 10.48,
+     "text": "North"
+    },
+    {
+     "start": 10.72,
+     "end": 10.96,
+     "text": "American"
+    },
+    {
+     "start": 11.04,
+     "end": 11.36,
+     "text": "opening"
+    },
+    {
+     "start": 11.48,
+     "end": 12.56,
+     "text": "weekend."
+    }
+   ]
+  },
+  {
+   "start": 603.3100000000001,
+   "duration": 3.95,
+   "voice": "series/avengers-age-of-ultron/voice/663d5717cf98.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "In"
+    },
+    {
+     "start": 0.12,
+     "end": 0.16,
+     "text": "the"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "middle"
+    },
+    {
+     "start": 0.44,
+     "end": 0.48,
+     "text": "of"
+    },
+    {
+     "start": 0.56,
+     "end": 0.64,
+     "text": "the"
+    },
+    {
+     "start": 0.92,
+     "end": 1.44,
+     "text": "credits,"
+    },
+    {
+     "start": 1.56,
+     "end": 1.92,
+     "text": "Thanos"
+    },
+    {
+     "start": 2,
+     "end": 2.4,
+     "text": "finally"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "makes"
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "a"
+    },
+    {
+     "start": 3.2,
+     "end": 3.68,
+     "text": "move."
+    }
+   ]
+  },
+  {
+   "start": 607.2600000000001,
+   "duration": 5.800000000000182
+  },
+  {
+   "start": 613.0600000000003,
+   "duration": 7.71,
+   "voice": "series/avengers-age-of-ultron/voice/21ecca8eded7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "That's"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "Josh"
+    },
+    {
+     "start": 0.72,
+     "end": 1.44,
+     "text": "Brolin,"
+    },
+    {
+     "start": 1.52,
+     "end": 2.693,
+     "text": "uncredited."
+    },
+    {
+     "start": 2.747,
+     "end": 2.8,
+     "text": "And"
+    },
+    {
+     "start": 2.84,
+     "end": 2.88,
+     "text": "for"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "the"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "next"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "two"
+    },
+    {
+     "start": 3.68,
+     "end": 4.08,
+     "text": "Avengers"
+    },
+    {
+     "start": 4.4,
+     "end": 4.76,
+     "text": "films,"
+    },
+    {
+     "start": 4.8,
+     "end": 5.12,
+     "text": "Marvel"
+    },
+    {
+     "start": 5.16,
+     "end": 5.44,
+     "text": "handed"
+    },
+    {
+     "start": 5.48,
+     "end": 5.52,
+     "text": "the"
+    },
+    {
+     "start": 5.6,
+     "end": 5.84,
+     "text": "keys"
+    },
+    {
+     "start": 5.92,
+     "end": 6,
+     "text": "to"
+    },
+    {
+     "start": 6.04,
+     "end": 6.08,
+     "text": "the"
+    },
+    {
+     "start": 6.16,
+     "end": 6.48,
+     "text": "Russo"
+    },
+    {
+     "start": 6.56,
+     "end": 7.44,
+     "text": "brothers."
+    }
+   ]
+  },
+  {
+   "start": 620.7700000000003,
+   "duration": 13.23,
+   "voice": "series/avengers-age-of-ultron/voice/ae32dc20c4d1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Ultron"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "never"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "really"
+    },
+    {
+     "start": 1.28,
+     "end": 1.48,
+     "text": "left,"
+    },
+    {
+     "start": 1.52,
+     "end": 2.32,
+     "text": "either."
+    },
+    {
+     "start": 2.4,
+     "end": 2.64,
+     "text": "James"
+    },
+    {
+     "start": 2.72,
+     "end": 3.12,
+     "text": "Spader"
+    },
+    {
+     "start": 3.24,
+     "end": 3.36,
+     "text": "came"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "back"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "as"
+    },
+    {
+     "start": 3.76,
+     "end": 4.08,
+     "text": "Ultron"
+    },
+    {
+     "start": 4.12,
+     "end": 4.16,
+     "text": "in"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "the"
+    },
+    {
+     "start": 4.4,
+     "end": 4.8,
+     "text": "series"
+    },
+    {
+     "start": 5,
+     "end": 5.8,
+     "text": "VisionQuest,"
+    },
+    {
+     "start": 5.84,
+     "end": 6.24,
+     "text": "opposite"
+    },
+    {
+     "start": 6.36,
+     "end": 6.48,
+     "text": "Paul"
+    },
+    {
+     "start": 6.52,
+     "end": 6.96,
+     "text": "Bettany's"
+    },
+    {
+     "start": 7.04,
+     "end": 7.88,
+     "text": "Vision."
+    },
+    {
+     "start": 7.92,
+     "end": 8.08,
+     "text": "Its"
+    },
+    {
+     "start": 8.16,
+     "end": 8.64,
+     "text": "creator"
+    },
+    {
+     "start": 8.76,
+     "end": 8.88,
+     "text": "called"
+    },
+    {
+     "start": 9,
+     "end": 9.12,
+     "text": "that"
+    },
+    {
+     "start": 9.2,
+     "end": 9.44,
+     "text": "last"
+    },
+    {
+     "start": 9.52,
+     "end": 9.68,
+     "text": "talk"
+    },
+    {
+     "start": 9.76,
+     "end": 9.8,
+     "text": "in"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "the"
+    },
+    {
+     "start": 10,
+     "end": 10.48,
+     "text": "forest"
+    },
+    {
+     "start": 10.56,
+     "end": 10.72,
+     "text": "the"
+    },
+    {
+     "start": 10.88,
+     "end": 11.2,
+     "text": "launching"
+    },
+    {
+     "start": 11.28,
+     "end": 11.52,
+     "text": "point"
+    },
+    {
+     "start": 11.56,
+     "end": 11.6,
+     "text": "for"
+    },
+    {
+     "start": 11.68,
+     "end": 11.76,
+     "text": "the"
+    },
+    {
+     "start": 11.92,
+     "end": 12.08,
+     "text": "whole"
+    },
+    {
+     "start": 12.16,
+     "end": 12.96,
+     "text": "show."
+    }
+   ]
+  },
+  {
+   "start": 634.0000000000003,
+   "duration": 13.87,
+   "voice": "series/avengers-age-of-ultron/voice/7be69ce67d98.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.32,
+     "end": 0.52,
+     "text": "man"
+    },
+    {
+     "start": 0.56,
+     "end": 0.64,
+     "text": "who"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "built"
+    },
+    {
+     "start": 1.04,
+     "end": 1.88,
+     "text": "Ultron?"
+    },
+    {
+     "start": 1.92,
+     "end": 2.2,
+     "text": "Robert"
+    },
+    {
+     "start": 2.24,
+     "end": 2.56,
+     "text": "Downey"
+    },
+    {
+     "start": 2.6,
+     "end": 3,
+     "text": "Junior"
+    },
+    {
+     "start": 3.04,
+     "end": 3.26,
+     "text": "is"
+    },
+    {
+     "start": 3.28,
+     "end": 3.48,
+     "text": "back"
+    },
+    {
+     "start": 3.52,
+     "end": 3.64,
+     "text": "for"
+    },
+    {
+     "start": 3.68,
+     "end": 4.213,
+     "text": "Avengers:"
+    },
+    {
+     "start": 4.24,
+     "end": 5,
+     "text": "Doomsday,"
+    },
+    {
+     "start": 5.04,
+     "end": 5.18,
+     "text": "as"
+    },
+    {
+     "start": 5.2,
+     "end": 5.52,
+     "text": "Doctor"
+    },
+    {
+     "start": 5.6,
+     "end": 6.28,
+     "text": "Doom."
+    },
+    {
+     "start": 6.32,
+     "end": 6.8,
+     "text": "Elizabeth"
+    },
+    {
+     "start": 6.88,
+     "end": 7.28,
+     "text": "Olsen"
+    },
+    {
+     "start": 7.36,
+     "end": 7.5,
+     "text": "is"
+    },
+    {
+     "start": 7.52,
+     "end": 7.96,
+     "text": "expected"
+    },
+    {
+     "start": 8,
+     "end": 8.144,
+     "text": "to"
+    },
+    {
+     "start": 8.176,
+     "end": 8.52,
+     "text": "return"
+    },
+    {
+     "start": 8.56,
+     "end": 8.78,
+     "text": "as"
+    },
+    {
+     "start": 8.8,
+     "end": 9.46,
+     "text": "Wanda,"
+    },
+    {
+     "start": 9.48,
+     "end": 9.56,
+     "text": "and"
+    },
+    {
+     "start": 9.6,
+     "end": 9.64,
+     "text": "the"
+    },
+    {
+     "start": 9.68,
+     "end": 10.24,
+     "text": "Russos"
+    },
+    {
+     "start": 10.28,
+     "end": 10.48,
+     "text": "say"
+    },
+    {
+     "start": 10.56,
+     "end": 10.8,
+     "text": "Bruce"
+    },
+    {
+     "start": 10.88,
+     "end": 11.36,
+     "text": "Banner"
+    },
+    {
+     "start": 11.38,
+     "end": 11.44,
+     "text": "is"
+    },
+    {
+     "start": 11.52,
+     "end": 11.68,
+     "text": "part"
+    },
+    {
+     "start": 11.72,
+     "end": 11.813,
+     "text": "of"
+    },
+    {
+     "start": 11.867,
+     "end": 12.027,
+     "text": "the"
+    },
+    {
+     "start": 12.053,
+     "end": 12.32,
+     "text": "story"
+    },
+    {
+     "start": 12.4,
+     "end": 12.76,
+     "text": "around"
+    },
+    {
+     "start": 12.8,
+     "end": 13.6,
+     "text": "Doom."
+    }
+   ]
+  },
+  {
+   "start": 647.8700000000003,
+   "duration": 8.83,
+   "voice": "series/avengers-age-of-ultron/voice/eaa561f30803.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.36,
+     "text": "Next"
+    },
+    {
+     "start": 0.4,
+     "end": 0.92,
+     "text": "up,"
+    },
+    {
+     "start": 0.96,
+     "end": 1.32,
+     "text": "Guardians"
+    },
+    {
+     "start": 1.36,
+     "end": 1.467,
+     "text": "of"
+    },
+    {
+     "start": 1.493,
+     "end": 1.68,
+     "text": "the"
+    },
+    {
+     "start": 1.733,
+     "end": 2.68,
+     "text": "Galaxy."
+    },
+    {
+     "start": 2.72,
+     "end": 3.467,
+     "text": "Meanwhile,"
+    },
+    {
+     "start": 3.493,
+     "end": 3.6,
+     "text": "in"
+    },
+    {
+     "start": 3.68,
+     "end": 4.427,
+     "text": "space,"
+    },
+    {
+     "start": 4.453,
+     "end": 4.6,
+     "text": "there's"
+    },
+    {
+     "start": 4.64,
+     "end": 4.68,
+     "text": "a"
+    },
+    {
+     "start": 4.72,
+     "end": 5.573,
+     "text": "raccoon,"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "a"
+    },
+    {
+     "start": 5.76,
+     "end": 6.44,
+     "text": "tree,"
+    },
+    {
+     "start": 6.48,
+     "end": 6.613,
+     "text": "and"
+    },
+    {
+     "start": 6.667,
+     "end": 7.24,
+     "text": "another"
+    },
+    {
+     "start": 7.24,
+     "end": 7.6,
+     "text": "Infinity"
+    },
+    {
+     "start": 7.68,
+     "end": 8.56,
+     "text": "Stone."
+    }
+   ]
+  },
+  {
+   "start": 656.7000000000004,
+   "duration": 8.43,
+   "voice": "series/avengers-age-of-ultron/voice/f9bf50e599ac.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "you"
+    },
+    {
+     "start": 0.36,
+     "end": 0.48,
+     "text": "liked"
+    },
+    {
+     "start": 0.6,
+     "end": 0.72,
+     "text": "this"
+    },
+    {
+     "start": 0.8,
+     "end": 1.28,
+     "text": "one,"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "hit"
+    },
+    {
+     "start": 1.52,
+     "end": 2.24,
+     "text": "like,"
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "share"
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "it"
+    },
+    {
+     "start": 2.68,
+     "end": 2.72,
+     "text": "with"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "the"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "friend"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "who"
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "still"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "thinks"
+    },
+    {
+     "start": 4.12,
+     "end": 4.16,
+     "text": "they"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "can"
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "lift"
+    },
+    {
+     "start": 4.6,
+     "end": 4.64,
+     "text": "the"
+    },
+    {
+     "start": 4.72,
+     "end": 5.44,
+     "text": "hammer,"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "and"
+    },
+    {
+     "start": 5.68,
+     "end": 6.72,
+     "text": "subscribe."
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "See"
+    },
+    {
+     "start": 6.92,
+     "end": 6.96,
+     "text": "you"
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "on"
+    },
+    {
+     "start": 7.16,
+     "end": 7.2,
+     "text": "the"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "next"
+    },
+    {
+     "start": 7.44,
+     "end": 8.16,
+     "text": "stop."
+    }
+   ]
+  },
+  {
+   "start": 665.1300000000003,
+   "duration": 20
+  }
+ ],
+ "total": 685.1300000000003
+}

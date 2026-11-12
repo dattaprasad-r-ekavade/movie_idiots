@@ -1,0 +1,6151 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 5.299999999999272
+  },
+  {
+   "start": 5.299999999999272,
+   "duration": 8.35,
+   "voice": "series/incredible-hulk/voice/5bbaf8be0bfc.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "When"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.32,
+     "end": 0.72,
+     "text": "director"
+    },
+    {
+     "start": 0.8,
+     "end": 1.08,
+     "text": "watched"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "that"
+    },
+    {
+     "start": 1.36,
+     "end": 1.68,
+     "text": "moment"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "with"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "an"
+    },
+    {
+     "start": 2.08,
+     "end": 2.88,
+     "text": "audience,"
+    },
+    {
+     "start": 2.92,
+     "end": 2.96,
+     "text": "the"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "line"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "got"
+    },
+    {
+     "start": 3.68,
+     "end": 4.72,
+     "text": "cheers."
+    },
+    {
+     "start": 4.76,
+     "end": 4.8,
+     "text": "And"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "it"
+    },
+    {
+     "start": 5.04,
+     "end": 5.2,
+     "text": "came"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "from"
+    },
+    {
+     "start": 5.4,
+     "end": 5.44,
+     "text": "the"
+    },
+    {
+     "start": 5.52,
+     "end": 5.84,
+     "text": "Marvel"
+    },
+    {
+     "start": 5.92,
+     "end": 6.24,
+     "text": "movie"
+    },
+    {
+     "start": 6.48,
+     "end": 6.72,
+     "text": "almost"
+    },
+    {
+     "start": 6.8,
+     "end": 7.28,
+     "text": "everyone"
+    },
+    {
+     "start": 7.36,
+     "end": 8,
+     "text": "forgets."
+    }
+   ]
+  },
+  {
+   "start": 13.649999999999272,
+   "duration": 11.469999999999999,
+   "voice": "series/incredible-hulk/voice/546429d4aa45.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Think"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "about"
+    },
+    {
+     "start": 0.56,
+     "end": 1.2,
+     "text": "it."
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "A"
+    },
+    {
+     "start": 1.44,
+     "end": 2,
+     "text": "reboot"
+    },
+    {
+     "start": 2.08,
+     "end": 2.4,
+     "text": "just"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "five"
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "years"
+    },
+    {
+     "start": 3.12,
+     "end": 3.36,
+     "text": "after"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "the"
+    },
+    {
+     "start": 3.68,
+     "end": 3.84,
+     "text": "last"
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "Hulk"
+    },
+    {
+     "start": 4.24,
+     "end": 5,
+     "text": "movie."
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "A"
+    },
+    {
+     "start": 5.2,
+     "end": 5.52,
+     "text": "star"
+    },
+    {
+     "start": 5.6,
+     "end": 5.76,
+     "text": "who"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "kept"
+    },
+    {
+     "start": 6.16,
+     "end": 6.64,
+     "text": "rewriting"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "the"
+    },
+    {
+     "start": 6.88,
+     "end": 7.12,
+     "text": "script"
+    },
+    {
+     "start": 7.24,
+     "end": 8.12,
+     "text": "himself."
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "And"
+    },
+    {
+     "start": 8.4,
+     "end": 8.44,
+     "text": "a"
+    },
+    {
+     "start": 8.48,
+     "end": 8.72,
+     "text": "fight"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "over"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "the"
+    },
+    {
+     "start": 9.32,
+     "end": 9.52,
+     "text": "final"
+    },
+    {
+     "start": 9.64,
+     "end": 9.76,
+     "text": "cut"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "that"
+    },
+    {
+     "start": 10,
+     "end": 10.24,
+     "text": "went"
+    },
+    {
+     "start": 10.68,
+     "end": 11.2,
+     "text": "public."
+    }
+   ]
+  },
+  {
+   "start": 25.119999999999273,
+   "duration": 6.1899999999999995,
+   "voice": "series/incredible-hulk/voice/0dc07a014ee1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "So"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "what"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "really"
+    },
+    {
+     "start": 1.04,
+     "end": 1.36,
+     "text": "happened"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "with"
+    },
+    {
+     "start": 1.56,
+     "end": 1.6,
+     "text": "The"
+    },
+    {
+     "start": 1.68,
+     "end": 2.16,
+     "text": "Incredible"
+    },
+    {
+     "start": 2.24,
+     "end": 3.12,
+     "text": "Hulk?"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "Grab"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "your"
+    },
+    {
+     "start": 3.64,
+     "end": 4.36,
+     "text": "popcorn."
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "We"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "are"
+    },
+    {
+     "start": 4.88,
+     "end": 5.04,
+     "text": "going"
+    },
+    {
+     "start": 5.44,
+     "end": 5.92,
+     "text": "back."
+    }
+   ]
+  },
+  {
+   "start": 31.30999999999927,
+   "duration": 2.27,
+   "voice": "series/incredible-hulk/voice/0977951f14b7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 0.8,
+     "text": "Incredible"
+    },
+    {
+     "start": 0.96,
+     "end": 1.92,
+     "text": "Hulk."
+    }
+   ]
+  },
+  {
+   "start": 33.57999999999927,
+   "duration": 16.67,
+   "voice": "series/incredible-hulk/voice/f733937e1997.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "Hulk"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "first"
+    },
+    {
+     "start": 0.96,
+     "end": 1.36,
+     "text": "smashed"
+    },
+    {
+     "start": 1.48,
+     "end": 1.6,
+     "text": "onto"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "comic"
+    },
+    {
+     "start": 2,
+     "end": 2.32,
+     "text": "pages"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "in"
+    },
+    {
+     "start": 2.56,
+     "end": 4.12,
+     "text": "1962,"
+    },
+    {
+     "start": 4.16,
+     "end": 4.56,
+     "text": "created"
+    },
+    {
+     "start": 4.68,
+     "end": 4.8,
+     "text": "by"
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "Stan"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "Lee"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "and"
+    },
+    {
+     "start": 5.8,
+     "end": 5.92,
+     "text": "Jack"
+    },
+    {
+     "start": 6,
+     "end": 7.04,
+     "text": "Kirby."
+    },
+    {
+     "start": 7.2,
+     "end": 7.36,
+     "text": "Then"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "in"
+    },
+    {
+     "start": 7.56,
+     "end": 7.6,
+     "text": "the"
+    },
+    {
+     "start": 7.72,
+     "end": 7.84,
+     "text": "late"
+    },
+    {
+     "start": 7.92,
+     "end": 8.76,
+     "text": "seventies,"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "Bill"
+    },
+    {
+     "start": 9.04,
+     "end": 9.52,
+     "text": "Bixby"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "and"
+    },
+    {
+     "start": 9.76,
+     "end": 9.92,
+     "text": "Lou"
+    },
+    {
+     "start": 10,
+     "end": 10.56,
+     "text": "Ferrigno"
+    },
+    {
+     "start": 10.64,
+     "end": 10.72,
+     "text": "made"
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "him"
+    },
+    {
+     "start": 11.04,
+     "end": 11.08,
+     "text": "a"
+    },
+    {
+     "start": 11.12,
+     "end": 11.52,
+     "text": "TV"
+    },
+    {
+     "start": 11.6,
+     "end": 12.52,
+     "text": "star."
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "A"
+    },
+    {
+     "start": 12.72,
+     "end": 13.04,
+     "text": "lonely"
+    },
+    {
+     "start": 13.12,
+     "end": 13.28,
+     "text": "man"
+    },
+    {
+     "start": 13.36,
+     "end": 13.44,
+     "text": "on"
+    },
+    {
+     "start": 13.52,
+     "end": 13.6,
+     "text": "the"
+    },
+    {
+     "start": 13.84,
+     "end": 14.12,
+     "text": "run,"
+    },
+    {
+     "start": 14.16,
+     "end": 14.64,
+     "text": "drifting"
+    },
+    {
+     "start": 14.76,
+     "end": 14.88,
+     "text": "from"
+    },
+    {
+     "start": 15,
+     "end": 15.12,
+     "text": "town"
+    },
+    {
+     "start": 15.2,
+     "end": 15.28,
+     "text": "to"
+    },
+    {
+     "start": 15.36,
+     "end": 16.4,
+     "text": "town."
+    }
+   ]
+  },
+  {
+   "start": 50.249999999999275,
+   "duration": 10.35,
+   "voice": "series/incredible-hulk/voice/a84989012ab2.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "In"
+    },
+    {
+     "start": 0.2,
+     "end": 1.32,
+     "text": "2003,"
+    },
+    {
+     "start": 1.36,
+     "end": 1.92,
+     "text": "Universal"
+    },
+    {
+     "start": 1.96,
+     "end": 2.16,
+     "text": "tried"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "a"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "big-screen"
+    },
+    {
+     "start": 3.24,
+     "end": 3.64,
+     "text": "version,"
+    },
+    {
+     "start": 3.68,
+     "end": 3.84,
+     "text": "Ang"
+    },
+    {
+     "start": 3.92,
+     "end": 4.24,
+     "text": "Lee's"
+    },
+    {
+     "start": 4.32,
+     "end": 5.16,
+     "text": "Hulk."
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "It"
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "was"
+    },
+    {
+     "start": 5.64,
+     "end": 6.08,
+     "text": "moody"
+    },
+    {
+     "start": 6.2,
+     "end": 6.32,
+     "text": "and"
+    },
+    {
+     "start": 6.48,
+     "end": 7.16,
+     "text": "thoughtful,"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "and"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "it"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "did"
+    },
+    {
+     "start": 7.68,
+     "end": 7.92,
+     "text": "not"
+    },
+    {
+     "start": 8.04,
+     "end": 8.16,
+     "text": "land"
+    },
+    {
+     "start": 8.2,
+     "end": 8.24,
+     "text": "the"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "way"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "the"
+    },
+    {
+     "start": 8.64,
+     "end": 9.04,
+     "text": "studio"
+    },
+    {
+     "start": 9.12,
+     "end": 10.08,
+     "text": "hoped."
+    }
+   ]
+  },
+  {
+   "start": 60.59999999999928,
+   "duration": 10.83,
+   "voice": "series/incredible-hulk/voice/327ab5967a59.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Universal"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "then"
+    },
+    {
+     "start": 1,
+     "end": 1.2,
+     "text": "missed"
+    },
+    {
+     "start": 1.32,
+     "end": 1.44,
+     "text": "its"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "deadline"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "to"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "start"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "a"
+    },
+    {
+     "start": 2.64,
+     "end": 3.4,
+     "text": "sequel."
+    },
+    {
+     "start": 3.44,
+     "end": 3.76,
+     "text": "So"
+    },
+    {
+     "start": 3.84,
+     "end": 4.16,
+     "text": "Marvel"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "took"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "the"
+    },
+    {
+     "start": 4.52,
+     "end": 4.8,
+     "text": "Hulk"
+    },
+    {
+     "start": 5.08,
+     "end": 5.413,
+     "text": "back,"
+    },
+    {
+     "start": 5.467,
+     "end": 5.52,
+     "text": "and"
+    },
+    {
+     "start": 5.64,
+     "end": 5.92,
+     "text": "decided"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "to"
+    },
+    {
+     "start": 6.16,
+     "end": 6.32,
+     "text": "pay"
+    },
+    {
+     "start": 6.36,
+     "end": 6.4,
+     "text": "for"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "the"
+    },
+    {
+     "start": 6.68,
+     "end": 6.8,
+     "text": "movie"
+    },
+    {
+     "start": 6.88,
+     "end": 7.72,
+     "text": "itself,"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "with"
+    },
+    {
+     "start": 7.92,
+     "end": 8.48,
+     "text": "Universal"
+    },
+    {
+     "start": 8.56,
+     "end": 8.8,
+     "text": "still"
+    },
+    {
+     "start": 8.88,
+     "end": 9.2,
+     "text": "releasing"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "it"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "in"
+    },
+    {
+     "start": 9.6,
+     "end": 10.56,
+     "text": "cinemas."
+    }
+   ]
+  },
+  {
+   "start": 71.42999999999928,
+   "duration": 13.469999999999999,
+   "voice": "series/incredible-hulk/voice/4cea904ec558.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "And"
+    },
+    {
+     "start": 0.36,
+     "end": 0.56,
+     "text": "here's"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "the"
+    },
+    {
+     "start": 0.8,
+     "end": 1.84,
+     "text": "twist."
+    },
+    {
+     "start": 2,
+     "end": 2.16,
+     "text": "Marvel"
+    },
+    {
+     "start": 2.24,
+     "end": 2.4,
+     "text": "did"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "not"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "want"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "to"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "tell"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "the"
+    },
+    {
+     "start": 3.44,
+     "end": 3.76,
+     "text": "origin"
+    },
+    {
+     "start": 3.84,
+     "end": 4.16,
+     "text": "story"
+    },
+    {
+     "start": 4.64,
+     "end": 5.227,
+     "text": "again."
+    },
+    {
+     "start": 5.333,
+     "end": 5.44,
+     "text": "Kevin"
+    },
+    {
+     "start": 5.48,
+     "end": 5.76,
+     "text": "Feige"
+    },
+    {
+     "start": 5.84,
+     "end": 6.16,
+     "text": "said"
+    },
+    {
+     "start": 6.24,
+     "end": 6.8,
+     "text": "audiences"
+    },
+    {
+     "start": 6.88,
+     "end": 7.28,
+     "text": "already"
+    },
+    {
+     "start": 7.333,
+     "end": 7.44,
+     "text": "knew"
+    },
+    {
+     "start": 7.52,
+     "end": 8.2,
+     "text": "it."
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "So"
+    },
+    {
+     "start": 8.36,
+     "end": 8.4,
+     "text": "the"
+    },
+    {
+     "start": 8.48,
+     "end": 8.8,
+     "text": "movie"
+    },
+    {
+     "start": 8.88,
+     "end": 9.28,
+     "text": "squeezes"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "it"
+    },
+    {
+     "start": 9.52,
+     "end": 9.76,
+     "text": "into"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "the"
+    },
+    {
+     "start": 10,
+     "end": 10.32,
+     "text": "opening"
+    },
+    {
+     "start": 10.6,
+     "end": 10.933,
+     "text": "credits,"
+    },
+    {
+     "start": 10.987,
+     "end": 11.04,
+     "text": "and"
+    },
+    {
+     "start": 11.16,
+     "end": 11.28,
+     "text": "drops"
+    },
+    {
+     "start": 11.4,
+     "end": 11.52,
+     "text": "you"
+    },
+    {
+     "start": 11.68,
+     "end": 11.92,
+     "text": "straight"
+    },
+    {
+     "start": 12,
+     "end": 12.16,
+     "text": "into"
+    },
+    {
+     "start": 12.64,
+     "end": 13.2,
+     "text": "Brazil."
+    }
+   ]
+  },
+  {
+   "start": 84.89999999999928,
+   "duration": 8.43,
+   "voice": "series/incredible-hulk/voice/9a019c207268.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Director"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "Louis"
+    },
+    {
+     "start": 0.84,
+     "end": 1.44,
+     "text": "Leterrier"
+    },
+    {
+     "start": 1.56,
+     "end": 1.68,
+     "text": "had"
+    },
+    {
+     "start": 1.76,
+     "end": 2.16,
+     "text": "actually"
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "wanted"
+    },
+    {
+     "start": 2.52,
+     "end": 2.56,
+     "text": "to"
+    },
+    {
+     "start": 2.64,
+     "end": 2.88,
+     "text": "make"
+    },
+    {
+     "start": 2.96,
+     "end": 3.2,
+     "text": "Iron"
+    },
+    {
+     "start": 3.6,
+     "end": 4.04,
+     "text": "Man."
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "Jon"
+    },
+    {
+     "start": 4.32,
+     "end": 4.72,
+     "text": "Favreau"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "got"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "that"
+    },
+    {
+     "start": 5.36,
+     "end": 5.707,
+     "text": "one,"
+    },
+    {
+     "start": 5.813,
+     "end": 5.92,
+     "text": "so"
+    },
+    {
+     "start": 6.08,
+     "end": 6.24,
+     "text": "Marvel"
+    },
+    {
+     "start": 6.32,
+     "end": 6.48,
+     "text": "offered"
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "him"
+    },
+    {
+     "start": 6.76,
+     "end": 6.8,
+     "text": "the"
+    },
+    {
+     "start": 6.88,
+     "end": 7.12,
+     "text": "Hulk"
+    },
+    {
+     "start": 7.2,
+     "end": 8.16,
+     "text": "instead."
+    }
+   ]
+  },
+  {
+   "start": 93.32999999999927,
+   "duration": 9.87,
+   "voice": "series/incredible-hulk/voice/37409bd724b9.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "For"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "Bruce"
+    },
+    {
+     "start": 0.68,
+     "end": 1.12,
+     "text": "Banner,"
+    },
+    {
+     "start": 1.32,
+     "end": 1.52,
+     "text": "Marvel"
+    },
+    {
+     "start": 1.64,
+     "end": 2,
+     "text": "landed"
+    },
+    {
+     "start": 2.2,
+     "end": 2.4,
+     "text": "Edward"
+    },
+    {
+     "start": 2.44,
+     "end": 3.12,
+     "text": "Norton,"
+    },
+    {
+     "start": 3.16,
+     "end": 3.2,
+     "text": "the"
+    },
+    {
+     "start": 3.28,
+     "end": 3.52,
+     "text": "star"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "of"
+    },
+    {
+     "start": 3.8,
+     "end": 3.92,
+     "text": "Fight"
+    },
+    {
+     "start": 4,
+     "end": 4.72,
+     "text": "Club."
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "But"
+    },
+    {
+     "start": 4.92,
+     "end": 5.6,
+     "text": "Leterrier's"
+    },
+    {
+     "start": 5.72,
+     "end": 5.84,
+     "text": "first"
+    },
+    {
+     "start": 5.92,
+     "end": 6.24,
+     "text": "choice"
+    },
+    {
+     "start": 6.36,
+     "end": 6.48,
+     "text": "was"
+    },
+    {
+     "start": 6.56,
+     "end": 6.96,
+     "text": "actually"
+    },
+    {
+     "start": 7.08,
+     "end": 7.2,
+     "text": "Mark"
+    },
+    {
+     "start": 7.28,
+     "end": 8.24,
+     "text": "Ruffalo."
+    },
+    {
+     "start": 8.44,
+     "end": 8.64,
+     "text": "Remember"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "that"
+    },
+    {
+     "start": 8.88,
+     "end": 9.52,
+     "text": "name."
+    }
+   ]
+  },
+  {
+   "start": 103.19999999999928,
+   "duration": 15.629999999999999,
+   "voice": "series/incredible-hulk/voice/ce6b8c46bab4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Norton"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "was"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "a"
+    },
+    {
+     "start": 0.88,
+     "end": 1.2,
+     "text": "huge"
+    },
+    {
+     "start": 1.28,
+     "end": 1.52,
+     "text": "Hulk"
+    },
+    {
+     "start": 1.6,
+     "end": 2.187,
+     "text": "fan,"
+    },
+    {
+     "start": 2.213,
+     "end": 2.24,
+     "text": "and"
+    },
+    {
+     "start": 2.36,
+     "end": 2.48,
+     "text": "his"
+    },
+    {
+     "start": 2.56,
+     "end": 2.8,
+     "text": "deal"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "let"
+    },
+    {
+     "start": 3.08,
+     "end": 3.2,
+     "text": "him"
+    },
+    {
+     "start": 3.28,
+     "end": 3.68,
+     "text": "rewrite"
+    },
+    {
+     "start": 3.72,
+     "end": 3.76,
+     "text": "the"
+    },
+    {
+     "start": 3.84,
+     "end": 4.693,
+     "text": "script."
+    },
+    {
+     "start": 4.747,
+     "end": 4.8,
+     "text": "He"
+    },
+    {
+     "start": 4.88,
+     "end": 5.28,
+     "text": "rewrote"
+    },
+    {
+     "start": 5.52,
+     "end": 5.76,
+     "text": "scenes"
+    },
+    {
+     "start": 5.84,
+     "end": 6.16,
+     "text": "every"
+    },
+    {
+     "start": 6.4,
+     "end": 6.693,
+     "text": "day,"
+    },
+    {
+     "start": 6.747,
+     "end": 6.8,
+     "text": "and"
+    },
+    {
+     "start": 6.92,
+     "end": 7.04,
+     "text": "kept"
+    },
+    {
+     "start": 7.12,
+     "end": 7.44,
+     "text": "polishing"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "his"
+    },
+    {
+     "start": 7.88,
+     "end": 8.08,
+     "text": "draft"
+    },
+    {
+     "start": 8.16,
+     "end": 8.56,
+     "text": "halfway"
+    },
+    {
+     "start": 8.68,
+     "end": 8.8,
+     "text": "into"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "the"
+    },
+    {
+     "start": 9.32,
+     "end": 9.72,
+     "text": "shoot."
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "In"
+    },
+    {
+     "start": 9.88,
+     "end": 9.92,
+     "text": "the"
+    },
+    {
+     "start": 10,
+     "end": 10.507,
+     "text": "end,"
+    },
+    {
+     "start": 10.533,
+     "end": 10.56,
+     "text": "the"
+    },
+    {
+     "start": 10.76,
+     "end": 11.04,
+     "text": "writers'"
+    },
+    {
+     "start": 11.16,
+     "end": 11.28,
+     "text": "guild"
+    },
+    {
+     "start": 11.36,
+     "end": 11.52,
+     "text": "gave"
+    },
+    {
+     "start": 11.6,
+     "end": 11.68,
+     "text": "the"
+    },
+    {
+     "start": 11.88,
+     "end": 12.08,
+     "text": "credit"
+    },
+    {
+     "start": 12.16,
+     "end": 12.4,
+     "text": "only"
+    },
+    {
+     "start": 12.48,
+     "end": 12.64,
+     "text": "to"
+    },
+    {
+     "start": 12.68,
+     "end": 12.96,
+     "text": "Zak"
+    },
+    {
+     "start": 13.24,
+     "end": 13.547,
+     "text": "Penn,"
+    },
+    {
+     "start": 13.573,
+     "end": 13.6,
+     "text": "who"
+    },
+    {
+     "start": 13.68,
+     "end": 13.84,
+     "text": "wrote"
+    },
+    {
+     "start": 13.92,
+     "end": 14,
+     "text": "the"
+    },
+    {
+     "start": 14.08,
+     "end": 14.32,
+     "text": "earlier"
+    },
+    {
+     "start": 14.4,
+     "end": 15.36,
+     "text": "drafts."
+    }
+   ]
+  },
+  {
+   "start": 118.82999999999927,
+   "duration": 10.99,
+   "voice": "series/incredible-hulk/voice/88f8eb8fc2da.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "rest"
+    },
+    {
+     "start": 0.44,
+     "end": 0.48,
+     "text": "of"
+    },
+    {
+     "start": 0.52,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.64,
+     "end": 1.6,
+     "text": "cast?"
+    },
+    {
+     "start": 1.72,
+     "end": 1.84,
+     "text": "Liv"
+    },
+    {
+     "start": 1.92,
+     "end": 2.32,
+     "text": "Tyler"
+    },
+    {
+     "start": 2.44,
+     "end": 2.56,
+     "text": "as"
+    },
+    {
+     "start": 2.64,
+     "end": 3.36,
+     "text": "Betty."
+    },
+    {
+     "start": 3.48,
+     "end": 3.6,
+     "text": "Tim"
+    },
+    {
+     "start": 3.68,
+     "end": 4,
+     "text": "Roth"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "as"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "a"
+    },
+    {
+     "start": 4.4,
+     "end": 4.8,
+     "text": "soldier"
+    },
+    {
+     "start": 4.88,
+     "end": 5.28,
+     "text": "hungry"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "for"
+    },
+    {
+     "start": 5.52,
+     "end": 6.293,
+     "text": "power."
+    },
+    {
+     "start": 6.347,
+     "end": 6.4,
+     "text": "And"
+    },
+    {
+     "start": 6.48,
+     "end": 6.8,
+     "text": "William"
+    },
+    {
+     "start": 6.84,
+     "end": 7.12,
+     "text": "Hurt"
+    },
+    {
+     "start": 7.2,
+     "end": 7.36,
+     "text": "as"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "General"
+    },
+    {
+     "start": 7.76,
+     "end": 8.453,
+     "text": "Ross,"
+    },
+    {
+     "start": 8.507,
+     "end": 8.56,
+     "text": "the"
+    },
+    {
+     "start": 8.68,
+     "end": 8.8,
+     "text": "man"
+    },
+    {
+     "start": 8.88,
+     "end": 9.2,
+     "text": "behind"
+    },
+    {
+     "start": 9.32,
+     "end": 9.44,
+     "text": "this"
+    },
+    {
+     "start": 9.6,
+     "end": 9.76,
+     "text": "whole"
+    },
+    {
+     "start": 10.2,
+     "end": 10.72,
+     "text": "mess."
+    }
+   ]
+  },
+  {
+   "start": 129.81999999999928,
+   "duration": 13.07,
+   "voice": "series/incredible-hulk/voice/41cffba0a811.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Here"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "is"
+    },
+    {
+     "start": 0.36,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.56,
+     "end": 1.28,
+     "text": "story,"
+    },
+    {
+     "start": 1.52,
+     "end": 2.24,
+     "text": "fast."
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "Bruce"
+    },
+    {
+     "start": 2.72,
+     "end": 2.88,
+     "text": "Banner"
+    },
+    {
+     "start": 2.96,
+     "end": 3.12,
+     "text": "is"
+    },
+    {
+     "start": 3.16,
+     "end": 3.44,
+     "text": "hiding"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "in"
+    },
+    {
+     "start": 3.68,
+     "end": 4.24,
+     "text": "Rio,"
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "working"
+    },
+    {
+     "start": 4.6,
+     "end": 4.64,
+     "text": "in"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "a"
+    },
+    {
+     "start": 4.84,
+     "end": 5.2,
+     "text": "bottling"
+    },
+    {
+     "start": 5.4,
+     "end": 5.64,
+     "text": "plant,"
+    },
+    {
+     "start": 5.68,
+     "end": 5.84,
+     "text": "and"
+    },
+    {
+     "start": 6,
+     "end": 6.16,
+     "text": "training"
+    },
+    {
+     "start": 6.28,
+     "end": 6.64,
+     "text": "himself"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "to"
+    },
+    {
+     "start": 6.88,
+     "end": 7.12,
+     "text": "stay"
+    },
+    {
+     "start": 7.28,
+     "end": 7.96,
+     "text": "calm."
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "Because"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "if"
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "his"
+    },
+    {
+     "start": 8.56,
+     "end": 8.72,
+     "text": "heart"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "rate"
+    },
+    {
+     "start": 9.04,
+     "end": 9.2,
+     "text": "goes"
+    },
+    {
+     "start": 9.28,
+     "end": 9.52,
+     "text": "over"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "two"
+    },
+    {
+     "start": 9.76,
+     "end": 10,
+     "text": "hundred"
+    },
+    {
+     "start": 10.08,
+     "end": 10.32,
+     "text": "beats"
+    },
+    {
+     "start": 10.36,
+     "end": 10.4,
+     "text": "a"
+    },
+    {
+     "start": 10.48,
+     "end": 11.08,
+     "text": "minute,"
+    },
+    {
+     "start": 11.12,
+     "end": 11.28,
+     "text": "the"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "big"
+    },
+    {
+     "start": 11.52,
+     "end": 11.76,
+     "text": "guy"
+    },
+    {
+     "start": 11.88,
+     "end": 12,
+     "text": "comes"
+    },
+    {
+     "start": 12.08,
+     "end": 12.8,
+     "text": "out."
+    }
+   ]
+  },
+  {
+   "start": 142.88999999999928,
+   "duration": 3.1000000000000227
+  },
+  {
+   "start": 145.9899999999993,
+   "duration": 5.71,
+   "voice": "series/incredible-hulk/voice/e8dd88ea89ce.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "He's"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "been"
+    },
+    {
+     "start": 0.52,
+     "end": 0.72,
+     "text": "chatting"
+    },
+    {
+     "start": 0.8,
+     "end": 1.2,
+     "text": "online"
+    },
+    {
+     "start": 1.24,
+     "end": 1.28,
+     "text": "with"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "a"
+    },
+    {
+     "start": 1.48,
+     "end": 1.84,
+     "text": "mystery"
+    },
+    {
+     "start": 1.92,
+     "end": 2.48,
+     "text": "scientist"
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "called"
+    },
+    {
+     "start": 2.8,
+     "end": 3.12,
+     "text": "Mister"
+    },
+    {
+     "start": 3.2,
+     "end": 3.84,
+     "text": "Blue,"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "who"
+    },
+    {
+     "start": 4.12,
+     "end": 4.24,
+     "text": "might"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "have"
+    },
+    {
+     "start": 4.44,
+     "end": 4.48,
+     "text": "a"
+    },
+    {
+     "start": 4.56,
+     "end": 5.44,
+     "text": "cure."
+    }
+   ]
+  },
+  {
+   "start": 151.6999999999993,
+   "duration": 8.11,
+   "voice": "series/incredible-hulk/voice/2bde413e698f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "one"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "drop"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "of"
+    },
+    {
+     "start": 1,
+     "end": 1.12,
+     "text": "his"
+    },
+    {
+     "start": 1.32,
+     "end": 1.52,
+     "text": "blood"
+    },
+    {
+     "start": 1.6,
+     "end": 1.84,
+     "text": "falls"
+    },
+    {
+     "start": 1.96,
+     "end": 2.08,
+     "text": "into"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "a"
+    },
+    {
+     "start": 2.28,
+     "end": 2.56,
+     "text": "soda"
+    },
+    {
+     "start": 2.6,
+     "end": 3.48,
+     "text": "bottle."
+    },
+    {
+     "start": 3.52,
+     "end": 3.84,
+     "text": "Somebody"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "in"
+    },
+    {
+     "start": 4.12,
+     "end": 4.64,
+     "text": "Milwaukee"
+    },
+    {
+     "start": 4.68,
+     "end": 4.96,
+     "text": "drinks"
+    },
+    {
+     "start": 5.04,
+     "end": 5.493,
+     "text": "it,"
+    },
+    {
+     "start": 5.547,
+     "end": 5.6,
+     "text": "and"
+    },
+    {
+     "start": 5.72,
+     "end": 5.84,
+     "text": "that"
+    },
+    {
+     "start": 5.96,
+     "end": 6.48,
+     "text": "somebody"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "is"
+    },
+    {
+     "start": 6.72,
+     "end": 7.04,
+     "text": "Stan"
+    },
+    {
+     "start": 7.12,
+     "end": 7.84,
+     "text": "Lee."
+    }
+   ]
+  },
+  {
+   "start": 159.80999999999932,
+   "duration": 7.39,
+   "voice": "series/incredible-hulk/voice/c6a2dcded06a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "General"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "Ross"
+    },
+    {
+     "start": 0.88,
+     "end": 1.28,
+     "text": "traces"
+    },
+    {
+     "start": 1.32,
+     "end": 1.36,
+     "text": "the"
+    },
+    {
+     "start": 1.44,
+     "end": 1.92,
+     "text": "bottle,"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "and"
+    },
+    {
+     "start": 2.16,
+     "end": 2.4,
+     "text": "sends"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "in"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "a"
+    },
+    {
+     "start": 2.92,
+     "end": 3.12,
+     "text": "special"
+    },
+    {
+     "start": 3.32,
+     "end": 3.52,
+     "text": "forces"
+    },
+    {
+     "start": 3.6,
+     "end": 4.24,
+     "text": "team,"
+    },
+    {
+     "start": 4.32,
+     "end": 4.48,
+     "text": "led"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "by"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "a"
+    },
+    {
+     "start": 4.92,
+     "end": 5.2,
+     "text": "soldier"
+    },
+    {
+     "start": 5.28,
+     "end": 5.6,
+     "text": "named"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "Emil"
+    },
+    {
+     "start": 6,
+     "end": 7.04,
+     "text": "Blonsky."
+    }
+   ]
+  },
+  {
+   "start": 167.1999999999993,
+   "duration": 3.900000000000091
+  },
+  {
+   "start": 171.0999999999994,
+   "duration": 1.5499999999999998,
+   "voice": "series/incredible-hulk/voice/253b4f824abb.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "He"
+    },
+    {
+     "start": 0.16,
+     "end": 0.32,
+     "text": "is"
+    },
+    {
+     "start": 0.4,
+     "end": 1.2,
+     "text": "right."
+    }
+   ]
+  },
+  {
+   "start": 172.6499999999994,
+   "duration": 3.7999999999999545
+  },
+  {
+   "start": 176.44999999999936,
+   "duration": 7.31,
+   "voice": "series/incredible-hulk/voice/da3cf7df3084.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Blonsky"
+    },
+    {
+     "start": 0.56,
+     "end": 1.52,
+     "text": "survives,"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "and"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "he"
+    },
+    {
+     "start": 1.947,
+     "end": 2.16,
+     "text": "wants"
+    },
+    {
+     "start": 2.24,
+     "end": 3.12,
+     "text": "more."
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "So"
+    },
+    {
+     "start": 3.36,
+     "end": 3.68,
+     "text": "Ross"
+    },
+    {
+     "start": 3.84,
+     "end": 4,
+     "text": "offers"
+    },
+    {
+     "start": 4.04,
+     "end": 4.08,
+     "text": "him"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "a"
+    },
+    {
+     "start": 4.32,
+     "end": 4.72,
+     "text": "serum"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "from"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "the"
+    },
+    {
+     "start": 5.12,
+     "end": 5.36,
+     "text": "old"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "super"
+    },
+    {
+     "start": 5.8,
+     "end": 6,
+     "text": "soldier"
+    },
+    {
+     "start": 6.48,
+     "end": 7.04,
+     "text": "program."
+    }
+   ]
+  },
+  {
+   "start": 183.75999999999937,
+   "duration": 6.5
+  },
+  {
+   "start": 190.25999999999937,
+   "duration": 14.03,
+   "voice": "series/incredible-hulk/voice/1addb316a7e2.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Banner"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "heads"
+    },
+    {
+     "start": 0.76,
+     "end": 0.88,
+     "text": "back"
+    },
+    {
+     "start": 0.92,
+     "end": 0.96,
+     "text": "to"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "the"
+    },
+    {
+     "start": 1.2,
+     "end": 1.6,
+     "text": "States"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "and"
+    },
+    {
+     "start": 1.84,
+     "end": 2.16,
+     "text": "finds"
+    },
+    {
+     "start": 2.24,
+     "end": 2.92,
+     "text": "Betty."
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "But"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "her"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "new"
+    },
+    {
+     "start": 3.56,
+     "end": 3.92,
+     "text": "boyfriend"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "calls"
+    },
+    {
+     "start": 4.52,
+     "end": 4.827,
+     "text": "Ross,"
+    },
+    {
+     "start": 4.853,
+     "end": 4.88,
+     "text": "and"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "the"
+    },
+    {
+     "start": 5.24,
+     "end": 5.44,
+     "text": "army"
+    },
+    {
+     "start": 5.52,
+     "end": 6.52,
+     "text": "arrives."
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "The"
+    },
+    {
+     "start": 6.68,
+     "end": 6.88,
+     "text": "Hulk"
+    },
+    {
+     "start": 6.96,
+     "end": 7.2,
+     "text": "takes"
+    },
+    {
+     "start": 7.32,
+     "end": 7.44,
+     "text": "on"
+    },
+    {
+     "start": 7.6,
+     "end": 8.2,
+     "text": "soldiers,"
+    },
+    {
+     "start": 8.24,
+     "end": 8.56,
+     "text": "sonic"
+    },
+    {
+     "start": 8.64,
+     "end": 9.12,
+     "text": "cannons"
+    },
+    {
+     "start": 9.16,
+     "end": 9.2,
+     "text": "and"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "a"
+    },
+    {
+     "start": 9.44,
+     "end": 9.84,
+     "text": "souped-up"
+    },
+    {
+     "start": 9.92,
+     "end": 10.4,
+     "text": "Blonsky"
+    },
+    {
+     "start": 10.48,
+     "end": 10.56,
+     "text": "on"
+    },
+    {
+     "start": 10.72,
+     "end": 10.853,
+     "text": "a"
+    },
+    {
+     "start": 10.987,
+     "end": 11.12,
+     "text": "college"
+    },
+    {
+     "start": 11.24,
+     "end": 11.88,
+     "text": "campus,"
+    },
+    {
+     "start": 11.92,
+     "end": 12.16,
+     "text": "in"
+    },
+    {
+     "start": 12.2,
+     "end": 12.56,
+     "text": "broad"
+    },
+    {
+     "start": 12.68,
+     "end": 13.76,
+     "text": "daylight."
+    }
+   ]
+  },
+  {
+   "start": 204.28999999999937,
+   "duration": 8.27,
+   "voice": "series/incredible-hulk/voice/f98667d6d84e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "Hulk"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "saves"
+    },
+    {
+     "start": 0.88,
+     "end": 1.28,
+     "text": "Betty"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "and"
+    },
+    {
+     "start": 1.6,
+     "end": 1.92,
+     "text": "carries"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "her"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "off"
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "into"
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "a"
+    },
+    {
+     "start": 2.72,
+     "end": 3.64,
+     "text": "storm."
+    },
+    {
+     "start": 3.68,
+     "end": 3.84,
+     "text": "Then"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "the"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "two"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "of"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "them"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "head"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "to"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "New"
+    },
+    {
+     "start": 5.12,
+     "end": 5.76,
+     "text": "York,"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "to"
+    },
+    {
+     "start": 6.16,
+     "end": 6.4,
+     "text": "finally"
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "meet"
+    },
+    {
+     "start": 6.8,
+     "end": 7.12,
+     "text": "Mister"
+    },
+    {
+     "start": 7.2,
+     "end": 8,
+     "text": "Blue."
+    }
+   ]
+  },
+  {
+   "start": 212.55999999999938,
+   "duration": 5.599999999999454
+  },
+  {
+   "start": 218.15999999999883,
+   "duration": 11.709999999999999,
+   "voice": "series/incredible-hulk/voice/d869fee85e33.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Mister"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "Blue"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "is"
+    },
+    {
+     "start": 0.96,
+     "end": 1.28,
+     "text": "Samuel"
+    },
+    {
+     "start": 1.44,
+     "end": 2.24,
+     "text": "Sterns,"
+    },
+    {
+     "start": 2.36,
+     "end": 2.48,
+     "text": "a"
+    },
+    {
+     "start": 2.56,
+     "end": 2.8,
+     "text": "very"
+    },
+    {
+     "start": 2.92,
+     "end": 3.36,
+     "text": "excited"
+    },
+    {
+     "start": 3.56,
+     "end": 4.4,
+     "text": "scientist."
+    },
+    {
+     "start": 4.52,
+     "end": 4.64,
+     "text": "His"
+    },
+    {
+     "start": 4.84,
+     "end": 5.04,
+     "text": "test"
+    },
+    {
+     "start": 5.12,
+     "end": 5.36,
+     "text": "seems"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "to"
+    },
+    {
+     "start": 5.96,
+     "end": 6.453,
+     "text": "work."
+    },
+    {
+     "start": 6.507,
+     "end": 6.56,
+     "text": "But"
+    },
+    {
+     "start": 6.64,
+     "end": 7,
+     "text": "Sterns"
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "has"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "been"
+    },
+    {
+     "start": 7.48,
+     "end": 7.68,
+     "text": "making"
+    },
+    {
+     "start": 7.88,
+     "end": 8.08,
+     "text": "copies"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "of"
+    },
+    {
+     "start": 8.32,
+     "end": 8.64,
+     "text": "Banner's"
+    },
+    {
+     "start": 8.96,
+     "end": 9.333,
+     "text": "blood,"
+    },
+    {
+     "start": 9.387,
+     "end": 9.44,
+     "text": "and"
+    },
+    {
+     "start": 9.48,
+     "end": 9.92,
+     "text": "Blonsky"
+    },
+    {
+     "start": 10,
+     "end": 10.32,
+     "text": "wants"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "all"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "of"
+    },
+    {
+     "start": 10.72,
+     "end": 11.44,
+     "text": "it."
+    }
+   ]
+  },
+  {
+   "start": 229.86999999999884,
+   "duration": 4.599999999999454
+  },
+  {
+   "start": 234.4699999999983,
+   "duration": 6.83,
+   "voice": "series/incredible-hulk/voice/0397b184515d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Blonsky"
+    },
+    {
+     "start": 0.6,
+     "end": 0.88,
+     "text": "becomes"
+    },
+    {
+     "start": 0.92,
+     "end": 0.96,
+     "text": "the"
+    },
+    {
+     "start": 1.08,
+     "end": 1.84,
+     "text": "Abomination"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "and"
+    },
+    {
+     "start": 2.24,
+     "end": 2.56,
+     "text": "tears"
+    },
+    {
+     "start": 2.64,
+     "end": 2.8,
+     "text": "through"
+    },
+    {
+     "start": 2.88,
+     "end": 3.84,
+     "text": "Harlem."
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "Banner"
+    },
+    {
+     "start": 4.28,
+     "end": 4.48,
+     "text": "knows"
+    },
+    {
+     "start": 4.68,
+     "end": 4.88,
+     "text": "only"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "one"
+    },
+    {
+     "start": 5.2,
+     "end": 5.36,
+     "text": "thing"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "can"
+    },
+    {
+     "start": 5.68,
+     "end": 5.84,
+     "text": "stop"
+    },
+    {
+     "start": 5.92,
+     "end": 6.56,
+     "text": "him."
+    }
+   ]
+  },
+  {
+   "start": 241.2999999999983,
+   "duration": 4.399999999999636
+  },
+  {
+   "start": 245.69999999999794,
+   "duration": 5.47,
+   "voice": "series/incredible-hulk/voice/f099759af60e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "So"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "he"
+    },
+    {
+     "start": 0.44,
+     "end": 0.64,
+     "text": "jumps"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "out"
+    },
+    {
+     "start": 0.84,
+     "end": 0.88,
+     "text": "of"
+    },
+    {
+     "start": 0.96,
+     "end": 1,
+     "text": "a"
+    },
+    {
+     "start": 1.04,
+     "end": 1.92,
+     "text": "helicopter,"
+    },
+    {
+     "start": 2.04,
+     "end": 2.24,
+     "text": "hoping"
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "the"
+    },
+    {
+     "start": 2.64,
+     "end": 2.8,
+     "text": "fall"
+    },
+    {
+     "start": 2.84,
+     "end": 3.04,
+     "text": "wakes"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "the"
+    },
+    {
+     "start": 3.24,
+     "end": 3.44,
+     "text": "Hulk"
+    },
+    {
+     "start": 3.52,
+     "end": 4.2,
+     "text": "up."
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "It"
+    },
+    {
+     "start": 4.4,
+     "end": 5.2,
+     "text": "does."
+    }
+   ]
+  },
+  {
+   "start": 251.16999999999794,
+   "duration": 6.25
+  },
+  {
+   "start": 257.4199999999979,
+   "duration": 14.11,
+   "voice": "series/incredible-hulk/voice/55a699fdc52c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "Hulk"
+    },
+    {
+     "start": 0.48,
+     "end": 1.2,
+     "text": "wins,"
+    },
+    {
+     "start": 1.28,
+     "end": 1.68,
+     "text": "spares"
+    },
+    {
+     "start": 1.72,
+     "end": 2.16,
+     "text": "Blonsky"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "when"
+    },
+    {
+     "start": 2.4,
+     "end": 2.72,
+     "text": "Betty"
+    },
+    {
+     "start": 2.8,
+     "end": 3.36,
+     "text": "asks,"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "and"
+    },
+    {
+     "start": 3.6,
+     "end": 4.72,
+     "text": "vanishes."
+    },
+    {
+     "start": 4.76,
+     "end": 4.8,
+     "text": "A"
+    },
+    {
+     "start": 4.92,
+     "end": 5.04,
+     "text": "month"
+    },
+    {
+     "start": 5.12,
+     "end": 5.867,
+     "text": "later,"
+    },
+    {
+     "start": 5.973,
+     "end": 6.08,
+     "text": "Banner"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "is"
+    },
+    {
+     "start": 6.32,
+     "end": 6.64,
+     "text": "alone"
+    },
+    {
+     "start": 6.68,
+     "end": 6.72,
+     "text": "in"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "the"
+    },
+    {
+     "start": 7,
+     "end": 7.28,
+     "text": "mountains"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "of"
+    },
+    {
+     "start": 7.6,
+     "end": 7.76,
+     "text": "British"
+    },
+    {
+     "start": 7.8,
+     "end": 8.667,
+     "text": "Columbia,"
+    },
+    {
+     "start": 8.773,
+     "end": 8.88,
+     "text": "learning"
+    },
+    {
+     "start": 8.92,
+     "end": 8.96,
+     "text": "to"
+    },
+    {
+     "start": 9.04,
+     "end": 9.44,
+     "text": "control"
+    },
+    {
+     "start": 9.76,
+     "end": 10.133,
+     "text": "it."
+    },
+    {
+     "start": 10.187,
+     "end": 10.24,
+     "text": "And"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "the"
+    },
+    {
+     "start": 10.48,
+     "end": 10.72,
+     "text": "very"
+    },
+    {
+     "start": 10.84,
+     "end": 10.96,
+     "text": "last"
+    },
+    {
+     "start": 11.04,
+     "end": 11.36,
+     "text": "shot"
+    },
+    {
+     "start": 11.44,
+     "end": 11.52,
+     "text": "is"
+    },
+    {
+     "start": 11.6,
+     "end": 11.84,
+     "text": "left"
+    },
+    {
+     "start": 11.92,
+     "end": 12.6,
+     "text": "open,"
+    },
+    {
+     "start": 12.64,
+     "end": 12.8,
+     "text": "on"
+    },
+    {
+     "start": 13.28,
+     "end": 13.84,
+     "text": "purpose."
+    }
+   ]
+  },
+  {
+   "start": 271.5299999999979,
+   "duration": 7.55,
+   "voice": "series/incredible-hulk/voice/2564324e546c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Quick"
+    },
+    {
+     "start": 0.36,
+     "end": 0.88,
+     "text": "one."
+    },
+    {
+     "start": 0.92,
+     "end": 0.96,
+     "text": "If"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "you're"
+    },
+    {
+     "start": 1.2,
+     "end": 1.52,
+     "text": "enjoying"
+    },
+    {
+     "start": 1.56,
+     "end": 1.6,
+     "text": "the"
+    },
+    {
+     "start": 1.68,
+     "end": 2.24,
+     "text": "ride,"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "hit"
+    },
+    {
+     "start": 2.48,
+     "end": 3.04,
+     "text": "subscribe"
+    },
+    {
+     "start": 3.12,
+     "end": 3.28,
+     "text": "and"
+    },
+    {
+     "start": 3.32,
+     "end": 3.36,
+     "text": "the"
+    },
+    {
+     "start": 3.44,
+     "end": 3.84,
+     "text": "bell,"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "so"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "you"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "don't"
+    },
+    {
+     "start": 4.52,
+     "end": 4.64,
+     "text": "miss"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "the"
+    },
+    {
+     "start": 4.92,
+     "end": 5.04,
+     "text": "next"
+    },
+    {
+     "start": 5.12,
+     "end": 5.44,
+     "text": "stop"
+    },
+    {
+     "start": 5.48,
+     "end": 5.52,
+     "text": "on"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "the"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "road"
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "to"
+    },
+    {
+     "start": 6.2,
+     "end": 7.28,
+     "text": "Doomsday."
+    }
+   ]
+  },
+  {
+   "start": 279.07999999999794,
+   "duration": 11.15,
+   "voice": "series/incredible-hulk/voice/ac40f8555112.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Now,"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "behind"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "the"
+    },
+    {
+     "start": 1.12,
+     "end": 2.04,
+     "text": "scenes."
+    },
+    {
+     "start": 2.08,
+     "end": 2.4,
+     "text": "Remember"
+    },
+    {
+     "start": 2.52,
+     "end": 2.64,
+     "text": "that"
+    },
+    {
+     "start": 2.72,
+     "end": 2.96,
+     "text": "Hulk"
+    },
+    {
+     "start": 3.12,
+     "end": 4.04,
+     "text": "smash?"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "It"
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "almost"
+    },
+    {
+     "start": 4.64,
+     "end": 4.8,
+     "text": "didn't"
+    },
+    {
+     "start": 4.88,
+     "end": 5.88,
+     "text": "happen."
+    },
+    {
+     "start": 5.92,
+     "end": 6.52,
+     "text": "Originally,"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "the"
+    },
+    {
+     "start": 6.68,
+     "end": 7.04,
+     "text": "Hulk's"
+    },
+    {
+     "start": 7.12,
+     "end": 7.44,
+     "text": "only"
+    },
+    {
+     "start": 7.56,
+     "end": 7.68,
+     "text": "word"
+    },
+    {
+     "start": 7.72,
+     "end": 7.76,
+     "text": "in"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "the"
+    },
+    {
+     "start": 8,
+     "end": 8.24,
+     "text": "whole"
+    },
+    {
+     "start": 8.32,
+     "end": 8.64,
+     "text": "film"
+    },
+    {
+     "start": 8.76,
+     "end": 8.88,
+     "text": "was"
+    },
+    {
+     "start": 9,
+     "end": 9.56,
+     "text": "Betty,"
+    },
+    {
+     "start": 9.6,
+     "end": 9.76,
+     "text": "right"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "at"
+    },
+    {
+     "start": 9.96,
+     "end": 10,
+     "text": "the"
+    },
+    {
+     "start": 10.08,
+     "end": 10.88,
+     "text": "end."
+    }
+   ]
+  },
+  {
+   "start": 290.2299999999979,
+   "duration": 18.75,
+   "voice": "series/incredible-hulk/voice/40910c541b5a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Leterrier"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "knew"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "fans"
+    },
+    {
+     "start": 1.28,
+     "end": 1.6,
+     "text": "wanted"
+    },
+    {
+     "start": 1.68,
+     "end": 2.28,
+     "text": "more,"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "so"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "he"
+    },
+    {
+     "start": 2.64,
+     "end": 3.12,
+     "text": "added"
+    },
+    {
+     "start": 3.24,
+     "end": 3.36,
+     "text": "Leave"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "me"
+    },
+    {
+     "start": 3.88,
+     "end": 4.293,
+     "text": "alone,"
+    },
+    {
+     "start": 4.347,
+     "end": 4.4,
+     "text": "and"
+    },
+    {
+     "start": 4.44,
+     "end": 4.72,
+     "text": "Hulk"
+    },
+    {
+     "start": 4.8,
+     "end": 5.8,
+     "text": "smash."
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "And"
+    },
+    {
+     "start": 5.96,
+     "end": 6,
+     "text": "the"
+    },
+    {
+     "start": 6.08,
+     "end": 6.92,
+     "text": "voice?"
+    },
+    {
+     "start": 6.96,
+     "end": 7.12,
+     "text": "Lou"
+    },
+    {
+     "start": 7.16,
+     "end": 7.893,
+     "text": "Ferrigno,"
+    },
+    {
+     "start": 7.947,
+     "end": 8,
+     "text": "the"
+    },
+    {
+     "start": 8.08,
+     "end": 8.4,
+     "text": "TV"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "Hulk"
+    },
+    {
+     "start": 8.76,
+     "end": 9.8,
+     "text": "himself."
+    },
+    {
+     "start": 9.84,
+     "end": 10.32,
+     "text": "Leterrier"
+    },
+    {
+     "start": 10.4,
+     "end": 10.64,
+     "text": "offered"
+    },
+    {
+     "start": 10.72,
+     "end": 10.8,
+     "text": "him"
+    },
+    {
+     "start": 10.84,
+     "end": 10.88,
+     "text": "the"
+    },
+    {
+     "start": 10.96,
+     "end": 11.2,
+     "text": "job"
+    },
+    {
+     "start": 11.32,
+     "end": 11.44,
+     "text": "in"
+    },
+    {
+     "start": 11.72,
+     "end": 12.04,
+     "text": "public,"
+    },
+    {
+     "start": 12.08,
+     "end": 12.24,
+     "text": "at"
+    },
+    {
+     "start": 12.32,
+     "end": 12.4,
+     "text": "New"
+    },
+    {
+     "start": 12.52,
+     "end": 12.64,
+     "text": "York"
+    },
+    {
+     "start": 12.8,
+     "end": 12.96,
+     "text": "Comic"
+    },
+    {
+     "start": 13.32,
+     "end": 13.72,
+     "text": "Con."
+    },
+    {
+     "start": 13.76,
+     "end": 14.16,
+     "text": "Ferrigno"
+    },
+    {
+     "start": 14.24,
+     "end": 14.48,
+     "text": "even"
+    },
+    {
+     "start": 14.6,
+     "end": 14.72,
+     "text": "shows"
+    },
+    {
+     "start": 14.8,
+     "end": 14.88,
+     "text": "up"
+    },
+    {
+     "start": 14.96,
+     "end": 15.12,
+     "text": "on"
+    },
+    {
+     "start": 15.2,
+     "end": 15.64,
+     "text": "screen,"
+    },
+    {
+     "start": 15.68,
+     "end": 15.76,
+     "text": "as"
+    },
+    {
+     "start": 15.84,
+     "end": 15.88,
+     "text": "a"
+    },
+    {
+     "start": 15.92,
+     "end": 16.4,
+     "text": "security"
+    },
+    {
+     "start": 16.52,
+     "end": 16.64,
+     "text": "guard"
+    },
+    {
+     "start": 16.72,
+     "end": 16.96,
+     "text": "Banner"
+    },
+    {
+     "start": 17.04,
+     "end": 17.36,
+     "text": "bribes"
+    },
+    {
+     "start": 17.44,
+     "end": 17.52,
+     "text": "with"
+    },
+    {
+     "start": 17.6,
+     "end": 17.64,
+     "text": "a"
+    },
+    {
+     "start": 17.68,
+     "end": 18.48,
+     "text": "pizza."
+    }
+   ]
+  },
+  {
+   "start": 308.9799999999979,
+   "duration": 3.899999999999636
+  },
+  {
+   "start": 312.87999999999755,
+   "duration": 14.03,
+   "voice": "series/incredible-hulk/voice/e2587d7d2972.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "Toronto's"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "mayor"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "was"
+    },
+    {
+     "start": 1.28,
+     "end": 1.307,
+     "text": "a"
+    },
+    {
+     "start": 1.333,
+     "end": 1.6,
+     "text": "Hulk"
+    },
+    {
+     "start": 1.92,
+     "end": 2.28,
+     "text": "fan,"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "so"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "the"
+    },
+    {
+     "start": 2.72,
+     "end": 2.88,
+     "text": "city"
+    },
+    {
+     "start": 3.08,
+     "end": 3.28,
+     "text": "closed"
+    },
+    {
+     "start": 3.32,
+     "end": 3.6,
+     "text": "Yonge"
+    },
+    {
+     "start": 3.68,
+     "end": 3.92,
+     "text": "Street"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "for"
+    },
+    {
+     "start": 4.24,
+     "end": 4.48,
+     "text": "four"
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "nights"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "for"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "the"
+    },
+    {
+     "start": 5.24,
+     "end": 5.36,
+     "text": "big"
+    },
+    {
+     "start": 5.8,
+     "end": 6.267,
+     "text": "fight."
+    },
+    {
+     "start": 6.293,
+     "end": 6.32,
+     "text": "The"
+    },
+    {
+     "start": 6.4,
+     "end": 6.72,
+     "text": "crew"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "wrecked"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "it"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "with"
+    },
+    {
+     "start": 7.52,
+     "end": 8.16,
+     "text": "explosions"
+    },
+    {
+     "start": 8.24,
+     "end": 8.4,
+     "text": "and"
+    },
+    {
+     "start": 8.52,
+     "end": 8.8,
+     "text": "burning"
+    },
+    {
+     "start": 9.2,
+     "end": 9.68,
+     "text": "cars,"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "then"
+    },
+    {
+     "start": 9.92,
+     "end": 10.08,
+     "text": "cleaned"
+    },
+    {
+     "start": 10.12,
+     "end": 10.16,
+     "text": "it"
+    },
+    {
+     "start": 10.24,
+     "end": 10.32,
+     "text": "up"
+    },
+    {
+     "start": 10.4,
+     "end": 10.64,
+     "text": "within"
+    },
+    {
+     "start": 10.84,
+     "end": 11.04,
+     "text": "twenty"
+    },
+    {
+     "start": 11.36,
+     "end": 11.72,
+     "text": "minutes,"
+    },
+    {
+     "start": 11.76,
+     "end": 11.92,
+     "text": "so"
+    },
+    {
+     "start": 12.04,
+     "end": 12.16,
+     "text": "shops"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "could"
+    },
+    {
+     "start": 12.4,
+     "end": 12.56,
+     "text": "open"
+    },
+    {
+     "start": 12.64,
+     "end": 12.72,
+     "text": "as"
+    },
+    {
+     "start": 12.8,
+     "end": 13.76,
+     "text": "normal."
+    }
+   ]
+  },
+  {
+   "start": 326.9099999999975,
+   "duration": 16.990000000000002,
+   "voice": "series/incredible-hulk/voice/b7e58dd8b727.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "The"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "film"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "even"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "had"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "a"
+    },
+    {
+     "start": 1.32,
+     "end": 1.52,
+     "text": "different"
+    },
+    {
+     "start": 1.6,
+     "end": 1.92,
+     "text": "opening"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "at"
+    },
+    {
+     "start": 2.56,
+     "end": 3.08,
+     "text": "first."
+    },
+    {
+     "start": 3.12,
+     "end": 3.44,
+     "text": "Banner"
+    },
+    {
+     "start": 3.48,
+     "end": 3.68,
+     "text": "goes"
+    },
+    {
+     "start": 3.72,
+     "end": 3.76,
+     "text": "to"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "the"
+    },
+    {
+     "start": 4,
+     "end": 4.32,
+     "text": "Arctic"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "at"
+    },
+    {
+     "start": 4.6,
+     "end": 4.72,
+     "text": "his"
+    },
+    {
+     "start": 4.92,
+     "end": 5.12,
+     "text": "lowest"
+    },
+    {
+     "start": 5.48,
+     "end": 5.867,
+     "text": "point,"
+    },
+    {
+     "start": 5.893,
+     "end": 5.92,
+     "text": "the"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "Hulk"
+    },
+    {
+     "start": 6.36,
+     "end": 6.56,
+     "text": "breaks"
+    },
+    {
+     "start": 6.64,
+     "end": 7.173,
+     "text": "out,"
+    },
+    {
+     "start": 7.227,
+     "end": 7.28,
+     "text": "and"
+    },
+    {
+     "start": 7.32,
+     "end": 7.36,
+     "text": "for"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "a"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "moment"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "you"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "can"
+    },
+    {
+     "start": 8.44,
+     "end": 8.56,
+     "text": "see"
+    },
+    {
+     "start": 8.72,
+     "end": 8.88,
+     "text": "Captain"
+    },
+    {
+     "start": 8.96,
+     "end": 9.76,
+     "text": "America,"
+    },
+    {
+     "start": 9.8,
+     "end": 10.16,
+     "text": "frozen"
+    },
+    {
+     "start": 10.2,
+     "end": 10.24,
+     "text": "in"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "the"
+    },
+    {
+     "start": 10.48,
+     "end": 11.32,
+     "text": "ice."
+    },
+    {
+     "start": 11.36,
+     "end": 11.52,
+     "text": "But"
+    },
+    {
+     "start": 11.6,
+     "end": 11.84,
+     "text": "test"
+    },
+    {
+     "start": 11.92,
+     "end": 12.4,
+     "text": "audiences"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "and"
+    },
+    {
+     "start": 12.8,
+     "end": 13.04,
+     "text": "Marvel"
+    },
+    {
+     "start": 13.12,
+     "end": 13.44,
+     "text": "weren't"
+    },
+    {
+     "start": 13.56,
+     "end": 13.68,
+     "text": "sold"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "on"
+    },
+    {
+     "start": 13.92,
+     "end": 14.08,
+     "text": "such"
+    },
+    {
+     "start": 14.24,
+     "end": 14.347,
+     "text": "a"
+    },
+    {
+     "start": 14.453,
+     "end": 14.56,
+     "text": "dark"
+    },
+    {
+     "start": 14.72,
+     "end": 15.32,
+     "text": "start,"
+    },
+    {
+     "start": 15.36,
+     "end": 15.6,
+     "text": "so"
+    },
+    {
+     "start": 15.68,
+     "end": 15.76,
+     "text": "it"
+    },
+    {
+     "start": 15.84,
+     "end": 15.92,
+     "text": "was"
+    },
+    {
+     "start": 16,
+     "end": 16.72,
+     "text": "cut."
+    }
+   ]
+  },
+  {
+   "start": 343.89999999999753,
+   "duration": 13.389999999999999,
+   "voice": "series/incredible-hulk/voice/8bddab88a746.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "came"
+    },
+    {
+     "start": 0.6,
+     "end": 0.72,
+     "text": "the"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "fight"
+    },
+    {
+     "start": 1.12,
+     "end": 1.2,
+     "text": "over"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "the"
+    },
+    {
+     "start": 1.8,
+     "end": 2.28,
+     "text": "cut."
+    },
+    {
+     "start": 2.32,
+     "end": 2.64,
+     "text": "Norton"
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "and"
+    },
+    {
+     "start": 2.933,
+     "end": 3.44,
+     "text": "Leterrier"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "wanted"
+    },
+    {
+     "start": 3.8,
+     "end": 3.84,
+     "text": "a"
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "film"
+    },
+    {
+     "start": 4.2,
+     "end": 4.24,
+     "text": "of"
+    },
+    {
+     "start": 4.32,
+     "end": 4.72,
+     "text": "about"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "two"
+    },
+    {
+     "start": 4.96,
+     "end": 5,
+     "text": "and"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "a"
+    },
+    {
+     "start": 5.2,
+     "end": 5.52,
+     "text": "quarter"
+    },
+    {
+     "start": 5.6,
+     "end": 6.52,
+     "text": "hours."
+    },
+    {
+     "start": 6.56,
+     "end": 6.88,
+     "text": "Marvel"
+    },
+    {
+     "start": 6.96,
+     "end": 7.2,
+     "text": "wanted"
+    },
+    {
+     "start": 7.28,
+     "end": 7.44,
+     "text": "it"
+    },
+    {
+     "start": 7.52,
+     "end": 7.84,
+     "text": "under"
+    },
+    {
+     "start": 8.28,
+     "end": 8.773,
+     "text": "two."
+    },
+    {
+     "start": 8.827,
+     "end": 8.88,
+     "text": "The"
+    },
+    {
+     "start": 8.96,
+     "end": 9.2,
+     "text": "story"
+    },
+    {
+     "start": 9.28,
+     "end": 9.44,
+     "text": "went"
+    },
+    {
+     "start": 9.52,
+     "end": 10.133,
+     "text": "public,"
+    },
+    {
+     "start": 10.187,
+     "end": 10.24,
+     "text": "and"
+    },
+    {
+     "start": 10.28,
+     "end": 10.64,
+     "text": "Norton"
+    },
+    {
+     "start": 10.72,
+     "end": 11.12,
+     "text": "skipped"
+    },
+    {
+     "start": 11.24,
+     "end": 11.36,
+     "text": "most"
+    },
+    {
+     "start": 11.44,
+     "end": 11.52,
+     "text": "of"
+    },
+    {
+     "start": 11.56,
+     "end": 11.6,
+     "text": "the"
+    },
+    {
+     "start": 11.68,
+     "end": 11.92,
+     "text": "usual"
+    },
+    {
+     "start": 12,
+     "end": 13.12,
+     "text": "interviews."
+    }
+   ]
+  },
+  {
+   "start": 357.2899999999975,
+   "duration": 12.19,
+   "voice": "series/incredible-hulk/voice/913e750262ba.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Norton"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "said"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "a"
+    },
+    {
+     "start": 1.04,
+     "end": 1.36,
+     "text": "healthy"
+    },
+    {
+     "start": 1.44,
+     "end": 1.92,
+     "text": "process"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "had"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "been"
+    },
+    {
+     "start": 2.44,
+     "end": 3.2,
+     "text": "misrepresented"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "as"
+    },
+    {
+     "start": 3.44,
+     "end": 3.48,
+     "text": "a"
+    },
+    {
+     "start": 3.52,
+     "end": 4.52,
+     "text": "dispute."
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "But"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "when"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "The"
+    },
+    {
+     "start": 5.04,
+     "end": 5.52,
+     "text": "Avengers"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "came"
+    },
+    {
+     "start": 5.76,
+     "end": 6.427,
+     "text": "along,"
+    },
+    {
+     "start": 6.533,
+     "end": 6.64,
+     "text": "Marvel"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "went"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "with"
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "someone"
+    },
+    {
+     "start": 7.44,
+     "end": 8.28,
+     "text": "else."
+    },
+    {
+     "start": 8.32,
+     "end": 8.56,
+     "text": "Mark"
+    },
+    {
+     "start": 8.6,
+     "end": 9.4,
+     "text": "Ruffalo,"
+    },
+    {
+     "start": 9.44,
+     "end": 10.08,
+     "text": "Leterrier's"
+    },
+    {
+     "start": 10.16,
+     "end": 10.4,
+     "text": "first"
+    },
+    {
+     "start": 10.6,
+     "end": 10.8,
+     "text": "choice"
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "all"
+    },
+    {
+     "start": 11.04,
+     "end": 11.92,
+     "text": "along."
+    }
+   ]
+  },
+  {
+   "start": 369.4799999999975,
+   "duration": 12.75,
+   "voice": "series/incredible-hulk/voice/46e9bb89c569.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "So,"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "what"
+    },
+    {
+     "start": 0.76,
+     "end": 0.8,
+     "text": "do"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "we"
+    },
+    {
+     "start": 1.12,
+     "end": 1.36,
+     "text": "still"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "love"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "about"
+    },
+    {
+     "start": 1.96,
+     "end": 2,
+     "text": "The"
+    },
+    {
+     "start": 2.08,
+     "end": 2.56,
+     "text": "Incredible"
+    },
+    {
+     "start": 2.6,
+     "end": 3.44,
+     "text": "Hulk?"
+    },
+    {
+     "start": 3.76,
+     "end": 4.12,
+     "text": "First,"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "the"
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "Rio"
+    },
+    {
+     "start": 4.64,
+     "end": 5.4,
+     "text": "chase."
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "The"
+    },
+    {
+     "start": 5.56,
+     "end": 6.28,
+     "text": "rooftops,"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "the"
+    },
+    {
+     "start": 6.48,
+     "end": 6.8,
+     "text": "narrow"
+    },
+    {
+     "start": 6.92,
+     "end": 7.32,
+     "text": "lanes,"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "the"
+    },
+    {
+     "start": 7.52,
+     "end": 7.92,
+     "text": "bottling"
+    },
+    {
+     "start": 8.28,
+     "end": 8.68,
+     "text": "plant."
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "It"
+    },
+    {
+     "start": 8.88,
+     "end": 9.04,
+     "text": "plays"
+    },
+    {
+     "start": 9.12,
+     "end": 9.2,
+     "text": "like"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "a"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "spy"
+    },
+    {
+     "start": 9.76,
+     "end": 10.28,
+     "text": "thriller,"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "with"
+    },
+    {
+     "start": 10.56,
+     "end": 10.72,
+     "text": "a"
+    },
+    {
+     "start": 10.88,
+     "end": 11.04,
+     "text": "monster"
+    },
+    {
+     "start": 11.08,
+     "end": 11.36,
+     "text": "hiding"
+    },
+    {
+     "start": 11.56,
+     "end": 11.76,
+     "text": "inside"
+    },
+    {
+     "start": 12.04,
+     "end": 12.4,
+     "text": "it."
+    }
+   ]
+  },
+  {
+   "start": 382.2299999999975,
+   "duration": 11.15,
+   "voice": "series/incredible-hulk/voice/a6c8c81729df.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.8,
+     "text": "Second,"
+    },
+    {
+     "start": 0.92,
+     "end": 1.04,
+     "text": "it"
+    },
+    {
+     "start": 1.2,
+     "end": 1.52,
+     "text": "loves"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "the"
+    },
+    {
+     "start": 1.76,
+     "end": 2,
+     "text": "TV"
+    },
+    {
+     "start": 2.08,
+     "end": 2.88,
+     "text": "show."
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "Banner's"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "eyes"
+    },
+    {
+     "start": 3.72,
+     "end": 3.84,
+     "text": "turn"
+    },
+    {
+     "start": 3.92,
+     "end": 4.24,
+     "text": "green"
+    },
+    {
+     "start": 4.32,
+     "end": 4.88,
+     "text": "first,"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "just"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "like"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "on"
+    },
+    {
+     "start": 5.52,
+     "end": 6.36,
+     "text": "TV,"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "and"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "the"
+    },
+    {
+     "start": 6.72,
+     "end": 6.96,
+     "text": "score"
+    },
+    {
+     "start": 7.04,
+     "end": 7.28,
+     "text": "even"
+    },
+    {
+     "start": 7.36,
+     "end": 7.68,
+     "text": "quotes"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "the"
+    },
+    {
+     "start": 7.96,
+     "end": 8.24,
+     "text": "show's"
+    },
+    {
+     "start": 8.32,
+     "end": 8.56,
+     "text": "sad"
+    },
+    {
+     "start": 8.64,
+     "end": 9.04,
+     "text": "piano"
+    },
+    {
+     "start": 9.28,
+     "end": 9.573,
+     "text": "theme,"
+    },
+    {
+     "start": 9.627,
+     "end": 9.68,
+     "text": "The"
+    },
+    {
+     "start": 9.76,
+     "end": 10,
+     "text": "Lonely"
+    },
+    {
+     "start": 10.08,
+     "end": 10.88,
+     "text": "Man."
+    }
+   ]
+  },
+  {
+   "start": 393.3799999999975,
+   "duration": 8.51,
+   "voice": "series/incredible-hulk/voice/3868d4274f1d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.72,
+     "text": "Third,"
+    },
+    {
+     "start": 0.76,
+     "end": 0.8,
+     "text": "the"
+    },
+    {
+     "start": 0.88,
+     "end": 1.28,
+     "text": "campus"
+    },
+    {
+     "start": 1.36,
+     "end": 2.16,
+     "text": "fight."
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "A"
+    },
+    {
+     "start": 2.36,
+     "end": 2.64,
+     "text": "Hulk"
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "in"
+    },
+    {
+     "start": 2.92,
+     "end": 3.6,
+     "text": "daylight,"
+    },
+    {
+     "start": 3.68,
+     "end": 4,
+     "text": "sonic"
+    },
+    {
+     "start": 4.04,
+     "end": 4.8,
+     "text": "cannons,"
+    },
+    {
+     "start": 4.84,
+     "end": 4.88,
+     "text": "and"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "a"
+    },
+    {
+     "start": 5.24,
+     "end": 5.44,
+     "text": "monster"
+    },
+    {
+     "start": 5.56,
+     "end": 5.68,
+     "text": "that"
+    },
+    {
+     "start": 5.76,
+     "end": 6.16,
+     "text": "finally"
+    },
+    {
+     "start": 6.24,
+     "end": 6.48,
+     "text": "feels"
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "like"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "he"
+    },
+    {
+     "start": 7,
+     "end": 7.173,
+     "text": "weighs"
+    },
+    {
+     "start": 7.227,
+     "end": 7.28,
+     "text": "a"
+    },
+    {
+     "start": 7.72,
+     "end": 8.24,
+     "text": "ton."
+    }
+   ]
+  },
+  {
+   "start": 401.8899999999975,
+   "duration": 9.07,
+   "voice": "series/incredible-hulk/voice/37983029834a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Is"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "it"
+    },
+    {
+     "start": 0.76,
+     "end": 1.28,
+     "text": "perfect?"
+    },
+    {
+     "start": 1.36,
+     "end": 2.04,
+     "text": "No."
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "The"
+    },
+    {
+     "start": 2.24,
+     "end": 2.48,
+     "text": "final"
+    },
+    {
+     "start": 2.56,
+     "end": 2.8,
+     "text": "battle"
+    },
+    {
+     "start": 2.88,
+     "end": 3.12,
+     "text": "is"
+    },
+    {
+     "start": 3.24,
+     "end": 3.36,
+     "text": "two"
+    },
+    {
+     "start": 3.44,
+     "end": 3.68,
+     "text": "big"
+    },
+    {
+     "start": 3.76,
+     "end": 4.2,
+     "text": "CGI"
+    },
+    {
+     "start": 4.24,
+     "end": 4.8,
+     "text": "monsters"
+    },
+    {
+     "start": 4.88,
+     "end": 5.2,
+     "text": "slugging"
+    },
+    {
+     "start": 5.24,
+     "end": 5.28,
+     "text": "it"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "out"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "in"
+    },
+    {
+     "start": 5.64,
+     "end": 5.68,
+     "text": "the"
+    },
+    {
+     "start": 5.76,
+     "end": 6.427,
+     "text": "dark,"
+    },
+    {
+     "start": 6.453,
+     "end": 6.48,
+     "text": "and"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "it"
+    },
+    {
+     "start": 6.68,
+     "end": 6.88,
+     "text": "feels"
+    },
+    {
+     "start": 7.04,
+     "end": 7.093,
+     "text": "a"
+    },
+    {
+     "start": 7.147,
+     "end": 7.2,
+     "text": "bit"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "like"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "a"
+    },
+    {
+     "start": 7.68,
+     "end": 7.84,
+     "text": "video"
+    },
+    {
+     "start": 8.28,
+     "end": 8.8,
+     "text": "game."
+    }
+   ]
+  },
+  {
+   "start": 410.9599999999975,
+   "duration": 14.03,
+   "voice": "series/incredible-hulk/voice/5b8b042033b3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.28,
+     "text": "Here's"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "my"
+    },
+    {
+     "start": 0.52,
+     "end": 0.8,
+     "text": "honest"
+    },
+    {
+     "start": 0.88,
+     "end": 1.68,
+     "text": "take."
+    },
+    {
+     "start": 1.72,
+     "end": 1.76,
+     "text": "The"
+    },
+    {
+     "start": 1.84,
+     "end": 2.24,
+     "text": "Incredible"
+    },
+    {
+     "start": 2.32,
+     "end": 2.56,
+     "text": "Hulk"
+    },
+    {
+     "start": 2.64,
+     "end": 2.88,
+     "text": "is"
+    },
+    {
+     "start": 2.96,
+     "end": 3.2,
+     "text": "too"
+    },
+    {
+     "start": 3.36,
+     "end": 4.04,
+     "text": "slow,"
+    },
+    {
+     "start": 4.08,
+     "end": 4.12,
+     "text": "and"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "at"
+    },
+    {
+     "start": 4.32,
+     "end": 4.72,
+     "text": "times"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "it"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "takes"
+    },
+    {
+     "start": 5.2,
+     "end": 5.68,
+     "text": "itself"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "too"
+    },
+    {
+     "start": 6.12,
+     "end": 7.16,
+     "text": "seriously."
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "It"
+    },
+    {
+     "start": 7.36,
+     "end": 7.6,
+     "text": "also"
+    },
+    {
+     "start": 7.68,
+     "end": 7.92,
+     "text": "feels"
+    },
+    {
+     "start": 8,
+     "end": 8.64,
+     "text": "disconnected"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "from"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "the"
+    },
+    {
+     "start": 9.08,
+     "end": 9.2,
+     "text": "rest"
+    },
+    {
+     "start": 9.24,
+     "end": 9.28,
+     "text": "of"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "the"
+    },
+    {
+     "start": 9.52,
+     "end": 10.613,
+     "text": "universe."
+    },
+    {
+     "start": 10.667,
+     "end": 10.72,
+     "text": "My"
+    },
+    {
+     "start": 10.8,
+     "end": 11.56,
+     "text": "score:"
+    },
+    {
+     "start": 11.6,
+     "end": 11.84,
+     "text": "six"
+    },
+    {
+     "start": 11.96,
+     "end": 12.08,
+     "text": "point"
+    },
+    {
+     "start": 12.16,
+     "end": 12.48,
+     "text": "five"
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "out"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "of"
+    },
+    {
+     "start": 12.88,
+     "end": 13.68,
+     "text": "ten."
+    }
+   ]
+  },
+  {
+   "start": 424.98999999999745,
+   "duration": 11.23,
+   "voice": "series/incredible-hulk/voice/8b784aff5010.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "At"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "box"
+    },
+    {
+     "start": 0.64,
+     "end": 1.12,
+     "text": "office,"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "it"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "made"
+    },
+    {
+     "start": 1.52,
+     "end": 1.84,
+     "text": "about"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "two"
+    },
+    {
+     "start": 2.08,
+     "end": 2.32,
+     "text": "hundred"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "and"
+    },
+    {
+     "start": 2.6,
+     "end": 2.88,
+     "text": "sixty"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "five"
+    },
+    {
+     "start": 3.28,
+     "end": 3.6,
+     "text": "million"
+    },
+    {
+     "start": 3.68,
+     "end": 4.08,
+     "text": "dollars"
+    },
+    {
+     "start": 4.24,
+     "end": 5.28,
+     "text": "worldwide."
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "Not"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "an"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "Iron"
+    },
+    {
+     "start": 6.08,
+     "end": 6.64,
+     "text": "Man-sized"
+    },
+    {
+     "start": 6.72,
+     "end": 7.36,
+     "text": "hit,"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "but"
+    },
+    {
+     "start": 7.6,
+     "end": 7.84,
+     "text": "enough"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "for"
+    },
+    {
+     "start": 8.2,
+     "end": 8.4,
+     "text": "Marvel"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "and"
+    },
+    {
+     "start": 8.72,
+     "end": 9.28,
+     "text": "Universal"
+    },
+    {
+     "start": 9.32,
+     "end": 9.36,
+     "text": "to"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "call"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "it"
+    },
+    {
+     "start": 9.76,
+     "end": 9.8,
+     "text": "a"
+    },
+    {
+     "start": 9.84,
+     "end": 10.96,
+     "text": "success."
+    }
+   ]
+  },
+  {
+   "start": 436.21999999999747,
+   "duration": 4.35,
+   "voice": "series/incredible-hulk/voice/f6856aede0db.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "And"
+    },
+    {
+     "start": 0.36,
+     "end": 0.48,
+     "text": "just"
+    },
+    {
+     "start": 0.6,
+     "end": 0.72,
+     "text": "before"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "the"
+    },
+    {
+     "start": 1.16,
+     "end": 1.48,
+     "text": "credits,"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "a"
+    },
+    {
+     "start": 1.84,
+     "end": 2.16,
+     "text": "familiar"
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "face"
+    },
+    {
+     "start": 2.56,
+     "end": 2.8,
+     "text": "walks"
+    },
+    {
+     "start": 2.92,
+     "end": 3.04,
+     "text": "into"
+    },
+    {
+     "start": 3.12,
+     "end": 3.16,
+     "text": "a"
+    },
+    {
+     "start": 3.2,
+     "end": 4.08,
+     "text": "bar."
+    }
+   ]
+  },
+  {
+   "start": 440.5699999999975,
+   "duration": 3.850000000000364
+  },
+  {
+   "start": 444.41999999999786,
+   "duration": 5.900000000000546
+  },
+  {
+   "start": 450.3199999999984,
+   "duration": 7.069999999999999,
+   "voice": "series/incredible-hulk/voice/f152ffd3e884.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Robert"
+    },
+    {
+     "start": 0.44,
+     "end": 0.64,
+     "text": "Downey"
+    },
+    {
+     "start": 0.72,
+     "end": 1.04,
+     "text": "Junior"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "did"
+    },
+    {
+     "start": 1.4,
+     "end": 1.52,
+     "text": "that"
+    },
+    {
+     "start": 1.68,
+     "end": 2,
+     "text": "cameo"
+    },
+    {
+     "start": 2.04,
+     "end": 2.08,
+     "text": "as"
+    },
+    {
+     "start": 2.24,
+     "end": 2.28,
+     "text": "a"
+    },
+    {
+     "start": 2.32,
+     "end": 2.64,
+     "text": "favour"
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "to"
+    },
+    {
+     "start": 3.24,
+     "end": 3.707,
+     "text": "Marvel."
+    },
+    {
+     "start": 3.733,
+     "end": 3.76,
+     "text": "A"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "little"
+    },
+    {
+     "start": 4.12,
+     "end": 4.4,
+     "text": "wink"
+    },
+    {
+     "start": 4.48,
+     "end": 4.64,
+     "text": "that"
+    },
+    {
+     "start": 4.76,
+     "end": 4.88,
+     "text": "these"
+    },
+    {
+     "start": 5.08,
+     "end": 5.28,
+     "text": "movies"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "were"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "all"
+    },
+    {
+     "start": 6.2,
+     "end": 6.8,
+     "text": "connected."
+    }
+   ]
+  },
+  {
+   "start": 457.3899999999984,
+   "duration": 15.629999999999999,
+   "voice": "series/incredible-hulk/voice/685f7253d898.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Universal"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "still"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "had"
+    },
+    {
+     "start": 1.12,
+     "end": 1.2,
+     "text": "a"
+    },
+    {
+     "start": 1.28,
+     "end": 1.52,
+     "text": "say"
+    },
+    {
+     "start": 1.6,
+     "end": 1.84,
+     "text": "over"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "solo"
+    },
+    {
+     "start": 2.24,
+     "end": 2.48,
+     "text": "Hulk"
+    },
+    {
+     "start": 2.56,
+     "end": 3.24,
+     "text": "movies,"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "which"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "is"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "part"
+    },
+    {
+     "start": 3.8,
+     "end": 3.84,
+     "text": "of"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "why"
+    },
+    {
+     "start": 4.16,
+     "end": 4.48,
+     "text": "Banner"
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "never"
+    },
+    {
+     "start": 4.84,
+     "end": 4.88,
+     "text": "got"
+    },
+    {
+     "start": 5.04,
+     "end": 5.08,
+     "text": "a"
+    },
+    {
+     "start": 5.12,
+     "end": 5.36,
+     "text": "sequel"
+    },
+    {
+     "start": 5.44,
+     "end": 5.48,
+     "text": "of"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "his"
+    },
+    {
+     "start": 5.68,
+     "end": 6.44,
+     "text": "own."
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "But"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "the"
+    },
+    {
+     "start": 6.8,
+     "end": 7.12,
+     "text": "story"
+    },
+    {
+     "start": 7.2,
+     "end": 7.44,
+     "text": "kept"
+    },
+    {
+     "start": 7.88,
+     "end": 8.36,
+     "text": "going."
+    },
+    {
+     "start": 8.4,
+     "end": 8.76,
+     "text": "Sterns"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "and"
+    },
+    {
+     "start": 8.96,
+     "end": 9.2,
+     "text": "Betty"
+    },
+    {
+     "start": 9.28,
+     "end": 9.44,
+     "text": "came"
+    },
+    {
+     "start": 9.52,
+     "end": 9.76,
+     "text": "back"
+    },
+    {
+     "start": 9.84,
+     "end": 10.16,
+     "text": "years"
+    },
+    {
+     "start": 10.32,
+     "end": 10.48,
+     "text": "later"
+    },
+    {
+     "start": 10.56,
+     "end": 10.72,
+     "text": "in"
+    },
+    {
+     "start": 10.88,
+     "end": 11.04,
+     "text": "Captain"
+    },
+    {
+     "start": 11.28,
+     "end": 11.56,
+     "text": "America:"
+    },
+    {
+     "start": 11.6,
+     "end": 11.84,
+     "text": "Brave"
+    },
+    {
+     "start": 11.92,
+     "end": 12.08,
+     "text": "New"
+    },
+    {
+     "start": 12.4,
+     "end": 12.773,
+     "text": "World,"
+    },
+    {
+     "start": 12.827,
+     "end": 12.88,
+     "text": "with"
+    },
+    {
+     "start": 12.92,
+     "end": 13.28,
+     "text": "Harrison"
+    },
+    {
+     "start": 13.36,
+     "end": 13.6,
+     "text": "Ford"
+    },
+    {
+     "start": 13.68,
+     "end": 13.92,
+     "text": "taking"
+    },
+    {
+     "start": 14,
+     "end": 14.16,
+     "text": "over"
+    },
+    {
+     "start": 14.24,
+     "end": 14.32,
+     "text": "as"
+    },
+    {
+     "start": 14.4,
+     "end": 15.36,
+     "text": "Ross."
+    }
+   ]
+  },
+  {
+   "start": 473.0199999999984,
+   "duration": 6.909999999999999,
+   "voice": "series/incredible-hulk/voice/f52a80ad4d92.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Next"
+    },
+    {
+     "start": 0.32,
+     "end": 0.8,
+     "text": "up,"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "Iron"
+    },
+    {
+     "start": 1.24,
+     "end": 1.36,
+     "text": "Man"
+    },
+    {
+     "start": 1.44,
+     "end": 2.24,
+     "text": "2."
+    },
+    {
+     "start": 2.28,
+     "end": 2.88,
+     "text": "Bigger,"
+    },
+    {
+     "start": 2.96,
+     "end": 3.68,
+     "text": "louder,"
+    },
+    {
+     "start": 3.84,
+     "end": 4,
+     "text": "and"
+    },
+    {
+     "start": 4.04,
+     "end": 4.08,
+     "text": "a"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "bit"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "of"
+    },
+    {
+     "start": 4.52,
+     "end": 4.56,
+     "text": "a"
+    },
+    {
+     "start": 4.64,
+     "end": 5.36,
+     "text": "mess."
+    },
+    {
+     "start": 5.4,
+     "end": 5.52,
+     "text": "We'll"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "get"
+    },
+    {
+     "start": 5.8,
+     "end": 5.92,
+     "text": "into"
+    },
+    {
+     "start": 6,
+     "end": 6.56,
+     "text": "it."
+    }
+   ]
+  },
+  {
+   "start": 479.9299999999984,
+   "duration": 8.19,
+   "voice": "series/incredible-hulk/voice/026c4dbb1d4e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "If"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "you"
+    },
+    {
+     "start": 0.36,
+     "end": 0.48,
+     "text": "liked"
+    },
+    {
+     "start": 0.6,
+     "end": 0.72,
+     "text": "this"
+    },
+    {
+     "start": 0.8,
+     "end": 1.28,
+     "text": "one,"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "hit"
+    },
+    {
+     "start": 1.52,
+     "end": 2.12,
+     "text": "like,"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "share"
+    },
+    {
+     "start": 2.36,
+     "end": 2.4,
+     "text": "it"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "with"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "a"
+    },
+    {
+     "start": 2.84,
+     "end": 2.96,
+     "text": "friend"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "who"
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "thinks"
+    },
+    {
+     "start": 3.52,
+     "end": 3.84,
+     "text": "Ruffalo"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "was"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "the"
+    },
+    {
+     "start": 4.32,
+     "end": 4.56,
+     "text": "first"
+    },
+    {
+     "start": 4.64,
+     "end": 5.32,
+     "text": "Hulk,"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "and"
+    },
+    {
+     "start": 5.52,
+     "end": 6.56,
+     "text": "subscribe."
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "See"
+    },
+    {
+     "start": 6.76,
+     "end": 6.8,
+     "text": "you"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "on"
+    },
+    {
+     "start": 7,
+     "end": 7.04,
+     "text": "the"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "next"
+    },
+    {
+     "start": 7.28,
+     "end": 7.84,
+     "text": "stop."
+    }
+   ]
+  },
+  {
+   "start": 488.1199999999984,
+   "duration": 20
+  }
+ ],
+ "total": 508.1199999999984
+}
