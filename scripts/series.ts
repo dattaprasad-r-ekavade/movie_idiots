@@ -194,7 +194,9 @@ async function render() {
     if (!timing.beats[a] || !timing.beats[b] || b < a) throw new Error(`--beats ${beats}: use beat numbers 0-${timing.beats.length - 1} from \`series check ${slug}\``);
     const frame = (s: number) => Math.round(s * composition.fps);
     frameRange = [frame(timing.beats[a].start), Math.min(composition.durationInFrames, frame(timing.beats[b].start + timing.beats[b].duration)) - 1];
-  } else writeCues(timing);
+  }
+  // Cues depend only on timing.json, so partial renders (the parts of a long episode) write them too.
+  writeCues(timing);
   const output = outDir(beats ? `draft-beats${beats}.mp4` : draft ? 'draft.mp4' : 'episode.mp4');
   let last = -1;
   const started = Date.now();
@@ -271,7 +273,7 @@ FAIR USE
 This video is commentary and criticism. Short film clips (6 seconds or less each), posters and stills are used to discuss and review the film. ${e.film} and all related characters belong to Marvel Studios. Movie Idiots is not affiliated with Marvel, Disney, Paramount or Universal.
 
 MUSIC
-${MUSIC_CREDIT}
+${e.musicCredit ?? MUSIC_CREDIT}
 
 TAGS
 ${e.youtube.tags.join(', ')}

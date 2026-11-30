@@ -38,13 +38,15 @@ export function shotStarts(shots: Shot[], frames: number, words?: Words): number
 
 // ---------- edit statistics (`series check`) ----------
 
-/** What fills the frame: a film clip with its own sound, muted film b-roll, a still, the host, or a text card. */
-export type Picture = 'clip' | 'broll' | 'image' | 'mascot' | 'card';
+/** What fills the frame: a film clip with its own sound, muted film b-roll on the theatre screen, full-frame looping footage (evidence look), a still, the host, or a card. */
+export type Picture = 'clip' | 'broll' | 'footage' | 'image' | 'mascot' | 'card';
 /** One picture on the timeline, in seconds. `what` is the clip id, image key or card name. */
 export type Segment = {beat: number; start: number; duration: number; picture: Picture; what: string};
 
 const pictureOf = (shot: Shot): {picture: Picture; what: string} =>
   'broll' in shot ? {picture: 'broll', what: shot.broll}
+  : 'footage' in shot ? {picture: 'footage', what: shot.footage}
+  : 'evidence' in shot ? {picture: 'card', what: `evidence:${shot.evidence.kind}`}
   : 'image' in shot ? {picture: 'image', what: shot.image}
   : 'mascot' in shot ? {picture: 'mascot', what: shot.mascot.bubble ?? shot.mascot.pose}
   : {picture: 'card', what: shot.card};
@@ -106,11 +108,11 @@ const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).
 export function editReport(e: Episode, timing: Timing, limits: EditLimits = EDIT_LIMITS): EditReport {
   // The closing end page (a `hold` beat) is a fixed YouTube element, not part of the edit.
   const body = segments(e, timing).filter((s) => !('hold' in e.beats[s.beat]));
-  const seconds: Record<Picture, number> = {clip: 0, broll: 0, image: 0, mascot: 0, card: 0};
+  const seconds: Record<Picture, number> = {clip: 0, broll: 0, footage: 0, image: 0, mascot: 0, card: 0};
   for (const s of body) seconds[s.picture] += s.duration;
   const total = body.reduce((n, s) => n + s.duration, 0);
-  const footage = (s: Segment) => s.picture === 'clip' || s.picture === 'broll';
-  const footageShare = total ? (seconds.clip + seconds.broll) / total : 0;
+  const footage = (s: Segment) => s.picture === 'clip' || s.picture === 'broll' || s.picture === 'footage';
+  const footageShare = total ? (seconds.clip + seconds.broll + seconds.footage) / total : 0;
 
   const longHolds = body.filter((s) => (s.picture === 'image' && s.duration > limits.maxHold) || (s.picture === 'card' && !CTA_CARDS.includes(s.what) && s.duration > limits.maxCardHold));
   const noFootageRuns: {start: number; duration: number}[] = [];

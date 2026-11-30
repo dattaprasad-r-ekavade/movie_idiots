@@ -47,6 +47,7 @@ Updated 12 October 2026. **Uploads and their stats are logged in [uploads.csv](u
 | `ramayana-kgf` | done (12 Nov, batch 6; shape statement, ending ask) | done (ElevenLabs clone, 15% fast copy 32.5 s) | uploaded z0PGN3trP7c, scheduled 16 Nov 19:00 IST. The Week + Khaleej Times (9 Nov) |
 | `ramayana-overseas` | done (12 Nov, batch 6; shape myth, ending twist) | done (ElevenLabs clone, 15% fast copy 30.5 s) | uploaded o9PksuiwfRs, scheduled 18 Nov 19:00 IST. Overseas ₹214-222 cr of ₹499-507 cr (≈43%) |
 | `varanasi-rights` | done (12 Nov, batch 6; shape story, ending echo) | done (ElevenLabs clone, 15% fast copy 32.8 s) | uploaded d3x05MqlevM, scheduled 17 Nov 19:00 IST. ₹290 cr (Sacnilk, unconfirmed) / ₹300 cr (123Telugu) |
+| `jailer2-biggest` | done (18 Nov, trial; shape statement, ending twist) | Windows Hemant + faster-whisper (35.9 s draft). Not Edge | n/a. Take unapproved. No upload | n/a. Draft `projects/shorts/jailer2-biggest/draft.mp4` |
 | `fun-facts-template` | done | n/a | n/a | n/a. Starter only |
 
 Batch 4 finals ready to upload (19 Oct): `pushpa-voice`, `naatu-naatu-ukraine`, `dangal-china`, `hera-pheri-remake`, `drishyam-china`, `bahubali-kattappa`, `three-idiots-age`, `lagaan-oscar`, `kaho-naa-awards`, `kgf-kannada`. Ready to upload (finals 17 Oct): `the-lady-killer` (redo), `kantara`, `budget-vs-box-office`, `flop-fee`, `best-roi`, `saiyaara`. Scheduled: `om-shanti-om`, `12th-fail`. The backlog needs batch 4.
@@ -274,6 +275,8 @@ All built in the hook → setup → tension → payoff shape. Finished Shorts mo
 | `lagaan-oscar` | Lagaan Oscar के कितने करीब पहुँची? | No big studio push, Aamir campaigned anyway | Top-5 nomination; lost to *No Man's Land* | Category, year |
 | `kaho-naa-awards` | Hrithik की पहली film ने कितने awards जीते? | A debutant, then a sweep | Record awards count | Count/record disputed: soften or 2 sources |
 | `kgf-kannada` | एक Kannada film ने ₹1,200 करोड़ कमाए? | Kannada seen as a small industry, KGF 2 went pan-India | ₹1,200 crore+ worldwide | Gross wording. Space from the Kantara Shorts |
+| `doomsday-trailer` | done (Mental Facts #6, take A approved 24 Nov) | done | done (15%, owner clone voice) | done |
+| `doomsday-booking` | done (Mental Facts #7, take A approved 25 Nov) | done | done (15%, owner clone voice) | done (0mWP_B-eqa4, 26 Nov 19:00) |
 
 ## Batch 5: fresh news (26 Oct 2026)
 
@@ -310,3 +313,18 @@ Rule from the 31 Oct analytics: a big name plus a surprising number in the hook;
 | 5 Nov 19:00 | satluj-diljit | ZhvP0o2cXcA | Removal reason softened ("reports के मुताबिक"); no Khalistan mention |
 | 6 Nov 12:00 | peddi-scenes | 1mKJFoWCx_4 | Re-edit was June 2026; hook is Janhvi's recent comments |
 | 6 Nov 19:00 | jailer2-600 | vcs_LRjcmrs | Now past ₹700 cr; payoff says so |
+
+## Mental Facts quota (owner-approved topics, 16 Nov 2026)
+
+Numbered series "Mental Facts #N", ending "हमारे idiots, hit या flop?". Titles still need owner approval before voicing. Re-check every number on the day of building (box office moves daily). `pattinson-bond` (17 Nov 12:00) is outside the series. Ramayana topics dropped (already 8 Shorts).
+
+| # | Topic | Angle | Sources to start from |
+|---|---|---|---|
+| 1 | Scene: Suriya vs Nayanthara (19 Nov 19:00) | approved 13 Nov | Sacnilk Scene day 1; earlier research |
+| 2 | Jailer 2 biggest Tamil film ever | Trial slug `jailer2-biggest` (18 Nov): Koimoi ~₹835 cr WW, beat 2.0 (Sacnilk ₹691 cr) and Chhaava. Windows draft 35.9 s. Take unapproved. | koimoi.com Jailer 2 day-wise; gulfnews.com Jailer 2 beats Chhava; HT 26 Oct; India Today 2 Nov |
+| 3 | Pyre lost ~75% of its shows | Vinod Kapri's film lost screens when Ramayana released; workers' association complaint (keep politics out) | india.com Pyre controversy (AICWA) |
+| 4 | Doomsday: no US IMAX for 3 weeks | Dune: Part Three holds IMAX from 18 Dec; Doomsday same day | en.wikipedia.org/wiki/Avengers:_Doomsday (Release); cosmicbook.news Dune 3 vs Doomsday IMAX |
+| 5 | Sandra Hüller's secret Doomsday role | Oscar nominee, cameo confirmed by The Hollywood Reporter (late Oct); role hidden; leaked via UK stunt register; witch/Doom's-wife theories are speculation | nerdist.com, moviefone.com Hüller cameo |
+| 6 | Dune 3 sold out 8 months early | every IMAX 70mm show sold out; BFI IMAX London 33,000 tickets in 24 h, beat The Odyssey; runtime 2 h 20 min | netflixjunkie.com, fictionhorizon.com, gamesradar.com runtime. Space it apart from #4 |
+| 7 | Dulquer's pan-India Aakasamlo Oka Tara | releases 20 Nov in Telugu, Malayalam, Tamil, Hindi; village girl who dreams of space | gulfnews.com release date; hollywoodreporterindia.com teaser |
+| 8 | Suriya's ₹200-crore hat-trick | Karuppu + Vishwanathan & Sons + Scene: first Tamil actor with three ₹200-cr films in a year? Not final as of 12 Nov; overlaps #1 (Suriya) | sacnilk.com Karuppu to Scene; theweek.in 12 Nov Suriya record |

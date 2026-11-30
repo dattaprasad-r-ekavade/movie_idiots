@@ -19,6 +19,19 @@ Owner feedback: the Remotion stills were 2/10, the first Codex + PhotoCraft vers
 - **Policy.** Never use a celebrity who is not in the video (YouTube deceptive-practices policy). Never pass off an AI redraw of a real actor as real.
 - **Testing.** YouTube's A/B test compares up to 3 thumbnails and picks by watch time; it needs advanced features, which this channel does not have yet ([YouTube Help](https://support.google.com/youtube/answer/16391400)). Until then, compare CTR in Studio over the first 48 h and swap with `series.ts thumbnail`.
 
+## What this channel's own data says (export 21 Nov 2026)
+
+| Thumbnail | CTR | Shape |
+|---|---|---|
+| Hulk "THEY REPLACED HIM" | 3.08% | one huge screaming face, 3-word statement about a person |
+| Homecoming "NO HELP." | 1.56% (1 day) | one character, 2 words |
+| Iron Man "NOBODY WANTED HIM" | 1.24% | one big face, 3-word statement about a person |
+| Civil War "AVENGERS 2.5?" | 0.63% | two suits, label/question |
+| Avengers "RISE OF THE ENSEMBLE SUPERHERO MOVIES" | 0.53% | group shot, 6 words |
+| Guardians "GUNN'S BEST MOVIE" + "OUTCASTS" | 0.29% | five small figures, two text blocks |
+
+Winners: **one face filling a third of the frame + a 2-3 word claim about that person** (a secret or a rejection). Losers: groups of small figures, opinions or labels ("best movie", "rise of"), several text blocks. A multi-character comic layout breaks this pattern; build a single-face variant beside it and let the data decide (swap after 48 h, or Test & Compare once Advanced features are on).
+
 ## Rubric (score each 0-2; total out of 10)
 
 | # | Criterion | 2 = | 0 = |

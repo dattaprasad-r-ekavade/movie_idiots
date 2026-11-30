@@ -1,0 +1,7277 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 16.43,
+   "voice": "series/black-panther/voice/812a3a942a9a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "A"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "hidden"
+    },
+    {
+     "start": 0.48,
+     "end": 0.96,
+     "text": "kingdom"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "is"
+    },
+    {
+     "start": 1.28,
+     "end": 1.44,
+     "text": "about"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "to"
+    },
+    {
+     "start": 1.68,
+     "end": 1.84,
+     "text": "choose"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "a"
+    },
+    {
+     "start": 2.08,
+     "end": 2.88,
+     "text": "king."
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "Who"
+    },
+    {
+     "start": 3.12,
+     "end": 3.28,
+     "text": "gets"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "to"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "rule"
+    },
+    {
+     "start": 3.68,
+     "end": 4.64,
+     "text": "Wakanda?"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "The"
+    },
+    {
+     "start": 4.84,
+     "end": 5.12,
+     "text": "crown"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "will"
+    },
+    {
+     "start": 5.36,
+     "end": 6,
+     "text": "pass,"
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "the"
+    },
+    {
+     "start": 6.28,
+     "end": 6.4,
+     "text": "king"
+    },
+    {
+     "start": 6.52,
+     "end": 6.64,
+     "text": "will"
+    },
+    {
+     "start": 6.8,
+     "end": 7.28,
+     "text": "fall,"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "and"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "the"
+    },
+    {
+     "start": 7.68,
+     "end": 7.92,
+     "text": "same"
+    },
+    {
+     "start": 8,
+     "end": 8.24,
+     "text": "man"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "will"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "have"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "to"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "earn"
+    },
+    {
+     "start": 9.08,
+     "end": 9.2,
+     "text": "his"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "way"
+    },
+    {
+     "start": 9.44,
+     "end": 10.24,
+     "text": "back."
+    },
+    {
+     "start": 10.32,
+     "end": 10.48,
+     "text": "Black"
+    },
+    {
+     "start": 10.56,
+     "end": 10.96,
+     "text": "Panther"
+    },
+    {
+     "start": 11.12,
+     "end": 11.36,
+     "text": "follows"
+    },
+    {
+     "start": 11.44,
+     "end": 11.52,
+     "text": "that"
+    },
+    {
+     "start": 11.6,
+     "end": 11.92,
+     "text": "journey"
+    },
+    {
+     "start": 12,
+     "end": 12.08,
+     "text": "from"
+    },
+    {
+     "start": 12.16,
+     "end": 12.24,
+     "text": "the"
+    },
+    {
+     "start": 12.32,
+     "end": 12.56,
+     "text": "throne"
+    },
+    {
+     "start": 12.64,
+     "end": 12.88,
+     "text": "room"
+    },
+    {
+     "start": 12.96,
+     "end": 13.04,
+     "text": "to"
+    },
+    {
+     "start": 13.12,
+     "end": 13.2,
+     "text": "the"
+    },
+    {
+     "start": 13.52,
+     "end": 13.84,
+     "text": "falls"
+    },
+    {
+     "start": 13.88,
+     "end": 13.92,
+     "text": "to"
+    },
+    {
+     "start": 14,
+     "end": 14.16,
+     "text": "a"
+    },
+    {
+     "start": 14.36,
+     "end": 14.56,
+     "text": "final"
+    },
+    {
+     "start": 14.76,
+     "end": 14.96,
+     "text": "battle"
+    },
+    {
+     "start": 15,
+     "end": 15.04,
+     "text": "for"
+    },
+    {
+     "start": 15.12,
+     "end": 16.08,
+     "text": "Wakanda."
+    }
+   ]
+  },
+  {
+   "start": 16.43,
+   "duration": 3.7700000000004366
+  },
+  {
+   "start": 20.200000000000436,
+   "duration": 16.11,
+   "voice": "series/black-panther/voice/7f1f4e607071.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "My"
+    },
+    {
+     "start": 0.32,
+     "end": 0.72,
+     "text": "verdict"
+    },
+    {
+     "start": 0.88,
+     "end": 1.173,
+     "text": "is"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "eight"
+    },
+    {
+     "start": 1.44,
+     "end": 1.56,
+     "text": "out"
+    },
+    {
+     "start": 1.6,
+     "end": 1.76,
+     "text": "of"
+    },
+    {
+     "start": 1.84,
+     "end": 2.64,
+     "text": "ten."
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "The"
+    },
+    {
+     "start": 2.88,
+     "end": 3.56,
+     "text": "rise,"
+    },
+    {
+     "start": 3.6,
+     "end": 4,
+     "text": "fall"
+    },
+    {
+     "start": 4.08,
+     "end": 4.28,
+     "text": "and"
+    },
+    {
+     "start": 4.32,
+     "end": 4.587,
+     "text": "rise"
+    },
+    {
+     "start": 4.613,
+     "end": 4.68,
+     "text": "of"
+    },
+    {
+     "start": 4.72,
+     "end": 4.76,
+     "text": "a"
+    },
+    {
+     "start": 4.8,
+     "end": 5.28,
+     "text": "ruler"
+    },
+    {
+     "start": 5.36,
+     "end": 5.42,
+     "text": "is"
+    },
+    {
+     "start": 5.44,
+     "end": 6.44,
+     "text": "familiar."
+    },
+    {
+     "start": 6.48,
+     "end": 6.62,
+     "text": "But"
+    },
+    {
+     "start": 6.68,
+     "end": 6.74,
+     "text": "the"
+    },
+    {
+     "start": 6.8,
+     "end": 7.424,
+     "text": "beats,"
+    },
+    {
+     "start": 7.456,
+     "end": 7.488,
+     "text": "the"
+    },
+    {
+     "start": 7.52,
+     "end": 8,
+     "text": "city"
+    },
+    {
+     "start": 8.04,
+     "end": 8.2,
+     "text": "and"
+    },
+    {
+     "start": 8.24,
+     "end": 8.4,
+     "text": "the"
+    },
+    {
+     "start": 8.48,
+     "end": 8.72,
+     "text": "world"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "are"
+    },
+    {
+     "start": 8.96,
+     "end": 9.12,
+     "text": "set"
+    },
+    {
+     "start": 9.16,
+     "end": 9.28,
+     "text": "up"
+    },
+    {
+     "start": 9.36,
+     "end": 10.36,
+     "text": "nicely."
+    },
+    {
+     "start": 10.4,
+     "end": 10.8,
+     "text": "Michael"
+    },
+    {
+     "start": 10.88,
+     "end": 10.907,
+     "text": "B."
+    },
+    {
+     "start": 10.933,
+     "end": 11.36,
+     "text": "Jordan's"
+    },
+    {
+     "start": 11.44,
+     "end": 12.08,
+     "text": "Killmonger"
+    },
+    {
+     "start": 12.16,
+     "end": 12.44,
+     "text": "hits"
+    },
+    {
+     "start": 12.48,
+     "end": 13.16,
+     "text": "hard,"
+    },
+    {
+     "start": 13.2,
+     "end": 13.32,
+     "text": "and"
+    },
+    {
+     "start": 13.36,
+     "end": 13.6,
+     "text": "Andy"
+    },
+    {
+     "start": 13.68,
+     "end": 14.16,
+     "text": "Serkis"
+    },
+    {
+     "start": 14.24,
+     "end": 14.6,
+     "text": "rules"
+    },
+    {
+     "start": 14.64,
+     "end": 14.8,
+     "text": "the"
+    },
+    {
+     "start": 14.88,
+     "end": 15.04,
+     "text": "first"
+    },
+    {
+     "start": 15.12,
+     "end": 15.84,
+     "text": "half."
+    }
+   ]
+  },
+  {
+   "start": 36.310000000000436,
+   "duration": 7.869999999999999,
+   "voice": "series/black-panther/voice/39c25f95a323.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "This"
+    },
+    {
+     "start": 0.36,
+     "end": 0.48,
+     "text": "is"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "Black"
+    },
+    {
+     "start": 0.84,
+     "end": 1.72,
+     "text": "Panther,"
+    },
+    {
+     "start": 1.76,
+     "end": 2.12,
+     "text": "released"
+    },
+    {
+     "start": 2.16,
+     "end": 2.352,
+     "text": "in"
+    },
+    {
+     "start": 2.384,
+     "end": 2.907,
+     "text": "February"
+    },
+    {
+     "start": 2.933,
+     "end": 3.2,
+     "text": "twenty"
+    },
+    {
+     "start": 3.28,
+     "end": 4.04,
+     "text": "eighteen,"
+    },
+    {
+     "start": 4.08,
+     "end": 4.14,
+     "text": "and"
+    },
+    {
+     "start": 4.16,
+     "end": 4.32,
+     "text": "the"
+    },
+    {
+     "start": 4.4,
+     "end": 5.04,
+     "text": "eighteenth"
+    },
+    {
+     "start": 5.08,
+     "end": 5.2,
+     "text": "film"
+    },
+    {
+     "start": 5.28,
+     "end": 5.387,
+     "text": "in"
+    },
+    {
+     "start": 5.413,
+     "end": 5.44,
+     "text": "the"
+    },
+    {
+     "start": 5.52,
+     "end": 5.84,
+     "text": "Marvel"
+    },
+    {
+     "start": 5.88,
+     "end": 6.4,
+     "text": "Cinematic"
+    },
+    {
+     "start": 6.44,
+     "end": 7.6,
+     "text": "Universe."
+    }
+   ]
+  },
+  {
+   "start": 44.18000000000043,
+   "duration": 15.95,
+   "voice": "series/black-panther/voice/2b4dbd2414b7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.72,
+     "text": "First,"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "the"
+    },
+    {
+     "start": 1,
+     "end": 1.12,
+     "text": "road"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "from"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "Civil"
+    },
+    {
+     "start": 1.76,
+     "end": 2,
+     "text": "War"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "to"
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "Ryan"
+    },
+    {
+     "start": 2.56,
+     "end": 3.4,
+     "text": "Coogler."
+    },
+    {
+     "start": 3.44,
+     "end": 3.88,
+     "text": "Then,"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "the"
+    },
+    {
+     "start": 4.24,
+     "end": 4.48,
+     "text": "design"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "and"
+    },
+    {
+     "start": 4.72,
+     "end": 5.04,
+     "text": "music"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "of"
+    },
+    {
+     "start": 5.28,
+     "end": 6.2,
+     "text": "Wakanda,"
+    },
+    {
+     "start": 6.24,
+     "end": 6.48,
+     "text": "two"
+    },
+    {
+     "start": 6.56,
+     "end": 6.8,
+     "text": "very"
+    },
+    {
+     "start": 6.88,
+     "end": 7.12,
+     "text": "different"
+    },
+    {
+     "start": 7.2,
+     "end": 8,
+     "text": "villains,"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "two"
+    },
+    {
+     "start": 8.2,
+     "end": 8.64,
+     "text": "challenges"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "at"
+    },
+    {
+     "start": 8.84,
+     "end": 8.88,
+     "text": "the"
+    },
+    {
+     "start": 8.96,
+     "end": 9.64,
+     "text": "falls,"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "and"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "the"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "battle"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "that"
+    },
+    {
+     "start": 10.48,
+     "end": 11.04,
+     "text": "decides"
+    },
+    {
+     "start": 11.16,
+     "end": 11.28,
+     "text": "who"
+    },
+    {
+     "start": 11.52,
+     "end": 11.76,
+     "text": "controls"
+    },
+    {
+     "start": 11.84,
+     "end": 11.92,
+     "text": "the"
+    },
+    {
+     "start": 12.04,
+     "end": 12.84,
+     "text": "kingdom."
+    },
+    {
+     "start": 12.88,
+     "end": 13.12,
+     "text": "After"
+    },
+    {
+     "start": 13.2,
+     "end": 13.64,
+     "text": "that,"
+    },
+    {
+     "start": 13.68,
+     "end": 13.84,
+     "text": "my"
+    },
+    {
+     "start": 13.92,
+     "end": 14.32,
+     "text": "take"
+    },
+    {
+     "start": 14.4,
+     "end": 14.48,
+     "text": "and"
+    },
+    {
+     "start": 14.56,
+     "end": 14.72,
+     "text": "what"
+    },
+    {
+     "start": 14.8,
+     "end": 15.68,
+     "text": "followed."
+    }
+   ]
+  },
+  {
+   "start": 60.130000000000436,
+   "duration": 12.83,
+   "voice": "series/black-panther/voice/ca1380931e62.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Chadwick"
+    },
+    {
+     "start": 0.48,
+     "end": 1.04,
+     "text": "Boseman"
+    },
+    {
+     "start": 1.12,
+     "end": 1.32,
+     "text": "first"
+    },
+    {
+     "start": 1.36,
+     "end": 1.84,
+     "text": "appeared"
+    },
+    {
+     "start": 1.86,
+     "end": 1.92,
+     "text": "as"
+    },
+    {
+     "start": 2,
+     "end": 2.64,
+     "text": "T'Challa"
+    },
+    {
+     "start": 2.72,
+     "end": 2.84,
+     "text": "in"
+    },
+    {
+     "start": 2.88,
+     "end": 3.2,
+     "text": "Captain"
+    },
+    {
+     "start": 3.24,
+     "end": 3.72,
+     "text": "America:"
+    },
+    {
+     "start": 3.76,
+     "end": 4.04,
+     "text": "Civil"
+    },
+    {
+     "start": 4.08,
+     "end": 4.84,
+     "text": "War."
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "That"
+    },
+    {
+     "start": 5.2,
+     "end": 5.36,
+     "text": "film"
+    },
+    {
+     "start": 5.4,
+     "end": 5.947,
+     "text": "introduced"
+    },
+    {
+     "start": 5.973,
+     "end": 6.12,
+     "text": "him"
+    },
+    {
+     "start": 6.16,
+     "end": 6.52,
+     "text": "before"
+    },
+    {
+     "start": 6.56,
+     "end": 6.7,
+     "text": "his"
+    },
+    {
+     "start": 6.72,
+     "end": 7.04,
+     "text": "solo"
+    },
+    {
+     "start": 7.12,
+     "end": 7.76,
+     "text": "story"
+    },
+    {
+     "start": 7.813,
+     "end": 7.94,
+     "text": "and"
+    },
+    {
+     "start": 7.96,
+     "end": 8.293,
+     "text": "placed"
+    },
+    {
+     "start": 8.347,
+     "end": 8.4,
+     "text": "the"
+    },
+    {
+     "start": 8.44,
+     "end": 8.6,
+     "text": "death"
+    },
+    {
+     "start": 8.64,
+     "end": 8.747,
+     "text": "of"
+    },
+    {
+     "start": 8.773,
+     "end": 8.94,
+     "text": "his"
+    },
+    {
+     "start": 8.96,
+     "end": 9.44,
+     "text": "father"
+    },
+    {
+     "start": 9.6,
+     "end": 9.96,
+     "text": "directly"
+    },
+    {
+     "start": 10,
+     "end": 10.32,
+     "text": "before"
+    },
+    {
+     "start": 10.36,
+     "end": 10.46,
+     "text": "his"
+    },
+    {
+     "start": 10.48,
+     "end": 10.8,
+     "text": "return"
+    },
+    {
+     "start": 10.88,
+     "end": 11.12,
+     "text": "home"
+    },
+    {
+     "start": 11.2,
+     "end": 11.32,
+     "text": "to"
+    },
+    {
+     "start": 11.34,
+     "end": 11.44,
+     "text": "take"
+    },
+    {
+     "start": 11.52,
+     "end": 11.6,
+     "text": "the"
+    },
+    {
+     "start": 11.64,
+     "end": 12.56,
+     "text": "throne."
+    }
+   ]
+  },
+  {
+   "start": 72.96000000000043,
+   "duration": 17.23,
+   "voice": "series/black-panther/voice/829e10e11f90.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Ryan"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "Coogler"
+    },
+    {
+     "start": 0.92,
+     "end": 1.04,
+     "text": "was"
+    },
+    {
+     "start": 1.28,
+     "end": 1.52,
+     "text": "confirmed"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "as"
+    },
+    {
+     "start": 1.96,
+     "end": 2.24,
+     "text": "director"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "in"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "January"
+    },
+    {
+     "start": 2.96,
+     "end": 3.2,
+     "text": "twenty"
+    },
+    {
+     "start": 3.28,
+     "end": 4.52,
+     "text": "sixteen."
+    },
+    {
+     "start": 4.56,
+     "end": 5.12,
+     "text": "Discussions"
+    },
+    {
+     "start": 5.2,
+     "end": 5.84,
+     "text": "restarted"
+    },
+    {
+     "start": 5.92,
+     "end": 6.16,
+     "text": "after"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "the"
+    },
+    {
+     "start": 6.6,
+     "end": 6.88,
+     "text": "successful"
+    },
+    {
+     "start": 6.96,
+     "end": 7.28,
+     "text": "opening"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "of"
+    },
+    {
+     "start": 7.52,
+     "end": 8.747,
+     "text": "Creed."
+    },
+    {
+     "start": 8.853,
+     "end": 8.96,
+     "text": "Kevin"
+    },
+    {
+     "start": 9.04,
+     "end": 9.36,
+     "text": "Feige"
+    },
+    {
+     "start": 9.48,
+     "end": 9.6,
+     "text": "had"
+    },
+    {
+     "start": 9.68,
+     "end": 9.84,
+     "text": "wooed"
+    },
+    {
+     "start": 9.92,
+     "end": 10.08,
+     "text": "him"
+    },
+    {
+     "start": 10.16,
+     "end": 10.4,
+     "text": "for"
+    },
+    {
+     "start": 10.72,
+     "end": 11.08,
+     "text": "months,"
+    },
+    {
+     "start": 11.12,
+     "end": 11.2,
+     "text": "and"
+    },
+    {
+     "start": 11.28,
+     "end": 11.6,
+     "text": "Coogler"
+    },
+    {
+     "start": 11.68,
+     "end": 12.08,
+     "text": "agreed"
+    },
+    {
+     "start": 12.2,
+     "end": 12.32,
+     "text": "on"
+    },
+    {
+     "start": 12.4,
+     "end": 12.56,
+     "text": "one"
+    },
+    {
+     "start": 13.08,
+     "end": 13.64,
+     "text": "condition:"
+    },
+    {
+     "start": 13.68,
+     "end": 13.76,
+     "text": "he"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "could"
+    },
+    {
+     "start": 14.04,
+     "end": 14.16,
+     "text": "bring"
+    },
+    {
+     "start": 14.28,
+     "end": 14.88,
+     "text": "collaborators"
+    },
+    {
+     "start": 14.96,
+     "end": 15.12,
+     "text": "from"
+    },
+    {
+     "start": 15.24,
+     "end": 15.36,
+     "text": "his"
+    },
+    {
+     "start": 15.56,
+     "end": 15.76,
+     "text": "previous"
+    },
+    {
+     "start": 15.84,
+     "end": 16.96,
+     "text": "films."
+    }
+   ]
+  },
+  {
+   "start": 90.19000000000044,
+   "duration": 21.71,
+   "voice": "series/black-panther/voice/b9a0adde41ab.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Coogler"
+    },
+    {
+     "start": 0.52,
+     "end": 0.96,
+     "text": "directed"
+    },
+    {
+     "start": 1.04,
+     "end": 1.16,
+     "text": "from"
+    },
+    {
+     "start": 1.2,
+     "end": 1.24,
+     "text": "a"
+    },
+    {
+     "start": 1.28,
+     "end": 1.92,
+     "text": "screenplay"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "he"
+    },
+    {
+     "start": 2.16,
+     "end": 2.4,
+     "text": "wrote"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "with"
+    },
+    {
+     "start": 2.68,
+     "end": 2.88,
+     "text": "Joe"
+    },
+    {
+     "start": 2.96,
+     "end": 3.36,
+     "text": "Robert"
+    },
+    {
+     "start": 3.4,
+     "end": 4.32,
+     "text": "Cole."
+    },
+    {
+     "start": 4.373,
+     "end": 4.56,
+     "text": "The"
+    },
+    {
+     "start": 4.58,
+     "end": 4.72,
+     "text": "film"
+    },
+    {
+     "start": 4.8,
+     "end": 5.2,
+     "text": "became"
+    },
+    {
+     "start": 5.28,
+     "end": 5.52,
+     "text": "the"
+    },
+    {
+     "start": 5.56,
+     "end": 5.84,
+     "text": "first"
+    },
+    {
+     "start": 5.88,
+     "end": 6.2,
+     "text": "Marvel"
+    },
+    {
+     "start": 6.24,
+     "end": 6.56,
+     "text": "Studios"
+    },
+    {
+     "start": 6.587,
+     "end": 7.16,
+     "text": "production"
+    },
+    {
+     "start": 7.2,
+     "end": 7.36,
+     "text": "with"
+    },
+    {
+     "start": 7.44,
+     "end": 7.467,
+     "text": "a"
+    },
+    {
+     "start": 7.493,
+     "end": 7.76,
+     "text": "Black"
+    },
+    {
+     "start": 7.787,
+     "end": 8.507,
+     "text": "director"
+    },
+    {
+     "start": 8.533,
+     "end": 8.72,
+     "text": "and"
+    },
+    {
+     "start": 8.8,
+     "end": 8.827,
+     "text": "a"
+    },
+    {
+     "start": 8.853,
+     "end": 9.44,
+     "text": "predominantly"
+    },
+    {
+     "start": 9.52,
+     "end": 9.8,
+     "text": "Black"
+    },
+    {
+     "start": 9.84,
+     "end": 10.827,
+     "text": "cast."
+    },
+    {
+     "start": 10.853,
+     "end": 11.06,
+     "text": "Its"
+    },
+    {
+     "start": 11.08,
+     "end": 11.48,
+     "text": "principal"
+    },
+    {
+     "start": 11.52,
+     "end": 12.16,
+     "text": "photography"
+    },
+    {
+     "start": 12.24,
+     "end": 12.507,
+     "text": "ran"
+    },
+    {
+     "start": 12.533,
+     "end": 12.76,
+     "text": "from"
+    },
+    {
+     "start": 12.8,
+     "end": 13.28,
+     "text": "January"
+    },
+    {
+     "start": 13.36,
+     "end": 13.493,
+     "text": "to"
+    },
+    {
+     "start": 13.52,
+     "end": 13.84,
+     "text": "April"
+    },
+    {
+     "start": 13.88,
+     "end": 14.24,
+     "text": "twenty"
+    },
+    {
+     "start": 14.28,
+     "end": 15.48,
+     "text": "seventeen."
+    },
+    {
+     "start": 15.52,
+     "end": 16,
+     "text": "So"
+    },
+    {
+     "start": 16.04,
+     "end": 16.2,
+     "text": "how"
+    },
+    {
+     "start": 16.24,
+     "end": 16.3,
+     "text": "do"
+    },
+    {
+     "start": 16.32,
+     "end": 16.48,
+     "text": "you"
+    },
+    {
+     "start": 16.52,
+     "end": 16.72,
+     "text": "build"
+    },
+    {
+     "start": 16.8,
+     "end": 16.84,
+     "text": "a"
+    },
+    {
+     "start": 16.88,
+     "end": 17.32,
+     "text": "country"
+    },
+    {
+     "start": 17.36,
+     "end": 17.48,
+     "text": "that"
+    },
+    {
+     "start": 17.52,
+     "end": 17.72,
+     "text": "has"
+    },
+    {
+     "start": 17.76,
+     "end": 18.027,
+     "text": "never"
+    },
+    {
+     "start": 18.053,
+     "end": 18.16,
+     "text": "been"
+    },
+    {
+     "start": 18.24,
+     "end": 18.32,
+     "text": "on"
+    },
+    {
+     "start": 18.4,
+     "end": 19.48,
+     "text": "screen?"
+    },
+    {
+     "start": 19.52,
+     "end": 20,
+     "text": "Start"
+    },
+    {
+     "start": 20.027,
+     "end": 20.16,
+     "text": "with"
+    },
+    {
+     "start": 20.213,
+     "end": 20.4,
+     "text": "the"
+    },
+    {
+     "start": 20.44,
+     "end": 21.44,
+     "text": "tribes."
+    }
+   ]
+  },
+  {
+   "start": 111.90000000000043,
+   "duration": 14.03,
+   "voice": "series/black-panther/voice/2a66dae4cc7e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Coogler"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "wanted"
+    },
+    {
+     "start": 0.76,
+     "end": 1.28,
+     "text": "Wakanda"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "to"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "feel"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "like"
+    },
+    {
+     "start": 2.08,
+     "end": 2.12,
+     "text": "a"
+    },
+    {
+     "start": 2.16,
+     "end": 2.4,
+     "text": "full"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "country"
+    },
+    {
+     "start": 2.96,
+     "end": 3.12,
+     "text": "with"
+    },
+    {
+     "start": 3.4,
+     "end": 3.68,
+     "text": "distinct"
+    },
+    {
+     "start": 3.76,
+     "end": 4.747,
+     "text": "tribes."
+    },
+    {
+     "start": 4.773,
+     "end": 4.8,
+     "text": "He"
+    },
+    {
+     "start": 4.88,
+     "end": 5.2,
+     "text": "created"
+    },
+    {
+     "start": 5.36,
+     "end": 5.4,
+     "text": "a"
+    },
+    {
+     "start": 5.44,
+     "end": 5.84,
+     "text": "project"
+    },
+    {
+     "start": 5.92,
+     "end": 6.24,
+     "text": "bible"
+    },
+    {
+     "start": 6.28,
+     "end": 6.32,
+     "text": "for"
+    },
+    {
+     "start": 6.4,
+     "end": 6.64,
+     "text": "those"
+    },
+    {
+     "start": 6.8,
+     "end": 7.653,
+     "text": "tribes."
+    },
+    {
+     "start": 7.787,
+     "end": 7.92,
+     "text": "Production"
+    },
+    {
+     "start": 8,
+     "end": 8.48,
+     "text": "designer"
+    },
+    {
+     "start": 8.52,
+     "end": 8.8,
+     "text": "Hannah"
+    },
+    {
+     "start": 8.84,
+     "end": 9.36,
+     "text": "Beachler"
+    },
+    {
+     "start": 9.44,
+     "end": 9.6,
+     "text": "then"
+    },
+    {
+     "start": 9.68,
+     "end": 9.84,
+     "text": "gave"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "them"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "their"
+    },
+    {
+     "start": 10.24,
+     "end": 10.48,
+     "text": "own"
+    },
+    {
+     "start": 10.6,
+     "end": 11.16,
+     "text": "sigils,"
+    },
+    {
+     "start": 11.2,
+     "end": 11.92,
+     "text": "architecture"
+    },
+    {
+     "start": 12,
+     "end": 12.16,
+     "text": "and"
+    },
+    {
+     "start": 12.32,
+     "end": 12.48,
+     "text": "visual"
+    },
+    {
+     "start": 12.56,
+     "end": 13.76,
+     "text": "identities."
+    }
+   ]
+  },
+  {
+   "start": 125.93000000000043,
+   "duration": 18.110000000000003,
+   "voice": "series/black-panther/voice/0bf63a98c022.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Beachler"
+    },
+    {
+     "start": 0.56,
+     "end": 1.2,
+     "text": "researched"
+    },
+    {
+     "start": 1.28,
+     "end": 2.08,
+     "text": "Sub-Saharan"
+    },
+    {
+     "start": 2.12,
+     "end": 2.68,
+     "text": "Africa,"
+    },
+    {
+     "start": 2.72,
+     "end": 3.16,
+     "text": "including"
+    },
+    {
+     "start": 3.2,
+     "end": 4.053,
+     "text": "Uganda,"
+    },
+    {
+     "start": 4.107,
+     "end": 4.853,
+     "text": "Rwanda,"
+    },
+    {
+     "start": 4.88,
+     "end": 5.653,
+     "text": "Burundi,"
+    },
+    {
+     "start": 5.68,
+     "end": 6.76,
+     "text": "Congo-Kinshasa"
+    },
+    {
+     "start": 6.8,
+     "end": 6.92,
+     "text": "and"
+    },
+    {
+     "start": 6.96,
+     "end": 8.28,
+     "text": "Ethiopia."
+    },
+    {
+     "start": 8.32,
+     "end": 8.48,
+     "text": "She"
+    },
+    {
+     "start": 8.56,
+     "end": 8.76,
+     "text": "also"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "drew"
+    },
+    {
+     "start": 9.04,
+     "end": 9.312,
+     "text": "from"
+    },
+    {
+     "start": 9.344,
+     "end": 9.56,
+     "text": "Zaha"
+    },
+    {
+     "start": 9.6,
+     "end": 10.08,
+     "text": "Hadid"
+    },
+    {
+     "start": 10.16,
+     "end": 10.28,
+     "text": "and"
+    },
+    {
+     "start": 10.32,
+     "end": 10.44,
+     "text": "the"
+    },
+    {
+     "start": 10.46,
+     "end": 11.08,
+     "text": "pre-colonial"
+    },
+    {
+     "start": 11.12,
+     "end": 11.76,
+     "text": "architecture"
+    },
+    {
+     "start": 11.8,
+     "end": 11.88,
+     "text": "of"
+    },
+    {
+     "start": 11.92,
+     "end": 12,
+     "text": "the"
+    },
+    {
+     "start": 12.08,
+     "end": 12.36,
+     "text": "Mali"
+    },
+    {
+     "start": 12.4,
+     "end": 12.88,
+     "text": "Empire"
+    },
+    {
+     "start": 12.96,
+     "end": 13.04,
+     "text": "and"
+    },
+    {
+     "start": 13.12,
+     "end": 14.187,
+     "text": "Timbuktu,"
+    },
+    {
+     "start": 14.213,
+     "end": 14.32,
+     "text": "then"
+    },
+    {
+     "start": 14.4,
+     "end": 14.907,
+     "text": "advanced"
+    },
+    {
+     "start": 14.933,
+     "end": 15.1,
+     "text": "those"
+    },
+    {
+     "start": 15.12,
+     "end": 15.76,
+     "text": "references"
+    },
+    {
+     "start": 15.8,
+     "end": 16.04,
+     "text": "into"
+    },
+    {
+     "start": 16.06,
+     "end": 16.56,
+     "text": "Wakanda's"
+    },
+    {
+     "start": 16.6,
+     "end": 17.84,
+     "text": "technology."
+    }
+   ]
+  },
+  {
+   "start": 144.04000000000045,
+   "duration": 20.110000000000003,
+   "voice": "series/black-panther/voice/9bed58d89450.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "Rondavels"
+    },
+    {
+     "start": 0.72,
+     "end": 1.04,
+     "text": "appear"
+    },
+    {
+     "start": 1.16,
+     "end": 1.28,
+     "text": "on"
+    },
+    {
+     "start": 1.4,
+     "end": 1.52,
+     "text": "top"
+    },
+    {
+     "start": 1.56,
+     "end": 1.6,
+     "text": "of"
+    },
+    {
+     "start": 1.68,
+     "end": 2.16,
+     "text": "Wakanda's"
+    },
+    {
+     "start": 2.24,
+     "end": 3.6,
+     "text": "skyscrapers."
+    },
+    {
+     "start": 3.68,
+     "end": 4,
+     "text": "Beachler"
+    },
+    {
+     "start": 4.08,
+     "end": 4.32,
+     "text": "wanted"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "the"
+    },
+    {
+     "start": 4.56,
+     "end": 4.88,
+     "text": "future"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "to"
+    },
+    {
+     "start": 5.16,
+     "end": 5.28,
+     "text": "grow"
+    },
+    {
+     "start": 5.36,
+     "end": 5.84,
+     "text": "naturally"
+    },
+    {
+     "start": 5.92,
+     "end": 6,
+     "text": "from"
+    },
+    {
+     "start": 6.28,
+     "end": 6.56,
+     "text": "existing"
+    },
+    {
+     "start": 6.64,
+     "end": 7.28,
+     "text": "architecture"
+    },
+    {
+     "start": 7.36,
+     "end": 7.68,
+     "text": "instead"
+    },
+    {
+     "start": 7.72,
+     "end": 7.76,
+     "text": "of"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "from"
+    },
+    {
+     "start": 8.08,
+     "end": 9.32,
+     "text": "colonization."
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "The"
+    },
+    {
+     "start": 9.52,
+     "end": 10,
+     "text": "vehicles"
+    },
+    {
+     "start": 10.08,
+     "end": 10.32,
+     "text": "followed"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "the"
+    },
+    {
+     "start": 10.56,
+     "end": 10.8,
+     "text": "same"
+    },
+    {
+     "start": 11.12,
+     "end": 11.48,
+     "text": "logic,"
+    },
+    {
+     "start": 11.52,
+     "end": 11.92,
+     "text": "including"
+    },
+    {
+     "start": 11.96,
+     "end": 12,
+     "text": "a"
+    },
+    {
+     "start": 12.08,
+     "end": 12.48,
+     "text": "maglev"
+    },
+    {
+     "start": 12.8,
+     "end": 13.173,
+     "text": "train,"
+    },
+    {
+     "start": 13.227,
+     "end": 13.28,
+     "text": "the"
+    },
+    {
+     "start": 13.44,
+     "end": 13.6,
+     "text": "Royal"
+    },
+    {
+     "start": 13.64,
+     "end": 14,
+     "text": "Talon"
+    },
+    {
+     "start": 14.12,
+     "end": 14.56,
+     "text": "Fighter"
+    },
+    {
+     "start": 14.6,
+     "end": 14.64,
+     "text": "and"
+    },
+    {
+     "start": 14.72,
+     "end": 14.8,
+     "text": "the"
+    },
+    {
+     "start": 14.96,
+     "end": 15.12,
+     "text": "Dragon"
+    },
+    {
+     "start": 15.2,
+     "end": 16.12,
+     "text": "Flyer."
+    },
+    {
+     "start": 16.16,
+     "end": 16.32,
+     "text": "Now"
+    },
+    {
+     "start": 16.4,
+     "end": 16.48,
+     "text": "the"
+    },
+    {
+     "start": 16.6,
+     "end": 16.72,
+     "text": "part"
+    },
+    {
+     "start": 16.8,
+     "end": 16.88,
+     "text": "that"
+    },
+    {
+     "start": 16.96,
+     "end": 17.04,
+     "text": "took"
+    },
+    {
+     "start": 17.12,
+     "end": 17.28,
+     "text": "the"
+    },
+    {
+     "start": 17.44,
+     "end": 17.6,
+     "text": "most"
+    },
+    {
+     "start": 17.68,
+     "end": 18.453,
+     "text": "hands:"
+    },
+    {
+     "start": 18.507,
+     "end": 18.56,
+     "text": "the"
+    },
+    {
+     "start": 18.72,
+     "end": 19.84,
+     "text": "costumes."
+    }
+   ]
+  },
+  {
+   "start": 164.15000000000046,
+   "duration": 13.23,
+   "voice": "series/black-panther/voice/fd7e40d4298b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Costume"
+    },
+    {
+     "start": 0.44,
+     "end": 0.96,
+     "text": "designer"
+    },
+    {
+     "start": 1.04,
+     "end": 1.36,
+     "text": "Ruth"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "E."
+    },
+    {
+     "start": 1.64,
+     "end": 2.08,
+     "text": "Carter"
+    },
+    {
+     "start": 2.107,
+     "end": 2.68,
+     "text": "created"
+    },
+    {
+     "start": 2.72,
+     "end": 3.12,
+     "text": "seven"
+    },
+    {
+     "start": 3.2,
+     "end": 3.68,
+     "text": "hundred"
+    },
+    {
+     "start": 3.72,
+     "end": 4.84,
+     "text": "costumes."
+    },
+    {
+     "start": 4.88,
+     "end": 5.04,
+     "text": "She"
+    },
+    {
+     "start": 5.067,
+     "end": 5.2,
+     "text": "drew"
+    },
+    {
+     "start": 5.28,
+     "end": 5.44,
+     "text": "on"
+    },
+    {
+     "start": 5.48,
+     "end": 6.08,
+     "text": "peoples"
+    },
+    {
+     "start": 6.16,
+     "end": 6.507,
+     "text": "including"
+    },
+    {
+     "start": 6.533,
+     "end": 6.56,
+     "text": "the"
+    },
+    {
+     "start": 6.6,
+     "end": 7.4,
+     "text": "Maasai,"
+    },
+    {
+     "start": 7.44,
+     "end": 7.64,
+     "text": "the"
+    },
+    {
+     "start": 7.68,
+     "end": 8.08,
+     "text": "Himba"
+    },
+    {
+     "start": 8.16,
+     "end": 8.293,
+     "text": "and"
+    },
+    {
+     "start": 8.347,
+     "end": 8.44,
+     "text": "the"
+    },
+    {
+     "start": 8.48,
+     "end": 9.147,
+     "text": "Zulu,"
+    },
+    {
+     "start": 9.173,
+     "end": 9.253,
+     "text": "and"
+    },
+    {
+     "start": 9.28,
+     "end": 9.52,
+     "text": "gave"
+    },
+    {
+     "start": 9.6,
+     "end": 9.76,
+     "text": "each"
+    },
+    {
+     "start": 9.84,
+     "end": 10.427,
+     "text": "Wakandan"
+    },
+    {
+     "start": 10.453,
+     "end": 10.72,
+     "text": "tribe"
+    },
+    {
+     "start": 10.8,
+     "end": 10.92,
+     "text": "its"
+    },
+    {
+     "start": 10.96,
+     "end": 11.2,
+     "text": "own"
+    },
+    {
+     "start": 11.28,
+     "end": 11.64,
+     "text": "colours"
+    },
+    {
+     "start": 11.68,
+     "end": 11.76,
+     "text": "and"
+    },
+    {
+     "start": 11.84,
+     "end": 12.96,
+     "text": "patterns."
+    }
+   ]
+  },
+  {
+   "start": 177.38000000000045,
+   "duration": 16.43,
+   "voice": "series/black-panther/voice/dbdf01529817.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "Dora"
+    },
+    {
+     "start": 0.52,
+     "end": 0.96,
+     "text": "Milaje"
+    },
+    {
+     "start": 1,
+     "end": 1.6,
+     "text": "costumes"
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "used"
+    },
+    {
+     "start": 2.16,
+     "end": 2.72,
+     "text": "red"
+    },
+    {
+     "start": 2.8,
+     "end": 3.12,
+     "text": "across"
+    },
+    {
+     "start": 3.2,
+     "end": 3.64,
+     "text": "designs"
+    },
+    {
+     "start": 3.68,
+     "end": 4.107,
+     "text": "connected"
+    },
+    {
+     "start": 4.133,
+     "end": 4.24,
+     "text": "to"
+    },
+    {
+     "start": 4.32,
+     "end": 4.68,
+     "text": "different"
+    },
+    {
+     "start": 4.72,
+     "end": 5.16,
+     "text": "African"
+    },
+    {
+     "start": 5.2,
+     "end": 6.36,
+     "text": "cultures."
+    },
+    {
+     "start": 6.4,
+     "end": 6.6,
+     "text": "Their"
+    },
+    {
+     "start": 6.64,
+     "end": 7.04,
+     "text": "beaded"
+    },
+    {
+     "start": 7.12,
+     "end": 7.6,
+     "text": "tabards"
+    },
+    {
+     "start": 7.64,
+     "end": 7.96,
+     "text": "carry"
+    },
+    {
+     "start": 8,
+     "end": 8.64,
+     "text": "talismans"
+    },
+    {
+     "start": 8.72,
+     "end": 9.2,
+     "text": "imagined"
+    },
+    {
+     "start": 9.36,
+     "end": 9.408,
+     "text": "as"
+    },
+    {
+     "start": 9.424,
+     "end": 9.84,
+     "text": "passing"
+    },
+    {
+     "start": 9.88,
+     "end": 10.04,
+     "text": "from"
+    },
+    {
+     "start": 10.08,
+     "end": 10.4,
+     "text": "mother"
+    },
+    {
+     "start": 10.44,
+     "end": 10.56,
+     "text": "to"
+    },
+    {
+     "start": 10.6,
+     "end": 11.6,
+     "text": "daughter."
+    },
+    {
+     "start": 11.68,
+     "end": 12.24,
+     "text": "T'Challa's"
+    },
+    {
+     "start": 12.267,
+     "end": 12.68,
+     "text": "clothes"
+    },
+    {
+     "start": 12.72,
+     "end": 13.16,
+     "text": "combine"
+    },
+    {
+     "start": 13.2,
+     "end": 13.34,
+     "text": "his"
+    },
+    {
+     "start": 13.36,
+     "end": 13.72,
+     "text": "roles"
+    },
+    {
+     "start": 13.76,
+     "end": 13.98,
+     "text": "as"
+    },
+    {
+     "start": 14,
+     "end": 14.4,
+     "text": "king"
+    },
+    {
+     "start": 14.48,
+     "end": 14.68,
+     "text": "and"
+    },
+    {
+     "start": 14.72,
+     "end": 15.12,
+     "text": "military"
+    },
+    {
+     "start": 15.2,
+     "end": 16.16,
+     "text": "leader."
+    }
+   ]
+  },
+  {
+   "start": 193.81000000000046,
+   "duration": 21.790000000000003,
+   "voice": "series/black-panther/voice/1945f9e857c7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "The"
+    },
+    {
+     "start": 0.28,
+     "end": 0.56,
+     "text": "film's"
+    },
+    {
+     "start": 0.64,
+     "end": 0.96,
+     "text": "visual"
+    },
+    {
+     "start": 1.04,
+     "end": 1.6,
+     "text": "language"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "joins"
+    },
+    {
+     "start": 2,
+     "end": 2.56,
+     "text": "advanced"
+    },
+    {
+     "start": 2.68,
+     "end": 3.12,
+     "text": "machines"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "to"
+    },
+    {
+     "start": 3.48,
+     "end": 3.76,
+     "text": "royal"
+    },
+    {
+     "start": 3.88,
+     "end": 4.36,
+     "text": "rituals"
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "and"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "tribal"
+    },
+    {
+     "start": 5.04,
+     "end": 6.4,
+     "text": "identities."
+    },
+    {
+     "start": 6.48,
+     "end": 7.2,
+     "text": "ILM"
+    },
+    {
+     "start": 7.32,
+     "end": 7.44,
+     "text": "built"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "the"
+    },
+    {
+     "start": 7.68,
+     "end": 8.24,
+     "text": "Ancestral"
+    },
+    {
+     "start": 8.32,
+     "end": 8.72,
+     "text": "Plane"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "as"
+    },
+    {
+     "start": 9.04,
+     "end": 9.08,
+     "text": "a"
+    },
+    {
+     "start": 9.12,
+     "end": 9.36,
+     "text": "full"
+    },
+    {
+     "start": 9.64,
+     "end": 10.16,
+     "text": "computer-made"
+    },
+    {
+     "start": 10.24,
+     "end": 10.8,
+     "text": "world"
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "with"
+    },
+    {
+     "start": 11,
+     "end": 11.04,
+     "text": "an"
+    },
+    {
+     "start": 11.16,
+     "end": 11.6,
+     "text": "acacia"
+    },
+    {
+     "start": 11.76,
+     "end": 11.92,
+     "text": "tree"
+    },
+    {
+     "start": 12,
+     "end": 12.08,
+     "text": "and"
+    },
+    {
+     "start": 12.16,
+     "end": 12.24,
+     "text": "a"
+    },
+    {
+     "start": 12.4,
+     "end": 12.56,
+     "text": "Northern"
+    },
+    {
+     "start": 12.64,
+     "end": 12.88,
+     "text": "Lights"
+    },
+    {
+     "start": 12.96,
+     "end": 13.96,
+     "text": "sky."
+    },
+    {
+     "start": 14,
+     "end": 14.16,
+     "text": "One"
+    },
+    {
+     "start": 14.28,
+     "end": 14.56,
+     "text": "critic"
+    },
+    {
+     "start": 14.68,
+     "end": 14.8,
+     "text": "called"
+    },
+    {
+     "start": 14.88,
+     "end": 15.12,
+     "text": "it"
+    },
+    {
+     "start": 15.2,
+     "end": 16.747,
+     "text": "Afro-futuristic,"
+    },
+    {
+     "start": 16.773,
+     "end": 16.8,
+     "text": "and"
+    },
+    {
+     "start": 16.88,
+     "end": 16.96,
+     "text": "the"
+    },
+    {
+     "start": 17.2,
+     "end": 17.44,
+     "text": "production"
+    },
+    {
+     "start": 17.48,
+     "end": 17.84,
+     "text": "began"
+    },
+    {
+     "start": 17.96,
+     "end": 18.08,
+     "text": "with"
+    },
+    {
+     "start": 18.2,
+     "end": 18.32,
+     "text": "real"
+    },
+    {
+     "start": 18.4,
+     "end": 18.8,
+     "text": "cultures"
+    },
+    {
+     "start": 18.88,
+     "end": 18.96,
+     "text": "and"
+    },
+    {
+     "start": 19.04,
+     "end": 19.84,
+     "text": "architecture"
+    },
+    {
+     "start": 20.04,
+     "end": 20.24,
+     "text": "before"
+    },
+    {
+     "start": 20.4,
+     "end": 20.56,
+     "text": "building"
+    },
+    {
+     "start": 20.64,
+     "end": 21.52,
+     "text": "outward."
+    }
+   ]
+  },
+  {
+   "start": 215.60000000000045,
+   "duration": 15.15,
+   "voice": "series/black-panther/voice/bee4ea287c96.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Composer"
+    },
+    {
+     "start": 0.64,
+     "end": 1.04,
+     "text": "Ludwig"
+    },
+    {
+     "start": 1.08,
+     "end": 1.76,
+     "text": "Göransson"
+    },
+    {
+     "start": 1.84,
+     "end": 2.2,
+     "text": "travelled"
+    },
+    {
+     "start": 2.24,
+     "end": 2.373,
+     "text": "to"
+    },
+    {
+     "start": 2.4,
+     "end": 2.96,
+     "text": "Africa"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "after"
+    },
+    {
+     "start": 3.333,
+     "end": 3.68,
+     "text": "reading"
+    },
+    {
+     "start": 3.76,
+     "end": 3.82,
+     "text": "the"
+    },
+    {
+     "start": 3.83,
+     "end": 4.66,
+     "text": "script."
+    },
+    {
+     "start": 4.68,
+     "end": 4.72,
+     "text": "He"
+    },
+    {
+     "start": 4.8,
+     "end": 5,
+     "text": "was"
+    },
+    {
+     "start": 5.04,
+     "end": 5.6,
+     "text": "especially"
+    },
+    {
+     "start": 5.653,
+     "end": 5.92,
+     "text": "drawn"
+    },
+    {
+     "start": 6,
+     "end": 6.06,
+     "text": "to"
+    },
+    {
+     "start": 6.08,
+     "end": 6.24,
+     "text": "the"
+    },
+    {
+     "start": 6.28,
+     "end": 6.72,
+     "text": "talking"
+    },
+    {
+     "start": 6.8,
+     "end": 7.12,
+     "text": "drum"
+    },
+    {
+     "start": 7.2,
+     "end": 7.26,
+     "text": "and"
+    },
+    {
+     "start": 7.28,
+     "end": 7.44,
+     "text": "the"
+    },
+    {
+     "start": 7.48,
+     "end": 8.12,
+     "text": "tambin,"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "or"
+    },
+    {
+     "start": 8.44,
+     "end": 8.72,
+     "text": "Fula"
+    },
+    {
+     "start": 8.8,
+     "end": 9.376,
+     "text": "flute,"
+    },
+    {
+     "start": 9.392,
+     "end": 9.52,
+     "text": "for"
+    },
+    {
+     "start": 9.56,
+     "end": 9.92,
+     "text": "character"
+    },
+    {
+     "start": 10,
+     "end": 11,
+     "text": "themes."
+    },
+    {
+     "start": 11.04,
+     "end": 11.44,
+     "text": "Horns"
+    },
+    {
+     "start": 11.467,
+     "end": 11.84,
+     "text": "became"
+    },
+    {
+     "start": 11.88,
+     "end": 12.32,
+     "text": "another"
+    },
+    {
+     "start": 12.347,
+     "end": 12.48,
+     "text": "part"
+    },
+    {
+     "start": 12.52,
+     "end": 12.587,
+     "text": "of"
+    },
+    {
+     "start": 12.613,
+     "end": 12.76,
+     "text": "the"
+    },
+    {
+     "start": 12.8,
+     "end": 13.2,
+     "text": "score's"
+    },
+    {
+     "start": 13.22,
+     "end": 13.56,
+     "text": "musical"
+    },
+    {
+     "start": 13.6,
+     "end": 14.88,
+     "text": "vocabulary."
+    }
+   ]
+  },
+  {
+   "start": 230.75000000000045,
+   "duration": 21.23,
+   "voice": "series/black-panther/voice/52b970f14ae5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Kendrick"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "Lamar"
+    },
+    {
+     "start": 0.96,
+     "end": 1.28,
+     "text": "produced"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "the"
+    },
+    {
+     "start": 1.56,
+     "end": 1.92,
+     "text": "curated"
+    },
+    {
+     "start": 2,
+     "end": 2.72,
+     "text": "soundtrack,"
+    },
+    {
+     "start": 2.8,
+     "end": 2.96,
+     "text": "Black"
+    },
+    {
+     "start": 3.04,
+     "end": 3.573,
+     "text": "Panther:"
+    },
+    {
+     "start": 3.627,
+     "end": 3.68,
+     "text": "The"
+    },
+    {
+     "start": 3.76,
+     "end": 4.44,
+     "text": "Album,"
+    },
+    {
+     "start": 4.48,
+     "end": 4.64,
+     "text": "with"
+    },
+    {
+     "start": 4.76,
+     "end": 4.88,
+     "text": "Top"
+    },
+    {
+     "start": 4.92,
+     "end": 5.08,
+     "text": "Dawg"
+    },
+    {
+     "start": 5.12,
+     "end": 5.68,
+     "text": "Entertainment"
+    },
+    {
+     "start": 5.8,
+     "end": 6.16,
+     "text": "founder"
+    },
+    {
+     "start": 6.24,
+     "end": 6.64,
+     "text": "Anthony"
+    },
+    {
+     "start": 6.68,
+     "end": 7.787,
+     "text": "Tiffith."
+    },
+    {
+     "start": 7.813,
+     "end": 8.16,
+     "text": "Coogler"
+    },
+    {
+     "start": 8.36,
+     "end": 8.56,
+     "text": "wanted"
+    },
+    {
+     "start": 8.64,
+     "end": 9.04,
+     "text": "original"
+    },
+    {
+     "start": 9.08,
+     "end": 9.44,
+     "text": "Lamar"
+    },
+    {
+     "start": 9.68,
+     "end": 9.92,
+     "text": "songs"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "because"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "he"
+    },
+    {
+     "start": 10.52,
+     "end": 10.64,
+     "text": "said"
+    },
+    {
+     "start": 10.72,
+     "end": 10.8,
+     "text": "their"
+    },
+    {
+     "start": 10.88,
+     "end": 11.36,
+     "text": "artistic"
+    },
+    {
+     "start": 11.44,
+     "end": 11.84,
+     "text": "themes"
+    },
+    {
+     "start": 11.92,
+     "end": 12.32,
+     "text": "aligned"
+    },
+    {
+     "start": 12.4,
+     "end": 12.48,
+     "text": "with"
+    },
+    {
+     "start": 12.56,
+     "end": 12.8,
+     "text": "themes"
+    },
+    {
+     "start": 12.88,
+     "end": 13.28,
+     "text": "explored"
+    },
+    {
+     "start": 13.36,
+     "end": 13.44,
+     "text": "by"
+    },
+    {
+     "start": 13.52,
+     "end": 13.6,
+     "text": "the"
+    },
+    {
+     "start": 14.08,
+     "end": 14.6,
+     "text": "film."
+    },
+    {
+     "start": 14.64,
+     "end": 14.72,
+     "text": "But"
+    },
+    {
+     "start": 14.88,
+     "end": 14.96,
+     "text": "a"
+    },
+    {
+     "start": 15.04,
+     "end": 15.36,
+     "text": "kingdom"
+    },
+    {
+     "start": 15.44,
+     "end": 15.6,
+     "text": "this"
+    },
+    {
+     "start": 15.68,
+     "end": 16.16,
+     "text": "carefully"
+    },
+    {
+     "start": 16.44,
+     "end": 16.72,
+     "text": "built"
+    },
+    {
+     "start": 16.84,
+     "end": 16.96,
+     "text": "needs"
+    },
+    {
+     "start": 17.12,
+     "end": 17.413,
+     "text": "a"
+    },
+    {
+     "start": 17.707,
+     "end": 18.04,
+     "text": "threat."
+    },
+    {
+     "start": 18.08,
+     "end": 18.16,
+     "text": "And"
+    },
+    {
+     "start": 18.24,
+     "end": 18.32,
+     "text": "the"
+    },
+    {
+     "start": 18.44,
+     "end": 18.56,
+     "text": "first"
+    },
+    {
+     "start": 18.64,
+     "end": 18.8,
+     "text": "one"
+    },
+    {
+     "start": 18.88,
+     "end": 19.36,
+     "text": "arrives"
+    },
+    {
+     "start": 19.44,
+     "end": 19.52,
+     "text": "with"
+    },
+    {
+     "start": 19.64,
+     "end": 19.76,
+     "text": "an"
+    },
+    {
+     "start": 19.84,
+     "end": 20,
+     "text": "arm"
+    },
+    {
+     "start": 20.08,
+     "end": 20.96,
+     "text": "cannon."
+    }
+   ]
+  },
+  {
+   "start": 251.98000000000044,
+   "duration": 12.11,
+   "voice": "series/black-panther/voice/9c051d119987.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "this"
+    },
+    {
+     "start": 0.52,
+     "end": 0.64,
+     "text": "road"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "through"
+    },
+    {
+     "start": 0.84,
+     "end": 1.28,
+     "text": "Wakanda"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "is"
+    },
+    {
+     "start": 1.6,
+     "end": 1.76,
+     "text": "working"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "for"
+    },
+    {
+     "start": 2.08,
+     "end": 2.52,
+     "text": "you,"
+    },
+    {
+     "start": 2.56,
+     "end": 3.12,
+     "text": "subscribe"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "and"
+    },
+    {
+     "start": 3.36,
+     "end": 3.52,
+     "text": "tap"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "the"
+    },
+    {
+     "start": 4.08,
+     "end": 4.52,
+     "text": "bell."
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "The"
+    },
+    {
+     "start": 4.76,
+     "end": 4.88,
+     "text": "next"
+    },
+    {
+     "start": 4.96,
+     "end": 5.44,
+     "text": "challenge"
+    },
+    {
+     "start": 5.52,
+     "end": 5.92,
+     "text": "changes"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "the"
+    },
+    {
+     "start": 6.4,
+     "end": 6.747,
+     "text": "king,"
+    },
+    {
+     "start": 6.773,
+     "end": 6.8,
+     "text": "and"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "the"
+    },
+    {
+     "start": 7.12,
+     "end": 7.28,
+     "text": "choice"
+    },
+    {
+     "start": 7.333,
+     "end": 7.76,
+     "text": "T'Challa"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "made"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "at"
+    },
+    {
+     "start": 8.28,
+     "end": 8.4,
+     "text": "his"
+    },
+    {
+     "start": 8.52,
+     "end": 8.64,
+     "text": "first"
+    },
+    {
+     "start": 8.72,
+     "end": 9.6,
+     "text": "coronation"
+    },
+    {
+     "start": 9.68,
+     "end": 9.92,
+     "text": "becomes"
+    },
+    {
+     "start": 10,
+     "end": 10.08,
+     "text": "the"
+    },
+    {
+     "start": 10.16,
+     "end": 10.48,
+     "text": "reason"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "he"
+    },
+    {
+     "start": 10.72,
+     "end": 10.8,
+     "text": "can"
+    },
+    {
+     "start": 11.28,
+     "end": 11.84,
+     "text": "return."
+    }
+   ]
+  },
+  {
+   "start": 264.09000000000043,
+   "duration": 13.07,
+   "voice": "series/black-panther/voice/16890e1d1c1c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.2,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "story"
+    },
+    {
+     "start": 0.56,
+     "end": 0.96,
+     "text": "introduces"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "its"
+    },
+    {
+     "start": 1.24,
+     "end": 1.5,
+     "text": "threat"
+    },
+    {
+     "start": 1.52,
+     "end": 2.08,
+     "text": "through"
+    },
+    {
+     "start": 2.16,
+     "end": 2.56,
+     "text": "Ulysses"
+    },
+    {
+     "start": 2.6,
+     "end": 3.48,
+     "text": "Klaue."
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "Andy"
+    },
+    {
+     "start": 3.84,
+     "end": 4.2,
+     "text": "Serkis"
+    },
+    {
+     "start": 4.24,
+     "end": 4.68,
+     "text": "returns"
+    },
+    {
+     "start": 4.72,
+     "end": 4.864,
+     "text": "to"
+    },
+    {
+     "start": 4.896,
+     "end": 4.928,
+     "text": "the"
+    },
+    {
+     "start": 4.96,
+     "end": 5.24,
+     "text": "role"
+    },
+    {
+     "start": 5.28,
+     "end": 5.4,
+     "text": "from"
+    },
+    {
+     "start": 5.44,
+     "end": 6.053,
+     "text": "Avengers:"
+    },
+    {
+     "start": 6.08,
+     "end": 6.2,
+     "text": "Age"
+    },
+    {
+     "start": 6.24,
+     "end": 6.36,
+     "text": "of"
+    },
+    {
+     "start": 6.4,
+     "end": 7.24,
+     "text": "Ultron."
+    },
+    {
+     "start": 7.28,
+     "end": 7.6,
+     "text": "Klaue"
+    },
+    {
+     "start": 7.68,
+     "end": 7.82,
+     "text": "is"
+    },
+    {
+     "start": 7.84,
+     "end": 7.88,
+     "text": "a"
+    },
+    {
+     "start": 7.92,
+     "end": 8.4,
+     "text": "black-market"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "arms"
+    },
+    {
+     "start": 8.72,
+     "end": 9,
+     "text": "dealer"
+    },
+    {
+     "start": 9.04,
+     "end": 9.36,
+     "text": "with"
+    },
+    {
+     "start": 9.44,
+     "end": 9.92,
+     "text": "knowledge"
+    },
+    {
+     "start": 9.96,
+     "end": 10.04,
+     "text": "of"
+    },
+    {
+     "start": 10.08,
+     "end": 10.8,
+     "text": "Wakanda"
+    },
+    {
+     "start": 10.853,
+     "end": 11,
+     "text": "and"
+    },
+    {
+     "start": 11.04,
+     "end": 11.48,
+     "text": "access"
+    },
+    {
+     "start": 11.52,
+     "end": 11.6,
+     "text": "to"
+    },
+    {
+     "start": 11.68,
+     "end": 12.8,
+     "text": "vibranium."
+    }
+   ]
+  },
+  {
+   "start": 277.1600000000004,
+   "duration": 4.129999999999654
+  },
+  {
+   "start": 281.2900000000001,
+   "duration": 20.110000000000003,
+   "voice": "series/black-panther/voice/c83663b061c8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Klaue's"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "theft"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "pulls"
+    },
+    {
+     "start": 1.2,
+     "end": 2.08,
+     "text": "T'Challa,"
+    },
+    {
+     "start": 2.16,
+     "end": 2.64,
+     "text": "Okoye"
+    },
+    {
+     "start": 2.68,
+     "end": 2.84,
+     "text": "and"
+    },
+    {
+     "start": 2.88,
+     "end": 3.24,
+     "text": "Nakia"
+    },
+    {
+     "start": 3.28,
+     "end": 3.413,
+     "text": "to"
+    },
+    {
+     "start": 3.44,
+     "end": 4.48,
+     "text": "Busan."
+    },
+    {
+     "start": 4.56,
+     "end": 4.6,
+     "text": "The"
+    },
+    {
+     "start": 4.64,
+     "end": 5.2,
+     "text": "pursuit"
+    },
+    {
+     "start": 5.28,
+     "end": 5.48,
+     "text": "ends"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "with"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "Klaue"
+    },
+    {
+     "start": 6.08,
+     "end": 6.24,
+     "text": "in"
+    },
+    {
+     "start": 6.32,
+     "end": 7.04,
+     "text": "custody,"
+    },
+    {
+     "start": 7.12,
+     "end": 7.253,
+     "text": "where"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "he"
+    },
+    {
+     "start": 7.44,
+     "end": 7.68,
+     "text": "tells"
+    },
+    {
+     "start": 7.72,
+     "end": 8.04,
+     "text": "Everett"
+    },
+    {
+     "start": 8.08,
+     "end": 8.4,
+     "text": "Ross"
+    },
+    {
+     "start": 8.48,
+     "end": 8.6,
+     "text": "that"
+    },
+    {
+     "start": 8.64,
+     "end": 9.26,
+     "text": "Wakanda's"
+    },
+    {
+     "start": 9.28,
+     "end": 10,
+     "text": "international"
+    },
+    {
+     "start": 10.04,
+     "end": 10.72,
+     "text": "image"
+    },
+    {
+     "start": 10.76,
+     "end": 11.04,
+     "text": "hides"
+    },
+    {
+     "start": 11.12,
+     "end": 11.16,
+     "text": "a"
+    },
+    {
+     "start": 11.2,
+     "end": 12,
+     "text": "technologically"
+    },
+    {
+     "start": 12.08,
+     "end": 12.64,
+     "text": "advanced"
+    },
+    {
+     "start": 12.72,
+     "end": 14.12,
+     "text": "civilization."
+    },
+    {
+     "start": 14.16,
+     "end": 14.4,
+     "text": "Erik"
+    },
+    {
+     "start": 14.48,
+     "end": 14.88,
+     "text": "Stevens"
+    },
+    {
+     "start": 14.96,
+     "end": 15.2,
+     "text": "then"
+    },
+    {
+     "start": 15.28,
+     "end": 15.68,
+     "text": "attacks"
+    },
+    {
+     "start": 15.72,
+     "end": 15.813,
+     "text": "to"
+    },
+    {
+     "start": 15.84,
+     "end": 16.14,
+     "text": "extract"
+    },
+    {
+     "start": 16.16,
+     "end": 16.693,
+     "text": "him,"
+    },
+    {
+     "start": 16.72,
+     "end": 16.92,
+     "text": "and"
+    },
+    {
+     "start": 16.96,
+     "end": 17.28,
+     "text": "Ross"
+    },
+    {
+     "start": 17.44,
+     "end": 17.5,
+     "text": "is"
+    },
+    {
+     "start": 17.52,
+     "end": 17.96,
+     "text": "gravely"
+    },
+    {
+     "start": 18,
+     "end": 18.507,
+     "text": "injured"
+    },
+    {
+     "start": 18.52,
+     "end": 18.96,
+     "text": "protecting"
+    },
+    {
+     "start": 19,
+     "end": 19.84,
+     "text": "Nakia."
+    }
+   ]
+  },
+  {
+   "start": 301.4000000000001,
+   "duration": 15.15,
+   "voice": "series/black-panther/voice/8636600cab4d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Erik"
+    },
+    {
+     "start": 0.32,
+     "end": 0.84,
+     "text": "Stevens"
+    },
+    {
+     "start": 0.88,
+     "end": 1.02,
+     "text": "is"
+    },
+    {
+     "start": 1.04,
+     "end": 2.053,
+     "text": "N'Jadaka,"
+    },
+    {
+     "start": 2.107,
+     "end": 2.16,
+     "text": "the"
+    },
+    {
+     "start": 2.24,
+     "end": 2.4,
+     "text": "son"
+    },
+    {
+     "start": 2.48,
+     "end": 2.6,
+     "text": "of"
+    },
+    {
+     "start": 2.64,
+     "end": 3.18,
+     "text": "T'Chaka's"
+    },
+    {
+     "start": 3.2,
+     "end": 3.76,
+     "text": "brother"
+    },
+    {
+     "start": 3.84,
+     "end": 4.76,
+     "text": "N'Jobu."
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "He"
+    },
+    {
+     "start": 4.96,
+     "end": 5.093,
+     "text": "grew"
+    },
+    {
+     "start": 5.12,
+     "end": 5.4,
+     "text": "into"
+    },
+    {
+     "start": 5.44,
+     "end": 5.48,
+     "text": "a"
+    },
+    {
+     "start": 5.52,
+     "end": 5.96,
+     "text": "United"
+    },
+    {
+     "start": 6,
+     "end": 6.34,
+     "text": "States"
+    },
+    {
+     "start": 6.36,
+     "end": 7.24,
+     "text": "black-operations"
+    },
+    {
+     "start": 7.28,
+     "end": 7.6,
+     "text": "Navy"
+    },
+    {
+     "start": 7.68,
+     "end": 8,
+     "text": "SEAL"
+    },
+    {
+     "start": 8.04,
+     "end": 8.347,
+     "text": "called"
+    },
+    {
+     "start": 8.373,
+     "end": 9.48,
+     "text": "Killmonger."
+    },
+    {
+     "start": 9.52,
+     "end": 9.66,
+     "text": "His"
+    },
+    {
+     "start": 9.68,
+     "end": 9.96,
+     "text": "claim"
+    },
+    {
+     "start": 10,
+     "end": 10.208,
+     "text": "is"
+    },
+    {
+     "start": 10.224,
+     "end": 10.92,
+     "text": "personal,"
+    },
+    {
+     "start": 10.96,
+     "end": 11.6,
+     "text": "royal"
+    },
+    {
+     "start": 11.68,
+     "end": 11.88,
+     "text": "and"
+    },
+    {
+     "start": 11.92,
+     "end": 12.08,
+     "text": "tied"
+    },
+    {
+     "start": 12.16,
+     "end": 12.22,
+     "text": "to"
+    },
+    {
+     "start": 12.24,
+     "end": 12.848,
+     "text": "Wakanda's"
+    },
+    {
+     "start": 12.864,
+     "end": 13.333,
+     "text": "decision"
+    },
+    {
+     "start": 13.387,
+     "end": 13.48,
+     "text": "to"
+    },
+    {
+     "start": 13.5,
+     "end": 13.64,
+     "text": "leave"
+    },
+    {
+     "start": 13.68,
+     "end": 13.8,
+     "text": "him"
+    },
+    {
+     "start": 13.84,
+     "end": 14.88,
+     "text": "behind."
+    }
+   ]
+  },
+  {
+   "start": 316.55000000000007,
+   "duration": 5.5
+  },
+  {
+   "start": 322.05000000000007,
+   "duration": 16.03,
+   "voice": "series/black-panther/voice/07895bb3d462.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Killmonger"
+    },
+    {
+     "start": 0.64,
+     "end": 0.96,
+     "text": "kills"
+    },
+    {
+     "start": 1.04,
+     "end": 1.52,
+     "text": "Klaue"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "and"
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "carries"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "his"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "body"
+    },
+    {
+     "start": 2.68,
+     "end": 2.72,
+     "text": "to"
+    },
+    {
+     "start": 2.8,
+     "end": 3.88,
+     "text": "Wakanda."
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "Before"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "the"
+    },
+    {
+     "start": 4.44,
+     "end": 4.72,
+     "text": "tribal"
+    },
+    {
+     "start": 4.8,
+     "end": 5.48,
+     "text": "elders,"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "he"
+    },
+    {
+     "start": 5.76,
+     "end": 6.08,
+     "text": "reveals"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "his"
+    },
+    {
+     "start": 6.32,
+     "end": 6.88,
+     "text": "identity"
+    },
+    {
+     "start": 6.92,
+     "end": 6.96,
+     "text": "and"
+    },
+    {
+     "start": 7.04,
+     "end": 7.48,
+     "text": "asserts"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "his"
+    },
+    {
+     "start": 7.76,
+     "end": 8,
+     "text": "right"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "to"
+    },
+    {
+     "start": 8.4,
+     "end": 8.64,
+     "text": "challenge"
+    },
+    {
+     "start": 8.72,
+     "end": 9.8,
+     "text": "T'Challa."
+    },
+    {
+     "start": 9.84,
+     "end": 10.08,
+     "text": "Klaue"
+    },
+    {
+     "start": 10.16,
+     "end": 10.32,
+     "text": "is"
+    },
+    {
+     "start": 10.4,
+     "end": 11.013,
+     "text": "gone,"
+    },
+    {
+     "start": 11.067,
+     "end": 11.12,
+     "text": "and"
+    },
+    {
+     "start": 11.2,
+     "end": 11.84,
+     "text": "Killmonger's"
+    },
+    {
+     "start": 12.08,
+     "end": 12.32,
+     "text": "challenge"
+    },
+    {
+     "start": 12.44,
+     "end": 13.48,
+     "text": "begins."
+    },
+    {
+     "start": 13.52,
+     "end": 13.68,
+     "text": "Now"
+    },
+    {
+     "start": 13.8,
+     "end": 13.92,
+     "text": "watch"
+    },
+    {
+     "start": 14,
+     "end": 14.08,
+     "text": "what"
+    },
+    {
+     "start": 14.16,
+     "end": 14.4,
+     "text": "happens"
+    },
+    {
+     "start": 14.48,
+     "end": 14.56,
+     "text": "at"
+    },
+    {
+     "start": 14.6,
+     "end": 14.64,
+     "text": "the"
+    },
+    {
+     "start": 14.72,
+     "end": 15.76,
+     "text": "waterfall."
+    }
+   ]
+  },
+  {
+   "start": 338.08000000000004,
+   "duration": 12.67,
+   "voice": "series/black-panther/voice/21173d62d874.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "At"
+    },
+    {
+     "start": 0.16,
+     "end": 0.72,
+     "text": "T'Challa's"
+    },
+    {
+     "start": 0.8,
+     "end": 1.76,
+     "text": "coronation,"
+    },
+    {
+     "start": 1.84,
+     "end": 2.32,
+     "text": "M'Baku"
+    },
+    {
+     "start": 2.4,
+     "end": 2.88,
+     "text": "challenges"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "him"
+    },
+    {
+     "start": 3.12,
+     "end": 3.28,
+     "text": "in"
+    },
+    {
+     "start": 3.4,
+     "end": 3.68,
+     "text": "ritual"
+    },
+    {
+     "start": 3.76,
+     "end": 4.24,
+     "text": "combat"
+    },
+    {
+     "start": 4.32,
+     "end": 4.72,
+     "text": "without"
+    },
+    {
+     "start": 4.76,
+     "end": 4.8,
+     "text": "the"
+    },
+    {
+     "start": 4.88,
+     "end": 5.44,
+     "text": "heart-shaped"
+    },
+    {
+     "start": 5.56,
+     "end": 6.267,
+     "text": "herb."
+    },
+    {
+     "start": 6.293,
+     "end": 6.64,
+     "text": "T'Challa"
+    },
+    {
+     "start": 6.72,
+     "end": 7.12,
+     "text": "defeats"
+    },
+    {
+     "start": 7.2,
+     "end": 7.733,
+     "text": "him,"
+    },
+    {
+     "start": 7.787,
+     "end": 7.84,
+     "text": "but"
+    },
+    {
+     "start": 7.92,
+     "end": 8.4,
+     "text": "persuades"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "him"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "to"
+    },
+    {
+     "start": 8.88,
+     "end": 9.28,
+     "text": "yield"
+    },
+    {
+     "start": 9.44,
+     "end": 9.6,
+     "text": "instead"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "of"
+    },
+    {
+     "start": 9.84,
+     "end": 10.6,
+     "text": "die."
+    },
+    {
+     "start": 10.64,
+     "end": 10.8,
+     "text": "That"
+    },
+    {
+     "start": 10.96,
+     "end": 11.12,
+     "text": "choice"
+    },
+    {
+     "start": 11.24,
+     "end": 11.36,
+     "text": "comes"
+    },
+    {
+     "start": 11.44,
+     "end": 11.6,
+     "text": "back"
+    },
+    {
+     "start": 11.68,
+     "end": 12.4,
+     "text": "later."
+    }
+   ]
+  },
+  {
+   "start": 350.75000000000006,
+   "duration": 6.2000000000000455
+  },
+  {
+   "start": 356.9500000000001,
+   "duration": 13.709999999999999,
+   "voice": "series/black-panther/voice/c596738a2f08.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "first"
+    },
+    {
+     "start": 0.56,
+     "end": 1.04,
+     "text": "waterfall"
+    },
+    {
+     "start": 1.12,
+     "end": 1.44,
+     "text": "fight"
+    },
+    {
+     "start": 1.52,
+     "end": 2.16,
+     "text": "establishes"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "rule"
+    },
+    {
+     "start": 2.6,
+     "end": 2.64,
+     "text": "of"
+    },
+    {
+     "start": 2.72,
+     "end": 3.84,
+     "text": "succession."
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "The"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "herb"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "is"
+    },
+    {
+     "start": 4.64,
+     "end": 5.12,
+     "text": "removed,"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "the"
+    },
+    {
+     "start": 5.32,
+     "end": 5.76,
+     "text": "challenger"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "can"
+    },
+    {
+     "start": 6.04,
+     "end": 6.16,
+     "text": "take"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "the"
+    },
+    {
+     "start": 6.36,
+     "end": 6.64,
+     "text": "crown"
+    },
+    {
+     "start": 6.76,
+     "end": 6.88,
+     "text": "through"
+    },
+    {
+     "start": 7.24,
+     "end": 7.627,
+     "text": "combat,"
+    },
+    {
+     "start": 7.653,
+     "end": 7.68,
+     "text": "and"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "the"
+    },
+    {
+     "start": 7.96,
+     "end": 8.32,
+     "text": "defeated"
+    },
+    {
+     "start": 8.4,
+     "end": 8.72,
+     "text": "fighter"
+    },
+    {
+     "start": 8.84,
+     "end": 8.96,
+     "text": "can"
+    },
+    {
+     "start": 9.4,
+     "end": 9.88,
+     "text": "yield."
+    },
+    {
+     "start": 9.92,
+     "end": 10.16,
+     "text": "Those"
+    },
+    {
+     "start": 10.24,
+     "end": 10.48,
+     "text": "same"
+    },
+    {
+     "start": 10.56,
+     "end": 10.8,
+     "text": "rules"
+    },
+    {
+     "start": 11.04,
+     "end": 11.28,
+     "text": "return"
+    },
+    {
+     "start": 11.36,
+     "end": 11.52,
+     "text": "when"
+    },
+    {
+     "start": 11.6,
+     "end": 12.08,
+     "text": "Killmonger"
+    },
+    {
+     "start": 12.16,
+     "end": 12.32,
+     "text": "makes"
+    },
+    {
+     "start": 12.4,
+     "end": 12.56,
+     "text": "his"
+    },
+    {
+     "start": 12.92,
+     "end": 13.36,
+     "text": "claim."
+    }
+   ]
+  },
+  {
+   "start": 370.6600000000001,
+   "duration": 14.59,
+   "voice": "series/black-panther/voice/82b8b95d98b9.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Killmonger"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "then"
+    },
+    {
+     "start": 0.92,
+     "end": 1.36,
+     "text": "challenges"
+    },
+    {
+     "start": 1.44,
+     "end": 2,
+     "text": "T'Challa"
+    },
+    {
+     "start": 2.12,
+     "end": 2.24,
+     "text": "under"
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "that"
+    },
+    {
+     "start": 2.96,
+     "end": 3.48,
+     "text": "system."
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "He"
+    },
+    {
+     "start": 3.76,
+     "end": 4.24,
+     "text": "severely"
+    },
+    {
+     "start": 4.32,
+     "end": 4.64,
+     "text": "injures"
+    },
+    {
+     "start": 4.72,
+     "end": 5.24,
+     "text": "him,"
+    },
+    {
+     "start": 5.28,
+     "end": 5.6,
+     "text": "kills"
+    },
+    {
+     "start": 5.64,
+     "end": 6.293,
+     "text": "Zuri,"
+    },
+    {
+     "start": 6.347,
+     "end": 6.4,
+     "text": "and"
+    },
+    {
+     "start": 6.48,
+     "end": 6.8,
+     "text": "throws"
+    },
+    {
+     "start": 6.853,
+     "end": 7.28,
+     "text": "T'Challa"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "over"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "the"
+    },
+    {
+     "start": 7.84,
+     "end": 8.76,
+     "text": "waterfall."
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "With"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "the"
+    },
+    {
+     "start": 9.16,
+     "end": 9.28,
+     "text": "king"
+    },
+    {
+     "start": 9.4,
+     "end": 9.76,
+     "text": "presumed"
+    },
+    {
+     "start": 10.08,
+     "end": 10.48,
+     "text": "dead,"
+    },
+    {
+     "start": 10.56,
+     "end": 10.96,
+     "text": "Killmonger"
+    },
+    {
+     "start": 11.08,
+     "end": 11.2,
+     "text": "takes"
+    },
+    {
+     "start": 11.28,
+     "end": 11.36,
+     "text": "the"
+    },
+    {
+     "start": 11.44,
+     "end": 11.76,
+     "text": "herb"
+    },
+    {
+     "start": 11.84,
+     "end": 11.92,
+     "text": "and"
+    },
+    {
+     "start": 12,
+     "end": 12.32,
+     "text": "orders"
+    },
+    {
+     "start": 12.36,
+     "end": 12.4,
+     "text": "the"
+    },
+    {
+     "start": 12.48,
+     "end": 12.88,
+     "text": "remaining"
+    },
+    {
+     "start": 12.96,
+     "end": 13.36,
+     "text": "plants"
+    },
+    {
+     "start": 13.44,
+     "end": 14.32,
+     "text": "burned."
+    }
+   ]
+  },
+  {
+   "start": 385.25000000000006,
+   "duration": 2.300000000000182
+  },
+  {
+   "start": 387.55000000000024,
+   "duration": 13.95,
+   "voice": "series/black-panther/voice/1411418829cb.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Nakia"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "saves"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "one"
+    },
+    {
+     "start": 1.28,
+     "end": 1.84,
+     "text": "heart-shaped"
+    },
+    {
+     "start": 1.92,
+     "end": 2.72,
+     "text": "herb."
+    },
+    {
+     "start": 2.88,
+     "end": 3.36,
+     "text": "She,"
+    },
+    {
+     "start": 3.44,
+     "end": 4,
+     "text": "Shuri,"
+    },
+    {
+     "start": 4.08,
+     "end": 4.56,
+     "text": "Ramonda"
+    },
+    {
+     "start": 4.64,
+     "end": 4.8,
+     "text": "and"
+    },
+    {
+     "start": 4.88,
+     "end": 5.28,
+     "text": "Ross"
+    },
+    {
+     "start": 5.44,
+     "end": 5.68,
+     "text": "seek"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "help"
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "from"
+    },
+    {
+     "start": 6.2,
+     "end": 6.24,
+     "text": "the"
+    },
+    {
+     "start": 6.32,
+     "end": 7.2,
+     "text": "Jabari."
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "There"
+    },
+    {
+     "start": 7.6,
+     "end": 7.76,
+     "text": "they"
+    },
+    {
+     "start": 7.88,
+     "end": 8,
+     "text": "find"
+    },
+    {
+     "start": 8.053,
+     "end": 8.48,
+     "text": "T'Challa"
+    },
+    {
+     "start": 8.56,
+     "end": 9.36,
+     "text": "alive,"
+    },
+    {
+     "start": 9.48,
+     "end": 9.84,
+     "text": "rescued"
+    },
+    {
+     "start": 9.88,
+     "end": 9.92,
+     "text": "by"
+    },
+    {
+     "start": 10,
+     "end": 10.16,
+     "text": "the"
+    },
+    {
+     "start": 10.28,
+     "end": 10.4,
+     "text": "same"
+    },
+    {
+     "start": 10.48,
+     "end": 10.8,
+     "text": "people"
+    },
+    {
+     "start": 10.92,
+     "end": 11.04,
+     "text": "whose"
+    },
+    {
+     "start": 11.12,
+     "end": 11.36,
+     "text": "leader"
+    },
+    {
+     "start": 11.44,
+     "end": 11.6,
+     "text": "he"
+    },
+    {
+     "start": 11.68,
+     "end": 12,
+     "text": "spared"
+    },
+    {
+     "start": 12.12,
+     "end": 12.24,
+     "text": "during"
+    },
+    {
+     "start": 12.32,
+     "end": 12.4,
+     "text": "the"
+    },
+    {
+     "start": 12.52,
+     "end": 12.64,
+     "text": "first"
+    },
+    {
+     "start": 12.72,
+     "end": 13.68,
+     "text": "challenge."
+    }
+   ]
+  },
+  {
+   "start": 401.5000000000002,
+   "duration": 18.51,
+   "voice": "series/black-panther/voice/fe1c8a7008e8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "The"
+    },
+    {
+     "start": 0.32,
+     "end": 0.8,
+     "text": "Jabari"
+    },
+    {
+     "start": 0.84,
+     "end": 1.013,
+     "text": "rescue"
+    },
+    {
+     "start": 1.04,
+     "end": 1.5,
+     "text": "repays"
+    },
+    {
+     "start": 1.52,
+     "end": 2.08,
+     "text": "T'Challa"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "for"
+    },
+    {
+     "start": 2.32,
+     "end": 2.64,
+     "text": "letting"
+    },
+    {
+     "start": 2.72,
+     "end": 3.093,
+     "text": "M'Baku"
+    },
+    {
+     "start": 3.12,
+     "end": 4.12,
+     "text": "live."
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "The"
+    },
+    {
+     "start": 4.32,
+     "end": 4.64,
+     "text": "saved"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "herb"
+    },
+    {
+     "start": 5,
+     "end": 5.48,
+     "text": "restores"
+    },
+    {
+     "start": 5.52,
+     "end": 6.28,
+     "text": "him."
+    },
+    {
+     "start": 6.32,
+     "end": 6.86,
+     "text": "T'Challa's"
+    },
+    {
+     "start": 6.88,
+     "end": 7.56,
+     "text": "rise,"
+    },
+    {
+     "start": 7.6,
+     "end": 8.08,
+     "text": "fall"
+    },
+    {
+     "start": 8.133,
+     "end": 8.28,
+     "text": "and"
+    },
+    {
+     "start": 8.32,
+     "end": 8.8,
+     "text": "rise"
+    },
+    {
+     "start": 8.84,
+     "end": 8.94,
+     "text": "is"
+    },
+    {
+     "start": 8.96,
+     "end": 9.12,
+     "text": "now"
+    },
+    {
+     "start": 9.2,
+     "end": 10.28,
+     "text": "complete."
+    },
+    {
+     "start": 10.32,
+     "end": 10.56,
+     "text": "Kelli"
+    },
+    {
+     "start": 10.6,
+     "end": 10.92,
+     "text": "Weston"
+    },
+    {
+     "start": 10.96,
+     "end": 11.147,
+     "text": "of"
+    },
+    {
+     "start": 11.173,
+     "end": 11.4,
+     "text": "Sight"
+    },
+    {
+     "start": 11.44,
+     "end": 11.56,
+     "text": "and"
+    },
+    {
+     "start": 11.6,
+     "end": 11.96,
+     "text": "Sound"
+    },
+    {
+     "start": 12,
+     "end": 12.293,
+     "text": "wrote"
+    },
+    {
+     "start": 12.347,
+     "end": 12.496,
+     "text": "that"
+    },
+    {
+     "start": 12.528,
+     "end": 13.16,
+     "text": "comparisons"
+    },
+    {
+     "start": 13.2,
+     "end": 13.26,
+     "text": "to"
+    },
+    {
+     "start": 13.28,
+     "end": 13.36,
+     "text": "The"
+    },
+    {
+     "start": 13.44,
+     "end": 13.76,
+     "text": "Lion"
+    },
+    {
+     "start": 13.8,
+     "end": 14.08,
+     "text": "King"
+    },
+    {
+     "start": 14.16,
+     "end": 14.28,
+     "text": "are"
+    },
+    {
+     "start": 14.32,
+     "end": 14.48,
+     "text": "well"
+    },
+    {
+     "start": 14.56,
+     "end": 15.4,
+     "text": "earned."
+    },
+    {
+     "start": 15.44,
+     "end": 15.52,
+     "text": "He"
+    },
+    {
+     "start": 15.56,
+     "end": 16.027,
+     "text": "returns"
+    },
+    {
+     "start": 16.053,
+     "end": 16.133,
+     "text": "to"
+    },
+    {
+     "start": 16.16,
+     "end": 16.68,
+     "text": "dispute"
+    },
+    {
+     "start": 16.72,
+     "end": 17.328,
+     "text": "Killmonger's"
+    },
+    {
+     "start": 17.36,
+     "end": 18.24,
+     "text": "rule."
+    }
+   ]
+  },
+  {
+   "start": 420.0100000000002,
+   "duration": 20.110000000000003,
+   "voice": "series/black-panther/voice/b221e516c0c9.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.613,
+     "text": "Killmonger"
+    },
+    {
+     "start": 0.627,
+     "end": 1.04,
+     "text": "prepares"
+    },
+    {
+     "start": 1.08,
+     "end": 1.173,
+     "text": "to"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "send"
+    },
+    {
+     "start": 1.48,
+     "end": 1.96,
+     "text": "Wakandan"
+    },
+    {
+     "start": 2,
+     "end": 2.52,
+     "text": "weapons"
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "to"
+    },
+    {
+     "start": 2.72,
+     "end": 3.4,
+     "text": "operatives"
+    },
+    {
+     "start": 3.44,
+     "end": 3.76,
+     "text": "around"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "the"
+    },
+    {
+     "start": 4.12,
+     "end": 4.827,
+     "text": "world."
+    },
+    {
+     "start": 4.853,
+     "end": 5.36,
+     "text": "T'Challa"
+    },
+    {
+     "start": 5.44,
+     "end": 5.96,
+     "text": "returns"
+    },
+    {
+     "start": 6,
+     "end": 6.32,
+     "text": "before"
+    },
+    {
+     "start": 6.4,
+     "end": 6.613,
+     "text": "the"
+    },
+    {
+     "start": 6.667,
+     "end": 7,
+     "text": "aircraft"
+    },
+    {
+     "start": 7.04,
+     "end": 8,
+     "text": "leave."
+    },
+    {
+     "start": 8.08,
+     "end": 8.32,
+     "text": "The"
+    },
+    {
+     "start": 8.347,
+     "end": 8.96,
+     "text": "conflict"
+    },
+    {
+     "start": 8.987,
+     "end": 9.32,
+     "text": "splits"
+    },
+    {
+     "start": 9.36,
+     "end": 10.36,
+     "text": "Wakanda."
+    },
+    {
+     "start": 10.4,
+     "end": 10.88,
+     "text": "W'Kabi's"
+    },
+    {
+     "start": 10.96,
+     "end": 11.24,
+     "text": "army"
+    },
+    {
+     "start": 11.28,
+     "end": 11.64,
+     "text": "fights"
+    },
+    {
+     "start": 11.68,
+     "end": 12,
+     "text": "Shuri"
+    },
+    {
+     "start": 12.08,
+     "end": 12.48,
+     "text": "and"
+    },
+    {
+     "start": 12.507,
+     "end": 12.6,
+     "text": "the"
+    },
+    {
+     "start": 12.64,
+     "end": 13,
+     "text": "Dora"
+    },
+    {
+     "start": 13.04,
+     "end": 14,
+     "text": "Milaje,"
+    },
+    {
+     "start": 14.08,
+     "end": 14.4,
+     "text": "Ross"
+    },
+    {
+     "start": 14.48,
+     "end": 14.76,
+     "text": "shoots"
+    },
+    {
+     "start": 14.8,
+     "end": 15.013,
+     "text": "down"
+    },
+    {
+     "start": 15.067,
+     "end": 15.173,
+     "text": "the"
+    },
+    {
+     "start": 15.2,
+     "end": 15.48,
+     "text": "planes"
+    },
+    {
+     "start": 15.52,
+     "end": 15.707,
+     "text": "that"
+    },
+    {
+     "start": 15.733,
+     "end": 15.92,
+     "text": "carry"
+    },
+    {
+     "start": 16,
+     "end": 16.08,
+     "text": "the"
+    },
+    {
+     "start": 16.12,
+     "end": 16.853,
+     "text": "weapons,"
+    },
+    {
+     "start": 16.88,
+     "end": 17,
+     "text": "and"
+    },
+    {
+     "start": 17.04,
+     "end": 17.6,
+     "text": "T'Challa"
+    },
+    {
+     "start": 17.64,
+     "end": 17.88,
+     "text": "takes"
+    },
+    {
+     "start": 17.92,
+     "end": 18.08,
+     "text": "on"
+    },
+    {
+     "start": 18.12,
+     "end": 18.747,
+     "text": "Killmonger"
+    },
+    {
+     "start": 18.773,
+     "end": 18.84,
+     "text": "in"
+    },
+    {
+     "start": 18.88,
+     "end": 18.96,
+     "text": "the"
+    },
+    {
+     "start": 19.04,
+     "end": 19.84,
+     "text": "mine."
+    }
+   ]
+  },
+  {
+   "start": 440.12000000000023,
+   "duration": 17.55,
+   "voice": "series/black-panther/voice/321a7343c922.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "W'Kabi"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "and"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "the"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "Border"
+    },
+    {
+     "start": 1.28,
+     "end": 1.6,
+     "text": "Tribe"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "fight"
+    },
+    {
+     "start": 2,
+     "end": 2.52,
+     "text": "Shuri,"
+    },
+    {
+     "start": 2.56,
+     "end": 3.04,
+     "text": "Nakia"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "and"
+    },
+    {
+     "start": 3.24,
+     "end": 3.28,
+     "text": "the"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "Dora"
+    },
+    {
+     "start": 3.72,
+     "end": 4.84,
+     "text": "Milaje."
+    },
+    {
+     "start": 4.88,
+     "end": 5.36,
+     "text": "M'Baku"
+    },
+    {
+     "start": 5.4,
+     "end": 5.44,
+     "text": "and"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "the"
+    },
+    {
+     "start": 5.64,
+     "end": 6.16,
+     "text": "Jabari"
+    },
+    {
+     "start": 6.24,
+     "end": 6.56,
+     "text": "arrive"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "to"
+    },
+    {
+     "start": 6.8,
+     "end": 7.36,
+     "text": "reinforce"
+    },
+    {
+     "start": 7.44,
+     "end": 8.6,
+     "text": "T'Challa."
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "When"
+    },
+    {
+     "start": 8.8,
+     "end": 9.2,
+     "text": "Okoye"
+    },
+    {
+     "start": 9.32,
+     "end": 9.72,
+     "text": "confronts"
+    },
+    {
+     "start": 9.76,
+     "end": 10.52,
+     "text": "W'Kabi,"
+    },
+    {
+     "start": 10.56,
+     "end": 10.72,
+     "text": "he"
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "and"
+    },
+    {
+     "start": 10.96,
+     "end": 11.12,
+     "text": "his"
+    },
+    {
+     "start": 11.32,
+     "end": 11.52,
+     "text": "fighters"
+    },
+    {
+     "start": 11.6,
+     "end": 11.84,
+     "text": "stand"
+    },
+    {
+     "start": 11.92,
+     "end": 12.88,
+     "text": "down."
+    },
+    {
+     "start": 12.96,
+     "end": 13.2,
+     "text": "Then"
+    },
+    {
+     "start": 13.32,
+     "end": 13.44,
+     "text": "comes"
+    },
+    {
+     "start": 13.52,
+     "end": 13.6,
+     "text": "the"
+    },
+    {
+     "start": 13.68,
+     "end": 14.507,
+     "text": "sunset,"
+    },
+    {
+     "start": 14.533,
+     "end": 14.56,
+     "text": "and"
+    },
+    {
+     "start": 14.64,
+     "end": 14.72,
+     "text": "the"
+    },
+    {
+     "start": 15.04,
+     "end": 15.36,
+     "text": "decision"
+    },
+    {
+     "start": 15.48,
+     "end": 15.6,
+     "text": "that"
+    },
+    {
+     "start": 15.8,
+     "end": 16,
+     "text": "changes"
+    },
+    {
+     "start": 16.08,
+     "end": 17.28,
+     "text": "Wakanda."
+    }
+   ]
+  },
+  {
+   "start": 457.67000000000024,
+   "duration": 6.210000000000036
+  },
+  {
+   "start": 463.8800000000003,
+   "duration": 14.75,
+   "voice": "series/black-panther/voice/87d408aeab9d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "T'Challa"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "and"
+    },
+    {
+     "start": 0.8,
+     "end": 1.36,
+     "text": "Killmonger"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "fight"
+    },
+    {
+     "start": 1.72,
+     "end": 1.76,
+     "text": "in"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "the"
+    },
+    {
+     "start": 1.96,
+     "end": 2.48,
+     "text": "vibranium"
+    },
+    {
+     "start": 2.56,
+     "end": 3.04,
+     "text": "mine"
+    },
+    {
+     "start": 3.12,
+     "end": 3.44,
+     "text": "wearing"
+    },
+    {
+     "start": 3.68,
+     "end": 3.92,
+     "text": "related"
+    },
+    {
+     "start": 4.04,
+     "end": 4.8,
+     "text": "nanotechnology"
+    },
+    {
+     "start": 4.88,
+     "end": 5.867,
+     "text": "suits."
+    },
+    {
+     "start": 5.893,
+     "end": 6.24,
+     "text": "T'Challa"
+    },
+    {
+     "start": 6.32,
+     "end": 6.84,
+     "text": "disrupts"
+    },
+    {
+     "start": 6.88,
+     "end": 7.44,
+     "text": "Killmonger's"
+    },
+    {
+     "start": 7.52,
+     "end": 7.76,
+     "text": "suit"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "and"
+    },
+    {
+     "start": 8.04,
+     "end": 8.32,
+     "text": "wounds"
+    },
+    {
+     "start": 8.72,
+     "end": 9.16,
+     "text": "him."
+    },
+    {
+     "start": 9.2,
+     "end": 9.68,
+     "text": "Killmonger"
+    },
+    {
+     "start": 9.8,
+     "end": 10.24,
+     "text": "refuses"
+    },
+    {
+     "start": 10.28,
+     "end": 10.853,
+     "text": "healing,"
+    },
+    {
+     "start": 10.907,
+     "end": 10.96,
+     "text": "and"
+    },
+    {
+     "start": 11.013,
+     "end": 11.36,
+     "text": "T'Challa"
+    },
+    {
+     "start": 11.44,
+     "end": 11.6,
+     "text": "takes"
+    },
+    {
+     "start": 11.68,
+     "end": 11.76,
+     "text": "him"
+    },
+    {
+     "start": 11.84,
+     "end": 12.4,
+     "text": "outside"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "to"
+    },
+    {
+     "start": 12.64,
+     "end": 12.72,
+     "text": "see"
+    },
+    {
+     "start": 12.76,
+     "end": 12.8,
+     "text": "the"
+    },
+    {
+     "start": 12.84,
+     "end": 13.36,
+     "text": "Wakandan"
+    },
+    {
+     "start": 13.4,
+     "end": 14.48,
+     "text": "sunset."
+    }
+   ]
+  },
+  {
+   "start": 478.6300000000003,
+   "duration": 5.960000000000036
+  },
+  {
+   "start": 484.5900000000003,
+   "duration": 15.31,
+   "voice": "series/black-panther/voice/4a0685909394.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "After"
+    },
+    {
+     "start": 0.36,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.48,
+     "end": 1.12,
+     "text": "battle,"
+    },
+    {
+     "start": 1.2,
+     "end": 1.6,
+     "text": "T'Challa"
+    },
+    {
+     "start": 1.68,
+     "end": 2.08,
+     "text": "changes"
+    },
+    {
+     "start": 2.16,
+     "end": 2.64,
+     "text": "Wakanda's"
+    },
+    {
+     "start": 3.2,
+     "end": 3.787,
+     "text": "direction."
+    },
+    {
+     "start": 3.813,
+     "end": 3.84,
+     "text": "He"
+    },
+    {
+     "start": 3.92,
+     "end": 4.48,
+     "text": "establishes"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "an"
+    },
+    {
+     "start": 4.8,
+     "end": 5.2,
+     "text": "outreach"
+    },
+    {
+     "start": 5.28,
+     "end": 5.6,
+     "text": "center"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "at"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "the"
+    },
+    {
+     "start": 6,
+     "end": 6.4,
+     "text": "Oakland"
+    },
+    {
+     "start": 6.6,
+     "end": 6.8,
+     "text": "building"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "where"
+    },
+    {
+     "start": 7.12,
+     "end": 7.6,
+     "text": "N'Jobu"
+    },
+    {
+     "start": 7.68,
+     "end": 8.76,
+     "text": "died."
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "In"
+    },
+    {
+     "start": 8.92,
+     "end": 8.96,
+     "text": "the"
+    },
+    {
+     "start": 9.04,
+     "end": 9.52,
+     "text": "mid-credits"
+    },
+    {
+     "start": 9.8,
+     "end": 10.107,
+     "text": "scene,"
+    },
+    {
+     "start": 10.133,
+     "end": 10.16,
+     "text": "he"
+    },
+    {
+     "start": 10.24,
+     "end": 10.56,
+     "text": "appears"
+    },
+    {
+     "start": 10.64,
+     "end": 10.72,
+     "text": "at"
+    },
+    {
+     "start": 10.76,
+     "end": 10.8,
+     "text": "the"
+    },
+    {
+     "start": 10.88,
+     "end": 11.28,
+     "text": "United"
+    },
+    {
+     "start": 11.36,
+     "end": 11.84,
+     "text": "Nations"
+    },
+    {
+     "start": 11.92,
+     "end": 12,
+     "text": "and"
+    },
+    {
+     "start": 12.12,
+     "end": 12.48,
+     "text": "reveals"
+    },
+    {
+     "start": 12.52,
+     "end": 13.12,
+     "text": "Wakanda's"
+    },
+    {
+     "start": 13.24,
+     "end": 13.36,
+     "text": "true"
+    },
+    {
+     "start": 13.44,
+     "end": 13.76,
+     "text": "nature"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "to"
+    },
+    {
+     "start": 13.96,
+     "end": 14,
+     "text": "the"
+    },
+    {
+     "start": 14.08,
+     "end": 15.04,
+     "text": "world."
+    }
+   ]
+  },
+  {
+   "start": 499.9000000000003,
+   "duration": 13.07,
+   "voice": "series/black-panther/voice/e86414403f00.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "A"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "second"
+    },
+    {
+     "start": 0.68,
+     "end": 0.88,
+     "text": "credits"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "scene"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "returns"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "to"
+    },
+    {
+     "start": 1.88,
+     "end": 2.16,
+     "text": "Bucky"
+    },
+    {
+     "start": 2.2,
+     "end": 3.16,
+     "text": "Barnes."
+    },
+    {
+     "start": 3.2,
+     "end": 3.52,
+     "text": "Shuri"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "is"
+    },
+    {
+     "start": 3.76,
+     "end": 4.08,
+     "text": "helping"
+    },
+    {
+     "start": 4.12,
+     "end": 4.16,
+     "text": "with"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "his"
+    },
+    {
+     "start": 4.48,
+     "end": 5.28,
+     "text": "rehabilitation"
+    },
+    {
+     "start": 5.32,
+     "end": 5.36,
+     "text": "in"
+    },
+    {
+     "start": 5.44,
+     "end": 6.533,
+     "text": "Wakanda."
+    },
+    {
+     "start": 6.587,
+     "end": 6.64,
+     "text": "That"
+    },
+    {
+     "start": 6.72,
+     "end": 7.04,
+     "text": "image"
+    },
+    {
+     "start": 7.12,
+     "end": 7.44,
+     "text": "places"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "the"
+    },
+    {
+     "start": 7.72,
+     "end": 8.08,
+     "text": "kingdom"
+    },
+    {
+     "start": 8.28,
+     "end": 8.56,
+     "text": "directly"
+    },
+    {
+     "start": 8.68,
+     "end": 8.96,
+     "text": "beside"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "the"
+    },
+    {
+     "start": 9.2,
+     "end": 9.36,
+     "text": "next"
+    },
+    {
+     "start": 9.44,
+     "end": 9.6,
+     "text": "film"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "on"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "this"
+    },
+    {
+     "start": 10,
+     "end": 10.6,
+     "text": "road,"
+    },
+    {
+     "start": 10.64,
+     "end": 11.24,
+     "text": "Avengers:"
+    },
+    {
+     "start": 11.28,
+     "end": 11.84,
+     "text": "Infinity"
+    },
+    {
+     "start": 12.28,
+     "end": 12.8,
+     "text": "War."
+    }
+   ]
+  },
+  {
+   "start": 512.9700000000004,
+   "duration": 7.949999999999999,
+   "voice": "series/black-panther/voice/fa4574d8d36c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "story"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "is"
+    },
+    {
+     "start": 1,
+     "end": 1.6,
+     "text": "generic,"
+    },
+    {
+     "start": 1.68,
+     "end": 2,
+     "text": "rise"
+    },
+    {
+     "start": 2.12,
+     "end": 2.24,
+     "text": "and"
+    },
+    {
+     "start": 2.44,
+     "end": 2.64,
+     "text": "fall"
+    },
+    {
+     "start": 2.76,
+     "end": 2.88,
+     "text": "and"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "rise"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "of"
+    },
+    {
+     "start": 3.4,
+     "end": 4.12,
+     "text": "ruler,"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "but"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "the"
+    },
+    {
+     "start": 4.48,
+     "end": 5.08,
+     "text": "beats,"
+    },
+    {
+     "start": 5.12,
+     "end": 5.44,
+     "text": "city"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "and"
+    },
+    {
+     "start": 5.68,
+     "end": 6.16,
+     "text": "world"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "are"
+    },
+    {
+     "start": 6.48,
+     "end": 6.64,
+     "text": "setup"
+    },
+    {
+     "start": 6.72,
+     "end": 7.68,
+     "text": "nicely."
+    }
+   ]
+  },
+  {
+   "start": 520.9200000000004,
+   "duration": 7.63,
+   "voice": "series/black-panther/voice/c2d8f6f69c12.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Michael"
+    },
+    {
+     "start": 0.4,
+     "end": 0.52,
+     "text": "B."
+    },
+    {
+     "start": 0.56,
+     "end": 0.96,
+     "text": "Jordan"
+    },
+    {
+     "start": 1.16,
+     "end": 1.36,
+     "text": "hits"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "so"
+    },
+    {
+     "start": 1.8,
+     "end": 1.92,
+     "text": "well"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "as"
+    },
+    {
+     "start": 2.16,
+     "end": 3.08,
+     "text": "Killmonger,"
+    },
+    {
+     "start": 3.12,
+     "end": 3.52,
+     "text": "also"
+    },
+    {
+     "start": 3.6,
+     "end": 3.84,
+     "text": "Andy"
+    },
+    {
+     "start": 3.92,
+     "end": 4.32,
+     "text": "Serkis"
+    },
+    {
+     "start": 4.4,
+     "end": 4.72,
+     "text": "rules"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "in"
+    },
+    {
+     "start": 5,
+     "end": 5.12,
+     "text": "first"
+    },
+    {
+     "start": 5.2,
+     "end": 5.96,
+     "text": "half."
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "Eight"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "out"
+    },
+    {
+     "start": 6.32,
+     "end": 6.48,
+     "text": "of"
+    },
+    {
+     "start": 6.88,
+     "end": 7.36,
+     "text": "ten."
+    }
+   ]
+  },
+  {
+   "start": 528.5500000000004,
+   "duration": 17.150000000000002,
+   "voice": "series/black-panther/voice/2c1a81f7428e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Black"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "Panther"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "earned"
+    },
+    {
+     "start": 1.16,
+     "end": 1.52,
+     "text": "about"
+    },
+    {
+     "start": 1.56,
+     "end": 1.76,
+     "text": "one"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "point"
+    },
+    {
+     "start": 2.107,
+     "end": 2.32,
+     "text": "three"
+    },
+    {
+     "start": 2.4,
+     "end": 2.64,
+     "text": "five"
+    },
+    {
+     "start": 2.72,
+     "end": 3.04,
+     "text": "billion"
+    },
+    {
+     "start": 3.12,
+     "end": 3.68,
+     "text": "dollars"
+    },
+    {
+     "start": 3.76,
+     "end": 4.4,
+     "text": "worldwide"
+    },
+    {
+     "start": 4.44,
+     "end": 4.88,
+     "text": "across"
+    },
+    {
+     "start": 4.96,
+     "end": 5.08,
+     "text": "all"
+    },
+    {
+     "start": 5.12,
+     "end": 5.96,
+     "text": "releases,"
+    },
+    {
+     "start": 5.98,
+     "end": 6.28,
+     "text": "according"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "to"
+    },
+    {
+     "start": 6.48,
+     "end": 6.6,
+     "text": "Box"
+    },
+    {
+     "start": 6.64,
+     "end": 7.04,
+     "text": "Office"
+    },
+    {
+     "start": 7.08,
+     "end": 8.12,
+     "text": "Mojo."
+    },
+    {
+     "start": 8.16,
+     "end": 8.52,
+     "text": "Rotten"
+    },
+    {
+     "start": 8.56,
+     "end": 9.04,
+     "text": "Tomatoes"
+    },
+    {
+     "start": 9.12,
+     "end": 9.36,
+     "text": "lists"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "a"
+    },
+    {
+     "start": 9.6,
+     "end": 10.32,
+     "text": "ninety-six"
+    },
+    {
+     "start": 10.36,
+     "end": 10.667,
+     "text": "percent"
+    },
+    {
+     "start": 10.693,
+     "end": 11.52,
+     "text": "Tomatometer"
+    },
+    {
+     "start": 11.56,
+     "end": 11.72,
+     "text": "from"
+    },
+    {
+     "start": 11.76,
+     "end": 12,
+     "text": "five"
+    },
+    {
+     "start": 12.04,
+     "end": 12.32,
+     "text": "hundred"
+    },
+    {
+     "start": 12.347,
+     "end": 12.96,
+     "text": "twenty-six"
+    },
+    {
+     "start": 13.04,
+     "end": 13.32,
+     "text": "critic"
+    },
+    {
+     "start": 13.36,
+     "end": 14.1,
+     "text": "reviews,"
+    },
+    {
+     "start": 14.12,
+     "end": 14.24,
+     "text": "with"
+    },
+    {
+     "start": 14.32,
+     "end": 14.44,
+     "text": "an"
+    },
+    {
+     "start": 14.48,
+     "end": 14.8,
+     "text": "average"
+    },
+    {
+     "start": 14.88,
+     "end": 15.24,
+     "text": "rating"
+    },
+    {
+     "start": 15.28,
+     "end": 15.48,
+     "text": "of"
+    },
+    {
+     "start": 15.52,
+     "end": 15.68,
+     "text": "eight"
+    },
+    {
+     "start": 15.72,
+     "end": 16,
+     "text": "point"
+    },
+    {
+     "start": 16.053,
+     "end": 16.88,
+     "text": "three."
+    }
+   ]
+  },
+  {
+   "start": 545.7000000000004,
+   "duration": 15.469999999999999,
+   "voice": "series/black-panther/voice/a023a4875388.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.28,
+     "text": "The"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "film"
+    },
+    {
+     "start": 0.52,
+     "end": 1.12,
+     "text": "received"
+    },
+    {
+     "start": 1.2,
+     "end": 1.52,
+     "text": "seven"
+    },
+    {
+     "start": 1.6,
+     "end": 2.08,
+     "text": "Academy"
+    },
+    {
+     "start": 2.16,
+     "end": 2.36,
+     "text": "Award"
+    },
+    {
+     "start": 2.4,
+     "end": 3.72,
+     "text": "nominations."
+    },
+    {
+     "start": 3.76,
+     "end": 3.86,
+     "text": "It"
+    },
+    {
+     "start": 3.88,
+     "end": 4.16,
+     "text": "became"
+    },
+    {
+     "start": 4.28,
+     "end": 4.56,
+     "text": "the"
+    },
+    {
+     "start": 4.6,
+     "end": 4.76,
+     "text": "first"
+    },
+    {
+     "start": 4.8,
+     "end": 5.44,
+     "text": "superhero"
+    },
+    {
+     "start": 5.48,
+     "end": 5.76,
+     "text": "film"
+    },
+    {
+     "start": 5.8,
+     "end": 6.36,
+     "text": "nominated"
+    },
+    {
+     "start": 6.4,
+     "end": 6.56,
+     "text": "for"
+    },
+    {
+     "start": 6.64,
+     "end": 6.96,
+     "text": "Best"
+    },
+    {
+     "start": 7.013,
+     "end": 8.04,
+     "text": "Picture."
+    },
+    {
+     "start": 8.08,
+     "end": 8.2,
+     "text": "It"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "won"
+    },
+    {
+     "start": 8.52,
+     "end": 8.8,
+     "text": "three"
+    },
+    {
+     "start": 8.88,
+     "end": 9.88,
+     "text": "Oscars:"
+    },
+    {
+     "start": 9.9,
+     "end": 10.12,
+     "text": "Best"
+    },
+    {
+     "start": 10.16,
+     "end": 10.56,
+     "text": "Costume"
+    },
+    {
+     "start": 10.64,
+     "end": 11.4,
+     "text": "Design,"
+    },
+    {
+     "start": 11.44,
+     "end": 11.68,
+     "text": "Best"
+    },
+    {
+     "start": 11.76,
+     "end": 12.24,
+     "text": "Production"
+    },
+    {
+     "start": 12.28,
+     "end": 12.88,
+     "text": "Design"
+    },
+    {
+     "start": 12.96,
+     "end": 13.12,
+     "text": "and"
+    },
+    {
+     "start": 13.2,
+     "end": 13.56,
+     "text": "Best"
+    },
+    {
+     "start": 13.6,
+     "end": 14,
+     "text": "Original"
+    },
+    {
+     "start": 14.08,
+     "end": 15.2,
+     "text": "Score."
+    }
+   ]
+  },
+  {
+   "start": 561.1700000000004,
+   "duration": 19.07,
+   "voice": "series/black-panther/voice/9d5e95ced224.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Chadwick"
+    },
+    {
+     "start": 0.48,
+     "end": 1.04,
+     "text": "Boseman"
+    },
+    {
+     "start": 1.08,
+     "end": 1.36,
+     "text": "died"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "in"
+    },
+    {
+     "start": 1.68,
+     "end": 2.027,
+     "text": "August"
+    },
+    {
+     "start": 2.053,
+     "end": 2.347,
+     "text": "twenty"
+    },
+    {
+     "start": 2.4,
+     "end": 3.04,
+     "text": "twenty,"
+    },
+    {
+     "start": 3.067,
+     "end": 3.28,
+     "text": "from"
+    },
+    {
+     "start": 3.36,
+     "end": 3.68,
+     "text": "colon"
+    },
+    {
+     "start": 3.72,
+     "end": 4.8,
+     "text": "cancer."
+    },
+    {
+     "start": 4.88,
+     "end": 5.2,
+     "text": "Ryan"
+    },
+    {
+     "start": 5.24,
+     "end": 5.88,
+     "text": "Coogler,"
+    },
+    {
+     "start": 5.92,
+     "end": 6.24,
+     "text": "Kevin"
+    },
+    {
+     "start": 6.28,
+     "end": 6.72,
+     "text": "Feige"
+    },
+    {
+     "start": 6.8,
+     "end": 6.987,
+     "text": "and"
+    },
+    {
+     "start": 7.013,
+     "end": 7.28,
+     "text": "Marvel"
+    },
+    {
+     "start": 7.36,
+     "end": 7.76,
+     "text": "Studios"
+    },
+    {
+     "start": 7.84,
+     "end": 8.736,
+     "text": "executives"
+    },
+    {
+     "start": 8.752,
+     "end": 8.88,
+     "text": "had"
+    },
+    {
+     "start": 8.96,
+     "end": 9.16,
+     "text": "been"
+    },
+    {
+     "start": 9.2,
+     "end": 9.627,
+     "text": "unaware"
+    },
+    {
+     "start": 9.653,
+     "end": 9.72,
+     "text": "of"
+    },
+    {
+     "start": 9.76,
+     "end": 9.9,
+     "text": "his"
+    },
+    {
+     "start": 9.92,
+     "end": 11.28,
+     "text": "illness."
+    },
+    {
+     "start": 11.307,
+     "end": 11.52,
+     "text": "Black"
+    },
+    {
+     "start": 11.6,
+     "end": 12,
+     "text": "Panther:"
+    },
+    {
+     "start": 12.053,
+     "end": 12.48,
+     "text": "Wakanda"
+    },
+    {
+     "start": 12.52,
+     "end": 13.04,
+     "text": "Forever"
+    },
+    {
+     "start": 13.12,
+     "end": 13.44,
+     "text": "followed"
+    },
+    {
+     "start": 13.52,
+     "end": 13.64,
+     "text": "in"
+    },
+    {
+     "start": 13.68,
+     "end": 14.213,
+     "text": "November"
+    },
+    {
+     "start": 14.24,
+     "end": 14.507,
+     "text": "twenty"
+    },
+    {
+     "start": 14.533,
+     "end": 15.46,
+     "text": "twenty-two,"
+    },
+    {
+     "start": 15.48,
+     "end": 15.6,
+     "text": "with"
+    },
+    {
+     "start": 15.68,
+     "end": 16.053,
+     "text": "Coogler"
+    },
+    {
+     "start": 16.107,
+     "end": 16.6,
+     "text": "returning"
+    },
+    {
+     "start": 16.64,
+     "end": 16.86,
+     "text": "as"
+    },
+    {
+     "start": 16.88,
+     "end": 17.44,
+     "text": "co-writer"
+    },
+    {
+     "start": 17.52,
+     "end": 17.64,
+     "text": "and"
+    },
+    {
+     "start": 17.68,
+     "end": 18.72,
+     "text": "director."
+    }
+   ]
+  },
+  {
+   "start": 580.2400000000005,
+   "duration": 15.389999999999999,
+   "voice": "series/black-panther/voice/29fc8a3473df.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.64,
+     "text": "Doomsday"
+    },
+    {
+     "start": 0.72,
+     "end": 1.12,
+     "text": "road"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "still"
+    },
+    {
+     "start": 1.52,
+     "end": 2,
+     "text": "includes"
+    },
+    {
+     "start": 2.04,
+     "end": 3.16,
+     "text": "Wakanda."
+    },
+    {
+     "start": 3.2,
+     "end": 3.68,
+     "text": "Letitia"
+    },
+    {
+     "start": 3.76,
+     "end": 4.24,
+     "text": "Wright"
+    },
+    {
+     "start": 4.26,
+     "end": 4.32,
+     "text": "is"
+    },
+    {
+     "start": 4.36,
+     "end": 4.68,
+     "text": "listed"
+    },
+    {
+     "start": 4.72,
+     "end": 4.94,
+     "text": "as"
+    },
+    {
+     "start": 4.96,
+     "end": 5.72,
+     "text": "Shuri,"
+    },
+    {
+     "start": 5.76,
+     "end": 5.92,
+     "text": "now"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "Black"
+    },
+    {
+     "start": 6.28,
+     "end": 7,
+     "text": "Panther,"
+    },
+    {
+     "start": 7.04,
+     "end": 7.16,
+     "text": "and"
+    },
+    {
+     "start": 7.2,
+     "end": 7.68,
+     "text": "Winston"
+    },
+    {
+     "start": 7.72,
+     "end": 8.08,
+     "text": "Duke"
+    },
+    {
+     "start": 8.16,
+     "end": 8.36,
+     "text": "as"
+    },
+    {
+     "start": 8.4,
+     "end": 9.627,
+     "text": "M'Baku."
+    },
+    {
+     "start": 9.653,
+     "end": 10.28,
+     "text": "Wakandans"
+    },
+    {
+     "start": 10.32,
+     "end": 10.48,
+     "text": "are"
+    },
+    {
+     "start": 10.52,
+     "end": 10.76,
+     "text": "among"
+    },
+    {
+     "start": 10.8,
+     "end": 10.96,
+     "text": "the"
+    },
+    {
+     "start": 11,
+     "end": 11.24,
+     "text": "groups"
+    },
+    {
+     "start": 11.28,
+     "end": 11.8,
+     "text": "converging"
+    },
+    {
+     "start": 11.84,
+     "end": 12.04,
+     "text": "from"
+    },
+    {
+     "start": 12.08,
+     "end": 12.507,
+     "text": "different"
+    },
+    {
+     "start": 12.56,
+     "end": 13.307,
+     "text": "universes"
+    },
+    {
+     "start": 13.333,
+     "end": 13.44,
+     "text": "to"
+    },
+    {
+     "start": 13.52,
+     "end": 13.8,
+     "text": "face"
+    },
+    {
+     "start": 13.84,
+     "end": 14.16,
+     "text": "Doctor"
+    },
+    {
+     "start": 14.2,
+     "end": 15.12,
+     "text": "Doom."
+    }
+   ]
+  },
+  {
+   "start": 595.6300000000005,
+   "duration": 14.91,
+   "voice": "series/black-panther/voice/f35edd23a4b3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Before"
+    },
+    {
+     "start": 0.44,
+     "end": 0.56,
+     "text": "that"
+    },
+    {
+     "start": 0.84,
+     "end": 1.36,
+     "text": "future,"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "the"
+    },
+    {
+     "start": 1.64,
+     "end": 1.76,
+     "text": "next"
+    },
+    {
+     "start": 1.84,
+     "end": 2.16,
+     "text": "stop"
+    },
+    {
+     "start": 2.28,
+     "end": 2.4,
+     "text": "is"
+    },
+    {
+     "start": 2.48,
+     "end": 3.04,
+     "text": "Avengers:"
+    },
+    {
+     "start": 3.32,
+     "end": 3.6,
+     "text": "Infinity"
+    },
+    {
+     "start": 3.68,
+     "end": 4.48,
+     "text": "War."
+    },
+    {
+     "start": 4.52,
+     "end": 4.56,
+     "text": "It"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "is"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "the"
+    },
+    {
+     "start": 4.96,
+     "end": 5.6,
+     "text": "nineteenth"
+    },
+    {
+     "start": 5.68,
+     "end": 6.08,
+     "text": "MCU"
+    },
+    {
+     "start": 6.16,
+     "end": 6.64,
+     "text": "film,"
+    },
+    {
+     "start": 6.8,
+     "end": 7.12,
+     "text": "directed"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "by"
+    },
+    {
+     "start": 7.36,
+     "end": 7.84,
+     "text": "Anthony"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "and"
+    },
+    {
+     "start": 8.12,
+     "end": 8.24,
+     "text": "Joe"
+    },
+    {
+     "start": 8.32,
+     "end": 9.36,
+     "text": "Russo."
+    },
+    {
+     "start": 9.4,
+     "end": 9.76,
+     "text": "Chadwick"
+    },
+    {
+     "start": 9.8,
+     "end": 10.44,
+     "text": "Boseman,"
+    },
+    {
+     "start": 10.48,
+     "end": 10.8,
+     "text": "Danai"
+    },
+    {
+     "start": 10.853,
+     "end": 11.36,
+     "text": "Gurira"
+    },
+    {
+     "start": 11.44,
+     "end": 11.52,
+     "text": "and"
+    },
+    {
+     "start": 11.6,
+     "end": 12,
+     "text": "Letitia"
+    },
+    {
+     "start": 12.08,
+     "end": 12.4,
+     "text": "Wright"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "are"
+    },
+    {
+     "start": 12.68,
+     "end": 12.8,
+     "text": "among"
+    },
+    {
+     "start": 12.92,
+     "end": 13.04,
+     "text": "its"
+    },
+    {
+     "start": 13.28,
+     "end": 13.52,
+     "text": "ensemble"
+    },
+    {
+     "start": 13.6,
+     "end": 14.64,
+     "text": "cast."
+    }
+   ]
+  },
+  {
+   "start": 610.5400000000004,
+   "duration": 4.949999999999818
+  },
+  {
+   "start": 615.4900000000002,
+   "duration": 9.709999999999999,
+   "voice": "series/black-panther/voice/2652019d109d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "you"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "want"
+    },
+    {
+     "start": 0.52,
+     "end": 0.56,
+     "text": "to"
+    },
+    {
+     "start": 0.64,
+     "end": 1.12,
+     "text": "continue"
+    },
+    {
+     "start": 1.24,
+     "end": 1.36,
+     "text": "from"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "this"
+    },
+    {
+     "start": 1.68,
+     "end": 2.08,
+     "text": "kingdom"
+    },
+    {
+     "start": 2.16,
+     "end": 2.4,
+     "text": "into"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "that"
+    },
+    {
+     "start": 2.8,
+     "end": 3.6,
+     "text": "battle,"
+    },
+    {
+     "start": 3.68,
+     "end": 3.84,
+     "text": "like"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "the"
+    },
+    {
+     "start": 4.32,
+     "end": 4.68,
+     "text": "video,"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "share"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "it"
+    },
+    {
+     "start": 5.16,
+     "end": 5.28,
+     "text": "with"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "another"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "Marvel"
+    },
+    {
+     "start": 6,
+     "end": 6.6,
+     "text": "fan,"
+    },
+    {
+     "start": 6.64,
+     "end": 6.8,
+     "text": "and"
+    },
+    {
+     "start": 6.88,
+     "end": 7.04,
+     "text": "meet"
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "me"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "at"
+    },
+    {
+     "start": 7.6,
+     "end": 8.427,
+     "text": "Avengers:"
+    },
+    {
+     "start": 8.613,
+     "end": 8.8,
+     "text": "Infinity"
+    },
+    {
+     "start": 8.88,
+     "end": 9.44,
+     "text": "War."
+    }
+   ]
+  },
+  {
+   "start": 625.2000000000003,
+   "duration": 20
+  }
+ ],
+ "total": 645.2000000000003
+}

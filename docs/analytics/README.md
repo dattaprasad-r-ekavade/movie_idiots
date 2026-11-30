@@ -86,3 +86,26 @@ Files: [2026-11-10/](2026-11-10/) (`Table data.csv`, `Chart data.csv` top 5 dail
 - **Subscribers: 27 from 44k views (0.06%).** No Short gained more than 4.
 - **Actions:** Shorts only on fresh news with a big star and a ₹ number (Jailer 2 / King shape); test one classic-trivia Short per batch as a control; export the Hulk audience-retention curve and the traffic-source tab for the long-form episodes.
 - **11 Nov: Hindi titles and descriptions added** (`series localize`) to all 8 long-form videos; auto-dubbing is on. Compare long-form CTR and views by audio track (Studio → Advanced → Audio track) before and after this date.
+
+## 2026-11-14: content export, 17 Oct – 14 Nov (evening of 14 Nov)
+
+[studio-content-2026-10-17_2026-11-14.csv](studio-content-2026-10-17_2026-11-14.csv), daily per video (top 5 only): [studio-content-daily-…](studio-content-daily-2026-10-17_2026-11-14.csv), channel daily (to 13 Nov): [studio-totals-daily-…](studio-totals-daily-2026-10-17_2026-11-14.csv). 37,179 views, 91.3 watch hours, +26 subscribers, 74,330 impressions, CTR 0.96%.
+
+- **Daily views fell.** 17–30 Oct: 23,413. 31 Oct–13 Nov: 13,766 (−41%). Late-October Shorts hit the ~1.2k first wave reliably; early-November ones often did not (Ayushmann 125, Diljit 245, Peddi 210, Ranbir two roles 247, Dhanush 108).
+- **Shorts that worked recently:** Rashmika 100 proposals 1,380 on day one (13 Nov), Eetha 1,264, King ₹665 cr 1,232, SRK record 1,230, Jailer 2 ₹600 cr 1,198 (best retention, 11 s of 23 s, 48%). Big star + big number still wins.
+- **Road to Doomsday: CTR and the first minute are the problem.** CTR 0.46–2.37% (Avengers 0.51% on 25,926 impressions: YouTube tested it widely and few clicked). Average view 16–75 s of 8–11 min (3–12%). Most viewers leave in the first minute. Subscribers from long-form: 3.
+- **The new thumbnails (Guardians onward) have no data yet.** Compare their CTR against 0.5–1% on 17–19 Nov.
+- **James Gunn Short:** the export shows 71 views (Studio lags about a day); the owner reports ~1.2k views in its first day. The first Hollywood Short reached the same first wave as the best Bollywood ones, so the 12:00 Hollywood slot works.
+
+## 2026-11-21: content export, 24 Oct – 21 Nov (midnight 21/22 Nov)
+
+Files: [2026-11-21/](2026-11-21/) (`Table data.csv`, `Chart data.csv` top 5 daily, `Totals.csv` to 20 Nov). 30,188 views, 86.7 watch hours, +25 subscribers, 110,122 impressions, CTR 0.93%. 20 Nov (468) is incomplete (Studio lag); Ragnarok and the 21 Nov reels are not in it.
+
+- **Views are climbing back.** Weeks: 24–30 Oct 6,549 → 31 Oct–6 Nov 5,351 → 7–13 Nov 8,399 → 14–20 Nov ~9,900 (best week since 19 Oct, with 20 Nov still partial). Best day 14 Nov, 2,499.
+- **Shorts: the wave rate recovered.** 8 of 12 Shorts from 9–18 Nov reached the ~1,100–1,400 wave (Rashmika 1,408, Nagarjuna/King 1,353, Eetha 1,272, SRK record 1,235, Chiranjeevi 1,232, Gunn 1,186, Pattinson Bond 1,178, Ramayana vs KGF 1,164). In early November it was about 1 in 4. Fresh news + big star + number is working.
+- **Hollywood Shorts get the same wave** (Gunn 1,186, Pattinson 1,178). Mental Facts #1 (Nayanthara, 39 s) got 1,169 with 31% watched, so the new name and longer format did not cost reach.
+- **The ceiling has not moved.** No Short above ~1,400. Retention proxy stays 23–36% (Jailer 2 still the best at 48%).
+- **Road to Doomsday: 15 episodes, 2,511 views total, 5 subscribers.** 91k impressions, so YouTube does show them; few click. CTR: Hulk 3.08% (best), Iron Man 1.24%, Homecoming 1.56% (1 day), the rest 0.3–1.0%. Guardians 0.29% on 10,338 impressions.
+- **The new thumbnails have not lifted CTR yet.** Guardians 0.29, Civil War 0.63, Doctor Strange 0.59, Vol. 2 0.59, Ant-Man 0.83 (363 impressions), against 0.5–1.0% for the old ones. Homecoming (1.56%) and Ragnarok are too new to judge.
+- **Watch time per view is the other gap.** 11–74 s of 8–11 min (2–15%). Homecoming 74 s (15%) is the best so far, Vol. 2 60 s, Iron Man 3 51 s.
+- **Shorts carry the channel:** 27,588 views and 22 of 25 subscribers. Long-form: 2,511 views, 24.6 watch hours (28% of all watch time from 8% of views).

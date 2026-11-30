@@ -7,7 +7,8 @@ import React from 'react';
 import {AbsoluteFill, Audio, Img, interpolate, OffthreadVideo, random, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {TVHead, usePose} from '../collage/characters';
 import {EPISODES} from './episodes';
-import type {Card, Episode, Shot, Timing} from './types';
+import {seconds, type Card, type Episode, type Shot, type Timing} from './types';
+import {EvidenceShot, Footage} from './evidence';
 import {EndCTA, EndScreen, SubscribeCTA} from './cta';
 import {FPS, norm, shotStarts, type Words} from './shots';
 import './fonts';
@@ -241,7 +242,7 @@ function CardView({card, e, duration, words}: {card: Card; e: Episode; duration:
               <div style={{display: 'flex', flexDirection: 'column', gap: 14, alignItems: 'flex-start', maxWidth: 1100}}>
                 <Title size={56} color={C.steel} delay={6} style={{textAlign: 'left'}}>{a}</Title>
                 <Title size={56} color={C.steel} delay={12} style={{textAlign: 'left'}}>{b}</Title>
-                <Title size={big.length > 14 ? 96 : 130} color={C.green} delay={18} style={{textAlign: 'left', whiteSpace: 'nowrap', textShadow: `0 0 40px ${C.green}88`}}>{big}</Title>
+                <Title size={big.length > 14 ? Math.min(96, Math.floor(1700 / big.length)) : 130} color={C.green} delay={18} style={{textAlign: 'left', whiteSpace: 'nowrap', textShadow: `0 0 40px ${C.green}88`}}>{big}</Title>
                 {sub && <Title size={42} color={C.gold} delay={26} style={{textAlign: 'left'}}>{sub}</Title>}
               </div>
             );
@@ -367,6 +368,7 @@ function Fade({children}: {children: React.ReactNode}) {
 }
 
 function ShotView({e, shot, index, duration, words}: {e: Episode; shot: Shot; index: number; duration: number; words?: Words}) {
+  if ('footage' in shot || 'evidence' in shot) return null; // drawn by Narrated, which knows the footage that is running
   if ('broll' in shot) return <Theatre framing={FRAMINGS[index % 3]}><ScreenVideo src={clipSrc(e.slug, shot.broll)} muted /></Theatre>;
   if ('image' in shot) return <Still slug={e.slug} file={shot.image} caption={shot.caption} />;
   if ('mascot' in shot) {
@@ -381,12 +383,32 @@ function ShotView({e, shot, index, duration, words}: {e: Episode; shot: Shot; in
 
 function Narrated({e, shots, frames, beatIndex, words}: {e: Episode; shots: Shot[]; frames: number; beatIndex: number; words?: Words}) {
   const starts = shotStarts(shots, frames, words);
+  // Evidence look: the clip behind each shot, and how long it has already been running, so a card never restarts the footage.
+  const media = e.assets ?? e.slug;
+  let run: {id: string; from: number} | undefined;
+  const behind = shots.map((shot, i) => {
+    const id = 'footage' in shot ? shot.footage : 'evidence' in shot ? shot.over ?? run?.id : undefined;
+    if (!id) return (run = undefined);
+    if (run?.id !== id) run = {id, from: starts[i]};
+    const c = e.clips[id];
+    if (!c) throw new Error(`Unknown clip "${id}" behind an evidence shot`);
+    return {id, running: {src: clipSrc(media, id), seconds: seconds(c.to) - seconds(c.from), offset: starts[i] - run.from}};
+  });
+  const cardOver = (k: number, id?: string) => shots[k] !== undefined && 'evidence' in shots[k] && behind[k]?.id === id;
   return (
     <>
       {shots.map((shot, i) => {
         const from = starts[i];
         const length = (i === shots.length - 1 ? frames : starts[i + 1]) - from;
         const local = words?.map((w) => ({...w, start: w.start - from / FPS, end: w.end - from / FPS}));
+        if ('footage' in shot || 'evidence' in shot) {
+          const b = behind[i];
+          return (
+            <Sequence key={i} from={from} durationInFrames={Math.max(1, length)}>
+              {'footage' in shot ? <Footage {...b!.running} /> : <EvidenceShot evidence={shot.evidence} slug={media} words={local} duration={length} running={b?.running} enter={!cardOver(i - 1, b?.id)} exit={!cardOver(i + 1, b?.id)} />}
+            </Sequence>
+          );
+        }
         return (
           <Sequence key={i} from={from} durationInFrames={Math.max(1, length)}>
             <Fade><ShotView e={e} shot={shot} index={beatIndex + i} duration={length} words={local} /></Fade>
@@ -418,7 +440,7 @@ function FilmClip({e, id, frames, index}: {e: Episode; id: string; frames: numbe
 }
 
 /** Word-timed captions: the current line of about 7 words, the spoken word in gold. */
-function Captions({words}: {words: Words}) {
+function Captions({words, fix}: {words: Words; fix?: Record<string, string>}) {
   const frame = useCurrentFrame();
   const t = frame / FPS;
   const lines: Words[] = [];
@@ -432,7 +454,7 @@ function Captions({words}: {words: Words}) {
   return (
     <div style={{position: 'absolute', bottom: 70, width: '100%', display: 'flex', justifyContent: 'center'}}>
       <div style={{padding: '12px 34px', borderRadius: 16, background: '#07070acc', fontFamily: F.body, fontWeight: 800, fontSize: 54, color: C.ink, display: 'flex', gap: 16}}>
-        {line.map((w, i) => <span key={i} style={{color: t >= w.start && t < w.end + 0.05 ? C.gold : C.ink}}>{w.text}</span>)}
+        {line.map((w, i) => <span key={i} style={{color: t >= w.start && t < w.end + 0.05 ? C.gold : C.ink}}>{Object.entries(fix ?? {}).reduce((x, [a, b]) => x.split(a).join(b), w.text)}</span>)}
       </div>
     </div>
   );
@@ -481,7 +503,7 @@ export function EpisodeVideo({slug, timing}: EpisodeProps) {
           <Sequence key={i} from={from} durationInFrames={frames}>
             {'clip' in beat ? <FilmClip e={e} id={beat.clip} frames={frames} index={i} /> : <Narrated e={e} shots={beat.shots} frames={frames} beatIndex={i} words={words} />}
             {'say' in beat && b.voice && <Audio src={staticFile(b.voice)} />}
-            {words && <Captions words={words} />}
+            {words && <Captions words={words} fix={e.captionText} />}
             {e.legacyBug && <Bug chapter={beat.chapter} />}
           </Sequence>
         );

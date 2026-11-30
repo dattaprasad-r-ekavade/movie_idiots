@@ -52,7 +52,7 @@ The three "use" phrases are seasoning. A phrase that appears in every Short beco
 
 *(rule)* Roast the work and the business: the film, the numbers, the PR story, the decision, the trend, and the channel itself. Limits:
 
-- *(owner)* No politics. No religion.
+- *(owner, updated 24 Nov 2026)* Culture and politics are allowed when they affected a film's earnings or its critic/audience ratings (for example review-bombing, a "too woke" debate, a ban or boycott). Report only, from sources, never lean to one side, no narrator opinion on the politics itself. Show the owner the exact lines for approval before voicing. Religion stays off limits.
 - *(owner)* Civil. Never vulgar, never cheap.
 - No invented facts about a real person. A roast line is an opinion about something sourced; it never adds a claim.
 - Not a person's body, family or private life.
@@ -85,7 +85,8 @@ Pattern *(rule)*: the Idiot likes satire, ideas that turn out to be true, and fi
 | Deals and money before release (King ₹665 cr) | "interesting" | First choice. Lens 3. |
 | Box office runs (Jailer 2, Drishyam 3) | "worth talking" | Yes, with a take on what the number means. |
 | Talk-show and relationship stories (Koffee With Karan) | "too gossipy for my taste", but fine when it gains views | Allowed. Keep it civil, not vulgar or cheap: what was said on record and what it shows about the industry, not guesses about private lives. |
-| Politics, religion | off limits | Never. |
+| Politics and culture-war debates | allowed since 24 Nov 2026 when they hit earnings or ratings | Neutral report from sources, both sides' facts, owner approves the lines before voicing. |
+| Religion | off limits | Never. |
 
 *(rule)* A film about a religious story (Ramayana) is fine as a film: budget, runtime, casting, box office. No comment on the faith itself. Court and government stories are out when the dispute is political or religious.
 

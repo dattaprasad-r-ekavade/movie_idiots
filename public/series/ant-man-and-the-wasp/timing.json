@@ -1,0 +1,5746 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 5.6899999999996
+  },
+  {
+   "start": 5.6899999999996,
+   "duration": 18.35,
+   "voice": "series/ant-man-and-the-wasp/voice/fe9943c3cdba.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Is"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "this"
+    },
+    {
+     "start": 0.48,
+     "end": 0.72,
+     "text": "film"
+    },
+    {
+     "start": 0.8,
+     "end": 1.04,
+     "text": "just"
+    },
+    {
+     "start": 1.2,
+     "end": 1.52,
+     "text": "filler"
+    },
+    {
+     "start": 1.72,
+     "end": 1.92,
+     "text": "between"
+    },
+    {
+     "start": 2,
+     "end": 2.4,
+     "text": "Infinity"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "War"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "and"
+    },
+    {
+     "start": 2.96,
+     "end": 3.84,
+     "text": "Endgame?"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "For"
+    },
+    {
+     "start": 4.08,
+     "end": 4.64,
+     "text": "me,"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "most"
+    },
+    {
+     "start": 5,
+     "end": 5.04,
+     "text": "of"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "it"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "is"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "a"
+    },
+    {
+     "start": 5.72,
+     "end": 6.16,
+     "text": "light,"
+    },
+    {
+     "start": 6.24,
+     "end": 6.72,
+     "text": "low-stakes"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "palate"
+    },
+    {
+     "start": 7.12,
+     "end": 8,
+     "text": "cleanser."
+    },
+    {
+     "start": 8.04,
+     "end": 8.08,
+     "text": "It"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "is"
+    },
+    {
+     "start": 8.36,
+     "end": 8.48,
+     "text": "not"
+    },
+    {
+     "start": 8.56,
+     "end": 8.64,
+     "text": "too"
+    },
+    {
+     "start": 8.76,
+     "end": 9.6,
+     "text": "exciting."
+    },
+    {
+     "start": 9.64,
+     "end": 9.68,
+     "text": "It"
+    },
+    {
+     "start": 9.76,
+     "end": 9.92,
+     "text": "has"
+    },
+    {
+     "start": 10,
+     "end": 10.08,
+     "text": "one"
+    },
+    {
+     "start": 10.12,
+     "end": 10.16,
+     "text": "or"
+    },
+    {
+     "start": 10.24,
+     "end": 10.32,
+     "text": "two"
+    },
+    {
+     "start": 10.4,
+     "end": 10.72,
+     "text": "comedic"
+    },
+    {
+     "start": 10.8,
+     "end": 11.44,
+     "text": "moments,"
+    },
+    {
+     "start": 11.6,
+     "end": 11.76,
+     "text": "but"
+    },
+    {
+     "start": 11.84,
+     "end": 12,
+     "text": "not"
+    },
+    {
+     "start": 12.08,
+     "end": 12.24,
+     "text": "much"
+    },
+    {
+     "start": 12.48,
+     "end": 13.12,
+     "text": "impact."
+    },
+    {
+     "start": 13.2,
+     "end": 13.28,
+     "text": "Six"
+    },
+    {
+     "start": 13.36,
+     "end": 13.6,
+     "text": "point"
+    },
+    {
+     "start": 13.68,
+     "end": 13.76,
+     "text": "five"
+    },
+    {
+     "start": 13.84,
+     "end": 14,
+     "text": "out"
+    },
+    {
+     "start": 14.08,
+     "end": 14.16,
+     "text": "of"
+    },
+    {
+     "start": 14.28,
+     "end": 15.04,
+     "text": "ten."
+    },
+    {
+     "start": 15.24,
+     "end": 15.44,
+     "text": "Then"
+    },
+    {
+     "start": 15.52,
+     "end": 15.6,
+     "text": "the"
+    },
+    {
+     "start": 15.68,
+     "end": 16.16,
+     "text": "mid-credits"
+    },
+    {
+     "start": 16.32,
+     "end": 16.48,
+     "text": "scene"
+    },
+    {
+     "start": 16.64,
+     "end": 16.8,
+     "text": "points"
+    },
+    {
+     "start": 16.84,
+     "end": 17.12,
+     "text": "toward"
+    },
+    {
+     "start": 17.2,
+     "end": 18,
+     "text": "Endgame."
+    }
+   ]
+  },
+  {
+   "start": 24.0399999999996,
+   "duration": 5.869999999999999,
+   "voice": "series/ant-man-and-the-wasp/voice/a165759f7314.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "This"
+    },
+    {
+     "start": 0.4,
+     "end": 0.46,
+     "text": "is"
+    },
+    {
+     "start": 0.48,
+     "end": 1.04,
+     "text": "Ant-Man"
+    },
+    {
+     "start": 1.067,
+     "end": 1.16,
+     "text": "and"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "the"
+    },
+    {
+     "start": 1.6,
+     "end": 2.213,
+     "text": "Wasp,"
+    },
+    {
+     "start": 2.267,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.4,
+     "end": 2.96,
+     "text": "twentieth"
+    },
+    {
+     "start": 3.04,
+     "end": 3.24,
+     "text": "film"
+    },
+    {
+     "start": 3.28,
+     "end": 3.333,
+     "text": "in"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "the"
+    },
+    {
+     "start": 3.52,
+     "end": 3.84,
+     "text": "Marvel"
+    },
+    {
+     "start": 3.92,
+     "end": 4.44,
+     "text": "Cinematic"
+    },
+    {
+     "start": 4.48,
+     "end": 5.6,
+     "text": "Universe."
+    }
+   ]
+  },
+  {
+   "start": 29.9099999999996,
+   "duration": 14.91,
+   "voice": "series/ant-man-and-the-wasp/voice/250aac1822d3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "We"
+    },
+    {
+     "start": 0.187,
+     "end": 0.32,
+     "text": "will"
+    },
+    {
+     "start": 0.4,
+     "end": 0.72,
+     "text": "follow"
+    },
+    {
+     "start": 0.747,
+     "end": 1.12,
+     "text": "Scott"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "from"
+    },
+    {
+     "start": 1.52,
+     "end": 1.76,
+     "text": "Civil"
+    },
+    {
+     "start": 1.84,
+     "end": 2.16,
+     "text": "War"
+    },
+    {
+     "start": 2.2,
+     "end": 2.32,
+     "text": "to"
+    },
+    {
+     "start": 2.36,
+     "end": 2.6,
+     "text": "house"
+    },
+    {
+     "start": 2.64,
+     "end": 3.36,
+     "text": "arrest,"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "give"
+    },
+    {
+     "start": 3.68,
+     "end": 3.92,
+     "text": "Hope"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "her"
+    },
+    {
+     "start": 4.187,
+     "end": 4.4,
+     "text": "place"
+    },
+    {
+     "start": 4.44,
+     "end": 4.52,
+     "text": "in"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "the"
+    },
+    {
+     "start": 4.68,
+     "end": 5.48,
+     "text": "title,"
+    },
+    {
+     "start": 5.52,
+     "end": 5.84,
+     "text": "find"
+    },
+    {
+     "start": 5.92,
+     "end": 6.68,
+     "text": "Janet,"
+    },
+    {
+     "start": 6.72,
+     "end": 6.987,
+     "text": "meet"
+    },
+    {
+     "start": 7.013,
+     "end": 7.12,
+     "text": "two"
+    },
+    {
+     "start": 7.16,
+     "end": 7.6,
+     "text": "different"
+    },
+    {
+     "start": 7.627,
+     "end": 8.36,
+     "text": "obstacles,"
+    },
+    {
+     "start": 8.4,
+     "end": 8.52,
+     "text": "and"
+    },
+    {
+     "start": 8.56,
+     "end": 8.8,
+     "text": "reach"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "the"
+    },
+    {
+     "start": 9,
+     "end": 9.52,
+     "text": "rooftop"
+    },
+    {
+     "start": 9.56,
+     "end": 9.84,
+     "text": "scene"
+    },
+    {
+     "start": 9.92,
+     "end": 10.08,
+     "text": "that"
+    },
+    {
+     "start": 10.16,
+     "end": 10.4,
+     "text": "points"
+    },
+    {
+     "start": 10.44,
+     "end": 10.8,
+     "text": "toward"
+    },
+    {
+     "start": 10.88,
+     "end": 12.04,
+     "text": "Endgame."
+    },
+    {
+     "start": 12.08,
+     "end": 12.4,
+     "text": "Then"
+    },
+    {
+     "start": 12.427,
+     "end": 12.453,
+     "text": "I"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "will"
+    },
+    {
+     "start": 12.64,
+     "end": 12.92,
+     "text": "return"
+    },
+    {
+     "start": 12.96,
+     "end": 13.12,
+     "text": "to"
+    },
+    {
+     "start": 13.16,
+     "end": 13.2,
+     "text": "the"
+    },
+    {
+     "start": 13.24,
+     "end": 13.44,
+     "text": "filler"
+    },
+    {
+     "start": 13.467,
+     "end": 14.64,
+     "text": "question."
+    }
+   ]
+  },
+  {
+   "start": 44.819999999999595,
+   "duration": 17.790000000000003,
+   "voice": "series/ant-man-and-the-wasp/voice/e0dc6b2fba7b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.56,
+     "text": "sequel"
+    },
+    {
+     "start": 0.64,
+     "end": 0.96,
+     "text": "begins"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "with"
+    },
+    {
+     "start": 1.16,
+     "end": 1.2,
+     "text": "a"
+    },
+    {
+     "start": 1.28,
+     "end": 2.48,
+     "text": "consequence."
+    },
+    {
+     "start": 2.68,
+     "end": 2.88,
+     "text": "Scott"
+    },
+    {
+     "start": 3,
+     "end": 3.2,
+     "text": "helped"
+    },
+    {
+     "start": 3.36,
+     "end": 3.52,
+     "text": "Captain"
+    },
+    {
+     "start": 3.76,
+     "end": 4,
+     "text": "America"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "in"
+    },
+    {
+     "start": 4.36,
+     "end": 4.48,
+     "text": "Civil"
+    },
+    {
+     "start": 4.56,
+     "end": 5.28,
+     "text": "War."
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "Now"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "he"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "is"
+    },
+    {
+     "start": 6.04,
+     "end": 6.16,
+     "text": "under"
+    },
+    {
+     "start": 6.28,
+     "end": 6.4,
+     "text": "house"
+    },
+    {
+     "start": 6.48,
+     "end": 7.12,
+     "text": "arrest,"
+    },
+    {
+     "start": 7.2,
+     "end": 7.6,
+     "text": "separated"
+    },
+    {
+     "start": 7.68,
+     "end": 7.84,
+     "text": "from"
+    },
+    {
+     "start": 7.92,
+     "end": 8.24,
+     "text": "Hank"
+    },
+    {
+     "start": 8.32,
+     "end": 8.48,
+     "text": "and"
+    },
+    {
+     "start": 8.56,
+     "end": 9.173,
+     "text": "Hope,"
+    },
+    {
+     "start": 9.227,
+     "end": 9.28,
+     "text": "and"
+    },
+    {
+     "start": 9.4,
+     "end": 9.52,
+     "text": "trying"
+    },
+    {
+     "start": 9.56,
+     "end": 9.6,
+     "text": "to"
+    },
+    {
+     "start": 9.68,
+     "end": 9.84,
+     "text": "keep"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "his"
+    },
+    {
+     "start": 10.24,
+     "end": 10.48,
+     "text": "security"
+    },
+    {
+     "start": 10.56,
+     "end": 10.88,
+     "text": "company"
+    },
+    {
+     "start": 10.96,
+     "end": 12,
+     "text": "alive."
+    },
+    {
+     "start": 12.04,
+     "end": 12.24,
+     "text": "Rudd"
+    },
+    {
+     "start": 12.32,
+     "end": 12.64,
+     "text": "wanted"
+    },
+    {
+     "start": 12.8,
+     "end": 12.96,
+     "text": "Scott"
+    },
+    {
+     "start": 13,
+     "end": 13.04,
+     "text": "to"
+    },
+    {
+     "start": 13.12,
+     "end": 13.2,
+     "text": "be"
+    },
+    {
+     "start": 13.28,
+     "end": 13.32,
+     "text": "a"
+    },
+    {
+     "start": 13.36,
+     "end": 13.76,
+     "text": "regular"
+    },
+    {
+     "start": 14.08,
+     "end": 14.427,
+     "text": "person,"
+    },
+    {
+     "start": 14.453,
+     "end": 14.72,
+     "text": "driven"
+    },
+    {
+     "start": 14.8,
+     "end": 14.88,
+     "text": "by"
+    },
+    {
+     "start": 14.96,
+     "end": 15.04,
+     "text": "his"
+    },
+    {
+     "start": 15.16,
+     "end": 15.52,
+     "text": "desire"
+    },
+    {
+     "start": 15.6,
+     "end": 15.68,
+     "text": "to"
+    },
+    {
+     "start": 15.72,
+     "end": 15.76,
+     "text": "be"
+    },
+    {
+     "start": 15.84,
+     "end": 15.88,
+     "text": "a"
+    },
+    {
+     "start": 15.92,
+     "end": 16.56,
+     "text": "responsible"
+    },
+    {
+     "start": 16.64,
+     "end": 17.52,
+     "text": "parent."
+    }
+   ]
+  },
+  {
+   "start": 62.6099999999996,
+   "duration": 6.25
+  },
+  {
+   "start": 68.8599999999996,
+   "duration": 22.03,
+   "voice": "series/ant-man-and-the-wasp/voice/d6adfc9fa23a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.28,
+     "text": "Talks"
+    },
+    {
+     "start": 0.32,
+     "end": 0.6,
+     "text": "about"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "a"
+    },
+    {
+     "start": 0.8,
+     "end": 1.6,
+     "text": "sequel"
+    },
+    {
+     "start": 1.68,
+     "end": 2.08,
+     "text": "began"
+    },
+    {
+     "start": 2.16,
+     "end": 2.36,
+     "text": "soon"
+    },
+    {
+     "start": 2.4,
+     "end": 2.693,
+     "text": "after"
+    },
+    {
+     "start": 2.747,
+     "end": 2.88,
+     "text": "the"
+    },
+    {
+     "start": 2.92,
+     "end": 3.12,
+     "text": "first"
+    },
+    {
+     "start": 3.2,
+     "end": 4.2,
+     "text": "Ant-Man."
+    },
+    {
+     "start": 4.24,
+     "end": 4.56,
+     "text": "Marvel"
+    },
+    {
+     "start": 4.64,
+     "end": 5.04,
+     "text": "announced"
+    },
+    {
+     "start": 5.12,
+     "end": 5.24,
+     "text": "it"
+    },
+    {
+     "start": 5.28,
+     "end": 5.4,
+     "text": "in"
+    },
+    {
+     "start": 5.44,
+     "end": 5.84,
+     "text": "October"
+    },
+    {
+     "start": 5.92,
+     "end": 6.187,
+     "text": "twenty"
+    },
+    {
+     "start": 6.24,
+     "end": 7.32,
+     "text": "fifteen."
+    },
+    {
+     "start": 7.36,
+     "end": 7.64,
+     "text": "Peyton"
+    },
+    {
+     "start": 7.68,
+     "end": 7.96,
+     "text": "Reed"
+    },
+    {
+     "start": 8,
+     "end": 8.56,
+     "text": "returned"
+    },
+    {
+     "start": 8.64,
+     "end": 8.907,
+     "text": "after"
+    },
+    {
+     "start": 8.933,
+     "end": 9.253,
+     "text": "joining"
+    },
+    {
+     "start": 9.307,
+     "end": 9.44,
+     "text": "the"
+    },
+    {
+     "start": 9.52,
+     "end": 9.8,
+     "text": "first"
+    },
+    {
+     "start": 9.84,
+     "end": 10.04,
+     "text": "film"
+    },
+    {
+     "start": 10.08,
+     "end": 10.293,
+     "text": "late"
+    },
+    {
+     "start": 10.347,
+     "end": 10.42,
+     "text": "in"
+    },
+    {
+     "start": 10.44,
+     "end": 11.44,
+     "text": "production."
+    },
+    {
+     "start": 11.48,
+     "end": 11.68,
+     "text": "This"
+    },
+    {
+     "start": 11.72,
+     "end": 12.187,
+     "text": "time,"
+    },
+    {
+     "start": 12.213,
+     "end": 12.32,
+     "text": "he"
+    },
+    {
+     "start": 12.347,
+     "end": 12.48,
+     "text": "could"
+    },
+    {
+     "start": 12.56,
+     "end": 12.8,
+     "text": "build"
+    },
+    {
+     "start": 12.88,
+     "end": 12.92,
+     "text": "the"
+    },
+    {
+     "start": 12.96,
+     "end": 13.28,
+     "text": "sequel"
+    },
+    {
+     "start": 13.36,
+     "end": 13.48,
+     "text": "from"
+    },
+    {
+     "start": 13.52,
+     "end": 13.6,
+     "text": "the"
+    },
+    {
+     "start": 13.64,
+     "end": 14.6,
+     "text": "beginning."
+    },
+    {
+     "start": 14.64,
+     "end": 14.8,
+     "text": "Paul"
+    },
+    {
+     "start": 14.88,
+     "end": 15.36,
+     "text": "Rudd"
+    },
+    {
+     "start": 15.387,
+     "end": 15.52,
+     "text": "also"
+    },
+    {
+     "start": 15.56,
+     "end": 15.92,
+     "text": "received"
+    },
+    {
+     "start": 16,
+     "end": 16.04,
+     "text": "a"
+    },
+    {
+     "start": 16.08,
+     "end": 16.56,
+     "text": "screenplay"
+    },
+    {
+     "start": 16.64,
+     "end": 17,
+     "text": "credit"
+    },
+    {
+     "start": 17.04,
+     "end": 17.28,
+     "text": "with"
+    },
+    {
+     "start": 17.36,
+     "end": 17.58,
+     "text": "Andrew"
+    },
+    {
+     "start": 17.6,
+     "end": 18.28,
+     "text": "Barrer,"
+    },
+    {
+     "start": 18.32,
+     "end": 18.72,
+     "text": "Gabriel"
+    },
+    {
+     "start": 18.76,
+     "end": 19.4,
+     "text": "Ferrari,"
+    },
+    {
+     "start": 19.44,
+     "end": 19.68,
+     "text": "Chris"
+    },
+    {
+     "start": 19.72,
+     "end": 20.32,
+     "text": "McKenna"
+    },
+    {
+     "start": 20.373,
+     "end": 20.507,
+     "text": "and"
+    },
+    {
+     "start": 20.533,
+     "end": 20.76,
+     "text": "Erik"
+    },
+    {
+     "start": 20.8,
+     "end": 21.76,
+     "text": "Sommers."
+    }
+   ]
+  },
+  {
+   "start": 90.8899999999996,
+   "duration": 18.51,
+   "voice": "series/ant-man-and-the-wasp/voice/7e5c44a189e6.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "That"
+    },
+    {
+     "start": 0.32,
+     "end": 0.72,
+     "text": "setup"
+    },
+    {
+     "start": 0.8,
+     "end": 1.04,
+     "text": "keeps"
+    },
+    {
+     "start": 1.12,
+     "end": 1.2,
+     "text": "the"
+    },
+    {
+     "start": 1.28,
+     "end": 1.52,
+     "text": "scale"
+    },
+    {
+     "start": 1.6,
+     "end": 2.72,
+     "text": "domestic."
+    },
+    {
+     "start": 2.8,
+     "end": 3.12,
+     "text": "Scott"
+    },
+    {
+     "start": 3.16,
+     "end": 3.36,
+     "text": "broke"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "the"
+    },
+    {
+     "start": 3.84,
+     "end": 4.2,
+     "text": "rules,"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "so"
+    },
+    {
+     "start": 4.48,
+     "end": 4.72,
+     "text": "Hank"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "and"
+    },
+    {
+     "start": 5.04,
+     "end": 5.2,
+     "text": "Hope"
+    },
+    {
+     "start": 5.28,
+     "end": 5.44,
+     "text": "shut"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "him"
+    },
+    {
+     "start": 5.68,
+     "end": 6.373,
+     "text": "out."
+    },
+    {
+     "start": 6.427,
+     "end": 6.48,
+     "text": "But"
+    },
+    {
+     "start": 6.56,
+     "end": 6.88,
+     "text": "Scott's"
+    },
+    {
+     "start": 7,
+     "end": 7.12,
+     "text": "trip"
+    },
+    {
+     "start": 7.24,
+     "end": 7.36,
+     "text": "into"
+    },
+    {
+     "start": 7.4,
+     "end": 7.44,
+     "text": "the"
+    },
+    {
+     "start": 7.52,
+     "end": 7.92,
+     "text": "Quantum"
+    },
+    {
+     "start": 8.12,
+     "end": 8.32,
+     "text": "Realm"
+    },
+    {
+     "start": 8.44,
+     "end": 8.56,
+     "text": "left"
+    },
+    {
+     "start": 8.68,
+     "end": 8.8,
+     "text": "him"
+    },
+    {
+     "start": 8.96,
+     "end": 9.12,
+     "text": "linked"
+    },
+    {
+     "start": 9.2,
+     "end": 9.36,
+     "text": "to"
+    },
+    {
+     "start": 9.48,
+     "end": 10.28,
+     "text": "Janet."
+    },
+    {
+     "start": 10.32,
+     "end": 10.36,
+     "text": "A"
+    },
+    {
+     "start": 10.4,
+     "end": 10.72,
+     "text": "message"
+    },
+    {
+     "start": 10.84,
+     "end": 10.96,
+     "text": "from"
+    },
+    {
+     "start": 11.08,
+     "end": 11.36,
+     "text": "Janet"
+    },
+    {
+     "start": 11.44,
+     "end": 11.76,
+     "text": "pulls"
+    },
+    {
+     "start": 11.84,
+     "end": 12.08,
+     "text": "all"
+    },
+    {
+     "start": 12.2,
+     "end": 12.32,
+     "text": "three"
+    },
+    {
+     "start": 12.4,
+     "end": 12.56,
+     "text": "back"
+    },
+    {
+     "start": 12.64,
+     "end": 13.56,
+     "text": "together."
+    },
+    {
+     "start": 13.6,
+     "end": 13.68,
+     "text": "The"
+    },
+    {
+     "start": 13.76,
+     "end": 14,
+     "text": "sequel"
+    },
+    {
+     "start": 14.08,
+     "end": 14.72,
+     "text": "exists"
+    },
+    {
+     "start": 14.8,
+     "end": 15.04,
+     "text": "because"
+    },
+    {
+     "start": 15.12,
+     "end": 15.28,
+     "text": "the"
+    },
+    {
+     "start": 15.44,
+     "end": 15.6,
+     "text": "first"
+    },
+    {
+     "start": 15.68,
+     "end": 15.92,
+     "text": "film"
+    },
+    {
+     "start": 16,
+     "end": 16.24,
+     "text": "left"
+    },
+    {
+     "start": 16.32,
+     "end": 16.48,
+     "text": "one"
+    },
+    {
+     "start": 16.56,
+     "end": 17.04,
+     "text": "rescue"
+    },
+    {
+     "start": 17.6,
+     "end": 18.24,
+     "text": "unfinished."
+    }
+   ]
+  },
+  {
+   "start": 109.39999999999961,
+   "duration": 17.310000000000002,
+   "voice": "series/ant-man-and-the-wasp/voice/27d2ebfd31b6.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.64,
+     "text": "title"
+    },
+    {
+     "start": 0.72,
+     "end": 1,
+     "text": "adds"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.44,
+     "end": 2.28,
+     "text": "Wasp."
+    },
+    {
+     "start": 2.32,
+     "end": 2.52,
+     "text": "Hope"
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "van"
+    },
+    {
+     "start": 2.8,
+     "end": 3.12,
+     "text": "Dyne"
+    },
+    {
+     "start": 3.2,
+     "end": 3.408,
+     "text": "is"
+    },
+    {
+     "start": 3.424,
+     "end": 3.64,
+     "text": "not"
+    },
+    {
+     "start": 3.68,
+     "end": 4,
+     "text": "waiting"
+    },
+    {
+     "start": 4.027,
+     "end": 4.32,
+     "text": "beside"
+    },
+    {
+     "start": 4.4,
+     "end": 5.4,
+     "text": "Ant-Man."
+    },
+    {
+     "start": 5.44,
+     "end": 5.84,
+     "text": "She"
+    },
+    {
+     "start": 6,
+     "end": 6.06,
+     "text": "is"
+    },
+    {
+     "start": 6.08,
+     "end": 6.24,
+     "text": "the"
+    },
+    {
+     "start": 6.4,
+     "end": 7,
+     "text": "Wasp,"
+    },
+    {
+     "start": 7.04,
+     "end": 7.16,
+     "text": "and"
+    },
+    {
+     "start": 7.2,
+     "end": 7.6,
+     "text": "Reed"
+    },
+    {
+     "start": 7.64,
+     "end": 8.12,
+     "text": "insisted"
+    },
+    {
+     "start": 8.16,
+     "end": 8.32,
+     "text": "that"
+    },
+    {
+     "start": 8.4,
+     "end": 8.6,
+     "text": "Hope"
+    },
+    {
+     "start": 8.64,
+     "end": 8.8,
+     "text": "and"
+    },
+    {
+     "start": 8.88,
+     "end": 9.16,
+     "text": "Scott"
+    },
+    {
+     "start": 9.2,
+     "end": 9.32,
+     "text": "be"
+    },
+    {
+     "start": 9.36,
+     "end": 9.72,
+     "text": "treated"
+    },
+    {
+     "start": 9.76,
+     "end": 9.98,
+     "text": "as"
+    },
+    {
+     "start": 10,
+     "end": 11.24,
+     "text": "equals."
+    },
+    {
+     "start": 11.28,
+     "end": 11.413,
+     "text": "This"
+    },
+    {
+     "start": 11.44,
+     "end": 11.64,
+     "text": "was"
+    },
+    {
+     "start": 11.68,
+     "end": 11.84,
+     "text": "the"
+    },
+    {
+     "start": 11.92,
+     "end": 12.16,
+     "text": "first"
+    },
+    {
+     "start": 12.2,
+     "end": 12.48,
+     "text": "Marvel"
+    },
+    {
+     "start": 12.56,
+     "end": 13.04,
+     "text": "Cinematic"
+    },
+    {
+     "start": 13.08,
+     "end": 13.52,
+     "text": "Universe"
+    },
+    {
+     "start": 13.6,
+     "end": 13.92,
+     "text": "film"
+    },
+    {
+     "start": 13.947,
+     "end": 14.12,
+     "text": "with"
+    },
+    {
+     "start": 14.24,
+     "end": 14.267,
+     "text": "a"
+    },
+    {
+     "start": 14.293,
+     "end": 14.64,
+     "text": "female"
+    },
+    {
+     "start": 14.72,
+     "end": 15.24,
+     "text": "character"
+    },
+    {
+     "start": 15.28,
+     "end": 15.64,
+     "text": "named"
+    },
+    {
+     "start": 15.68,
+     "end": 15.787,
+     "text": "in"
+    },
+    {
+     "start": 15.813,
+     "end": 15.84,
+     "text": "the"
+    },
+    {
+     "start": 15.92,
+     "end": 17.04,
+     "text": "title."
+    }
+   ]
+  },
+  {
+   "start": 126.70999999999961,
+   "duration": 4.210000000000036
+  },
+  {
+   "start": 130.91999999999965,
+   "duration": 11.629999999999999,
+   "voice": "series/ant-man-and-the-wasp/voice/3bd80bad04d0.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Evangeline"
+    },
+    {
+     "start": 0.64,
+     "end": 1.04,
+     "text": "Lilly"
+    },
+    {
+     "start": 1.12,
+     "end": 1.4,
+     "text": "worked"
+    },
+    {
+     "start": 1.44,
+     "end": 1.547,
+     "text": "with"
+    },
+    {
+     "start": 1.573,
+     "end": 1.6,
+     "text": "the"
+    },
+    {
+     "start": 1.64,
+     "end": 2.2,
+     "text": "writers"
+    },
+    {
+     "start": 2.24,
+     "end": 2.453,
+     "text": "on"
+    },
+    {
+     "start": 2.507,
+     "end": 2.72,
+     "text": "how"
+    },
+    {
+     "start": 2.8,
+     "end": 3.12,
+     "text": "Hope"
+    },
+    {
+     "start": 3.2,
+     "end": 3.6,
+     "text": "moved"
+    },
+    {
+     "start": 3.653,
+     "end": 3.8,
+     "text": "and"
+    },
+    {
+     "start": 3.84,
+     "end": 4.76,
+     "text": "fought."
+    },
+    {
+     "start": 4.8,
+     "end": 4.96,
+     "text": "She"
+    },
+    {
+     "start": 4.98,
+     "end": 5.32,
+     "text": "wanted"
+    },
+    {
+     "start": 5.36,
+     "end": 6.12,
+     "text": "elegance,"
+    },
+    {
+     "start": 6.16,
+     "end": 6.64,
+     "text": "grace"
+    },
+    {
+     "start": 6.72,
+     "end": 6.907,
+     "text": "and"
+    },
+    {
+     "start": 6.933,
+     "end": 7.84,
+     "text": "femininity"
+    },
+    {
+     "start": 7.92,
+     "end": 8.2,
+     "text": "instead"
+    },
+    {
+     "start": 8.24,
+     "end": 8.36,
+     "text": "of"
+    },
+    {
+     "start": 8.4,
+     "end": 8.72,
+     "text": "simply"
+    },
+    {
+     "start": 8.8,
+     "end": 9.28,
+     "text": "copying"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "a"
+    },
+    {
+     "start": 9.52,
+     "end": 9.92,
+     "text": "masculine"
+    },
+    {
+     "start": 9.96,
+     "end": 10.347,
+     "text": "fighting"
+    },
+    {
+     "start": 10.373,
+     "end": 11.28,
+     "text": "style."
+    }
+   ]
+  },
+  {
+   "start": 142.54999999999964,
+   "duration": 12.43,
+   "voice": "series/ant-man-and-the-wasp/voice/199c341e421b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Stephanie"
+    },
+    {
+     "start": 0.56,
+     "end": 1.12,
+     "text": "Zacharek"
+    },
+    {
+     "start": 1.28,
+     "end": 1.44,
+     "text": "called"
+    },
+    {
+     "start": 1.48,
+     "end": 1.84,
+     "text": "Lilly's"
+    },
+    {
+     "start": 1.88,
+     "end": 2.32,
+     "text": "Wasp"
+    },
+    {
+     "start": 2.44,
+     "end": 2.56,
+     "text": "a"
+    },
+    {
+     "start": 2.68,
+     "end": 3.04,
+     "text": "fairly"
+    },
+    {
+     "start": 3.2,
+     "end": 3.76,
+     "text": "captivating"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "second"
+    },
+    {
+     "start": 4.16,
+     "end": 5.093,
+     "text": "banana."
+    },
+    {
+     "start": 5.147,
+     "end": 5.2,
+     "text": "She"
+    },
+    {
+     "start": 5.28,
+     "end": 5.52,
+     "text": "also"
+    },
+    {
+     "start": 5.6,
+     "end": 5.76,
+     "text": "wrote"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "that"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "the"
+    },
+    {
+     "start": 6.16,
+     "end": 6.4,
+     "text": "script"
+    },
+    {
+     "start": 6.48,
+     "end": 6.72,
+     "text": "lets"
+    },
+    {
+     "start": 6.76,
+     "end": 7.12,
+     "text": "Wasp"
+    },
+    {
+     "start": 7.2,
+     "end": 7.44,
+     "text": "save"
+    },
+    {
+     "start": 7.52,
+     "end": 8,
+     "text": "Ant-Man"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "more"
+    },
+    {
+     "start": 8.24,
+     "end": 8.4,
+     "text": "than"
+    },
+    {
+     "start": 8.48,
+     "end": 9.147,
+     "text": "once."
+    },
+    {
+     "start": 9.173,
+     "end": 9.2,
+     "text": "The"
+    },
+    {
+     "start": 9.28,
+     "end": 9.6,
+     "text": "central"
+    },
+    {
+     "start": 9.8,
+     "end": 10,
+     "text": "mission"
+    },
+    {
+     "start": 10.08,
+     "end": 10.32,
+     "text": "still"
+    },
+    {
+     "start": 10.52,
+     "end": 10.72,
+     "text": "belongs"
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "to"
+    },
+    {
+     "start": 10.96,
+     "end": 11.2,
+     "text": "Hope's"
+    },
+    {
+     "start": 11.64,
+     "end": 12.16,
+     "text": "parents."
+    }
+   ]
+  },
+  {
+   "start": 154.97999999999965,
+   "duration": 16.19,
+   "voice": "series/ant-man-and-the-wasp/voice/c1ad75acd4f4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "That"
+    },
+    {
+     "start": 0.32,
+     "end": 0.72,
+     "text": "mission"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "is"
+    },
+    {
+     "start": 1.16,
+     "end": 1.36,
+     "text": "finding"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "Janet"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "van"
+    },
+    {
+     "start": 2,
+     "end": 2.933,
+     "text": "Dyne."
+    },
+    {
+     "start": 3.067,
+     "end": 3.2,
+     "text": "Michelle"
+    },
+    {
+     "start": 3.227,
+     "end": 3.6,
+     "text": "Pfeiffer"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "plays"
+    },
+    {
+     "start": 4.04,
+     "end": 4.32,
+     "text": "Hope's"
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "mother"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "and"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "the"
+    },
+    {
+     "start": 5.2,
+     "end": 5.6,
+     "text": "original"
+    },
+    {
+     "start": 5.68,
+     "end": 6.52,
+     "text": "Wasp."
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "Reed"
+    },
+    {
+     "start": 6.8,
+     "end": 6.96,
+     "text": "had"
+    },
+    {
+     "start": 7.12,
+     "end": 7.28,
+     "text": "wanted"
+    },
+    {
+     "start": 7.36,
+     "end": 7.68,
+     "text": "Pfeiffer"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "for"
+    },
+    {
+     "start": 7.88,
+     "end": 7.92,
+     "text": "the"
+    },
+    {
+     "start": 8,
+     "end": 8.32,
+     "text": "role"
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "while"
+    },
+    {
+     "start": 8.56,
+     "end": 8.8,
+     "text": "making"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "the"
+    },
+    {
+     "start": 9.04,
+     "end": 9.28,
+     "text": "first"
+    },
+    {
+     "start": 9.36,
+     "end": 10.107,
+     "text": "film."
+    },
+    {
+     "start": 10.213,
+     "end": 10.32,
+     "text": "Michael"
+    },
+    {
+     "start": 10.4,
+     "end": 10.72,
+     "text": "Douglas"
+    },
+    {
+     "start": 10.92,
+     "end": 11.12,
+     "text": "returns"
+    },
+    {
+     "start": 11.24,
+     "end": 11.36,
+     "text": "as"
+    },
+    {
+     "start": 11.4,
+     "end": 11.6,
+     "text": "Hank"
+    },
+    {
+     "start": 11.68,
+     "end": 12.28,
+     "text": "Pym,"
+    },
+    {
+     "start": 12.32,
+     "end": 12.4,
+     "text": "the"
+    },
+    {
+     "start": 12.56,
+     "end": 12.72,
+     "text": "man"
+    },
+    {
+     "start": 12.88,
+     "end": 13.04,
+     "text": "building"
+    },
+    {
+     "start": 13.12,
+     "end": 13.2,
+     "text": "a"
+    },
+    {
+     "start": 13.24,
+     "end": 13.52,
+     "text": "tunnel"
+    },
+    {
+     "start": 13.6,
+     "end": 13.76,
+     "text": "into"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "the"
+    },
+    {
+     "start": 14,
+     "end": 14.32,
+     "text": "place"
+    },
+    {
+     "start": 14.4,
+     "end": 14.56,
+     "text": "where"
+    },
+    {
+     "start": 14.64,
+     "end": 14.88,
+     "text": "Janet"
+    },
+    {
+     "start": 14.96,
+     "end": 15.92,
+     "text": "disappeared."
+    }
+   ]
+  },
+  {
+   "start": 171.16999999999965,
+   "duration": 16.43,
+   "voice": "series/ant-man-and-the-wasp/voice/082f9ba9de2e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.56,
+     "text": "opening"
+    },
+    {
+     "start": 0.64,
+     "end": 0.96,
+     "text": "shows"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "a"
+    },
+    {
+     "start": 1.2,
+     "end": 1.52,
+     "text": "younger"
+    },
+    {
+     "start": 1.6,
+     "end": 2,
+     "text": "Janet"
+    },
+    {
+     "start": 2.053,
+     "end": 2.2,
+     "text": "and"
+    },
+    {
+     "start": 2.24,
+     "end": 3.16,
+     "text": "Hank."
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "Lola"
+    },
+    {
+     "start": 3.52,
+     "end": 3.8,
+     "text": "Visual"
+    },
+    {
+     "start": 3.84,
+     "end": 4.32,
+     "text": "Effects"
+    },
+    {
+     "start": 4.36,
+     "end": 4.6,
+     "text": "worked"
+    },
+    {
+     "start": 4.64,
+     "end": 4.773,
+     "text": "on"
+    },
+    {
+     "start": 4.827,
+     "end": 4.88,
+     "text": "the"
+    },
+    {
+     "start": 4.96,
+     "end": 5.48,
+     "text": "de-aging"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "for"
+    },
+    {
+     "start": 5.76,
+     "end": 6.36,
+     "text": "Pfeiffer,"
+    },
+    {
+     "start": 6.4,
+     "end": 6.88,
+     "text": "Douglas"
+    },
+    {
+     "start": 6.96,
+     "end": 7.08,
+     "text": "and"
+    },
+    {
+     "start": 7.12,
+     "end": 7.48,
+     "text": "Laurence"
+    },
+    {
+     "start": 7.52,
+     "end": 8.68,
+     "text": "Fishburne."
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "For"
+    },
+    {
+     "start": 8.88,
+     "end": 9.573,
+     "text": "Pfeiffer,"
+    },
+    {
+     "start": 9.627,
+     "end": 9.68,
+     "text": "the"
+    },
+    {
+     "start": 9.72,
+     "end": 10,
+     "text": "team"
+    },
+    {
+     "start": 10.04,
+     "end": 10.56,
+     "text": "referenced"
+    },
+    {
+     "start": 10.613,
+     "end": 10.84,
+     "text": "films"
+    },
+    {
+     "start": 10.88,
+     "end": 10.987,
+     "text": "from"
+    },
+    {
+     "start": 11.013,
+     "end": 11.04,
+     "text": "the"
+    },
+    {
+     "start": 11.12,
+     "end": 11.52,
+     "text": "nineteen"
+    },
+    {
+     "start": 11.6,
+     "end": 12.52,
+     "text": "eighties."
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "For"
+    },
+    {
+     "start": 12.72,
+     "end": 13.48,
+     "text": "Douglas,"
+    },
+    {
+     "start": 13.52,
+     "end": 13.6,
+     "text": "it"
+    },
+    {
+     "start": 13.68,
+     "end": 14.16,
+     "text": "referenced"
+    },
+    {
+     "start": 14.2,
+     "end": 14.336,
+     "text": "his"
+    },
+    {
+     "start": 14.368,
+     "end": 14.84,
+     "text": "appearance"
+    },
+    {
+     "start": 14.88,
+     "end": 15.067,
+     "text": "in"
+    },
+    {
+     "start": 15.093,
+     "end": 15.36,
+     "text": "Wall"
+    },
+    {
+     "start": 15.387,
+     "end": 16.16,
+     "text": "Street."
+    }
+   ]
+  },
+  {
+   "start": 187.59999999999965,
+   "duration": 17.23,
+   "voice": "series/ant-man-and-the-wasp/voice/77204c714b40.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Inside"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.64,
+     "end": 1.32,
+     "text": "story,"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "Scott"
+    },
+    {
+     "start": 1.72,
+     "end": 2.08,
+     "text": "becomes"
+    },
+    {
+     "start": 2.16,
+     "end": 2.48,
+     "text": "Janet's"
+    },
+    {
+     "start": 2.56,
+     "end": 3.04,
+     "text": "temporary"
+    },
+    {
+     "start": 3.12,
+     "end": 3.6,
+     "text": "connection"
+    },
+    {
+     "start": 3.64,
+     "end": 3.68,
+     "text": "to"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "the"
+    },
+    {
+     "start": 4.32,
+     "end": 4.84,
+     "text": "lab."
+    },
+    {
+     "start": 4.88,
+     "end": 5.04,
+     "text": "That"
+    },
+    {
+     "start": 5.08,
+     "end": 5.28,
+     "text": "gives"
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "Hank"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "and"
+    },
+    {
+     "start": 5.88,
+     "end": 6,
+     "text": "Hope"
+    },
+    {
+     "start": 6.04,
+     "end": 6.08,
+     "text": "a"
+    },
+    {
+     "start": 6.16,
+     "end": 7.08,
+     "text": "location,"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "and"
+    },
+    {
+     "start": 7.24,
+     "end": 7.28,
+     "text": "it"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "gives"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "the"
+    },
+    {
+     "start": 7.76,
+     "end": 8,
+     "text": "film"
+    },
+    {
+     "start": 8.08,
+     "end": 8.24,
+     "text": "its"
+    },
+    {
+     "start": 8.32,
+     "end": 8.64,
+     "text": "family"
+    },
+    {
+     "start": 9.24,
+     "end": 9.88,
+     "text": "objective."
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "The"
+    },
+    {
+     "start": 10.12,
+     "end": 10.4,
+     "text": "Quantum"
+    },
+    {
+     "start": 10.56,
+     "end": 10.72,
+     "text": "Realm"
+    },
+    {
+     "start": 10.84,
+     "end": 10.96,
+     "text": "is"
+    },
+    {
+     "start": 11.08,
+     "end": 11.2,
+     "text": "not"
+    },
+    {
+     "start": 11.28,
+     "end": 11.36,
+     "text": "yet"
+    },
+    {
+     "start": 11.52,
+     "end": 11.6,
+     "text": "a"
+    },
+    {
+     "start": 11.68,
+     "end": 11.76,
+     "text": "time"
+    },
+    {
+     "start": 11.84,
+     "end": 12.16,
+     "text": "machine"
+    },
+    {
+     "start": 12.24,
+     "end": 12.92,
+     "text": "here."
+    },
+    {
+     "start": 12.96,
+     "end": 13,
+     "text": "It"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "is"
+    },
+    {
+     "start": 13.2,
+     "end": 13.36,
+     "text": "the"
+    },
+    {
+     "start": 13.52,
+     "end": 13.84,
+     "text": "dangerous"
+    },
+    {
+     "start": 13.92,
+     "end": 14.24,
+     "text": "place"
+    },
+    {
+     "start": 14.32,
+     "end": 14.48,
+     "text": "Hank"
+    },
+    {
+     "start": 14.56,
+     "end": 14.72,
+     "text": "has"
+    },
+    {
+     "start": 14.8,
+     "end": 14.88,
+     "text": "to"
+    },
+    {
+     "start": 15.08,
+     "end": 15.28,
+     "text": "cross"
+    },
+    {
+     "start": 15.36,
+     "end": 15.44,
+     "text": "to"
+    },
+    {
+     "start": 15.56,
+     "end": 15.68,
+     "text": "bring"
+    },
+    {
+     "start": 15.76,
+     "end": 16.08,
+     "text": "Janet"
+    },
+    {
+     "start": 16.48,
+     "end": 16.96,
+     "text": "home."
+    }
+   ]
+  },
+  {
+   "start": 204.82999999999964,
+   "duration": 6.349999999999909
+  },
+  {
+   "start": 211.17999999999955,
+   "duration": 19.790000000000003,
+   "voice": "series/ant-man-and-the-wasp/voice/e74991697518.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.56,
+     "text": "person"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "called"
+    },
+    {
+     "start": 0.96,
+     "end": 1.52,
+     "text": "Ghost"
+    },
+    {
+     "start": 1.6,
+     "end": 1.8,
+     "text": "is"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "Ava"
+    },
+    {
+     "start": 2.16,
+     "end": 2.8,
+     "text": "Starr,"
+    },
+    {
+     "start": 2.82,
+     "end": 3.12,
+     "text": "played"
+    },
+    {
+     "start": 3.16,
+     "end": 3.28,
+     "text": "by"
+    },
+    {
+     "start": 3.36,
+     "end": 3.68,
+     "text": "Hannah"
+    },
+    {
+     "start": 3.72,
+     "end": 4.88,
+     "text": "John-Kamen."
+    },
+    {
+     "start": 4.96,
+     "end": 5.08,
+     "text": "She"
+    },
+    {
+     "start": 5.12,
+     "end": 5.18,
+     "text": "is"
+    },
+    {
+     "start": 5.2,
+     "end": 5.24,
+     "text": "a"
+    },
+    {
+     "start": 5.28,
+     "end": 5.76,
+     "text": "villain"
+    },
+    {
+     "start": 5.84,
+     "end": 6.08,
+     "text": "only"
+    },
+    {
+     "start": 6.16,
+     "end": 6.453,
+     "text": "because"
+    },
+    {
+     "start": 6.48,
+     "end": 6.72,
+     "text": "her"
+    },
+    {
+     "start": 6.8,
+     "end": 7.12,
+     "text": "attempts"
+    },
+    {
+     "start": 7.16,
+     "end": 7.28,
+     "text": "to"
+    },
+    {
+     "start": 7.32,
+     "end": 8.08,
+     "text": "survive"
+    },
+    {
+     "start": 8.16,
+     "end": 8.48,
+     "text": "clash"
+    },
+    {
+     "start": 8.56,
+     "end": 8.68,
+     "text": "with"
+    },
+    {
+     "start": 8.72,
+     "end": 8.88,
+     "text": "the"
+    },
+    {
+     "start": 8.96,
+     "end": 9.24,
+     "text": "heroes'"
+    },
+    {
+     "start": 9.28,
+     "end": 10.347,
+     "text": "goals."
+    },
+    {
+     "start": 10.373,
+     "end": 10.56,
+     "text": "Her"
+    },
+    {
+     "start": 10.587,
+     "end": 11.08,
+     "text": "molecular"
+    },
+    {
+     "start": 11.12,
+     "end": 11.84,
+     "text": "instability"
+    },
+    {
+     "start": 11.92,
+     "end": 12.213,
+     "text": "leaves"
+    },
+    {
+     "start": 12.267,
+     "end": 12.4,
+     "text": "her"
+    },
+    {
+     "start": 12.52,
+     "end": 12.667,
+     "text": "in"
+    },
+    {
+     "start": 12.693,
+     "end": 13.2,
+     "text": "constant"
+    },
+    {
+     "start": 13.24,
+     "end": 14.12,
+     "text": "pain."
+    },
+    {
+     "start": 14.16,
+     "end": 14.52,
+     "text": "Taking"
+    },
+    {
+     "start": 14.56,
+     "end": 14.88,
+     "text": "energy"
+    },
+    {
+     "start": 14.907,
+     "end": 15.16,
+     "text": "from"
+    },
+    {
+     "start": 15.2,
+     "end": 15.56,
+     "text": "Janet"
+    },
+    {
+     "start": 15.6,
+     "end": 15.68,
+     "text": "may"
+    },
+    {
+     "start": 15.76,
+     "end": 15.92,
+     "text": "keep"
+    },
+    {
+     "start": 15.96,
+     "end": 16.08,
+     "text": "her"
+    },
+    {
+     "start": 16.12,
+     "end": 16.96,
+     "text": "alive,"
+    },
+    {
+     "start": 17.04,
+     "end": 17.16,
+     "text": "but"
+    },
+    {
+     "start": 17.2,
+     "end": 17.307,
+     "text": "it"
+    },
+    {
+     "start": 17.333,
+     "end": 17.44,
+     "text": "could"
+    },
+    {
+     "start": 17.52,
+     "end": 18,
+     "text": "endanger"
+    },
+    {
+     "start": 18.04,
+     "end": 18.24,
+     "text": "the"
+    },
+    {
+     "start": 18.32,
+     "end": 19.52,
+     "text": "rescue."
+    }
+   ]
+  },
+  {
+   "start": 230.96999999999954,
+   "duration": 3.100000000000364
+  },
+  {
+   "start": 234.0699999999999,
+   "duration": 15.79,
+   "voice": "series/ant-man-and-the-wasp/voice/1a1c5aaae152.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Reed"
+    },
+    {
+     "start": 0.4,
+     "end": 0.72,
+     "text": "chose"
+    },
+    {
+     "start": 0.88,
+     "end": 1.52,
+     "text": "John-Kamen"
+    },
+    {
+     "start": 1.6,
+     "end": 1.84,
+     "text": "after"
+    },
+    {
+     "start": 1.92,
+     "end": 2.24,
+     "text": "Steven"
+    },
+    {
+     "start": 2.32,
+     "end": 2.8,
+     "text": "Spielberg"
+    },
+    {
+     "start": 2.88,
+     "end": 3.04,
+     "text": "sent"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "a"
+    },
+    {
+     "start": 3.4,
+     "end": 3.6,
+     "text": "letter"
+    },
+    {
+     "start": 3.68,
+     "end": 4,
+     "text": "praising"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "her"
+    },
+    {
+     "start": 4.36,
+     "end": 4.48,
+     "text": "work"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "in"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "Ready"
+    },
+    {
+     "start": 4.96,
+     "end": 5.28,
+     "text": "Player"
+    },
+    {
+     "start": 5.36,
+     "end": 6.12,
+     "text": "One."
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "The"
+    },
+    {
+     "start": 6.4,
+     "end": 6.56,
+     "text": "role"
+    },
+    {
+     "start": 6.64,
+     "end": 6.96,
+     "text": "also"
+    },
+    {
+     "start": 7.16,
+     "end": 7.36,
+     "text": "changed"
+    },
+    {
+     "start": 7.44,
+     "end": 7.76,
+     "text": "Ghost"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "from"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "the"
+    },
+    {
+     "start": 8.28,
+     "end": 8.4,
+     "text": "male"
+    },
+    {
+     "start": 8.6,
+     "end": 8.8,
+     "text": "character"
+    },
+    {
+     "start": 8.84,
+     "end": 8.88,
+     "text": "in"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "the"
+    },
+    {
+     "start": 9.16,
+     "end": 9.6,
+     "text": "comics"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "to"
+    },
+    {
+     "start": 9.84,
+     "end": 10.72,
+     "text": "Ava."
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "Her"
+    },
+    {
+     "start": 11,
+     "end": 11.12,
+     "text": "goal"
+    },
+    {
+     "start": 11.2,
+     "end": 11.6,
+     "text": "clashes"
+    },
+    {
+     "start": 11.68,
+     "end": 11.84,
+     "text": "with"
+    },
+    {
+     "start": 11.88,
+     "end": 12.24,
+     "text": "Hank's"
+    },
+    {
+     "start": 12.48,
+     "end": 12.773,
+     "text": "goal,"
+    },
+    {
+     "start": 12.827,
+     "end": 12.88,
+     "text": "but"
+    },
+    {
+     "start": 13,
+     "end": 13.52,
+     "text": "survival"
+    },
+    {
+     "start": 13.6,
+     "end": 13.68,
+     "text": "is"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "the"
+    },
+    {
+     "start": 14.04,
+     "end": 14.24,
+     "text": "reason"
+    },
+    {
+     "start": 14.28,
+     "end": 14.32,
+     "text": "for"
+    },
+    {
+     "start": 14.4,
+     "end": 14.56,
+     "text": "that"
+    },
+    {
+     "start": 14.64,
+     "end": 15.52,
+     "text": "clash."
+    }
+   ]
+  },
+  {
+   "start": 249.8599999999999,
+   "duration": 5.7999999999999545
+  },
+  {
+   "start": 255.65999999999985,
+   "duration": 17.310000000000002,
+   "voice": "series/ant-man-and-the-wasp/voice/7c6c8e7e9ad4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Sonny"
+    },
+    {
+     "start": 0.48,
+     "end": 0.88,
+     "text": "Burch"
+    },
+    {
+     "start": 0.96,
+     "end": 1.02,
+     "text": "is"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "the"
+    },
+    {
+     "start": 1.28,
+     "end": 1.6,
+     "text": "other"
+    },
+    {
+     "start": 1.64,
+     "end": 2.64,
+     "text": "obstacle."
+    },
+    {
+     "start": 2.72,
+     "end": 3.12,
+     "text": "Walton"
+    },
+    {
+     "start": 3.16,
+     "end": 3.7,
+     "text": "Goggins"
+    },
+    {
+     "start": 3.72,
+     "end": 4.04,
+     "text": "plays"
+    },
+    {
+     "start": 4.08,
+     "end": 4.1,
+     "text": "a"
+    },
+    {
+     "start": 4.12,
+     "end": 4.76,
+     "text": "black-market"
+    },
+    {
+     "start": 4.8,
+     "end": 5.44,
+     "text": "dealer"
+    },
+    {
+     "start": 5.48,
+     "end": 5.64,
+     "text": "who"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "wants"
+    },
+    {
+     "start": 5.96,
+     "end": 6.2,
+     "text": "Pym's"
+    },
+    {
+     "start": 6.24,
+     "end": 6.8,
+     "text": "technology"
+    },
+    {
+     "start": 6.88,
+     "end": 7.013,
+     "text": "to"
+    },
+    {
+     "start": 7.04,
+     "end": 7.88,
+     "text": "sell."
+    },
+    {
+     "start": 7.92,
+     "end": 8.32,
+     "text": "Burch"
+    },
+    {
+     "start": 8.4,
+     "end": 8.6,
+     "text": "wants"
+    },
+    {
+     "start": 8.64,
+     "end": 8.8,
+     "text": "the"
+    },
+    {
+     "start": 8.84,
+     "end": 9.28,
+     "text": "portable"
+    },
+    {
+     "start": 9.36,
+     "end": 10.12,
+     "text": "lab."
+    },
+    {
+     "start": 10.16,
+     "end": 10.4,
+     "text": "Ava"
+    },
+    {
+     "start": 10.48,
+     "end": 10.84,
+     "text": "needs"
+    },
+    {
+     "start": 10.88,
+     "end": 11.32,
+     "text": "Janet's"
+    },
+    {
+     "start": 11.36,
+     "end": 12.24,
+     "text": "energy."
+    },
+    {
+     "start": 12.32,
+     "end": 12.92,
+     "text": "Zacharek"
+    },
+    {
+     "start": 12.96,
+     "end": 13.4,
+     "text": "describes"
+    },
+    {
+     "start": 13.44,
+     "end": 13.467,
+     "text": "a"
+    },
+    {
+     "start": 13.493,
+     "end": 13.84,
+     "text": "glass"
+    },
+    {
+     "start": 13.88,
+     "end": 14.4,
+     "text": "building"
+    },
+    {
+     "start": 14.44,
+     "end": 14.8,
+     "text": "shrunk"
+    },
+    {
+     "start": 14.88,
+     "end": 15.04,
+     "text": "to"
+    },
+    {
+     "start": 15.08,
+     "end": 16.16,
+     "text": "rolling-suitcase"
+    },
+    {
+     "start": 16.28,
+     "end": 17.04,
+     "text": "size."
+    }
+   ]
+  },
+  {
+   "start": 272.96999999999986,
+   "duration": 7.71,
+   "voice": "series/ant-man-and-the-wasp/voice/4da2f01b824e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "this"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "road"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "through"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "the"
+    },
+    {
+     "start": 1.12,
+     "end": 1.44,
+     "text": "smaller"
+    },
+    {
+     "start": 1.52,
+     "end": 1.76,
+     "text": "corners"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "of"
+    },
+    {
+     "start": 2,
+     "end": 2.32,
+     "text": "Marvel"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "is"
+    },
+    {
+     "start": 2.56,
+     "end": 3.32,
+     "text": "useful,"
+    },
+    {
+     "start": 3.36,
+     "end": 3.92,
+     "text": "subscribe"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "and"
+    },
+    {
+     "start": 4.28,
+     "end": 4.4,
+     "text": "tap"
+    },
+    {
+     "start": 4.44,
+     "end": 4.48,
+     "text": "the"
+    },
+    {
+     "start": 4.56,
+     "end": 5.32,
+     "text": "bell."
+    },
+    {
+     "start": 5.36,
+     "end": 6.053,
+     "text": "Next,"
+    },
+    {
+     "start": 6.107,
+     "end": 6.16,
+     "text": "the"
+    },
+    {
+     "start": 6.24,
+     "end": 6.48,
+     "text": "scale"
+    },
+    {
+     "start": 6.56,
+     "end": 7.44,
+     "text": "gags."
+    }
+   ]
+  },
+  {
+   "start": 280.67999999999984,
+   "duration": 18.110000000000003,
+   "voice": "series/ant-man-and-the-wasp/voice/1cb8d68a212e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "last"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "act"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "moves"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "the"
+    },
+    {
+     "start": 1.48,
+     "end": 1.6,
+     "text": "lab"
+    },
+    {
+     "start": 1.68,
+     "end": 1.84,
+     "text": "through"
+    },
+    {
+     "start": 1.92,
+     "end": 2.08,
+     "text": "San"
+    },
+    {
+     "start": 2.16,
+     "end": 3.36,
+     "text": "Francisco."
+    },
+    {
+     "start": 3.44,
+     "end": 3.76,
+     "text": "According"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "to"
+    },
+    {
+     "start": 3.96,
+     "end": 4.72,
+     "text": "Zacharek,"
+    },
+    {
+     "start": 4.8,
+     "end": 5.12,
+     "text": "cars"
+    },
+    {
+     "start": 5.2,
+     "end": 5.96,
+     "text": "shrink,"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "a"
+    },
+    {
+     "start": 6.2,
+     "end": 6.32,
+     "text": "toy"
+    },
+    {
+     "start": 6.4,
+     "end": 6.56,
+     "text": "car"
+    },
+    {
+     "start": 6.64,
+     "end": 6.96,
+     "text": "becomes"
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "a"
+    },
+    {
+     "start": 7.24,
+     "end": 7.36,
+     "text": "real"
+    },
+    {
+     "start": 7.56,
+     "end": 7.76,
+     "text": "escape"
+    },
+    {
+     "start": 7.84,
+     "end": 8.64,
+     "text": "vehicle,"
+    },
+    {
+     "start": 8.72,
+     "end": 8.747,
+     "text": "a"
+    },
+    {
+     "start": 8.773,
+     "end": 8.96,
+     "text": "Pez"
+    },
+    {
+     "start": 9.04,
+     "end": 9.52,
+     "text": "dispenser"
+    },
+    {
+     "start": 9.6,
+     "end": 10,
+     "text": "becomes"
+    },
+    {
+     "start": 10.08,
+     "end": 10.853,
+     "text": "huge,"
+    },
+    {
+     "start": 10.907,
+     "end": 10.96,
+     "text": "and"
+    },
+    {
+     "start": 11.04,
+     "end": 11.36,
+     "text": "Scott"
+    },
+    {
+     "start": 11.44,
+     "end": 11.68,
+     "text": "grows"
+    },
+    {
+     "start": 11.8,
+     "end": 12.08,
+     "text": "beside"
+    },
+    {
+     "start": 12.12,
+     "end": 12.16,
+     "text": "the"
+    },
+    {
+     "start": 12.24,
+     "end": 13.04,
+     "text": "bay."
+    },
+    {
+     "start": 13.12,
+     "end": 13.2,
+     "text": "These"
+    },
+    {
+     "start": 13.28,
+     "end": 13.44,
+     "text": "are"
+    },
+    {
+     "start": 13.52,
+     "end": 13.84,
+     "text": "scale"
+    },
+    {
+     "start": 14.08,
+     "end": 14.32,
+     "text": "changes"
+    },
+    {
+     "start": 14.44,
+     "end": 14.56,
+     "text": "built"
+    },
+    {
+     "start": 14.68,
+     "end": 14.8,
+     "text": "into"
+    },
+    {
+     "start": 14.96,
+     "end": 14.987,
+     "text": "a"
+    },
+    {
+     "start": 15.013,
+     "end": 15.893,
+     "text": "pursuit,"
+    },
+    {
+     "start": 15.947,
+     "end": 16,
+     "text": "not"
+    },
+    {
+     "start": 16.16,
+     "end": 16.267,
+     "text": "a"
+    },
+    {
+     "start": 16.373,
+     "end": 16.48,
+     "text": "battle"
+    },
+    {
+     "start": 16.56,
+     "end": 16.72,
+     "text": "over"
+    },
+    {
+     "start": 16.76,
+     "end": 16.8,
+     "text": "the"
+    },
+    {
+     "start": 16.88,
+     "end": 17.84,
+     "text": "planet."
+    }
+   ]
+  },
+  {
+   "start": 298.78999999999985,
+   "duration": 12.99,
+   "voice": "series/ant-man-and-the-wasp/voice/6120c87962f2.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Michael"
+    },
+    {
+     "start": 0.44,
+     "end": 0.72,
+     "text": "Pena"
+    },
+    {
+     "start": 0.773,
+     "end": 1.28,
+     "text": "returns"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "with"
+    },
+    {
+     "start": 1.6,
+     "end": 1.84,
+     "text": "Dave"
+    },
+    {
+     "start": 1.893,
+     "end": 2.04,
+     "text": "and"
+    },
+    {
+     "start": 2.08,
+     "end": 2.4,
+     "text": "Kurt"
+    },
+    {
+     "start": 2.48,
+     "end": 2.62,
+     "text": "as"
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "the"
+    },
+    {
+     "start": 3,
+     "end": 3.28,
+     "text": "X-Con"
+    },
+    {
+     "start": 3.36,
+     "end": 3.92,
+     "text": "Security"
+    },
+    {
+     "start": 3.96,
+     "end": 4.773,
+     "text": "team."
+    },
+    {
+     "start": 4.827,
+     "end": 4.933,
+     "text": "The"
+    },
+    {
+     "start": 4.96,
+     "end": 5.56,
+     "text": "filmmakers"
+    },
+    {
+     "start": 5.6,
+     "end": 5.96,
+     "text": "wanted"
+    },
+    {
+     "start": 6,
+     "end": 6.48,
+     "text": "another"
+    },
+    {
+     "start": 6.56,
+     "end": 6.76,
+     "text": "fast"
+    },
+    {
+     "start": 6.8,
+     "end": 7.08,
+     "text": "Luis"
+    },
+    {
+     "start": 7.12,
+     "end": 7.68,
+     "text": "story"
+    },
+    {
+     "start": 7.707,
+     "end": 8.027,
+     "text": "without"
+    },
+    {
+     "start": 8.053,
+     "end": 8.32,
+     "text": "simply"
+    },
+    {
+     "start": 8.4,
+     "end": 8.8,
+     "text": "repeating"
+    },
+    {
+     "start": 8.88,
+     "end": 9.04,
+     "text": "the"
+    },
+    {
+     "start": 9.08,
+     "end": 9.28,
+     "text": "first"
+    },
+    {
+     "start": 9.32,
+     "end": 9.96,
+     "text": "film,"
+    },
+    {
+     "start": 10,
+     "end": 10.12,
+     "text": "so"
+    },
+    {
+     "start": 10.16,
+     "end": 10.24,
+     "text": "they"
+    },
+    {
+     "start": 10.32,
+     "end": 10.427,
+     "text": "gave"
+    },
+    {
+     "start": 10.453,
+     "end": 10.68,
+     "text": "him"
+    },
+    {
+     "start": 10.72,
+     "end": 10.92,
+     "text": "truth"
+    },
+    {
+     "start": 10.96,
+     "end": 11.32,
+     "text": "serum"
+    },
+    {
+     "start": 11.36,
+     "end": 11.547,
+     "text": "in"
+    },
+    {
+     "start": 11.573,
+     "end": 11.76,
+     "text": "one"
+    },
+    {
+     "start": 11.84,
+     "end": 12.72,
+     "text": "scene."
+    }
+   ]
+  },
+  {
+   "start": 311.77999999999986,
+   "duration": 6.299999999999727
+  },
+  {
+   "start": 318.0799999999996,
+   "duration": 15.95,
+   "voice": "series/ant-man-and-the-wasp/voice/ff9219cc84a1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Simon"
+    },
+    {
+     "start": 0.48,
+     "end": 0.96,
+     "text": "Abrams"
+    },
+    {
+     "start": 1,
+     "end": 1.36,
+     "text": "wrote"
+    },
+    {
+     "start": 1.44,
+     "end": 1.56,
+     "text": "that"
+    },
+    {
+     "start": 1.6,
+     "end": 1.8,
+     "text": "the"
+    },
+    {
+     "start": 1.84,
+     "end": 2.04,
+     "text": "film"
+    },
+    {
+     "start": 2.08,
+     "end": 2.4,
+     "text": "takes"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "off"
+    },
+    {
+     "start": 2.74,
+     "end": 2.84,
+     "text": "when"
+    },
+    {
+     "start": 2.88,
+     "end": 3,
+     "text": "it"
+    },
+    {
+     "start": 3.04,
+     "end": 3.413,
+     "text": "reaches"
+    },
+    {
+     "start": 3.467,
+     "end": 3.52,
+     "text": "the"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "car"
+    },
+    {
+     "start": 3.84,
+     "end": 4.587,
+     "text": "chases,"
+    },
+    {
+     "start": 4.64,
+     "end": 5.16,
+     "text": "fights"
+    },
+    {
+     "start": 5.2,
+     "end": 5.387,
+     "text": "and"
+    },
+    {
+     "start": 5.413,
+     "end": 6.507,
+     "text": "comedy."
+    },
+    {
+     "start": 6.533,
+     "end": 6.64,
+     "text": "He"
+    },
+    {
+     "start": 6.72,
+     "end": 6.96,
+     "text": "still"
+    },
+    {
+     "start": 7,
+     "end": 7.18,
+     "text": "called"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "the"
+    },
+    {
+     "start": 7.36,
+     "end": 7.76,
+     "text": "sequel"
+    },
+    {
+     "start": 7.84,
+     "end": 8.4,
+     "text": "messy"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "but"
+    },
+    {
+     "start": 8.72,
+     "end": 9.96,
+     "text": "satisfying."
+    },
+    {
+     "start": 10,
+     "end": 10.48,
+     "text": "Zacharek"
+    },
+    {
+     "start": 10.52,
+     "end": 10.84,
+     "text": "found"
+    },
+    {
+     "start": 10.88,
+     "end": 11.16,
+     "text": "cute"
+    },
+    {
+     "start": 11.2,
+     "end": 11.493,
+     "text": "gags"
+    },
+    {
+     "start": 11.52,
+     "end": 11.72,
+     "text": "and"
+    },
+    {
+     "start": 11.76,
+     "end": 12,
+     "text": "small"
+    },
+    {
+     "start": 12.08,
+     "end": 12.944,
+     "text": "stakes,"
+    },
+    {
+     "start": 12.976,
+     "end": 13.067,
+     "text": "and"
+    },
+    {
+     "start": 13.093,
+     "end": 13.2,
+     "text": "said"
+    },
+    {
+     "start": 13.24,
+     "end": 13.32,
+     "text": "it"
+    },
+    {
+     "start": 13.36,
+     "end": 13.58,
+     "text": "was"
+    },
+    {
+     "start": 13.6,
+     "end": 13.893,
+     "text": "hard"
+    },
+    {
+     "start": 13.947,
+     "end": 14.053,
+     "text": "to"
+    },
+    {
+     "start": 14.08,
+     "end": 14.56,
+     "text": "actively"
+    },
+    {
+     "start": 14.6,
+     "end": 15.68,
+     "text": "dislike."
+    }
+   ]
+  },
+  {
+   "start": 334.0299999999996,
+   "duration": 13.389999999999999,
+   "voice": "series/ant-man-and-the-wasp/voice/68dc9b68a5aa.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.52,
+     "end": 0.64,
+     "text": "main"
+    },
+    {
+     "start": 0.72,
+     "end": 1.12,
+     "text": "story"
+    },
+    {
+     "start": 1.16,
+     "end": 1.52,
+     "text": "closes"
+    },
+    {
+     "start": 1.6,
+     "end": 1.76,
+     "text": "its"
+    },
+    {
+     "start": 1.84,
+     "end": 2.76,
+     "text": "doors."
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "Hank"
+    },
+    {
+     "start": 3.12,
+     "end": 3.44,
+     "text": "finds"
+    },
+    {
+     "start": 3.56,
+     "end": 3.76,
+     "text": "Janet"
+    },
+    {
+     "start": 3.84,
+     "end": 4.84,
+     "text": "alive."
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "Hank"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "and"
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "Janet"
+    },
+    {
+     "start": 5.8,
+     "end": 6,
+     "text": "return"
+    },
+    {
+     "start": 6.08,
+     "end": 6.773,
+     "text": "safely,"
+    },
+    {
+     "start": 6.827,
+     "end": 6.88,
+     "text": "and"
+    },
+    {
+     "start": 6.96,
+     "end": 7.28,
+     "text": "Janet"
+    },
+    {
+     "start": 7.32,
+     "end": 7.52,
+     "text": "gives"
+    },
+    {
+     "start": 7.6,
+     "end": 7.92,
+     "text": "Ava"
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "some"
+    },
+    {
+     "start": 8.12,
+     "end": 8.16,
+     "text": "of"
+    },
+    {
+     "start": 8.24,
+     "end": 8.4,
+     "text": "her"
+    },
+    {
+     "start": 8.48,
+     "end": 8.88,
+     "text": "energy"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "to"
+    },
+    {
+     "start": 9.12,
+     "end": 9.6,
+     "text": "stabilise"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "her"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "for"
+    },
+    {
+     "start": 10.36,
+     "end": 10.84,
+     "text": "now."
+    },
+    {
+     "start": 10.88,
+     "end": 11.2,
+     "text": "Scott"
+    },
+    {
+     "start": 11.28,
+     "end": 11.68,
+     "text": "finishes"
+    },
+    {
+     "start": 11.76,
+     "end": 11.84,
+     "text": "his"
+    },
+    {
+     "start": 11.92,
+     "end": 12.08,
+     "text": "house"
+    },
+    {
+     "start": 12.16,
+     "end": 13.12,
+     "text": "arrest."
+    }
+   ]
+  },
+  {
+   "start": 347.41999999999956,
+   "duration": 5.75
+  },
+  {
+   "start": 353.16999999999956,
+   "duration": 8.83,
+   "voice": "series/ant-man-and-the-wasp/voice/3b4275f84811.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Peyton"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "Reed"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "said"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "the"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "team"
+    },
+    {
+     "start": 1.76,
+     "end": 2.4,
+     "text": "deliberately"
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "wrapped"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "the"
+    },
+    {
+     "start": 2.96,
+     "end": 3.28,
+     "text": "ending"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "in"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "a"
+    },
+    {
+     "start": 3.64,
+     "end": 3.92,
+     "text": "neat"
+    },
+    {
+     "start": 4,
+     "end": 4.933,
+     "text": "bow."
+    },
+    {
+     "start": 4.987,
+     "end": 5.04,
+     "text": "He"
+    },
+    {
+     "start": 5.2,
+     "end": 5.36,
+     "text": "wanted"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "the"
+    },
+    {
+     "start": 5.6,
+     "end": 6.08,
+     "text": "mid-credits"
+    },
+    {
+     "start": 6.24,
+     "end": 6.4,
+     "text": "scene"
+    },
+    {
+     "start": 6.52,
+     "end": 6.64,
+     "text": "to"
+    },
+    {
+     "start": 6.68,
+     "end": 6.96,
+     "text": "punch"
+    },
+    {
+     "start": 7,
+     "end": 7.04,
+     "text": "the"
+    },
+    {
+     "start": 7.12,
+     "end": 7.44,
+     "text": "audience"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "in"
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "the"
+    },
+    {
+     "start": 7.8,
+     "end": 8.56,
+     "text": "gut."
+    }
+   ]
+  },
+  {
+   "start": 361.99999999999955,
+   "duration": 4.600000000000364
+  },
+  {
+   "start": 366.5999999999999,
+   "duration": 16.51,
+   "voice": "series/ant-man-and-the-wasp/voice/fab183b58f84.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Scott"
+    },
+    {
+     "start": 0.52,
+     "end": 0.92,
+     "text": "enters"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "the"
+    },
+    {
+     "start": 1.067,
+     "end": 1.48,
+     "text": "Quantum"
+    },
+    {
+     "start": 1.52,
+     "end": 1.84,
+     "text": "Realm"
+    },
+    {
+     "start": 1.88,
+     "end": 1.973,
+     "text": "to"
+    },
+    {
+     "start": 2,
+     "end": 2.36,
+     "text": "collect"
+    },
+    {
+     "start": 2.4,
+     "end": 2.76,
+     "text": "healing"
+    },
+    {
+     "start": 2.8,
+     "end": 3.28,
+     "text": "particles"
+    },
+    {
+     "start": 3.36,
+     "end": 3.52,
+     "text": "for"
+    },
+    {
+     "start": 3.6,
+     "end": 4.427,
+     "text": "Ava."
+    },
+    {
+     "start": 4.453,
+     "end": 4.72,
+     "text": "Before"
+    },
+    {
+     "start": 4.747,
+     "end": 4.8,
+     "text": "they"
+    },
+    {
+     "start": 4.88,
+     "end": 5,
+     "text": "can"
+    },
+    {
+     "start": 5.04,
+     "end": 5.467,
+     "text": "retrieve"
+    },
+    {
+     "start": 5.493,
+     "end": 6.04,
+     "text": "him,"
+    },
+    {
+     "start": 6.08,
+     "end": 6.613,
+     "text": "Hank,"
+    },
+    {
+     "start": 6.667,
+     "end": 6.96,
+     "text": "Hope"
+    },
+    {
+     "start": 7.04,
+     "end": 7.24,
+     "text": "and"
+    },
+    {
+     "start": 7.28,
+     "end": 7.72,
+     "text": "Janet"
+    },
+    {
+     "start": 7.76,
+     "end": 8,
+     "text": "turn"
+    },
+    {
+     "start": 8.08,
+     "end": 8.213,
+     "text": "to"
+    },
+    {
+     "start": 8.24,
+     "end": 8.52,
+     "text": "dust"
+    },
+    {
+     "start": 8.56,
+     "end": 8.667,
+     "text": "on"
+    },
+    {
+     "start": 8.693,
+     "end": 8.72,
+     "text": "the"
+    },
+    {
+     "start": 8.76,
+     "end": 9.8,
+     "text": "rooftop."
+    },
+    {
+     "start": 9.84,
+     "end": 10.08,
+     "text": "That"
+    },
+    {
+     "start": 10.16,
+     "end": 10.208,
+     "text": "is"
+    },
+    {
+     "start": 10.224,
+     "end": 10.4,
+     "text": "the"
+    },
+    {
+     "start": 10.427,
+     "end": 10.72,
+     "text": "effect"
+    },
+    {
+     "start": 10.88,
+     "end": 10.928,
+     "text": "of"
+    },
+    {
+     "start": 10.944,
+     "end": 11.493,
+     "text": "Thanos's"
+    },
+    {
+     "start": 11.507,
+     "end": 11.84,
+     "text": "snap"
+    },
+    {
+     "start": 11.92,
+     "end": 12.04,
+     "text": "in"
+    },
+    {
+     "start": 12.08,
+     "end": 12.56,
+     "text": "Infinity"
+    },
+    {
+     "start": 12.6,
+     "end": 13.44,
+     "text": "War."
+    },
+    {
+     "start": 13.52,
+     "end": 13.813,
+     "text": "Scott"
+    },
+    {
+     "start": 13.867,
+     "end": 13.98,
+     "text": "is"
+    },
+    {
+     "start": 14,
+     "end": 14.28,
+     "text": "left"
+    },
+    {
+     "start": 14.32,
+     "end": 14.827,
+     "text": "calling"
+    },
+    {
+     "start": 14.853,
+     "end": 15.093,
+     "text": "into"
+    },
+    {
+     "start": 15.12,
+     "end": 16.24,
+     "text": "silence."
+    }
+   ]
+  },
+  {
+   "start": 383.1099999999999,
+   "duration": 17.950000000000003,
+   "voice": "series/ant-man-and-the-wasp/voice/07a7029eb0b0.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Endgame"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "later"
+    },
+    {
+     "start": 0.96,
+     "end": 1.28,
+     "text": "uses"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "the"
+    },
+    {
+     "start": 1.56,
+     "end": 1.84,
+     "text": "Quantum"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "Realm"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "for"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "the"
+    },
+    {
+     "start": 2.6,
+     "end": 2.72,
+     "text": "time"
+    },
+    {
+     "start": 2.8,
+     "end": 3.76,
+     "text": "heist."
+    },
+    {
+     "start": 3.84,
+     "end": 4.24,
+     "text": "Russell"
+    },
+    {
+     "start": 4.32,
+     "end": 4.84,
+     "text": "Earl,"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "a"
+    },
+    {
+     "start": 5.12,
+     "end": 5.28,
+     "text": "visual"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "effects"
+    },
+    {
+     "start": 5.68,
+     "end": 6.24,
+     "text": "supervisor"
+    },
+    {
+     "start": 6.32,
+     "end": 6.48,
+     "text": "at"
+    },
+    {
+     "start": 6.56,
+     "end": 7.04,
+     "text": "Industrial"
+    },
+    {
+     "start": 7.12,
+     "end": 7.28,
+     "text": "Light"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "and"
+    },
+    {
+     "start": 7.8,
+     "end": 8.24,
+     "text": "Magic,"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "said"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "the"
+    },
+    {
+     "start": 8.64,
+     "end": 9.04,
+     "text": "quantum"
+    },
+    {
+     "start": 9.08,
+     "end": 9.36,
+     "text": "tunnel"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "in"
+    },
+    {
+     "start": 9.6,
+     "end": 10.24,
+     "text": "Endgame"
+    },
+    {
+     "start": 10.52,
+     "end": 10.8,
+     "text": "references"
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "the"
+    },
+    {
+     "start": 11,
+     "end": 11.28,
+     "text": "tunnel"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "from"
+    },
+    {
+     "start": 11.52,
+     "end": 11.6,
+     "text": "the"
+    },
+    {
+     "start": 11.72,
+     "end": 11.84,
+     "text": "van"
+    },
+    {
+     "start": 11.92,
+     "end": 12,
+     "text": "in"
+    },
+    {
+     "start": 12.08,
+     "end": 12.16,
+     "text": "this"
+    },
+    {
+     "start": 12.24,
+     "end": 13.013,
+     "text": "film."
+    },
+    {
+     "start": 13.067,
+     "end": 13.12,
+     "text": "He"
+    },
+    {
+     "start": 13.2,
+     "end": 13.44,
+     "text": "also"
+    },
+    {
+     "start": 13.56,
+     "end": 13.92,
+     "text": "described"
+    },
+    {
+     "start": 14.08,
+     "end": 14.187,
+     "text": "a"
+    },
+    {
+     "start": 14.293,
+     "end": 14.4,
+     "text": "time"
+    },
+    {
+     "start": 14.48,
+     "end": 15.12,
+     "text": "GPS"
+    },
+    {
+     "start": 15.2,
+     "end": 15.52,
+     "text": "guiding"
+    },
+    {
+     "start": 15.56,
+     "end": 15.6,
+     "text": "the"
+    },
+    {
+     "start": 15.68,
+     "end": 16.16,
+     "text": "characters"
+    },
+    {
+     "start": 16.24,
+     "end": 16.32,
+     "text": "on"
+    },
+    {
+     "start": 16.52,
+     "end": 16.72,
+     "text": "different"
+    },
+    {
+     "start": 17.16,
+     "end": 17.68,
+     "text": "paths."
+    }
+   ]
+  },
+  {
+   "start": 401.0599999999999,
+   "duration": 23.23,
+   "voice": "series/ant-man-and-the-wasp/voice/97be54e7b7bf.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "My"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "take"
+    },
+    {
+     "start": 0.8,
+     "end": 0.86,
+     "text": "is"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "six"
+    },
+    {
+     "start": 1.12,
+     "end": 1.44,
+     "text": "point"
+    },
+    {
+     "start": 1.48,
+     "end": 1.72,
+     "text": "five"
+    },
+    {
+     "start": 1.84,
+     "end": 1.96,
+     "text": "out"
+    },
+    {
+     "start": 2,
+     "end": 2.16,
+     "text": "of"
+    },
+    {
+     "start": 2.2,
+     "end": 3.04,
+     "text": "ten."
+    },
+    {
+     "start": 3.12,
+     "end": 3.24,
+     "text": "This"
+    },
+    {
+     "start": 3.28,
+     "end": 3.52,
+     "text": "one"
+    },
+    {
+     "start": 3.6,
+     "end": 3.648,
+     "text": "is"
+    },
+    {
+     "start": 3.664,
+     "end": 3.813,
+     "text": "sort"
+    },
+    {
+     "start": 3.84,
+     "end": 3.973,
+     "text": "of"
+    },
+    {
+     "start": 4.027,
+     "end": 4.08,
+     "text": "a"
+    },
+    {
+     "start": 4.12,
+     "end": 4.4,
+     "text": "palate"
+    },
+    {
+     "start": 4.48,
+     "end": 5.4,
+     "text": "cleanser."
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "It"
+    },
+    {
+     "start": 5.6,
+     "end": 5.728,
+     "text": "is"
+    },
+    {
+     "start": 5.744,
+     "end": 5.96,
+     "text": "not"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "too"
+    },
+    {
+     "start": 6.28,
+     "end": 7.16,
+     "text": "exciting."
+    },
+    {
+     "start": 7.2,
+     "end": 7.32,
+     "text": "It"
+    },
+    {
+     "start": 7.36,
+     "end": 7.58,
+     "text": "has"
+    },
+    {
+     "start": 7.6,
+     "end": 7.72,
+     "text": "one"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "or"
+    },
+    {
+     "start": 7.88,
+     "end": 8,
+     "text": "two"
+    },
+    {
+     "start": 8.04,
+     "end": 8.427,
+     "text": "comedic"
+    },
+    {
+     "start": 8.453,
+     "end": 9.12,
+     "text": "moments,"
+    },
+    {
+     "start": 9.2,
+     "end": 9.32,
+     "text": "but"
+    },
+    {
+     "start": 9.36,
+     "end": 9.467,
+     "text": "it"
+    },
+    {
+     "start": 9.493,
+     "end": 9.6,
+     "text": "does"
+    },
+    {
+     "start": 9.64,
+     "end": 9.74,
+     "text": "not"
+    },
+    {
+     "start": 9.76,
+     "end": 9.96,
+     "text": "have"
+    },
+    {
+     "start": 10,
+     "end": 10.32,
+     "text": "much"
+    },
+    {
+     "start": 10.347,
+     "end": 11.24,
+     "text": "impact."
+    },
+    {
+     "start": 11.28,
+     "end": 11.36,
+     "text": "The"
+    },
+    {
+     "start": 11.44,
+     "end": 11.94,
+     "text": "end-credits"
+    },
+    {
+     "start": 11.96,
+     "end": 12.24,
+     "text": "scene"
+    },
+    {
+     "start": 12.32,
+     "end": 12.544,
+     "text": "is"
+    },
+    {
+     "start": 12.592,
+     "end": 12.64,
+     "text": "the"
+    },
+    {
+     "start": 12.72,
+     "end": 12.96,
+     "text": "only"
+    },
+    {
+     "start": 13.04,
+     "end": 13.16,
+     "text": "thing"
+    },
+    {
+     "start": 13.2,
+     "end": 13.28,
+     "text": "to"
+    },
+    {
+     "start": 13.32,
+     "end": 13.52,
+     "text": "watch"
+    },
+    {
+     "start": 13.6,
+     "end": 14.52,
+     "text": "for."
+    },
+    {
+     "start": 14.56,
+     "end": 15.16,
+     "text": "So,"
+    },
+    {
+     "start": 15.2,
+     "end": 15.424,
+     "text": "is"
+    },
+    {
+     "start": 15.472,
+     "end": 15.547,
+     "text": "it"
+    },
+    {
+     "start": 15.573,
+     "end": 15.84,
+     "text": "filler"
+    },
+    {
+     "start": 15.92,
+     "end": 16.16,
+     "text": "before"
+    },
+    {
+     "start": 16.2,
+     "end": 17.32,
+     "text": "Endgame?"
+    },
+    {
+     "start": 17.36,
+     "end": 17.52,
+     "text": "For"
+    },
+    {
+     "start": 17.56,
+     "end": 18.027,
+     "text": "me,"
+    },
+    {
+     "start": 18.053,
+     "end": 18.44,
+     "text": "mostly"
+    },
+    {
+     "start": 18.48,
+     "end": 19.24,
+     "text": "yes,"
+    },
+    {
+     "start": 19.28,
+     "end": 19.6,
+     "text": "until"
+    },
+    {
+     "start": 19.64,
+     "end": 19.867,
+     "text": "that"
+    },
+    {
+     "start": 19.893,
+     "end": 20.24,
+     "text": "final"
+    },
+    {
+     "start": 20.32,
+     "end": 20.56,
+     "text": "scene"
+    },
+    {
+     "start": 20.6,
+     "end": 20.76,
+     "text": "gives"
+    },
+    {
+     "start": 20.8,
+     "end": 20.88,
+     "text": "the"
+    },
+    {
+     "start": 20.907,
+     "end": 21.24,
+     "text": "Quantum"
+    },
+    {
+     "start": 21.28,
+     "end": 21.52,
+     "text": "Realm"
+    },
+    {
+     "start": 21.6,
+     "end": 21.68,
+     "text": "a"
+    },
+    {
+     "start": 21.72,
+     "end": 22.96,
+     "text": "future."
+    }
+   ]
+  },
+  {
+   "start": 424.2899999999999,
+   "duration": 16.830000000000002,
+   "voice": "series/ant-man-and-the-wasp/voice/10faac38ca65.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.2,
+     "text": "Box"
+    },
+    {
+     "start": 0.24,
+     "end": 0.64,
+     "text": "Office"
+    },
+    {
+     "start": 0.68,
+     "end": 0.96,
+     "text": "Mojo"
+    },
+    {
+     "start": 1.04,
+     "end": 1.36,
+     "text": "lists"
+    },
+    {
+     "start": 1.4,
+     "end": 1.44,
+     "text": "a"
+    },
+    {
+     "start": 1.52,
+     "end": 2,
+     "text": "domestic"
+    },
+    {
+     "start": 2.08,
+     "end": 2.48,
+     "text": "opening"
+    },
+    {
+     "start": 2.56,
+     "end": 2.68,
+     "text": "of"
+    },
+    {
+     "start": 2.72,
+     "end": 3,
+     "text": "about"
+    },
+    {
+     "start": 3.04,
+     "end": 3.72,
+     "text": "seventy-five"
+    },
+    {
+     "start": 3.76,
+     "end": 4.08,
+     "text": "point"
+    },
+    {
+     "start": 4.16,
+     "end": 4.32,
+     "text": "eight"
+    },
+    {
+     "start": 4.4,
+     "end": 4.72,
+     "text": "million"
+    },
+    {
+     "start": 4.76,
+     "end": 5.707,
+     "text": "dollars."
+    },
+    {
+     "start": 5.733,
+     "end": 5.84,
+     "text": "The"
+    },
+    {
+     "start": 5.92,
+     "end": 6.24,
+     "text": "domestic"
+    },
+    {
+     "start": 6.28,
+     "end": 6.68,
+     "text": "total"
+    },
+    {
+     "start": 6.72,
+     "end": 6.787,
+     "text": "was"
+    },
+    {
+     "start": 6.8,
+     "end": 7.12,
+     "text": "about"
+    },
+    {
+     "start": 7.16,
+     "end": 7.253,
+     "text": "two"
+    },
+    {
+     "start": 7.28,
+     "end": 7.6,
+     "text": "hundred"
+    },
+    {
+     "start": 7.653,
+     "end": 8.08,
+     "text": "sixteen"
+    },
+    {
+     "start": 8.12,
+     "end": 8.427,
+     "text": "point"
+    },
+    {
+     "start": 8.453,
+     "end": 8.64,
+     "text": "six"
+    },
+    {
+     "start": 8.72,
+     "end": 9.56,
+     "text": "million."
+    },
+    {
+     "start": 9.6,
+     "end": 10.267,
+     "text": "International"
+    },
+    {
+     "start": 10.293,
+     "end": 10.64,
+     "text": "markets"
+    },
+    {
+     "start": 10.72,
+     "end": 10.96,
+     "text": "added"
+    },
+    {
+     "start": 11,
+     "end": 11.32,
+     "text": "about"
+    },
+    {
+     "start": 11.36,
+     "end": 11.493,
+     "text": "four"
+    },
+    {
+     "start": 11.52,
+     "end": 11.84,
+     "text": "hundred"
+    },
+    {
+     "start": 11.92,
+     "end": 12.12,
+     "text": "six"
+    },
+    {
+     "start": 12.16,
+     "end": 12.84,
+     "text": "million,"
+    },
+    {
+     "start": 12.88,
+     "end": 12.96,
+     "text": "for"
+    },
+    {
+     "start": 13.04,
+     "end": 13.32,
+     "text": "about"
+    },
+    {
+     "start": 13.36,
+     "end": 13.58,
+     "text": "six"
+    },
+    {
+     "start": 13.6,
+     "end": 13.84,
+     "text": "hundred"
+    },
+    {
+     "start": 13.88,
+     "end": 14.448,
+     "text": "twenty-two"
+    },
+    {
+     "start": 14.48,
+     "end": 14.76,
+     "text": "point"
+    },
+    {
+     "start": 14.8,
+     "end": 15.067,
+     "text": "seven"
+    },
+    {
+     "start": 15.12,
+     "end": 15.52,
+     "text": "million"
+    },
+    {
+     "start": 15.6,
+     "end": 16.56,
+     "text": "worldwide."
+    }
+   ]
+  },
+  {
+   "start": 441.1199999999999,
+   "duration": 18.110000000000003,
+   "voice": "series/ant-man-and-the-wasp/voice/85a12d901c59.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.36,
+     "text": "Rotten"
+    },
+    {
+     "start": 0.4,
+     "end": 0.933,
+     "text": "Tomatoes"
+    },
+    {
+     "start": 0.96,
+     "end": 1.227,
+     "text": "lists"
+    },
+    {
+     "start": 1.253,
+     "end": 1.28,
+     "text": "an"
+    },
+    {
+     "start": 1.36,
+     "end": 2.107,
+     "text": "eighty-seven"
+    },
+    {
+     "start": 2.16,
+     "end": 2.44,
+     "text": "percent"
+    },
+    {
+     "start": 2.48,
+     "end": 3.307,
+     "text": "Tomatometer"
+    },
+    {
+     "start": 3.333,
+     "end": 3.56,
+     "text": "from"
+    },
+    {
+     "start": 3.6,
+     "end": 3.733,
+     "text": "four"
+    },
+    {
+     "start": 3.76,
+     "end": 4.08,
+     "text": "hundred"
+    },
+    {
+     "start": 4.16,
+     "end": 4.64,
+     "text": "forty-five"
+    },
+    {
+     "start": 4.72,
+     "end": 5.72,
+     "text": "reviews."
+    },
+    {
+     "start": 5.76,
+     "end": 5.96,
+     "text": "Its"
+    },
+    {
+     "start": 6,
+     "end": 6.36,
+     "text": "audience"
+    },
+    {
+     "start": 6.4,
+     "end": 6.72,
+     "text": "score"
+    },
+    {
+     "start": 6.8,
+     "end": 6.94,
+     "text": "is"
+    },
+    {
+     "start": 6.96,
+     "end": 7.6,
+     "text": "seventy-eight"
+    },
+    {
+     "start": 7.64,
+     "end": 8.667,
+     "text": "percent."
+    },
+    {
+     "start": 8.693,
+     "end": 8.72,
+     "text": "The"
+    },
+    {
+     "start": 8.8,
+     "end": 9.04,
+     "text": "site"
+    },
+    {
+     "start": 9.12,
+     "end": 9.36,
+     "text": "called"
+    },
+    {
+     "start": 9.44,
+     "end": 9.6,
+     "text": "the"
+    },
+    {
+     "start": 9.68,
+     "end": 9.84,
+     "text": "film"
+    },
+    {
+     "start": 9.92,
+     "end": 10.24,
+     "text": "lighter"
+    },
+    {
+     "start": 10.32,
+     "end": 10.5,
+     "text": "and"
+    },
+    {
+     "start": 10.52,
+     "end": 11.227,
+     "text": "brighter,"
+    },
+    {
+     "start": 11.253,
+     "end": 11.6,
+     "text": "powered"
+    },
+    {
+     "start": 11.68,
+     "end": 11.8,
+     "text": "by"
+    },
+    {
+     "start": 11.84,
+     "end": 12.08,
+     "text": "Paul"
+    },
+    {
+     "start": 12.16,
+     "end": 12.4,
+     "text": "Rudd"
+    },
+    {
+     "start": 12.48,
+     "end": 12.6,
+     "text": "and"
+    },
+    {
+     "start": 12.64,
+     "end": 13.16,
+     "text": "Evangeline"
+    },
+    {
+     "start": 13.2,
+     "end": 13.88,
+     "text": "Lilly,"
+    },
+    {
+     "start": 13.92,
+     "end": 13.98,
+     "text": "and"
+    },
+    {
+     "start": 14,
+     "end": 14.16,
+     "text": "a"
+    },
+    {
+     "start": 14.28,
+     "end": 14.827,
+     "text": "much-needed"
+    },
+    {
+     "start": 14.853,
+     "end": 15.12,
+     "text": "palate"
+    },
+    {
+     "start": 15.147,
+     "end": 15.52,
+     "text": "cleanser"
+    },
+    {
+     "start": 15.54,
+     "end": 15.64,
+     "text": "for"
+    },
+    {
+     "start": 15.68,
+     "end": 15.76,
+     "text": "the"
+    },
+    {
+     "start": 15.84,
+     "end": 16.16,
+     "text": "Marvel"
+    },
+    {
+     "start": 16.2,
+     "end": 16.68,
+     "text": "Cinematic"
+    },
+    {
+     "start": 16.72,
+     "end": 17.84,
+     "text": "Universe."
+    }
+   ]
+  },
+  {
+   "start": 459.2299999999999,
+   "duration": 13.07,
+   "voice": "series/ant-man-and-the-wasp/voice/6c394eb8549a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "A"
+    },
+    {
+     "start": 0.24,
+     "end": 1.04,
+     "text": "sequel,"
+    },
+    {
+     "start": 1.12,
+     "end": 1.56,
+     "text": "Ant-Man"
+    },
+    {
+     "start": 1.6,
+     "end": 1.66,
+     "text": "and"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "the"
+    },
+    {
+     "start": 2,
+     "end": 2.24,
+     "text": "Wasp:"
+    },
+    {
+     "start": 2.267,
+     "end": 3.387,
+     "text": "Quantumania,"
+    },
+    {
+     "start": 3.413,
+     "end": 3.58,
+     "text": "was"
+    },
+    {
+     "start": 3.6,
+     "end": 3.987,
+     "text": "released"
+    },
+    {
+     "start": 4,
+     "end": 4.192,
+     "text": "in"
+    },
+    {
+     "start": 4.224,
+     "end": 4.773,
+     "text": "February"
+    },
+    {
+     "start": 4.8,
+     "end": 5.12,
+     "text": "twenty"
+    },
+    {
+     "start": 5.14,
+     "end": 6.32,
+     "text": "twenty-three."
+    },
+    {
+     "start": 6.4,
+     "end": 6.72,
+     "text": "Farther"
+    },
+    {
+     "start": 6.8,
+     "end": 7,
+     "text": "down"
+    },
+    {
+     "start": 7.04,
+     "end": 7.08,
+     "text": "the"
+    },
+    {
+     "start": 7.12,
+     "end": 7.96,
+     "text": "road,"
+    },
+    {
+     "start": 8,
+     "end": 8.613,
+     "text": "Avengers:"
+    },
+    {
+     "start": 8.64,
+     "end": 9.333,
+     "text": "Doomsday"
+    },
+    {
+     "start": 9.347,
+     "end": 9.64,
+     "text": "brings"
+    },
+    {
+     "start": 9.68,
+     "end": 9.88,
+     "text": "Paul"
+    },
+    {
+     "start": 9.92,
+     "end": 10.24,
+     "text": "Rudd"
+    },
+    {
+     "start": 10.28,
+     "end": 10.64,
+     "text": "back"
+    },
+    {
+     "start": 10.66,
+     "end": 10.72,
+     "text": "as"
+    },
+    {
+     "start": 10.8,
+     "end": 11.08,
+     "text": "Scott"
+    },
+    {
+     "start": 11.12,
+     "end": 11.64,
+     "text": "Lang,"
+    },
+    {
+     "start": 11.68,
+     "end": 12.72,
+     "text": "Ant-Man."
+    }
+   ]
+  },
+  {
+   "start": 472.2999999999999,
+   "duration": 5.2299999999999995,
+   "voice": "series/ant-man-and-the-wasp/voice/f379f54549c5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.213,
+     "text": "Next"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "on"
+    },
+    {
+     "start": 0.36,
+     "end": 0.52,
+     "text": "the"
+    },
+    {
+     "start": 0.56,
+     "end": 0.96,
+     "text": "road"
+    },
+    {
+     "start": 1.12,
+     "end": 1.18,
+     "text": "is"
+    },
+    {
+     "start": 1.2,
+     "end": 1.52,
+     "text": "Captain"
+    },
+    {
+     "start": 1.6,
+     "end": 2.4,
+     "text": "Marvel."
+    },
+    {
+     "start": 2.48,
+     "end": 3.04,
+     "text": "Like,"
+    },
+    {
+     "start": 3.12,
+     "end": 3.72,
+     "text": "share,"
+    },
+    {
+     "start": 3.76,
+     "end": 4,
+     "text": "and"
+    },
+    {
+     "start": 4.08,
+     "end": 4.133,
+     "text": "see"
+    },
+    {
+     "start": 4.16,
+     "end": 4.293,
+     "text": "you"
+    },
+    {
+     "start": 4.32,
+     "end": 4.96,
+     "text": "there."
+    }
+   ]
+  },
+  {
+   "start": 477.5299999999999,
+   "duration": 20
+  }
+ ],
+ "total": 497.5299999999999
+}

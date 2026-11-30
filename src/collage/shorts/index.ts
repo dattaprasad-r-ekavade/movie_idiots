@@ -80,6 +80,22 @@ import * as king100Clash from './king100-clash/script';
 import * as ramayanaKgf from './ramayana-kgf/script';
 import * as ramayanaOverseas from './ramayana-overseas/script';
 import * as varanasiRights from './varanasi-rights/script';
+import * as gunnDcExit from './gunn-dc-exit/script';
+import * as pattinsonBond from './pattinson-bond/script';
+import * as mookuthiFlop from './mookuthi-flop/script';
+import * as jailer2Biggest from './jailer2-biggest/script';
+import * as doomsdayImax from './doomsday-imax/script';
+import * as pyreShows from './pyre-shows/script';
+import * as hullerDoomsday from './huller-doomsday/script';
+import * as dune3Sellout from './dune3-sellout/script';
+import * as doomsdayTrailer from './doomsday-trailer/script';
+import * as doomsdayBooking from './doomsday-booking/script';
+import * as doomsdayViews from './doomsday-views/script';
+import * as salmanClash from './salman-clash/script';
+import * as maatrubhumiAi from './maatrubhumi-ai/script';
+import * as barjatyaMonday from './barjatya-monday/script';
+import * as omFlop from './om-flop/script';
+import * as doomsdayTracking from './doomsday-tracking/script';
 
 export type ShortEntry = {
   slug: string;
@@ -182,4 +198,20 @@ export const SHORTS: ShortEntry[] = [
   ramayanaKgf,
   ramayanaOverseas,
   varanasiRights,
+  gunnDcExit,
+  pattinsonBond,
+  mookuthiFlop,
+  jailer2Biggest,
+  doomsdayImax,
+  pyreShows,
+  hullerDoomsday,
+  dune3Sellout,
+  doomsdayTrailer,
+  doomsdayBooking,
+  doomsdayViews,
+  salmanClash,
+  omFlop,
+  doomsdayTracking,
+  maatrubhumiAi,
+  barjatyaMonday,
 ];

@@ -10,7 +10,7 @@
 import http from 'node:http';
 import path from 'node:path';
 import {createReadStream, existsSync, statSync} from 'node:fs';
-import {readFile, writeFile} from 'node:fs/promises';
+import {open, readFile, writeFile} from 'node:fs/promises';
 import {spawn} from 'node:child_process';
 import {OAuth2Client, type Credentials} from 'google-auth-library';
 import {youtube, type youtube_v3} from '@googleapis/youtube';
@@ -63,14 +63,18 @@ export async function login() {
   return channelOf(api);
 }
 
-async function api() {
+async function authClient() {
   if (!existsSync(TOKEN_FILE)) throw new Error('Not signed in. Run: npm run short -- youtube-login');
   const client = await oauthClient();
   const stored = JSON.parse(await readFile(TOKEN_FILE, 'utf8')) as Credentials;
   client.setCredentials(stored);
   // Access tokens refresh automatically; keep the refresh token when Google omits it from a refresh.
   client.on('tokens', (t) => void saveToken({...stored, ...t, refresh_token: t.refresh_token ?? stored.refresh_token}));
-  return youtube({version: 'v3', auth: client});
+  return client;
+}
+
+async function api() {
+  return youtube({version: 'v3', auth: await authClient()});
 }
 
 async function channelOf(yt: youtube_v3.Youtube) {
@@ -121,31 +125,88 @@ export type Upload = {
   localizations?: Record<string, {title: string; description: string}>;
 };
 
+/** One response header, whether gaxios returns a fetch Headers object or a plain record. */
+function header(h: unknown, name: string): string {
+  if (h && typeof (h as Headers).get === 'function') return (h as Headers).get(name) ?? '';
+  return ((h ?? {}) as Record<string, string>)[name] ?? '';
+}
+
+/**
+ * Resumable upload (videos.insert, uploadType=resumable): 16 MB chunks; after a dropped connection it asks
+ * YouTube how many bytes arrived and continues from there, instead of restarting a single huge request.
+ */
 export async function upload(u: Upload) {
-  const yt = await api();
+  const client = await authClient();
   const size = statSync(u.file).size;
-  const res = await yt.videos.insert(
-    {
-      part: ['snippet', 'status', ...(u.localizations ? ['localizations'] : [])],
-      notifySubscribers: true,
-      requestBody: {
-        ...(u.localizations ? {localizations: u.localizations} : {}),
-        snippet: {title: u.title, description: u.description, tags: u.tags, categoryId: u.categoryId ?? '1', defaultLanguage: u.language ?? 'hi', defaultAudioLanguage: u.language ?? 'hi'},
-        status: {
-          privacyStatus: 'private',
-          ...(u.publishAt ? {publishAt: u.publishAt.toISOString()} : {}),
-          selfDeclaredMadeForKids: false,
-          containsSyntheticMedia: false,
-        },
-      },
-      media: {body: createReadStream(u.file)},
+  const part = ['snippet', 'status', ...(u.localizations ? ['localizations'] : [])];
+  const body = {
+    ...(u.localizations ? {localizations: u.localizations} : {}),
+    snippet: {title: u.title, description: u.description, tags: u.tags, categoryId: u.categoryId ?? '1', defaultLanguage: u.language ?? 'hi', defaultAudioLanguage: u.language ?? 'hi'},
+    status: {
+      privacyStatus: 'private',
+      ...(u.publishAt ? {publishAt: u.publishAt.toISOString()} : {}),
+      selfDeclaredMadeForKids: false,
+      containsSyntheticMedia: false,
     },
-    {
-      onUploadProgress: (e: {bytesRead: number}) => process.stdout.write(`\r  uploading ${Math.round((e.bytesRead / size) * 100)}%`),
-    },
-  );
-  process.stdout.write('\n');
-  return {id: res.data.id!, status: res.data.status};
+  };
+  const init = await client.request({
+    url: 'https://www.googleapis.com/upload/youtube/v3/videos',
+    method: 'POST',
+    params: {uploadType: 'resumable', part: part.join(','), notifySubscribers: true},
+    headers: {'Content-Type': 'application/json; charset=UTF-8', 'X-Upload-Content-Length': String(size), 'X-Upload-Content-Type': 'video/mp4'},
+    data: body,
+  });
+  const session = header(init.headers, 'location');
+  if (!session) throw new Error('YouTube did not return an upload session URL');
+
+  const CHUNK = 64 * 256 * 1024; // 16 MB, a multiple of 256 KB as YouTube requires
+  const fh = await open(u.file, 'r');
+  const ok = (s: number) => s === 308 || (s >= 200 && s < 300);
+  const nextOffset = (h: unknown) => {
+    const m = /bytes=0-(\d+)/.exec(header(h, 'range'));
+    return m ? Number(m[1]) + 1 : 0;
+  };
+  let offset = 0;
+  let failures = 0;
+  try {
+    for (;;) {
+      try {
+        if (offset >= size) {
+          // Every byte arrived but the final response was lost: ask for the result.
+          const r = await client.request<youtube_v3.Schema$Video>({url: session, method: 'PUT', headers: {'Content-Range': `bytes */${size}`}, validateStatus: ok});
+          if (r.status !== 308) { process.stdout.write('\n'); return {id: r.data.id!, status: r.data.status}; }
+          offset = nextOffset(r.headers);
+          continue;
+        }
+        const end = Math.min(offset + CHUNK, size);
+        const buf = Buffer.alloc(end - offset);
+        await fh.read(buf, 0, buf.length, offset);
+        const r = await client.request<youtube_v3.Schema$Video>({
+          url: session,
+          method: 'PUT',
+          headers: {'Content-Range': `bytes ${offset}-${end - 1}/${size}`, 'Content-Type': 'video/mp4'},
+          data: buf,
+          validateStatus: ok,
+        });
+        if (r.status !== 308) { process.stdout.write('\n'); return {id: r.data.id!, status: r.data.status}; }
+        offset = nextOffset(r.headers);
+        failures = 0;
+        process.stdout.write(`\r  uploading ${Math.round((offset / size) * 100)}%`);
+      } catch (err) {
+        if (++failures > 30) throw err;
+        const wait = Math.min(60, 2 ** Math.min(failures, 6));
+        process.stdout.write(`\n  chunk failed (${(err as Error).message.slice(0, 80)}); retry ${failures} in ${wait} s\n`);
+        await new Promise((r) => setTimeout(r, wait * 1000));
+        try {
+          const q = await client.request({url: session, method: 'PUT', headers: {'Content-Range': `bytes */${size}`}, validateStatus: ok});
+          if (q.status !== 308) { process.stdout.write('\n'); return {id: (q.data as youtube_v3.Schema$Video).id!, status: (q.data as youtube_v3.Schema$Video).status}; }
+          offset = nextOffset(q.headers);
+        } catch { /* keep the old offset; the next PUT will tell */ }
+      }
+    }
+  } finally {
+    await fh.close();
+  }
 }
 
 /** Move a scheduled (private) video to a new go-public time. The status part is replaced, so every field is sent. */

@@ -1,0 +1,6733 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 7.71,
+   "voice": "series/spider-man-far-from-home/voice/2741f6b556a4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.84,
+     "text": "Spider-Man:"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "Far"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "From"
+    },
+    {
+     "start": 1.44,
+     "end": 1.76,
+     "text": "Home"
+    },
+    {
+     "start": 2,
+     "end": 2.2,
+     "text": "looks"
+    },
+    {
+     "start": 2.24,
+     "end": 2.4,
+     "text": "like"
+    },
+    {
+     "start": 2.44,
+     "end": 2.48,
+     "text": "a"
+    },
+    {
+     "start": 2.56,
+     "end": 3.4,
+     "text": "rom-com."
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "A"
+    },
+    {
+     "start": 3.84,
+     "end": 4.16,
+     "text": "school"
+    },
+    {
+     "start": 4.2,
+     "end": 4.32,
+     "text": "trip"
+    },
+    {
+     "start": 4.4,
+     "end": 4.533,
+     "text": "to"
+    },
+    {
+     "start": 4.56,
+     "end": 5.44,
+     "text": "Europe."
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "A"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "boy"
+    },
+    {
+     "start": 6,
+     "end": 6.12,
+     "text": "with"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "a"
+    },
+    {
+     "start": 6.32,
+     "end": 6.56,
+     "text": "plan"
+    },
+    {
+     "start": 6.64,
+     "end": 6.76,
+     "text": "for"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "a"
+    },
+    {
+     "start": 6.96,
+     "end": 7.36,
+     "text": "girl."
+    }
+   ]
+  },
+  {
+   "start": 7.71,
+   "duration": 4.550000000000011
+  },
+  {
+   "start": 12.260000000000012,
+   "duration": 9.87,
+   "voice": "series/spider-man-far-from-home/voice/9e090869b61e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "But"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "most"
+    },
+    {
+     "start": 0.72,
+     "end": 1.28,
+     "text": "dangerous"
+    },
+    {
+     "start": 1.32,
+     "end": 1.48,
+     "text": "man"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "in"
+    },
+    {
+     "start": 1.653,
+     "end": 1.8,
+     "text": "this"
+    },
+    {
+     "start": 1.84,
+     "end": 2.48,
+     "text": "rom-com"
+    },
+    {
+     "start": 2.56,
+     "end": 2.736,
+     "text": "is"
+    },
+    {
+     "start": 2.768,
+     "end": 3,
+     "text": "the"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "one"
+    },
+    {
+     "start": 3.28,
+     "end": 3.4,
+     "text": "who"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "helps"
+    },
+    {
+     "start": 3.64,
+     "end": 4.507,
+     "text": "Peter."
+    },
+    {
+     "start": 4.533,
+     "end": 4.64,
+     "text": "He"
+    },
+    {
+     "start": 4.667,
+     "end": 4.88,
+     "text": "wears"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "a"
+    },
+    {
+     "start": 5.093,
+     "end": 5.44,
+     "text": "fishbowl"
+    },
+    {
+     "start": 5.52,
+     "end": 5.64,
+     "text": "on"
+    },
+    {
+     "start": 5.68,
+     "end": 5.82,
+     "text": "his"
+    },
+    {
+     "start": 5.84,
+     "end": 6.36,
+     "text": "head,"
+    },
+    {
+     "start": 6.4,
+     "end": 6.46,
+     "text": "and"
+    },
+    {
+     "start": 6.48,
+     "end": 6.64,
+     "text": "he"
+    },
+    {
+     "start": 6.68,
+     "end": 6.92,
+     "text": "turns"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "the"
+    },
+    {
+     "start": 7.12,
+     "end": 7.387,
+     "text": "love"
+    },
+    {
+     "start": 7.413,
+     "end": 7.84,
+     "text": "story"
+    },
+    {
+     "start": 7.88,
+     "end": 8.16,
+     "text": "into"
+    },
+    {
+     "start": 8.2,
+     "end": 8.24,
+     "text": "a"
+    },
+    {
+     "start": 8.32,
+     "end": 8.667,
+     "text": "cover"
+    },
+    {
+     "start": 8.693,
+     "end": 9.6,
+     "text": "story."
+    }
+   ]
+  },
+  {
+   "start": 22.13000000000001,
+   "duration": 8.91,
+   "voice": "series/spider-man-far-from-home/voice/f8e080b2e508.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "This"
+    },
+    {
+     "start": 0.4,
+     "end": 0.44,
+     "text": "is"
+    },
+    {
+     "start": 0.453,
+     "end": 1.16,
+     "text": "Spider-Man:"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "Far"
+    },
+    {
+     "start": 1.467,
+     "end": 1.64,
+     "text": "From"
+    },
+    {
+     "start": 1.68,
+     "end": 2.373,
+     "text": "Home,"
+    },
+    {
+     "start": 2.427,
+     "end": 2.52,
+     "text": "the"
+    },
+    {
+     "start": 2.54,
+     "end": 2.773,
+     "text": "twenty"
+    },
+    {
+     "start": 2.8,
+     "end": 3.28,
+     "text": "nineteen"
+    },
+    {
+     "start": 3.32,
+     "end": 3.76,
+     "text": "sequel"
+    },
+    {
+     "start": 3.8,
+     "end": 3.893,
+     "text": "to"
+    },
+    {
+     "start": 3.92,
+     "end": 4.853,
+     "text": "Homecoming,"
+    },
+    {
+     "start": 4.88,
+     "end": 5.013,
+     "text": "and"
+    },
+    {
+     "start": 5.067,
+     "end": 5.2,
+     "text": "the"
+    },
+    {
+     "start": 5.24,
+     "end": 6,
+     "text": "twenty-third"
+    },
+    {
+     "start": 6.04,
+     "end": 6.32,
+     "text": "film"
+    },
+    {
+     "start": 6.36,
+     "end": 6.453,
+     "text": "in"
+    },
+    {
+     "start": 6.507,
+     "end": 6.56,
+     "text": "the"
+    },
+    {
+     "start": 6.6,
+     "end": 6.96,
+     "text": "Marvel"
+    },
+    {
+     "start": 7,
+     "end": 7.48,
+     "text": "Cinematic"
+    },
+    {
+     "start": 7.52,
+     "end": 8.64,
+     "text": "Universe."
+    }
+   ]
+  },
+  {
+   "start": 31.04000000000001,
+   "duration": 21.55,
+   "voice": "series/spider-man-far-from-home/voice/88e4d81faeab.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "My"
+    },
+    {
+     "start": 0.36,
+     "end": 0.72,
+     "text": "verdict"
+    },
+    {
+     "start": 0.8,
+     "end": 1.04,
+     "text": "is"
+    },
+    {
+     "start": 1.16,
+     "end": 1.28,
+     "text": "nine"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "out"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "of"
+    },
+    {
+     "start": 1.68,
+     "end": 2.453,
+     "text": "ten."
+    },
+    {
+     "start": 2.507,
+     "end": 2.56,
+     "text": "For"
+    },
+    {
+     "start": 2.64,
+     "end": 2.987,
+     "text": "me,"
+    },
+    {
+     "start": 3.013,
+     "end": 3.04,
+     "text": "it"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "is"
+    },
+    {
+     "start": 3.44,
+     "end": 3.493,
+     "text": "a"
+    },
+    {
+     "start": 3.547,
+     "end": 3.84,
+     "text": "lovely"
+    },
+    {
+     "start": 4,
+     "end": 4.32,
+     "text": "Eurotrip"
+    },
+    {
+     "start": 4.4,
+     "end": 4.987,
+     "text": "movie,"
+    },
+    {
+     "start": 5.013,
+     "end": 5.04,
+     "text": "and"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "it"
+    },
+    {
+     "start": 5.28,
+     "end": 5.52,
+     "text": "feels"
+    },
+    {
+     "start": 5.6,
+     "end": 6.24,
+     "text": "engaging"
+    },
+    {
+     "start": 6.32,
+     "end": 6.56,
+     "text": "and"
+    },
+    {
+     "start": 6.6,
+     "end": 7.62,
+     "text": "brilliant."
+    },
+    {
+     "start": 7.72,
+     "end": 8.08,
+     "text": "Mysterio"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "is"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "a"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "big"
+    },
+    {
+     "start": 8.84,
+     "end": 8.96,
+     "text": "part"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "of"
+    },
+    {
+     "start": 9.2,
+     "end": 9.28,
+     "text": "why"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "it"
+    },
+    {
+     "start": 9.52,
+     "end": 10.36,
+     "text": "works."
+    },
+    {
+     "start": 10.4,
+     "end": 10.56,
+     "text": "This"
+    },
+    {
+     "start": 10.64,
+     "end": 10.8,
+     "text": "form"
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "of"
+    },
+    {
+     "start": 11,
+     "end": 11.6,
+     "text": "Mysterio"
+    },
+    {
+     "start": 11.72,
+     "end": 11.84,
+     "text": "fits"
+    },
+    {
+     "start": 11.92,
+     "end": 12,
+     "text": "the"
+    },
+    {
+     "start": 12.16,
+     "end": 12.32,
+     "text": "Marvel"
+    },
+    {
+     "start": 12.4,
+     "end": 12.88,
+     "text": "universe"
+    },
+    {
+     "start": 12.96,
+     "end": 13.813,
+     "text": "perfectly,"
+    },
+    {
+     "start": 13.867,
+     "end": 13.92,
+     "text": "and"
+    },
+    {
+     "start": 14,
+     "end": 14.08,
+     "text": "he"
+    },
+    {
+     "start": 14.16,
+     "end": 14.48,
+     "text": "raises"
+    },
+    {
+     "start": 14.56,
+     "end": 14.64,
+     "text": "the"
+    },
+    {
+     "start": 14.72,
+     "end": 14.96,
+     "text": "stakes"
+    },
+    {
+     "start": 15.04,
+     "end": 15.12,
+     "text": "at"
+    },
+    {
+     "start": 15.16,
+     "end": 15.2,
+     "text": "the"
+    },
+    {
+     "start": 15.28,
+     "end": 15.96,
+     "text": "end."
+    },
+    {
+     "start": 16,
+     "end": 16.16,
+     "text": "So"
+    },
+    {
+     "start": 16.24,
+     "end": 16.32,
+     "text": "here"
+    },
+    {
+     "start": 16.4,
+     "end": 16.48,
+     "text": "is"
+    },
+    {
+     "start": 16.56,
+     "end": 16.64,
+     "text": "my"
+    },
+    {
+     "start": 16.72,
+     "end": 17.493,
+     "text": "case:"
+    },
+    {
+     "start": 17.547,
+     "end": 17.6,
+     "text": "the"
+    },
+    {
+     "start": 17.72,
+     "end": 18.24,
+     "text": "romance"
+    },
+    {
+     "start": 18.32,
+     "end": 18.4,
+     "text": "is"
+    },
+    {
+     "start": 18.44,
+     "end": 18.48,
+     "text": "the"
+    },
+    {
+     "start": 18.56,
+     "end": 19.4,
+     "text": "disguise,"
+    },
+    {
+     "start": 19.44,
+     "end": 19.52,
+     "text": "and"
+    },
+    {
+     "start": 19.6,
+     "end": 19.68,
+     "text": "the"
+    },
+    {
+     "start": 19.96,
+     "end": 20.24,
+     "text": "con"
+    },
+    {
+     "start": 20.32,
+     "end": 20.4,
+     "text": "is"
+    },
+    {
+     "start": 20.44,
+     "end": 20.48,
+     "text": "the"
+    },
+    {
+     "start": 20.56,
+     "end": 21.28,
+     "text": "movie."
+    }
+   ]
+  },
+  {
+   "start": 52.59000000000001,
+   "duration": 17.23,
+   "voice": "series/spider-man-far-from-home/voice/546463ad78e0.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "I"
+    },
+    {
+     "start": 0.2,
+     "end": 0.32,
+     "text": "will"
+    },
+    {
+     "start": 0.44,
+     "end": 0.56,
+     "text": "prove"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "it"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "in"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "four"
+    },
+    {
+     "start": 1.72,
+     "end": 2.2,
+     "text": "moves."
+    },
+    {
+     "start": 2.24,
+     "end": 2.4,
+     "text": "How"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "Marvel"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "built"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "a"
+    },
+    {
+     "start": 3.24,
+     "end": 3.6,
+     "text": "villain"
+    },
+    {
+     "start": 3.68,
+     "end": 3.92,
+     "text": "whose"
+    },
+    {
+     "start": 4,
+     "end": 4.24,
+     "text": "real"
+    },
+    {
+     "start": 4.32,
+     "end": 4.64,
+     "text": "power"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "is"
+    },
+    {
+     "start": 5.32,
+     "end": 5.813,
+     "text": "lying."
+    },
+    {
+     "start": 5.867,
+     "end": 5.92,
+     "text": "The"
+    },
+    {
+     "start": 6,
+     "end": 6.32,
+     "text": "fight"
+    },
+    {
+     "start": 6.4,
+     "end": 6.56,
+     "text": "that"
+    },
+    {
+     "start": 6.68,
+     "end": 6.84,
+     "text": "turns"
+    },
+    {
+     "start": 6.88,
+     "end": 7.12,
+     "text": "into"
+    },
+    {
+     "start": 7.2,
+     "end": 7.24,
+     "text": "a"
+    },
+    {
+     "start": 7.28,
+     "end": 8.2,
+     "text": "cartoon."
+    },
+    {
+     "start": 8.24,
+     "end": 8.4,
+     "text": "The"
+    },
+    {
+     "start": 8.56,
+     "end": 8.72,
+     "text": "Europe"
+    },
+    {
+     "start": 8.8,
+     "end": 9.253,
+     "text": "trip,"
+    },
+    {
+     "start": 9.307,
+     "end": 9.36,
+     "text": "which"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "is"
+    },
+    {
+     "start": 9.56,
+     "end": 9.6,
+     "text": "the"
+    },
+    {
+     "start": 9.68,
+     "end": 10.08,
+     "text": "rom-com"
+    },
+    {
+     "start": 10.16,
+     "end": 11.16,
+     "text": "disguise."
+    },
+    {
+     "start": 11.2,
+     "end": 11.28,
+     "text": "And"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "the"
+    },
+    {
+     "start": 11.56,
+     "end": 11.68,
+     "text": "two"
+    },
+    {
+     "start": 11.76,
+     "end": 11.92,
+     "text": "end"
+    },
+    {
+     "start": 12,
+     "end": 12.44,
+     "text": "scenes,"
+    },
+    {
+     "start": 12.48,
+     "end": 12.72,
+     "text": "which"
+    },
+    {
+     "start": 12.8,
+     "end": 12.88,
+     "text": "take"
+    },
+    {
+     "start": 12.96,
+     "end": 13.28,
+     "text": "away"
+    },
+    {
+     "start": 13.36,
+     "end": 13.84,
+     "text": "everything"
+    },
+    {
+     "start": 14,
+     "end": 14.16,
+     "text": "Peter"
+    },
+    {
+     "start": 14.24,
+     "end": 15.067,
+     "text": "has,"
+    },
+    {
+     "start": 15.253,
+     "end": 15.44,
+     "text": "plus"
+    },
+    {
+     "start": 15.56,
+     "end": 15.68,
+     "text": "my"
+    },
+    {
+     "start": 15.76,
+     "end": 15.92,
+     "text": "one"
+    },
+    {
+     "start": 16.04,
+     "end": 16.16,
+     "text": "weak"
+    },
+    {
+     "start": 16.24,
+     "end": 16.96,
+     "text": "spot."
+    }
+   ]
+  },
+  {
+   "start": 69.82000000000001,
+   "duration": 16.75,
+   "voice": "series/spider-man-far-from-home/voice/e8126efdf6fd.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Director"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "Jon"
+    },
+    {
+     "start": 0.88,
+     "end": 1.28,
+     "text": "Watts"
+    },
+    {
+     "start": 1.4,
+     "end": 1.52,
+     "text": "did"
+    },
+    {
+     "start": 1.64,
+     "end": 1.76,
+     "text": "not"
+    },
+    {
+     "start": 1.88,
+     "end": 2,
+     "text": "pitch"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "this"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "as"
+    },
+    {
+     "start": 2.4,
+     "end": 2.44,
+     "text": "a"
+    },
+    {
+     "start": 2.48,
+     "end": 3.4,
+     "text": "romance."
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "He"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "called"
+    },
+    {
+     "start": 3.84,
+     "end": 4,
+     "text": "it"
+    },
+    {
+     "start": 4.16,
+     "end": 4.2,
+     "text": "a"
+    },
+    {
+     "start": 4.24,
+     "end": 4.48,
+     "text": "con"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "man"
+    },
+    {
+     "start": 4.72,
+     "end": 5.413,
+     "text": "movie,"
+    },
+    {
+     "start": 5.547,
+     "end": 5.72,
+     "text": "with,"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "in"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "his"
+    },
+    {
+     "start": 6.4,
+     "end": 6.76,
+     "text": "words,"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "so"
+    },
+    {
+     "start": 7.16,
+     "end": 7.28,
+     "text": "many"
+    },
+    {
+     "start": 7.36,
+     "end": 7.68,
+     "text": "layers"
+    },
+    {
+     "start": 7.72,
+     "end": 7.76,
+     "text": "of"
+    },
+    {
+     "start": 7.84,
+     "end": 9,
+     "text": "deception."
+    },
+    {
+     "start": 9.04,
+     "end": 9.2,
+     "text": "That"
+    },
+    {
+     "start": 9.28,
+     "end": 9.68,
+     "text": "changes"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "how"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "you"
+    },
+    {
+     "start": 10.12,
+     "end": 10.24,
+     "text": "watch"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "the"
+    },
+    {
+     "start": 10.56,
+     "end": 10.72,
+     "text": "first"
+    },
+    {
+     "start": 10.8,
+     "end": 11.56,
+     "text": "hour."
+    },
+    {
+     "start": 11.6,
+     "end": 11.92,
+     "text": "Every"
+    },
+    {
+     "start": 12,
+     "end": 12.24,
+     "text": "scene"
+    },
+    {
+     "start": 12.32,
+     "end": 12.4,
+     "text": "where"
+    },
+    {
+     "start": 12.56,
+     "end": 12.72,
+     "text": "someone"
+    },
+    {
+     "start": 12.8,
+     "end": 13.12,
+     "text": "helps"
+    },
+    {
+     "start": 13.4,
+     "end": 13.68,
+     "text": "Peter"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "is"
+    },
+    {
+     "start": 14,
+     "end": 14.08,
+     "text": "a"
+    },
+    {
+     "start": 14.16,
+     "end": 14.24,
+     "text": "scene"
+    },
+    {
+     "start": 14.32,
+     "end": 14.4,
+     "text": "where"
+    },
+    {
+     "start": 14.48,
+     "end": 14.8,
+     "text": "someone"
+    },
+    {
+     "start": 14.88,
+     "end": 15.12,
+     "text": "might"
+    },
+    {
+     "start": 15.2,
+     "end": 15.28,
+     "text": "be"
+    },
+    {
+     "start": 15.44,
+     "end": 15.6,
+     "text": "lying"
+    },
+    {
+     "start": 15.64,
+     "end": 15.68,
+     "text": "to"
+    },
+    {
+     "start": 15.76,
+     "end": 16.48,
+     "text": "him."
+    }
+   ]
+  },
+  {
+   "start": 86.57000000000001,
+   "duration": 19.470000000000002,
+   "voice": "series/spider-man-far-from-home/voice/3efed89e85b2.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Mysterio"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "was"
+    },
+    {
+     "start": 1,
+     "end": 1.12,
+     "text": "picked"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "for"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "good"
+    },
+    {
+     "start": 1.68,
+     "end": 2.613,
+     "text": "reasons."
+    },
+    {
+     "start": 2.667,
+     "end": 2.72,
+     "text": "He"
+    },
+    {
+     "start": 2.84,
+     "end": 2.96,
+     "text": "had"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "never"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "been"
+    },
+    {
+     "start": 3.48,
+     "end": 3.52,
+     "text": "in"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "a"
+    },
+    {
+     "start": 4.08,
+     "end": 4.52,
+     "text": "film."
+    },
+    {
+     "start": 4.56,
+     "end": 4.6,
+     "text": "In"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "the"
+    },
+    {
+     "start": 4.84,
+     "end": 5.493,
+     "text": "comics,"
+    },
+    {
+     "start": 5.547,
+     "end": 6.08,
+     "text": "deception"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "is"
+    },
+    {
+     "start": 6.36,
+     "end": 6.48,
+     "text": "his"
+    },
+    {
+     "start": 6.64,
+     "end": 6.8,
+     "text": "whole"
+    },
+    {
+     "start": 7.28,
+     "end": 7.8,
+     "text": "history."
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "A"
+    },
+    {
+     "start": 8,
+     "end": 8.48,
+     "text": "Spider-Man"
+    },
+    {
+     "start": 8.56,
+     "end": 8.64,
+     "text": "who"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "is"
+    },
+    {
+     "start": 8.88,
+     "end": 9.2,
+     "text": "still"
+    },
+    {
+     "start": 9.28,
+     "end": 9.6,
+     "text": "mourning"
+    },
+    {
+     "start": 9.72,
+     "end": 9.84,
+     "text": "Tony"
+    },
+    {
+     "start": 9.92,
+     "end": 10.4,
+     "text": "Stark"
+    },
+    {
+     "start": 10.48,
+     "end": 10.56,
+     "text": "is"
+    },
+    {
+     "start": 10.68,
+     "end": 10.8,
+     "text": "the"
+    },
+    {
+     "start": 11.04,
+     "end": 11.28,
+     "text": "perfect"
+    },
+    {
+     "start": 11.68,
+     "end": 12.107,
+     "text": "mark."
+    },
+    {
+     "start": 12.133,
+     "end": 12.16,
+     "text": "The"
+    },
+    {
+     "start": 12.4,
+     "end": 12.64,
+     "text": "writers"
+    },
+    {
+     "start": 12.72,
+     "end": 12.96,
+     "text": "also"
+    },
+    {
+     "start": 13.04,
+     "end": 13.2,
+     "text": "saw"
+    },
+    {
+     "start": 13.24,
+     "end": 13.28,
+     "text": "a"
+    },
+    {
+     "start": 13.36,
+     "end": 13.52,
+     "text": "way"
+    },
+    {
+     "start": 13.56,
+     "end": 13.6,
+     "text": "to"
+    },
+    {
+     "start": 13.68,
+     "end": 13.84,
+     "text": "talk"
+    },
+    {
+     "start": 13.92,
+     "end": 14.16,
+     "text": "about"
+    },
+    {
+     "start": 14.24,
+     "end": 14.48,
+     "text": "fake"
+    },
+    {
+     "start": 14.56,
+     "end": 15.32,
+     "text": "news."
+    },
+    {
+     "start": 15.36,
+     "end": 15.52,
+     "text": "One"
+    },
+    {
+     "start": 15.6,
+     "end": 15.84,
+     "text": "early"
+    },
+    {
+     "start": 15.92,
+     "end": 16.24,
+     "text": "idea"
+    },
+    {
+     "start": 16.32,
+     "end": 16.56,
+     "text": "even"
+    },
+    {
+     "start": 16.64,
+     "end": 16.72,
+     "text": "made"
+    },
+    {
+     "start": 16.8,
+     "end": 17.36,
+     "text": "Mysterio"
+    },
+    {
+     "start": 17.44,
+     "end": 17.52,
+     "text": "a"
+    },
+    {
+     "start": 17.68,
+     "end": 17.92,
+     "text": "Skrull"
+    },
+    {
+     "start": 18,
+     "end": 18.08,
+     "text": "in"
+    },
+    {
+     "start": 18.2,
+     "end": 19.2,
+     "text": "disguise."
+    }
+   ]
+  },
+  {
+   "start": 106.04,
+   "duration": 20.990000000000002,
+   "voice": "series/spider-man-far-from-home/voice/ce4d35feeead.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Jake"
+    },
+    {
+     "start": 0.32,
+     "end": 0.88,
+     "text": "Jillenhall"
+    },
+    {
+     "start": 0.96,
+     "end": 1.28,
+     "text": "plays"
+    },
+    {
+     "start": 1.36,
+     "end": 1.68,
+     "text": "Quentin"
+    },
+    {
+     "start": 1.76,
+     "end": 2.72,
+     "text": "Beck."
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "Watts"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "wanted"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "him"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "to"
+    },
+    {
+     "start": 3.84,
+     "end": 4,
+     "text": "feel"
+    },
+    {
+     "start": 4.08,
+     "end": 4.4,
+     "text": "almost"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "like"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "the"
+    },
+    {
+     "start": 4.8,
+     "end": 5.04,
+     "text": "cool"
+    },
+    {
+     "start": 5.12,
+     "end": 5.8,
+     "text": "uncle,"
+    },
+    {
+     "start": 5.84,
+     "end": 6.08,
+     "text": "after"
+    },
+    {
+     "start": 6.24,
+     "end": 6.4,
+     "text": "Tony"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "was"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "the"
+    },
+    {
+     "start": 7.2,
+     "end": 7.72,
+     "text": "mentor."
+    },
+    {
+     "start": 7.76,
+     "end": 8.24,
+     "text": "Jillenhall"
+    },
+    {
+     "start": 8.32,
+     "end": 8.72,
+     "text": "said"
+    },
+    {
+     "start": 8.76,
+     "end": 8.88,
+     "text": "Beck"
+    },
+    {
+     "start": 8.96,
+     "end": 9.12,
+     "text": "is"
+    },
+    {
+     "start": 9.2,
+     "end": 9.84,
+     "text": "manipulating"
+    },
+    {
+     "start": 9.92,
+     "end": 10.48,
+     "text": "everyone's"
+    },
+    {
+     "start": 10.56,
+     "end": 10.72,
+     "text": "love"
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "of"
+    },
+    {
+     "start": 10.96,
+     "end": 11.947,
+     "text": "superheroes,"
+    },
+    {
+     "start": 11.973,
+     "end": 12,
+     "text": "and"
+    },
+    {
+     "start": 12.08,
+     "end": 12.32,
+     "text": "that"
+    },
+    {
+     "start": 12.48,
+     "end": 12.64,
+     "text": "need"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "for"
+    },
+    {
+     "start": 13.24,
+     "end": 13.72,
+     "text": "heroes."
+    },
+    {
+     "start": 13.76,
+     "end": 14,
+     "text": "That"
+    },
+    {
+     "start": 14.08,
+     "end": 14.16,
+     "text": "is"
+    },
+    {
+     "start": 14.24,
+     "end": 14.32,
+     "text": "the"
+    },
+    {
+     "start": 14.4,
+     "end": 15.16,
+     "text": "trick."
+    },
+    {
+     "start": 15.2,
+     "end": 15.44,
+     "text": "After"
+    },
+    {
+     "start": 15.52,
+     "end": 16.213,
+     "text": "Endgame,"
+    },
+    {
+     "start": 16.267,
+     "end": 16.32,
+     "text": "the"
+    },
+    {
+     "start": 16.44,
+     "end": 16.56,
+     "text": "world"
+    },
+    {
+     "start": 16.64,
+     "end": 16.88,
+     "text": "wants"
+    },
+    {
+     "start": 16.96,
+     "end": 17.04,
+     "text": "a"
+    },
+    {
+     "start": 17.16,
+     "end": 17.28,
+     "text": "new"
+    },
+    {
+     "start": 17.36,
+     "end": 17.52,
+     "text": "Iron"
+    },
+    {
+     "start": 17.6,
+     "end": 18.24,
+     "text": "Man,"
+    },
+    {
+     "start": 18.32,
+     "end": 18.4,
+     "text": "and"
+    },
+    {
+     "start": 18.44,
+     "end": 18.8,
+     "text": "Beck"
+    },
+    {
+     "start": 18.88,
+     "end": 19.2,
+     "text": "simply"
+    },
+    {
+     "start": 19.28,
+     "end": 19.68,
+     "text": "auditions"
+    },
+    {
+     "start": 19.76,
+     "end": 19.84,
+     "text": "for"
+    },
+    {
+     "start": 19.88,
+     "end": 19.92,
+     "text": "the"
+    },
+    {
+     "start": 20,
+     "end": 20.72,
+     "text": "job."
+    }
+   ]
+  },
+  {
+   "start": 127.03,
+   "duration": 3.7100000000000364
+  },
+  {
+   "start": 130.74000000000004,
+   "duration": 30.19,
+   "voice": "series/spider-man-far-from-home/voice/84ad65afae8c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Look"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "at"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "who"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "he"
+    },
+    {
+     "start": 0.8,
+     "end": 1.12,
+     "text": "really"
+    },
+    {
+     "start": 1.2,
+     "end": 2,
+     "text": "is."
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "Beck"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "is"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "a"
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "former"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "Stark"
+    },
+    {
+     "start": 3.36,
+     "end": 3.84,
+     "text": "Industries"
+    },
+    {
+     "start": 3.92,
+     "end": 4.84,
+     "text": "employee,"
+    },
+    {
+     "start": 4.88,
+     "end": 4.92,
+     "text": "a"
+    },
+    {
+     "start": 4.96,
+     "end": 5.52,
+     "text": "holographic"
+    },
+    {
+     "start": 5.6,
+     "end": 6.08,
+     "text": "illusions"
+    },
+    {
+     "start": 6.16,
+     "end": 6.8,
+     "text": "specialist"
+    },
+    {
+     "start": 6.88,
+     "end": 7.2,
+     "text": "fired"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "for"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "his"
+    },
+    {
+     "start": 7.6,
+     "end": 8.16,
+     "text": "unstable"
+    },
+    {
+     "start": 8.6,
+     "end": 9.08,
+     "text": "nature."
+    },
+    {
+     "start": 9.12,
+     "end": 9.2,
+     "text": "So"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "the"
+    },
+    {
+     "start": 9.4,
+     "end": 9.76,
+     "text": "villain"
+    },
+    {
+     "start": 9.8,
+     "end": 10.08,
+     "text": "grows"
+    },
+    {
+     "start": 10.16,
+     "end": 10.24,
+     "text": "out"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "of"
+    },
+    {
+     "start": 10.56,
+     "end": 10.88,
+     "text": "Tony's"
+    },
+    {
+     "start": 11.28,
+     "end": 11.733,
+     "text": "world."
+    },
+    {
+     "start": 11.787,
+     "end": 11.84,
+     "text": "Like"
+    },
+    {
+     "start": 11.88,
+     "end": 11.92,
+     "text": "the"
+    },
+    {
+     "start": 12,
+     "end": 12.32,
+     "text": "Vulture"
+    },
+    {
+     "start": 12.4,
+     "end": 12.48,
+     "text": "in"
+    },
+    {
+     "start": 12.6,
+     "end": 13.4,
+     "text": "Homecoming,"
+    },
+    {
+     "start": 13.44,
+     "end": 13.52,
+     "text": "he"
+    },
+    {
+     "start": 13.6,
+     "end": 13.68,
+     "text": "is"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "a"
+    },
+    {
+     "start": 14,
+     "end": 14.16,
+     "text": "man"
+    },
+    {
+     "start": 14.24,
+     "end": 14.56,
+     "text": "Stark"
+    },
+    {
+     "start": 14.64,
+     "end": 14.88,
+     "text": "left"
+    },
+    {
+     "start": 15,
+     "end": 15.88,
+     "text": "behind."
+    },
+    {
+     "start": 15.92,
+     "end": 16.08,
+     "text": "Even"
+    },
+    {
+     "start": 16.16,
+     "end": 16.24,
+     "text": "the"
+    },
+    {
+     "start": 16.4,
+     "end": 16.72,
+     "text": "costume"
+    },
+    {
+     "start": 16.8,
+     "end": 16.88,
+     "text": "is"
+    },
+    {
+     "start": 16.96,
+     "end": 17.04,
+     "text": "part"
+    },
+    {
+     "start": 17.08,
+     "end": 17.12,
+     "text": "of"
+    },
+    {
+     "start": 17.2,
+     "end": 17.28,
+     "text": "the"
+    },
+    {
+     "start": 17.64,
+     "end": 18.04,
+     "text": "con."
+    },
+    {
+     "start": 18.08,
+     "end": 18.4,
+     "text": "Ryan"
+    },
+    {
+     "start": 18.48,
+     "end": 19.04,
+     "text": "Mine-erding"
+    },
+    {
+     "start": 19.16,
+     "end": 19.44,
+     "text": "designed"
+    },
+    {
+     "start": 19.52,
+     "end": 19.6,
+     "text": "it"
+    },
+    {
+     "start": 19.68,
+     "end": 19.76,
+     "text": "as"
+    },
+    {
+     "start": 19.84,
+     "end": 19.88,
+     "text": "a"
+    },
+    {
+     "start": 19.92,
+     "end": 20.16,
+     "text": "mix"
+    },
+    {
+     "start": 20.24,
+     "end": 20.32,
+     "text": "of"
+    },
+    {
+     "start": 20.4,
+     "end": 20.64,
+     "text": "Marvel"
+    },
+    {
+     "start": 20.72,
+     "end": 21.32,
+     "text": "heroes,"
+    },
+    {
+     "start": 21.36,
+     "end": 21.52,
+     "text": "such"
+    },
+    {
+     "start": 21.64,
+     "end": 21.76,
+     "text": "as"
+    },
+    {
+     "start": 21.96,
+     "end": 22.16,
+     "text": "Thor"
+    },
+    {
+     "start": 22.24,
+     "end": 22.32,
+     "text": "and"
+    },
+    {
+     "start": 22.44,
+     "end": 22.56,
+     "text": "Doctor"
+    },
+    {
+     "start": 22.72,
+     "end": 23.48,
+     "text": "Strange,"
+    },
+    {
+     "start": 23.52,
+     "end": 23.6,
+     "text": "with"
+    },
+    {
+     "start": 23.68,
+     "end": 23.76,
+     "text": "the"
+    },
+    {
+     "start": 23.88,
+     "end": 24.24,
+     "text": "fishbowl"
+    },
+    {
+     "start": 24.32,
+     "end": 24.64,
+     "text": "helmet"
+    },
+    {
+     "start": 24.8,
+     "end": 25.04,
+     "text": "straight"
+    },
+    {
+     "start": 25.12,
+     "end": 25.2,
+     "text": "from"
+    },
+    {
+     "start": 25.24,
+     "end": 25.28,
+     "text": "the"
+    },
+    {
+     "start": 25.36,
+     "end": 26.213,
+     "text": "comics."
+    },
+    {
+     "start": 26.267,
+     "end": 26.32,
+     "text": "He"
+    },
+    {
+     "start": 26.4,
+     "end": 26.64,
+     "text": "looks"
+    },
+    {
+     "start": 26.72,
+     "end": 26.8,
+     "text": "like"
+    },
+    {
+     "start": 26.84,
+     "end": 26.88,
+     "text": "an"
+    },
+    {
+     "start": 26.96,
+     "end": 27.6,
+     "text": "Avenger"
+    },
+    {
+     "start": 27.76,
+     "end": 27.92,
+     "text": "because"
+    },
+    {
+     "start": 27.96,
+     "end": 28,
+     "text": "he"
+    },
+    {
+     "start": 28.08,
+     "end": 28.24,
+     "text": "is"
+    },
+    {
+     "start": 28.4,
+     "end": 28.56,
+     "text": "selling"
+    },
+    {
+     "start": 28.68,
+     "end": 28.96,
+     "text": "himself"
+    },
+    {
+     "start": 29.04,
+     "end": 29.2,
+     "text": "as"
+    },
+    {
+     "start": 29.28,
+     "end": 29.92,
+     "text": "one."
+    }
+   ]
+  },
+  {
+   "start": 160.93000000000004,
+   "duration": 2.8899999999998727
+  },
+  {
+   "start": 163.8199999999999,
+   "duration": 24.43,
+   "voice": "series/spider-man-far-from-home/voice/ac29e31a11c7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "proof"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "that"
+    },
+    {
+     "start": 0.773,
+     "end": 0.92,
+     "text": "this"
+    },
+    {
+     "start": 0.96,
+     "end": 1.32,
+     "text": "villain"
+    },
+    {
+     "start": 1.36,
+     "end": 1.64,
+     "text": "belongs"
+    },
+    {
+     "start": 1.68,
+     "end": 1.84,
+     "text": "on"
+    },
+    {
+     "start": 1.92,
+     "end": 2.48,
+     "text": "screen"
+    },
+    {
+     "start": 2.52,
+     "end": 2.62,
+     "text": "is"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "the"
+    },
+    {
+     "start": 2.8,
+     "end": 3.28,
+     "text": "illusion"
+    },
+    {
+     "start": 3.32,
+     "end": 4.12,
+     "text": "fight."
+    },
+    {
+     "start": 4.16,
+     "end": 4.72,
+     "text": "Framestore"
+    },
+    {
+     "start": 4.76,
+     "end": 5,
+     "text": "built"
+    },
+    {
+     "start": 5.04,
+     "end": 5.4,
+     "text": "it,"
+    },
+    {
+     "start": 5.44,
+     "end": 5.56,
+     "text": "and"
+    },
+    {
+     "start": 5.6,
+     "end": 5.92,
+     "text": "Marvel"
+    },
+    {
+     "start": 5.96,
+     "end": 6.213,
+     "text": "kept"
+    },
+    {
+     "start": 6.267,
+     "end": 6.72,
+     "text": "extending"
+    },
+    {
+     "start": 6.8,
+     "end": 6.96,
+     "text": "it"
+    },
+    {
+     "start": 7.013,
+     "end": 7.24,
+     "text": "until"
+    },
+    {
+     "start": 7.28,
+     "end": 7.4,
+     "text": "it"
+    },
+    {
+     "start": 7.44,
+     "end": 7.6,
+     "text": "ran"
+    },
+    {
+     "start": 7.64,
+     "end": 7.733,
+     "text": "to"
+    },
+    {
+     "start": 7.76,
+     "end": 8.12,
+     "text": "about"
+    },
+    {
+     "start": 8.16,
+     "end": 8.36,
+     "text": "one"
+    },
+    {
+     "start": 8.4,
+     "end": 8.76,
+     "text": "hundred"
+    },
+    {
+     "start": 8.8,
+     "end": 9.2,
+     "text": "fifty"
+    },
+    {
+     "start": 9.28,
+     "end": 10.28,
+     "text": "shots."
+    },
+    {
+     "start": 10.32,
+     "end": 10.6,
+     "text": "Visual"
+    },
+    {
+     "start": 10.64,
+     "end": 10.94,
+     "text": "effects"
+    },
+    {
+     "start": 10.96,
+     "end": 11.64,
+     "text": "supervisor"
+    },
+    {
+     "start": 11.68,
+     "end": 12.08,
+     "text": "Janek"
+    },
+    {
+     "start": 12.12,
+     "end": 12.52,
+     "text": "Sirs"
+    },
+    {
+     "start": 12.56,
+     "end": 12.933,
+     "text": "compared"
+    },
+    {
+     "start": 12.96,
+     "end": 13.08,
+     "text": "it"
+    },
+    {
+     "start": 13.12,
+     "end": 13.18,
+     "text": "to"
+    },
+    {
+     "start": 13.2,
+     "end": 13.28,
+     "text": "an"
+    },
+    {
+     "start": 13.44,
+     "end": 13.96,
+     "text": "elaborate"
+    },
+    {
+     "start": 14,
+     "end": 14.4,
+     "text": "Broadway"
+    },
+    {
+     "start": 14.48,
+     "end": 15.04,
+     "text": "production"
+    },
+    {
+     "start": 15.067,
+     "end": 15.16,
+     "text": "with"
+    },
+    {
+     "start": 15.2,
+     "end": 15.4,
+     "text": "an"
+    },
+    {
+     "start": 15.44,
+     "end": 16.04,
+     "text": "unlimited"
+    },
+    {
+     "start": 16.08,
+     "end": 17,
+     "text": "budget."
+    },
+    {
+     "start": 17.04,
+     "end": 17.28,
+     "text": "Among"
+    },
+    {
+     "start": 17.32,
+     "end": 17.52,
+     "text": "the"
+    },
+    {
+     "start": 17.547,
+     "end": 18.2,
+     "text": "influences"
+    },
+    {
+     "start": 18.24,
+     "end": 18.36,
+     "text": "were"
+    },
+    {
+     "start": 18.4,
+     "end": 18.44,
+     "text": "the"
+    },
+    {
+     "start": 18.48,
+     "end": 18.84,
+     "text": "Looney"
+    },
+    {
+     "start": 18.86,
+     "end": 19.16,
+     "text": "Tunes"
+    },
+    {
+     "start": 19.2,
+     "end": 19.493,
+     "text": "short"
+    },
+    {
+     "start": 19.547,
+     "end": 19.64,
+     "text": "Duck"
+    },
+    {
+     "start": 19.68,
+     "end": 20.213,
+     "text": "Amuck,"
+    },
+    {
+     "start": 20.24,
+     "end": 20.28,
+     "text": "A"
+    },
+    {
+     "start": 20.32,
+     "end": 20.72,
+     "text": "Nightmare"
+    },
+    {
+     "start": 20.76,
+     "end": 20.84,
+     "text": "on"
+    },
+    {
+     "start": 20.88,
+     "end": 21.12,
+     "text": "Elm"
+    },
+    {
+     "start": 21.2,
+     "end": 21.8,
+     "text": "Street,"
+    },
+    {
+     "start": 21.84,
+     "end": 21.96,
+     "text": "and"
+    },
+    {
+     "start": 22,
+     "end": 22.04,
+     "text": "the"
+    },
+    {
+     "start": 22.08,
+     "end": 22.32,
+     "text": "Pink"
+    },
+    {
+     "start": 22.4,
+     "end": 22.86,
+     "text": "Elephants"
+    },
+    {
+     "start": 22.88,
+     "end": 23.04,
+     "text": "scene"
+    },
+    {
+     "start": 23.12,
+     "end": 23.24,
+     "text": "in"
+    },
+    {
+     "start": 23.28,
+     "end": 24.16,
+     "text": "Dumbo."
+    }
+   ]
+  },
+  {
+   "start": 188.24999999999991,
+   "duration": 18.270000000000003,
+   "voice": "series/spider-man-far-from-home/voice/c53d0c6cdf56.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "For"
+    },
+    {
+     "start": 0.24,
+     "end": 0.72,
+     "text": "me,"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "this"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "is"
+    },
+    {
+     "start": 1.16,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.4,
+     "end": 1.52,
+     "text": "best"
+    },
+    {
+     "start": 1.76,
+     "end": 2,
+     "text": "sequence"
+    },
+    {
+     "start": 2.04,
+     "end": 2.08,
+     "text": "in"
+    },
+    {
+     "start": 2.12,
+     "end": 2.16,
+     "text": "the"
+    },
+    {
+     "start": 2.24,
+     "end": 2.96,
+     "text": "film."
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "A"
+    },
+    {
+     "start": 3.2,
+     "end": 3.68,
+     "text": "Spider-Man"
+    },
+    {
+     "start": 3.88,
+     "end": 4.08,
+     "text": "movie"
+    },
+    {
+     "start": 4.16,
+     "end": 4.48,
+     "text": "suddenly"
+    },
+    {
+     "start": 4.6,
+     "end": 4.72,
+     "text": "gets"
+    },
+    {
+     "start": 4.76,
+     "end": 4.8,
+     "text": "to"
+    },
+    {
+     "start": 4.92,
+     "end": 5.04,
+     "text": "be"
+    },
+    {
+     "start": 5.12,
+     "end": 5.6,
+     "text": "scary"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "and"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "silly"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "at"
+    },
+    {
+     "start": 6.44,
+     "end": 6.48,
+     "text": "the"
+    },
+    {
+     "start": 6.56,
+     "end": 6.8,
+     "text": "same"
+    },
+    {
+     "start": 7.24,
+     "end": 7.72,
+     "text": "time."
+    },
+    {
+     "start": 7.76,
+     "end": 8,
+     "text": "Sirs"
+    },
+    {
+     "start": 8.08,
+     "end": 8.32,
+     "text": "called"
+    },
+    {
+     "start": 8.453,
+     "end": 8.96,
+     "text": "Mysterio"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "a"
+    },
+    {
+     "start": 9.2,
+     "end": 9.92,
+     "text": "larger-than-life"
+    },
+    {
+     "start": 10,
+     "end": 10.32,
+     "text": "showman"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "at"
+    },
+    {
+     "start": 10.56,
+     "end": 11.16,
+     "text": "heart,"
+    },
+    {
+     "start": 11.2,
+     "end": 11.36,
+     "text": "and"
+    },
+    {
+     "start": 11.44,
+     "end": 11.76,
+     "text": "almost"
+    },
+    {
+     "start": 11.92,
+     "end": 11.96,
+     "text": "a"
+    },
+    {
+     "start": 12,
+     "end": 12.56,
+     "text": "superhero"
+    },
+    {
+     "start": 12.72,
+     "end": 12.88,
+     "text": "version"
+    },
+    {
+     "start": 12.96,
+     "end": 13.04,
+     "text": "of"
+    },
+    {
+     "start": 13.08,
+     "end": 14.213,
+     "text": "Liberace."
+    },
+    {
+     "start": 14.267,
+     "end": 14.32,
+     "text": "In"
+    },
+    {
+     "start": 14.4,
+     "end": 14.48,
+     "text": "this"
+    },
+    {
+     "start": 14.56,
+     "end": 15.08,
+     "text": "scene,"
+    },
+    {
+     "start": 15.12,
+     "end": 15.2,
+     "text": "you"
+    },
+    {
+     "start": 15.32,
+     "end": 15.44,
+     "text": "watch"
+    },
+    {
+     "start": 15.52,
+     "end": 15.6,
+     "text": "the"
+    },
+    {
+     "start": 15.72,
+     "end": 16.08,
+     "text": "showman"
+    },
+    {
+     "start": 16.16,
+     "end": 16.32,
+     "text": "run"
+    },
+    {
+     "start": 16.4,
+     "end": 16.64,
+     "text": "his"
+    },
+    {
+     "start": 16.72,
+     "end": 16.96,
+     "text": "own"
+    },
+    {
+     "start": 17.04,
+     "end": 18,
+     "text": "stage."
+    }
+   ]
+  },
+  {
+   "start": 206.51999999999992,
+   "duration": 9.95,
+   "voice": "series/spider-man-far-from-home/voice/7e0444b6fdf7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "a"
+    },
+    {
+     "start": 0.36,
+     "end": 0.64,
+     "text": "villain"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "who"
+    },
+    {
+     "start": 1,
+     "end": 1.12,
+     "text": "wins"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.36,
+     "end": 1.84,
+     "text": "argument"
+    },
+    {
+     "start": 2.04,
+     "end": 2.24,
+     "text": "before"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "he"
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "loses"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "the"
+    },
+    {
+     "start": 3.08,
+     "end": 3.28,
+     "text": "fight"
+    },
+    {
+     "start": 3.4,
+     "end": 3.52,
+     "text": "is"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "your"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "kind"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "of"
+    },
+    {
+     "start": 4.12,
+     "end": 4.84,
+     "text": "villain,"
+    },
+    {
+     "start": 4.88,
+     "end": 5.44,
+     "text": "subscribe"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "and"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "hit"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "the"
+    },
+    {
+     "start": 6.32,
+     "end": 6.76,
+     "text": "bell."
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "The"
+    },
+    {
+     "start": 7,
+     "end": 7.12,
+     "text": "road"
+    },
+    {
+     "start": 7.16,
+     "end": 7.2,
+     "text": "to"
+    },
+    {
+     "start": 7.28,
+     "end": 7.76,
+     "text": "Doomsday"
+    },
+    {
+     "start": 7.84,
+     "end": 8.08,
+     "text": "has"
+    },
+    {
+     "start": 8.16,
+     "end": 8.32,
+     "text": "more"
+    },
+    {
+     "start": 8.4,
+     "end": 8.64,
+     "text": "liars"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "on"
+    },
+    {
+     "start": 8.88,
+     "end": 9.68,
+     "text": "it."
+    }
+   ]
+  },
+  {
+   "start": 216.4699999999999,
+   "duration": 20.19,
+   "voice": "series/spider-man-far-from-home/voice/5fd0709df6eb.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Now"
+    },
+    {
+     "start": 0.32,
+     "end": 0.36,
+     "text": "the"
+    },
+    {
+     "start": 0.4,
+     "end": 0.88,
+     "text": "rom-com"
+    },
+    {
+     "start": 0.92,
+     "end": 1.64,
+     "text": "part,"
+    },
+    {
+     "start": 1.68,
+     "end": 1.893,
+     "text": "because"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "it"
+    },
+    {
+     "start": 2.08,
+     "end": 2.208,
+     "text": "is"
+    },
+    {
+     "start": 2.224,
+     "end": 2.44,
+     "text": "not"
+    },
+    {
+     "start": 2.48,
+     "end": 3.413,
+     "text": "filler."
+    },
+    {
+     "start": 3.467,
+     "end": 3.6,
+     "text": "The"
+    },
+    {
+     "start": 3.627,
+     "end": 3.76,
+     "text": "film"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "shot"
+    },
+    {
+     "start": 4.16,
+     "end": 4.32,
+     "text": "in"
+    },
+    {
+     "start": 4.36,
+     "end": 4.92,
+     "text": "Venice,"
+    },
+    {
+     "start": 4.96,
+     "end": 5.48,
+     "text": "Prague,"
+    },
+    {
+     "start": 5.52,
+     "end": 6.133,
+     "text": "Liberets,"
+    },
+    {
+     "start": 6.16,
+     "end": 6.6,
+     "text": "London"
+    },
+    {
+     "start": 6.64,
+     "end": 6.82,
+     "text": "and"
+    },
+    {
+     "start": 6.84,
+     "end": 7.04,
+     "text": "New"
+    },
+    {
+     "start": 7.067,
+     "end": 7.72,
+     "text": "York,"
+    },
+    {
+     "start": 7.76,
+     "end": 7.92,
+     "text": "under"
+    },
+    {
+     "start": 7.96,
+     "end": 8,
+     "text": "the"
+    },
+    {
+     "start": 8.08,
+     "end": 8.427,
+     "text": "working"
+    },
+    {
+     "start": 8.453,
+     "end": 8.96,
+     "text": "title"
+    },
+    {
+     "start": 9,
+     "end": 9.2,
+     "text": "Fall"
+    },
+    {
+     "start": 9.28,
+     "end": 9.4,
+     "text": "of"
+    },
+    {
+     "start": 9.44,
+     "end": 10.427,
+     "text": "George."
+    },
+    {
+     "start": 10.453,
+     "end": 10.72,
+     "text": "Marvel"
+    },
+    {
+     "start": 10.8,
+     "end": 11.04,
+     "text": "even"
+    },
+    {
+     "start": 11.08,
+     "end": 11.48,
+     "text": "revealed"
+    },
+    {
+     "start": 11.52,
+     "end": 11.56,
+     "text": "the"
+    },
+    {
+     "start": 11.6,
+     "end": 11.84,
+     "text": "real"
+    },
+    {
+     "start": 11.92,
+     "end": 12.24,
+     "text": "title"
+    },
+    {
+     "start": 12.32,
+     "end": 13,
+     "text": "early."
+    },
+    {
+     "start": 13.04,
+     "end": 13.2,
+     "text": "Tom"
+    },
+    {
+     "start": 13.28,
+     "end": 13.56,
+     "text": "Holland"
+    },
+    {
+     "start": 13.6,
+     "end": 14,
+     "text": "announced"
+    },
+    {
+     "start": 14.04,
+     "end": 14.12,
+     "text": "it"
+    },
+    {
+     "start": 14.16,
+     "end": 14.3,
+     "text": "at"
+    },
+    {
+     "start": 14.36,
+     "end": 14.42,
+     "text": "the"
+    },
+    {
+     "start": 14.48,
+     "end": 14.68,
+     "text": "end"
+    },
+    {
+     "start": 14.72,
+     "end": 14.907,
+     "text": "of"
+    },
+    {
+     "start": 14.933,
+     "end": 15.147,
+     "text": "June"
+    },
+    {
+     "start": 15.173,
+     "end": 15.467,
+     "text": "twenty"
+    },
+    {
+     "start": 15.52,
+     "end": 16.28,
+     "text": "eighteen,"
+    },
+    {
+     "start": 16.32,
+     "end": 16.6,
+     "text": "because"
+    },
+    {
+     "start": 16.62,
+     "end": 16.88,
+     "text": "Kevin"
+    },
+    {
+     "start": 16.92,
+     "end": 17.36,
+     "text": "Feige"
+    },
+    {
+     "start": 17.4,
+     "end": 17.76,
+     "text": "expected"
+    },
+    {
+     "start": 17.8,
+     "end": 17.88,
+     "text": "it"
+    },
+    {
+     "start": 17.92,
+     "end": 18.08,
+     "text": "to"
+    },
+    {
+     "start": 18.12,
+     "end": 18.4,
+     "text": "leak"
+    },
+    {
+     "start": 18.48,
+     "end": 18.68,
+     "text": "once"
+    },
+    {
+     "start": 18.72,
+     "end": 19.04,
+     "text": "filming"
+    },
+    {
+     "start": 19.067,
+     "end": 19.92,
+     "text": "began."
+    }
+   ]
+  },
+  {
+   "start": 236.6599999999999,
+   "duration": 2.6200000000000045
+  },
+  {
+   "start": 239.27999999999992,
+   "duration": 19.23,
+   "voice": "series/spider-man-far-from-home/voice/7c1c29b6362f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Every"
+    },
+    {
+     "start": 0.44,
+     "end": 0.72,
+     "text": "stop"
+    },
+    {
+     "start": 0.8,
+     "end": 1,
+     "text": "gives"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "the"
+    },
+    {
+     "start": 1.16,
+     "end": 1.64,
+     "text": "romance"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "a"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "set"
+    },
+    {
+     "start": 2.12,
+     "end": 2.64,
+     "text": "piece"
+    },
+    {
+     "start": 2.72,
+     "end": 2.78,
+     "text": "and"
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "the"
+    },
+    {
+     "start": 3.12,
+     "end": 3.467,
+     "text": "con"
+    },
+    {
+     "start": 3.493,
+     "end": 3.52,
+     "text": "a"
+    },
+    {
+     "start": 3.6,
+     "end": 4.68,
+     "text": "stage."
+    },
+    {
+     "start": 4.72,
+     "end": 5.067,
+     "text": "Peter"
+    },
+    {
+     "start": 5.12,
+     "end": 5.26,
+     "text": "wants"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "a"
+    },
+    {
+     "start": 5.44,
+     "end": 5.72,
+     "text": "quiet"
+    },
+    {
+     "start": 5.76,
+     "end": 6.04,
+     "text": "moment"
+    },
+    {
+     "start": 6.08,
+     "end": 6.2,
+     "text": "with"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "Em"
+    },
+    {
+     "start": 6.4,
+     "end": 7.08,
+     "text": "Jay."
+    },
+    {
+     "start": 7.12,
+     "end": 7.52,
+     "text": "Fury"
+    },
+    {
+     "start": 7.6,
+     "end": 7.84,
+     "text": "keeps"
+    },
+    {
+     "start": 7.88,
+     "end": 8.427,
+     "text": "hijacking"
+    },
+    {
+     "start": 8.453,
+     "end": 8.62,
+     "text": "his"
+    },
+    {
+     "start": 8.64,
+     "end": 9.46,
+     "text": "vacation."
+    },
+    {
+     "start": 9.48,
+     "end": 9.56,
+     "text": "And"
+    },
+    {
+     "start": 9.6,
+     "end": 9.64,
+     "text": "the"
+    },
+    {
+     "start": 9.68,
+     "end": 10.4,
+     "text": "Elementals"
+    },
+    {
+     "start": 10.44,
+     "end": 10.68,
+     "text": "keep"
+    },
+    {
+     "start": 10.72,
+     "end": 11.08,
+     "text": "crashing"
+    },
+    {
+     "start": 11.12,
+     "end": 11.32,
+     "text": "the"
+    },
+    {
+     "start": 11.34,
+     "end": 11.96,
+     "text": "trip."
+    },
+    {
+     "start": 12,
+     "end": 12.24,
+     "text": "They"
+    },
+    {
+     "start": 12.32,
+     "end": 12.56,
+     "text": "borrow"
+    },
+    {
+     "start": 12.72,
+     "end": 12.84,
+     "text": "from"
+    },
+    {
+     "start": 12.88,
+     "end": 13.627,
+     "text": "Hydro-Man,"
+    },
+    {
+     "start": 13.653,
+     "end": 14,
+     "text": "Molten"
+    },
+    {
+     "start": 14.04,
+     "end": 14.52,
+     "text": "Man,"
+    },
+    {
+     "start": 14.56,
+     "end": 15.2,
+     "text": "Sandman"
+    },
+    {
+     "start": 15.253,
+     "end": 15.4,
+     "text": "and"
+    },
+    {
+     "start": 15.44,
+     "end": 16.36,
+     "text": "Cyclone,"
+    },
+    {
+     "start": 16.4,
+     "end": 16.84,
+     "text": "though"
+    },
+    {
+     "start": 16.88,
+     "end": 17.04,
+     "text": "the"
+    },
+    {
+     "start": 17.12,
+     "end": 17.4,
+     "text": "film"
+    },
+    {
+     "start": 17.44,
+     "end": 17.547,
+     "text": "never"
+    },
+    {
+     "start": 17.6,
+     "end": 17.72,
+     "text": "uses"
+    },
+    {
+     "start": 17.76,
+     "end": 17.98,
+     "text": "those"
+    },
+    {
+     "start": 18,
+     "end": 18.96,
+     "text": "names."
+    }
+   ]
+  },
+  {
+   "start": 258.50999999999993,
+   "duration": 14.59,
+   "voice": "series/spider-man-far-from-home/voice/60e7170f072b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "here"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "is"
+    },
+    {
+     "start": 0.76,
+     "end": 0.88,
+     "text": "my"
+    },
+    {
+     "start": 0.96,
+     "end": 1.36,
+     "text": "favourite"
+    },
+    {
+     "start": 1.84,
+     "end": 2.36,
+     "text": "choice."
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "Em"
+    },
+    {
+     "start": 2.64,
+     "end": 2.88,
+     "text": "Jay"
+    },
+    {
+     "start": 3,
+     "end": 3.12,
+     "text": "is"
+    },
+    {
+     "start": 3.24,
+     "end": 3.36,
+     "text": "not"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "just"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "the"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "love"
+    },
+    {
+     "start": 3.92,
+     "end": 4.92,
+     "text": "interest."
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "She"
+    },
+    {
+     "start": 5.24,
+     "end": 5.4,
+     "text": "finds"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "the"
+    },
+    {
+     "start": 5.72,
+     "end": 6,
+     "text": "projector"
+    },
+    {
+     "start": 6.04,
+     "end": 6.08,
+     "text": "in"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "the"
+    },
+    {
+     "start": 6.32,
+     "end": 6.64,
+     "text": "wreckage"
+    },
+    {
+     "start": 6.72,
+     "end": 6.96,
+     "text": "after"
+    },
+    {
+     "start": 7.04,
+     "end": 7.733,
+     "text": "Prague,"
+    },
+    {
+     "start": 7.787,
+     "end": 7.84,
+     "text": "and"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "she"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "and"
+    },
+    {
+     "start": 8.36,
+     "end": 8.56,
+     "text": "Peter"
+    },
+    {
+     "start": 8.68,
+     "end": 8.8,
+     "text": "work"
+    },
+    {
+     "start": 8.88,
+     "end": 9.04,
+     "text": "out"
+    },
+    {
+     "start": 9.16,
+     "end": 9.28,
+     "text": "that"
+    },
+    {
+     "start": 9.32,
+     "end": 9.52,
+     "text": "Beck"
+    },
+    {
+     "start": 9.6,
+     "end": 9.84,
+     "text": "is"
+    },
+    {
+     "start": 9.88,
+     "end": 10.24,
+     "text": "faking"
+    },
+    {
+     "start": 10.32,
+     "end": 11.32,
+     "text": "everything."
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "The"
+    },
+    {
+     "start": 11.56,
+     "end": 11.92,
+     "text": "romance"
+    },
+    {
+     "start": 12.08,
+     "end": 12.24,
+     "text": "plot"
+    },
+    {
+     "start": 12.32,
+     "end": 12.4,
+     "text": "is"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "how"
+    },
+    {
+     "start": 12.64,
+     "end": 12.72,
+     "text": "the"
+    },
+    {
+     "start": 12.8,
+     "end": 13.04,
+     "text": "con"
+    },
+    {
+     "start": 13.12,
+     "end": 13.36,
+     "text": "gets"
+    },
+    {
+     "start": 13.44,
+     "end": 14.32,
+     "text": "caught."
+    }
+   ]
+  },
+  {
+   "start": 273.0999999999999,
+   "duration": 3.7600000000002183
+  },
+  {
+   "start": 276.8600000000001,
+   "duration": 20.59,
+   "voice": "series/spider-man-far-from-home/voice/b5c649cc0040.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Holland's"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "Peter"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "keeps"
+    },
+    {
+     "start": 1.24,
+     "end": 1.36,
+     "text": "it"
+    },
+    {
+     "start": 1.44,
+     "end": 2.32,
+     "text": "light."
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "Kim"
+    },
+    {
+     "start": 2.64,
+     "end": 3.04,
+     "text": "Newman"
+    },
+    {
+     "start": 3.12,
+     "end": 3.24,
+     "text": "of"
+    },
+    {
+     "start": 3.28,
+     "end": 3.52,
+     "text": "Sight"
+    },
+    {
+     "start": 3.573,
+     "end": 3.707,
+     "text": "and"
+    },
+    {
+     "start": 3.733,
+     "end": 4.4,
+     "text": "Sound"
+    },
+    {
+     "start": 4.44,
+     "end": 4.68,
+     "text": "called"
+    },
+    {
+     "start": 4.72,
+     "end": 4.933,
+     "text": "him"
+    },
+    {
+     "start": 4.987,
+     "end": 5.16,
+     "text": "the"
+    },
+    {
+     "start": 5.2,
+     "end": 5.6,
+     "text": "nicest"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "guy"
+    },
+    {
+     "start": 6,
+     "end": 6.107,
+     "text": "in"
+    },
+    {
+     "start": 6.133,
+     "end": 6.16,
+     "text": "the"
+    },
+    {
+     "start": 6.24,
+     "end": 6.56,
+     "text": "Marvel"
+    },
+    {
+     "start": 6.6,
+     "end": 7.72,
+     "text": "Universe."
+    },
+    {
+     "start": 7.76,
+     "end": 7.92,
+     "text": "Even"
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "the"
+    },
+    {
+     "start": 8.133,
+     "end": 8.52,
+     "text": "finale"
+    },
+    {
+     "start": 8.56,
+     "end": 8.72,
+     "text": "on"
+    },
+    {
+     "start": 8.76,
+     "end": 9.04,
+     "text": "Tower"
+    },
+    {
+     "start": 9.067,
+     "end": 9.36,
+     "text": "Bridge"
+    },
+    {
+     "start": 9.44,
+     "end": 9.76,
+     "text": "needed"
+    },
+    {
+     "start": 9.8,
+     "end": 9.92,
+     "text": "more"
+    },
+    {
+     "start": 10,
+     "end": 10.2,
+     "text": "than"
+    },
+    {
+     "start": 10.24,
+     "end": 10.56,
+     "text": "three"
+    },
+    {
+     "start": 10.6,
+     "end": 10.92,
+     "text": "hundred"
+    },
+    {
+     "start": 10.96,
+     "end": 11.28,
+     "text": "effects"
+    },
+    {
+     "start": 11.36,
+     "end": 12.133,
+     "text": "shots,"
+    },
+    {
+     "start": 12.16,
+     "end": 12.24,
+     "text": "with"
+    },
+    {
+     "start": 12.28,
+     "end": 12.6,
+     "text": "about"
+    },
+    {
+     "start": 12.64,
+     "end": 12.96,
+     "text": "eighty"
+    },
+    {
+     "start": 13.04,
+     "end": 13.32,
+     "text": "percent"
+    },
+    {
+     "start": 13.36,
+     "end": 13.493,
+     "text": "of"
+    },
+    {
+     "start": 13.547,
+     "end": 13.6,
+     "text": "the"
+    },
+    {
+     "start": 13.627,
+     "end": 14,
+     "text": "bridge"
+    },
+    {
+     "start": 14.04,
+     "end": 14.28,
+     "text": "built"
+    },
+    {
+     "start": 14.32,
+     "end": 14.52,
+     "text": "in"
+    },
+    {
+     "start": 14.56,
+     "end": 14.76,
+     "text": "full"
+    },
+    {
+     "start": 14.8,
+     "end": 15.82,
+     "text": "detail."
+    },
+    {
+     "start": 15.88,
+     "end": 16.04,
+     "text": "And"
+    },
+    {
+     "start": 16.08,
+     "end": 16.32,
+     "text": "just"
+    },
+    {
+     "start": 16.36,
+     "end": 16.507,
+     "text": "when"
+    },
+    {
+     "start": 16.533,
+     "end": 16.56,
+     "text": "the"
+    },
+    {
+     "start": 16.6,
+     "end": 16.96,
+     "text": "holiday"
+    },
+    {
+     "start": 17.04,
+     "end": 17.32,
+     "text": "seems"
+    },
+    {
+     "start": 17.36,
+     "end": 17.973,
+     "text": "over,"
+    },
+    {
+     "start": 18,
+     "end": 18.24,
+     "text": "the"
+    },
+    {
+     "start": 18.293,
+     "end": 18.507,
+     "text": "film"
+    },
+    {
+     "start": 18.533,
+     "end": 18.86,
+     "text": "plays"
+    },
+    {
+     "start": 18.88,
+     "end": 19.16,
+     "text": "its"
+    },
+    {
+     "start": 19.2,
+     "end": 19.52,
+     "text": "last"
+    },
+    {
+     "start": 19.6,
+     "end": 20.32,
+     "text": "trick."
+    }
+   ]
+  },
+  {
+   "start": 297.4500000000001,
+   "duration": 22.67,
+   "voice": "series/spider-man-far-from-home/voice/f1b9924f09a3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "In"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.36,
+     "end": 0.88,
+     "text": "mid-credits"
+    },
+    {
+     "start": 1.16,
+     "end": 1.48,
+     "text": "scene,"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "Jay"
+    },
+    {
+     "start": 1.8,
+     "end": 1.92,
+     "text": "Kay"
+    },
+    {
+     "start": 2,
+     "end": 2.32,
+     "text": "Simmons"
+    },
+    {
+     "start": 2.4,
+     "end": 2.88,
+     "text": "returns"
+    },
+    {
+     "start": 2.96,
+     "end": 3.2,
+     "text": "as"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "Jay"
+    },
+    {
+     "start": 3.52,
+     "end": 3.84,
+     "text": "Jonah"
+    },
+    {
+     "start": 3.92,
+     "end": 4.92,
+     "text": "Jameson."
+    },
+    {
+     "start": 4.96,
+     "end": 5.52,
+     "text": "Wikipedia"
+    },
+    {
+     "start": 5.6,
+     "end": 5.84,
+     "text": "lists"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "it"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "as"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "the"
+    },
+    {
+     "start": 6.48,
+     "end": 6.72,
+     "text": "first"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "time"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "an"
+    },
+    {
+     "start": 7.28,
+     "end": 7.52,
+     "text": "actor"
+    },
+    {
+     "start": 7.6,
+     "end": 8.08,
+     "text": "reprised"
+    },
+    {
+     "start": 8.32,
+     "end": 8.36,
+     "text": "a"
+    },
+    {
+     "start": 8.4,
+     "end": 9.6,
+     "text": "non-Marvel-Studios"
+    },
+    {
+     "start": 9.68,
+     "end": 10.08,
+     "text": "role"
+    },
+    {
+     "start": 10.12,
+     "end": 10.16,
+     "text": "in"
+    },
+    {
+     "start": 10.32,
+     "end": 10.427,
+     "text": "a"
+    },
+    {
+     "start": 10.533,
+     "end": 10.64,
+     "text": "Marvel"
+    },
+    {
+     "start": 10.72,
+     "end": 11.2,
+     "text": "Studios"
+    },
+    {
+     "start": 11.28,
+     "end": 12.04,
+     "text": "film."
+    },
+    {
+     "start": 12.08,
+     "end": 12.32,
+     "text": "Watts"
+    },
+    {
+     "start": 12.4,
+     "end": 12.72,
+     "text": "said"
+    },
+    {
+     "start": 12.84,
+     "end": 12.96,
+     "text": "this"
+    },
+    {
+     "start": 13.16,
+     "end": 13.52,
+     "text": "Jameson"
+    },
+    {
+     "start": 13.6,
+     "end": 13.84,
+     "text": "is"
+    },
+    {
+     "start": 14,
+     "end": 14.16,
+     "text": "brand"
+    },
+    {
+     "start": 14.24,
+     "end": 14.773,
+     "text": "new,"
+    },
+    {
+     "start": 14.827,
+     "end": 14.88,
+     "text": "not"
+    },
+    {
+     "start": 14.96,
+     "end": 15.04,
+     "text": "the"
+    },
+    {
+     "start": 15.16,
+     "end": 15.28,
+     "text": "old"
+    },
+    {
+     "start": 15.36,
+     "end": 15.68,
+     "text": "Ray-mee"
+    },
+    {
+     "start": 15.76,
+     "end": 16.613,
+     "text": "version."
+    },
+    {
+     "start": 16.667,
+     "end": 16.72,
+     "text": "And"
+    },
+    {
+     "start": 16.8,
+     "end": 17.28,
+     "text": "Jameson"
+    },
+    {
+     "start": 17.56,
+     "end": 18,
+     "text": "broadcasts"
+    },
+    {
+     "start": 18.08,
+     "end": 18.4,
+     "text": "Beck's"
+    },
+    {
+     "start": 18.48,
+     "end": 18.8,
+     "text": "doctored"
+    },
+    {
+     "start": 18.92,
+     "end": 19.387,
+     "text": "footage,"
+    },
+    {
+     "start": 19.413,
+     "end": 19.44,
+     "text": "and"
+    },
+    {
+     "start": 19.52,
+     "end": 20.16,
+     "text": "exposes"
+    },
+    {
+     "start": 20.28,
+     "end": 20.56,
+     "text": "Peter's"
+    },
+    {
+     "start": 20.64,
+     "end": 21.2,
+     "text": "identity"
+    },
+    {
+     "start": 21.24,
+     "end": 21.28,
+     "text": "to"
+    },
+    {
+     "start": 21.36,
+     "end": 21.52,
+     "text": "the"
+    },
+    {
+     "start": 21.92,
+     "end": 22.4,
+     "text": "world."
+    }
+   ]
+  },
+  {
+   "start": 320.1200000000001,
+   "duration": 3.5100000000002183
+  },
+  {
+   "start": 323.63000000000034,
+   "duration": 13.469999999999999,
+   "voice": "series/spider-man-far-from-home/voice/c992b5e871fb.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "This"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "is"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "what"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "I"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "mean"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "by"
+    },
+    {
+     "start": 1.2,
+     "end": 1.52,
+     "text": "raising"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "the"
+    },
+    {
+     "start": 1.76,
+     "end": 2.68,
+     "text": "stakes."
+    },
+    {
+     "start": 2.72,
+     "end": 3.2,
+     "text": "Homecoming"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "was"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "about"
+    },
+    {
+     "start": 3.76,
+     "end": 3.8,
+     "text": "a"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "kid"
+    },
+    {
+     "start": 4.16,
+     "end": 4.4,
+     "text": "keeping"
+    },
+    {
+     "start": 4.56,
+     "end": 4.853,
+     "text": "a"
+    },
+    {
+     "start": 5.147,
+     "end": 5.48,
+     "text": "secret."
+    },
+    {
+     "start": 5.52,
+     "end": 5.92,
+     "text": "Now"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "the"
+    },
+    {
+     "start": 6.24,
+     "end": 6.4,
+     "text": "secret"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "is"
+    },
+    {
+     "start": 6.64,
+     "end": 7.227,
+     "text": "gone,"
+    },
+    {
+     "start": 7.253,
+     "end": 7.28,
+     "text": "and"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "a"
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "dead"
+    },
+    {
+     "start": 7.84,
+     "end": 8.24,
+     "text": "villain"
+    },
+    {
+     "start": 8.36,
+     "end": 8.48,
+     "text": "wins"
+    },
+    {
+     "start": 8.56,
+     "end": 8.64,
+     "text": "the"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "last"
+    },
+    {
+     "start": 9.04,
+     "end": 9.88,
+     "text": "round."
+    },
+    {
+     "start": 9.92,
+     "end": 10.16,
+     "text": "Beck"
+    },
+    {
+     "start": 10.2,
+     "end": 10.4,
+     "text": "dies"
+    },
+    {
+     "start": 10.48,
+     "end": 10.64,
+     "text": "in"
+    },
+    {
+     "start": 10.96,
+     "end": 11.307,
+     "text": "London,"
+    },
+    {
+     "start": 11.333,
+     "end": 11.36,
+     "text": "but"
+    },
+    {
+     "start": 11.44,
+     "end": 11.6,
+     "text": "his"
+    },
+    {
+     "start": 11.68,
+     "end": 12,
+     "text": "lie"
+    },
+    {
+     "start": 12.08,
+     "end": 12.32,
+     "text": "keeps"
+    },
+    {
+     "start": 12.4,
+     "end": 13.2,
+     "text": "running."
+    }
+   ]
+  },
+  {
+   "start": 337.10000000000036,
+   "duration": 21.07,
+   "voice": "series/spider-man-far-from-home/voice/ca3441886013.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Then"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "the"
+    },
+    {
+     "start": 0.44,
+     "end": 0.96,
+     "text": "post-credits"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "scene"
+    },
+    {
+     "start": 1.4,
+     "end": 1.68,
+     "text": "pulls"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "one"
+    },
+    {
+     "start": 2,
+     "end": 2.16,
+     "text": "more"
+    },
+    {
+     "start": 2.24,
+     "end": 2.96,
+     "text": "rug."
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "The"
+    },
+    {
+     "start": 3.24,
+     "end": 3.36,
+     "text": "Nick"
+    },
+    {
+     "start": 3.44,
+     "end": 3.76,
+     "text": "Fury"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "and"
+    },
+    {
+     "start": 4,
+     "end": 4.32,
+     "text": "Maria"
+    },
+    {
+     "start": 4.36,
+     "end": 4.48,
+     "text": "Hill"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "of"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "this"
+    },
+    {
+     "start": 4.88,
+     "end": 5.2,
+     "text": "film"
+    },
+    {
+     "start": 5.24,
+     "end": 5.28,
+     "text": "were"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "the"
+    },
+    {
+     "start": 5.52,
+     "end": 6.08,
+     "text": "Skrulls"
+    },
+    {
+     "start": 6.32,
+     "end": 6.8,
+     "text": "Talos"
+    },
+    {
+     "start": 6.88,
+     "end": 7.04,
+     "text": "and"
+    },
+    {
+     "start": 7.08,
+     "end": 7.96,
+     "text": "Soren."
+    },
+    {
+     "start": 8,
+     "end": 8.24,
+     "text": "Watts"
+    },
+    {
+     "start": 8.32,
+     "end": 8.48,
+     "text": "called"
+    },
+    {
+     "start": 8.56,
+     "end": 8.8,
+     "text": "it"
+    },
+    {
+     "start": 8.88,
+     "end": 9.04,
+     "text": "one"
+    },
+    {
+     "start": 9.12,
+     "end": 9.44,
+     "text": "last"
+    },
+    {
+     "start": 9.48,
+     "end": 10.12,
+     "text": "twist,"
+    },
+    {
+     "start": 10.16,
+     "end": 10.56,
+     "text": "and"
+    },
+    {
+     "start": 10.64,
+     "end": 10.8,
+     "text": "on"
+    },
+    {
+     "start": 11.24,
+     "end": 11.733,
+     "text": "theme."
+    },
+    {
+     "start": 11.787,
+     "end": 12,
+     "text": "Footage"
+    },
+    {
+     "start": 12.08,
+     "end": 12.16,
+     "text": "of"
+    },
+    {
+     "start": 12.2,
+     "end": 12.48,
+     "text": "Fury"
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "and"
+    },
+    {
+     "start": 12.72,
+     "end": 12.96,
+     "text": "Hill"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "that"
+    },
+    {
+     "start": 13.24,
+     "end": 13.36,
+     "text": "was"
+    },
+    {
+     "start": 13.4,
+     "end": 13.6,
+     "text": "meant"
+    },
+    {
+     "start": 13.64,
+     "end": 13.68,
+     "text": "for"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "the"
+    },
+    {
+     "start": 13.92,
+     "end": 14.24,
+     "text": "opening"
+    },
+    {
+     "start": 14.48,
+     "end": 14.72,
+     "text": "scene"
+    },
+    {
+     "start": 14.84,
+     "end": 14.96,
+     "text": "was"
+    },
+    {
+     "start": 15.08,
+     "end": 15.44,
+     "text": "reused"
+    },
+    {
+     "start": 15.48,
+     "end": 15.52,
+     "text": "for"
+    },
+    {
+     "start": 15.6,
+     "end": 15.68,
+     "text": "the"
+    },
+    {
+     "start": 16.12,
+     "end": 16.587,
+     "text": "reveal."
+    },
+    {
+     "start": 16.613,
+     "end": 16.8,
+     "text": "Cobie"
+    },
+    {
+     "start": 16.88,
+     "end": 17.36,
+     "text": "Smulders"
+    },
+    {
+     "start": 17.44,
+     "end": 17.64,
+     "text": "learned"
+    },
+    {
+     "start": 17.68,
+     "end": 17.92,
+     "text": "about"
+    },
+    {
+     "start": 18,
+     "end": 18.08,
+     "text": "it"
+    },
+    {
+     "start": 18.16,
+     "end": 18.24,
+     "text": "from"
+    },
+    {
+     "start": 18.32,
+     "end": 18.56,
+     "text": "Kevin"
+    },
+    {
+     "start": 18.64,
+     "end": 19.04,
+     "text": "Feige"
+    },
+    {
+     "start": 19.2,
+     "end": 19.44,
+     "text": "shortly"
+    },
+    {
+     "start": 19.52,
+     "end": 19.76,
+     "text": "before"
+    },
+    {
+     "start": 20.24,
+     "end": 20.8,
+     "text": "release."
+    }
+   ]
+  },
+  {
+   "start": 358.17000000000036,
+   "duration": 28.35,
+   "voice": "series/spider-man-far-from-home/voice/deb667469947.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.72,
+     "text": "So,"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "my"
+    },
+    {
+     "start": 1.04,
+     "end": 1.92,
+     "text": "take."
+    },
+    {
+     "start": 2,
+     "end": 2.24,
+     "text": "Nine"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "out"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "of"
+    },
+    {
+     "start": 2.8,
+     "end": 3.44,
+     "text": "ten."
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "It"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "is"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "a"
+    },
+    {
+     "start": 4,
+     "end": 4.4,
+     "text": "lovely"
+    },
+    {
+     "start": 4.56,
+     "end": 4.96,
+     "text": "Eurotrip"
+    },
+    {
+     "start": 5.2,
+     "end": 5.48,
+     "text": "movie,"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "and"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "it"
+    },
+    {
+     "start": 5.8,
+     "end": 6.08,
+     "text": "feels"
+    },
+    {
+     "start": 6.24,
+     "end": 6.8,
+     "text": "engaging"
+    },
+    {
+     "start": 6.92,
+     "end": 7.04,
+     "text": "and"
+    },
+    {
+     "start": 7.12,
+     "end": 8.12,
+     "text": "brilliant."
+    },
+    {
+     "start": 8.16,
+     "end": 8.32,
+     "text": "This"
+    },
+    {
+     "start": 8.44,
+     "end": 8.56,
+     "text": "form"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "of"
+    },
+    {
+     "start": 8.853,
+     "end": 9.28,
+     "text": "Mysterio"
+    },
+    {
+     "start": 9.48,
+     "end": 9.68,
+     "text": "works"
+    },
+    {
+     "start": 9.88,
+     "end": 10.16,
+     "text": "perfectly"
+    },
+    {
+     "start": 10.2,
+     "end": 10.24,
+     "text": "in"
+    },
+    {
+     "start": 10.28,
+     "end": 10.32,
+     "text": "the"
+    },
+    {
+     "start": 10.4,
+     "end": 10.64,
+     "text": "Marvel"
+    },
+    {
+     "start": 10.72,
+     "end": 11.48,
+     "text": "universe,"
+    },
+    {
+     "start": 11.52,
+     "end": 11.6,
+     "text": "and"
+    },
+    {
+     "start": 11.68,
+     "end": 11.76,
+     "text": "he"
+    },
+    {
+     "start": 11.84,
+     "end": 12.16,
+     "text": "raises"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "the"
+    },
+    {
+     "start": 12.4,
+     "end": 12.64,
+     "text": "stakes"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "at"
+    },
+    {
+     "start": 12.84,
+     "end": 12.88,
+     "text": "the"
+    },
+    {
+     "start": 12.96,
+     "end": 13.8,
+     "text": "end."
+    },
+    {
+     "start": 13.84,
+     "end": 14.08,
+     "text": "My"
+    },
+    {
+     "start": 14.16,
+     "end": 14.4,
+     "text": "one"
+    },
+    {
+     "start": 14.52,
+     "end": 14.64,
+     "text": "weak"
+    },
+    {
+     "start": 14.72,
+     "end": 15.04,
+     "text": "spot"
+    },
+    {
+     "start": 15.12,
+     "end": 15.2,
+     "text": "is"
+    },
+    {
+     "start": 15.32,
+     "end": 15.44,
+     "text": "that"
+    },
+    {
+     "start": 15.6,
+     "end": 15.76,
+     "text": "last"
+    },
+    {
+     "start": 15.84,
+     "end": 16.52,
+     "text": "twist."
+    },
+    {
+     "start": 16.56,
+     "end": 16.72,
+     "text": "It"
+    },
+    {
+     "start": 16.92,
+     "end": 17.12,
+     "text": "changes"
+    },
+    {
+     "start": 17.2,
+     "end": 17.28,
+     "text": "the"
+    },
+    {
+     "start": 17.36,
+     "end": 17.6,
+     "text": "whole"
+    },
+    {
+     "start": 17.72,
+     "end": 17.84,
+     "text": "Nick"
+    },
+    {
+     "start": 17.88,
+     "end": 18.16,
+     "text": "Fury"
+    },
+    {
+     "start": 18.56,
+     "end": 19.013,
+     "text": "thing."
+    },
+    {
+     "start": 19.067,
+     "end": 19.12,
+     "text": "The"
+    },
+    {
+     "start": 19.16,
+     "end": 19.44,
+     "text": "Fury"
+    },
+    {
+     "start": 19.52,
+     "end": 19.6,
+     "text": "we"
+    },
+    {
+     "start": 19.68,
+     "end": 19.92,
+     "text": "followed"
+    },
+    {
+     "start": 20,
+     "end": 20.16,
+     "text": "through"
+    },
+    {
+     "start": 20.24,
+     "end": 20.32,
+     "text": "this"
+    },
+    {
+     "start": 20.4,
+     "end": 20.72,
+     "text": "film"
+    },
+    {
+     "start": 20.8,
+     "end": 21.04,
+     "text": "was"
+    },
+    {
+     "start": 21.16,
+     "end": 21.28,
+     "text": "not"
+    },
+    {
+     "start": 21.36,
+     "end": 21.68,
+     "text": "really"
+    },
+    {
+     "start": 21.72,
+     "end": 22.507,
+     "text": "Fury,"
+    },
+    {
+     "start": 22.533,
+     "end": 22.56,
+     "text": "and"
+    },
+    {
+     "start": 22.64,
+     "end": 22.72,
+     "text": "if"
+    },
+    {
+     "start": 22.8,
+     "end": 22.88,
+     "text": "you"
+    },
+    {
+     "start": 22.96,
+     "end": 23.12,
+     "text": "watched"
+    },
+    {
+     "start": 23.2,
+     "end": 23.44,
+     "text": "Secret"
+    },
+    {
+     "start": 23.52,
+     "end": 24.28,
+     "text": "Invasion,"
+    },
+    {
+     "start": 24.32,
+     "end": 24.36,
+     "text": "you"
+    },
+    {
+     "start": 24.4,
+     "end": 24.56,
+     "text": "will"
+    },
+    {
+     "start": 24.64,
+     "end": 24.88,
+     "text": "see"
+    },
+    {
+     "start": 25,
+     "end": 25.12,
+     "text": "why"
+    },
+    {
+     "start": 25.2,
+     "end": 25.28,
+     "text": "that"
+    },
+    {
+     "start": 25.36,
+     "end": 26.4,
+     "text": "matters."
+    },
+    {
+     "start": 26.48,
+     "end": 27.08,
+     "text": "Still,"
+    },
+    {
+     "start": 27.12,
+     "end": 27.16,
+     "text": "a"
+    },
+    {
+     "start": 27.2,
+     "end": 28.08,
+     "text": "nine."
+    }
+   ]
+  },
+  {
+   "start": 386.5200000000004,
+   "duration": 31.23,
+   "voice": "series/spider-man-far-from-home/voice/b38aae93eceb.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Then"
+    },
+    {
+     "start": 0.44,
+     "end": 0.56,
+     "text": "came"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "a"
+    },
+    {
+     "start": 0.88,
+     "end": 1.36,
+     "text": "real-world"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "plot"
+    },
+    {
+     "start": 1.72,
+     "end": 2.6,
+     "text": "twist."
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "In"
+    },
+    {
+     "start": 2.8,
+     "end": 3.12,
+     "text": "August"
+    },
+    {
+     "start": 3.24,
+     "end": 3.36,
+     "text": "twenty"
+    },
+    {
+     "start": 3.44,
+     "end": 4.2,
+     "text": "nineteen,"
+    },
+    {
+     "start": 4.24,
+     "end": 4.64,
+     "text": "Deadline"
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "reported"
+    },
+    {
+     "start": 5.2,
+     "end": 5.36,
+     "text": "that"
+    },
+    {
+     "start": 5.56,
+     "end": 5.76,
+     "text": "Disney"
+    },
+    {
+     "start": 5.84,
+     "end": 6.16,
+     "text": "asked"
+    },
+    {
+     "start": 6.36,
+     "end": 6.56,
+     "text": "Sony"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "for"
+    },
+    {
+     "start": 6.88,
+     "end": 6.907,
+     "text": "a"
+    },
+    {
+     "start": 6.933,
+     "end": 7.6,
+     "text": "fifty-fifty"
+    },
+    {
+     "start": 7.68,
+     "end": 8.4,
+     "text": "co-financing"
+    },
+    {
+     "start": 8.48,
+     "end": 8.72,
+     "text": "deal"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "on"
+    },
+    {
+     "start": 8.96,
+     "end": 9.28,
+     "text": "future"
+    },
+    {
+     "start": 9.76,
+     "end": 10.28,
+     "text": "films."
+    },
+    {
+     "start": 10.32,
+     "end": 10.64,
+     "text": "Sony"
+    },
+    {
+     "start": 10.72,
+     "end": 10.96,
+     "text": "offered"
+    },
+    {
+     "start": 11.04,
+     "end": 11.12,
+     "text": "the"
+    },
+    {
+     "start": 11.2,
+     "end": 11.36,
+     "text": "old"
+    },
+    {
+     "start": 11.44,
+     "end": 11.973,
+     "text": "terms,"
+    },
+    {
+     "start": 12.027,
+     "end": 12.08,
+     "text": "and"
+    },
+    {
+     "start": 12.16,
+     "end": 12.48,
+     "text": "Disney"
+    },
+    {
+     "start": 12.64,
+     "end": 13.04,
+     "text": "reportedly"
+    },
+    {
+     "start": 13.12,
+     "end": 14.28,
+     "text": "refused."
+    },
+    {
+     "start": 14.32,
+     "end": 14.56,
+     "text": "Sony"
+    },
+    {
+     "start": 14.64,
+     "end": 14.8,
+     "text": "said"
+    },
+    {
+     "start": 14.84,
+     "end": 14.88,
+     "text": "the"
+    },
+    {
+     "start": 15.12,
+     "end": 15.36,
+     "text": "reports"
+    },
+    {
+     "start": 15.44,
+     "end": 16.24,
+     "text": "mischaracterized"
+    },
+    {
+     "start": 16.32,
+     "end": 16.4,
+     "text": "the"
+    },
+    {
+     "start": 16.56,
+     "end": 17.48,
+     "text": "talks."
+    },
+    {
+     "start": 17.52,
+     "end": 17.6,
+     "text": "For"
+    },
+    {
+     "start": 17.68,
+     "end": 17.92,
+     "text": "about"
+    },
+    {
+     "start": 18,
+     "end": 18.24,
+     "text": "five"
+    },
+    {
+     "start": 18.32,
+     "end": 18.853,
+     "text": "weeks,"
+    },
+    {
+     "start": 18.907,
+     "end": 18.96,
+     "text": "it"
+    },
+    {
+     "start": 19.04,
+     "end": 19.2,
+     "text": "looked"
+    },
+    {
+     "start": 19.28,
+     "end": 19.44,
+     "text": "like"
+    },
+    {
+     "start": 19.52,
+     "end": 20,
+     "text": "Spider-Man"
+    },
+    {
+     "start": 20.08,
+     "end": 20.32,
+     "text": "was"
+    },
+    {
+     "start": 20.36,
+     "end": 20.64,
+     "text": "leaving"
+    },
+    {
+     "start": 20.68,
+     "end": 20.72,
+     "text": "the"
+    },
+    {
+     "start": 20.8,
+     "end": 21.04,
+     "text": "Marvel"
+    },
+    {
+     "start": 21.12,
+     "end": 22.2,
+     "text": "universe."
+    },
+    {
+     "start": 22.24,
+     "end": 22.32,
+     "text": "On"
+    },
+    {
+     "start": 22.36,
+     "end": 22.4,
+     "text": "the"
+    },
+    {
+     "start": 22.48,
+     "end": 23.04,
+     "text": "twenty-seventh"
+    },
+    {
+     "start": 23.08,
+     "end": 23.12,
+     "text": "of"
+    },
+    {
+     "start": 23.2,
+     "end": 23.96,
+     "text": "September,"
+    },
+    {
+     "start": 24,
+     "end": 24.08,
+     "text": "the"
+    },
+    {
+     "start": 24.16,
+     "end": 24.56,
+     "text": "studios"
+    },
+    {
+     "start": 24.64,
+     "end": 24.96,
+     "text": "agreed"
+    },
+    {
+     "start": 25.04,
+     "end": 25.12,
+     "text": "a"
+    },
+    {
+     "start": 25.2,
+     "end": 25.36,
+     "text": "new"
+    },
+    {
+     "start": 25.44,
+     "end": 25.973,
+     "text": "deal,"
+    },
+    {
+     "start": 26.027,
+     "end": 26.08,
+     "text": "and"
+    },
+    {
+     "start": 26.16,
+     "end": 26.4,
+     "text": "Kevin"
+    },
+    {
+     "start": 26.44,
+     "end": 26.72,
+     "text": "Feige"
+    },
+    {
+     "start": 26.8,
+     "end": 26.96,
+     "text": "said"
+    },
+    {
+     "start": 27.04,
+     "end": 27.12,
+     "text": "he"
+    },
+    {
+     "start": 27.2,
+     "end": 27.44,
+     "text": "was"
+    },
+    {
+     "start": 27.52,
+     "end": 27.92,
+     "text": "thrilled"
+    },
+    {
+     "start": 28,
+     "end": 28.08,
+     "text": "that"
+    },
+    {
+     "start": 28.24,
+     "end": 28.64,
+     "text": "Spidey's"
+    },
+    {
+     "start": 28.72,
+     "end": 28.96,
+     "text": "journey"
+    },
+    {
+     "start": 29,
+     "end": 29.04,
+     "text": "in"
+    },
+    {
+     "start": 29.08,
+     "end": 29.12,
+     "text": "the"
+    },
+    {
+     "start": 29.28,
+     "end": 29.68,
+     "text": "MCU"
+    },
+    {
+     "start": 29.76,
+     "end": 29.92,
+     "text": "will"
+    },
+    {
+     "start": 30.4,
+     "end": 30.96,
+     "text": "continue."
+    }
+   ]
+  },
+  {
+   "start": 417.7500000000004,
+   "duration": 25.470000000000002,
+   "voice": "series/spider-man-far-from-home/voice/fd654825918b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Sony"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "had"
+    },
+    {
+     "start": 0.76,
+     "end": 0.88,
+     "text": "good"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "reason"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "to"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "fight"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "for"
+    },
+    {
+     "start": 1.88,
+     "end": 2.56,
+     "text": "him."
+    },
+    {
+     "start": 2.64,
+     "end": 2.88,
+     "text": "Box"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "Office"
+    },
+    {
+     "start": 3.28,
+     "end": 3.68,
+     "text": "Mojo"
+    },
+    {
+     "start": 3.88,
+     "end": 4.08,
+     "text": "lists"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "a"
+    },
+    {
+     "start": 4.32,
+     "end": 4.72,
+     "text": "domestic"
+    },
+    {
+     "start": 4.8,
+     "end": 5.2,
+     "text": "opening"
+    },
+    {
+     "start": 5.28,
+     "end": 5.44,
+     "text": "of"
+    },
+    {
+     "start": 5.52,
+     "end": 6.08,
+     "text": "ninety-two"
+    },
+    {
+     "start": 6.16,
+     "end": 6.48,
+     "text": "point"
+    },
+    {
+     "start": 6.6,
+     "end": 6.72,
+     "text": "six"
+    },
+    {
+     "start": 6.88,
+     "end": 7.2,
+     "text": "million"
+    },
+    {
+     "start": 7.32,
+     "end": 8.04,
+     "text": "dollars,"
+    },
+    {
+     "start": 8.08,
+     "end": 8.12,
+     "text": "on"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "a"
+    },
+    {
+     "start": 8.4,
+     "end": 8.56,
+     "text": "budget"
+    },
+    {
+     "start": 8.64,
+     "end": 8.8,
+     "text": "of"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "one"
+    },
+    {
+     "start": 9,
+     "end": 9.28,
+     "text": "hundred"
+    },
+    {
+     "start": 9.36,
+     "end": 9.68,
+     "text": "sixty"
+    },
+    {
+     "start": 9.76,
+     "end": 10.76,
+     "text": "million."
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "The"
+    },
+    {
+     "start": 10.96,
+     "end": 11.36,
+     "text": "original"
+    },
+    {
+     "start": 11.44,
+     "end": 11.84,
+     "text": "release"
+    },
+    {
+     "start": 11.92,
+     "end": 12.16,
+     "text": "reached"
+    },
+    {
+     "start": 12.24,
+     "end": 12.48,
+     "text": "about"
+    },
+    {
+     "start": 12.56,
+     "end": 12.72,
+     "text": "one"
+    },
+    {
+     "start": 12.8,
+     "end": 13.04,
+     "text": "point"
+    },
+    {
+     "start": 13.12,
+     "end": 13.28,
+     "text": "one"
+    },
+    {
+     "start": 13.44,
+     "end": 13.6,
+     "text": "three"
+    },
+    {
+     "start": 13.68,
+     "end": 14.08,
+     "text": "billion"
+    },
+    {
+     "start": 14.24,
+     "end": 15.307,
+     "text": "worldwide."
+    },
+    {
+     "start": 15.333,
+     "end": 15.36,
+     "text": "It"
+    },
+    {
+     "start": 15.44,
+     "end": 15.52,
+     "text": "was"
+    },
+    {
+     "start": 15.64,
+     "end": 15.76,
+     "text": "the"
+    },
+    {
+     "start": 15.88,
+     "end": 16,
+     "text": "first"
+    },
+    {
+     "start": 16.08,
+     "end": 16.56,
+     "text": "Spider-Man"
+    },
+    {
+     "start": 16.64,
+     "end": 16.88,
+     "text": "film"
+    },
+    {
+     "start": 16.96,
+     "end": 17.04,
+     "text": "to"
+    },
+    {
+     "start": 17.2,
+     "end": 17.36,
+     "text": "pass"
+    },
+    {
+     "start": 17.44,
+     "end": 17.6,
+     "text": "one"
+    },
+    {
+     "start": 17.68,
+     "end": 18.44,
+     "text": "billion,"
+    },
+    {
+     "start": 18.48,
+     "end": 18.56,
+     "text": "and"
+    },
+    {
+     "start": 18.64,
+     "end": 18.72,
+     "text": "in"
+    },
+    {
+     "start": 18.8,
+     "end": 19.04,
+     "text": "August"
+    },
+    {
+     "start": 19.16,
+     "end": 19.28,
+     "text": "twenty"
+    },
+    {
+     "start": 19.36,
+     "end": 20.08,
+     "text": "nineteen"
+    },
+    {
+     "start": 20.16,
+     "end": 20.32,
+     "text": "it"
+    },
+    {
+     "start": 20.48,
+     "end": 20.64,
+     "text": "passed"
+    },
+    {
+     "start": 20.8,
+     "end": 21.44,
+     "text": "Skyfall"
+    },
+    {
+     "start": 21.48,
+     "end": 21.52,
+     "text": "to"
+    },
+    {
+     "start": 21.6,
+     "end": 21.92,
+     "text": "become"
+    },
+    {
+     "start": 22,
+     "end": 22.24,
+     "text": "Sony"
+    },
+    {
+     "start": 22.32,
+     "end": 22.76,
+     "text": "Pictures'"
+    },
+    {
+     "start": 22.8,
+     "end": 23.68,
+     "text": "highest-grossing"
+    },
+    {
+     "start": 23.8,
+     "end": 23.92,
+     "text": "film"
+    },
+    {
+     "start": 24,
+     "end": 24.08,
+     "text": "at"
+    },
+    {
+     "start": 24.16,
+     "end": 24.24,
+     "text": "the"
+    },
+    {
+     "start": 24.68,
+     "end": 25.2,
+     "text": "time."
+    }
+   ]
+  },
+  {
+   "start": 443.2200000000004,
+   "duration": 18.91,
+   "voice": "series/spider-man-far-from-home/voice/f5394bcd5aa7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "In"
+    },
+    {
+     "start": 0.24,
+     "end": 0.8,
+     "text": "India,"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "it"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "opened"
+    },
+    {
+     "start": 1.32,
+     "end": 1.36,
+     "text": "on"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "the"
+    },
+    {
+     "start": 1.6,
+     "end": 1.84,
+     "text": "fourth"
+    },
+    {
+     "start": 1.88,
+     "end": 1.92,
+     "text": "of"
+    },
+    {
+     "start": 2,
+     "end": 2.84,
+     "text": "July."
+    },
+    {
+     "start": 2.88,
+     "end": 3.2,
+     "text": "Bollywood"
+    },
+    {
+     "start": 3.28,
+     "end": 3.68,
+     "text": "Hungama"
+    },
+    {
+     "start": 3.76,
+     "end": 4,
+     "text": "lists"
+    },
+    {
+     "start": 4.08,
+     "end": 4.48,
+     "text": "about"
+    },
+    {
+     "start": 4.56,
+     "end": 5.12,
+     "text": "eighty-six"
+    },
+    {
+     "start": 5.2,
+     "end": 5.52,
+     "text": "crore"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "for"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "its"
+    },
+    {
+     "start": 5.92,
+     "end": 6.32,
+     "text": "lifetime"
+    },
+    {
+     "start": 6.68,
+     "end": 7.093,
+     "text": "here."
+    },
+    {
+     "start": 7.147,
+     "end": 7.36,
+     "text": "Critics"
+    },
+    {
+     "start": 7.44,
+     "end": 7.6,
+     "text": "liked"
+    },
+    {
+     "start": 7.68,
+     "end": 7.84,
+     "text": "it"
+    },
+    {
+     "start": 8.12,
+     "end": 8.44,
+     "text": "too:"
+    },
+    {
+     "start": 8.48,
+     "end": 9.04,
+     "text": "ninety-one"
+    },
+    {
+     "start": 9.12,
+     "end": 9.44,
+     "text": "percent"
+    },
+    {
+     "start": 9.48,
+     "end": 9.52,
+     "text": "on"
+    },
+    {
+     "start": 9.6,
+     "end": 9.84,
+     "text": "Rotten"
+    },
+    {
+     "start": 9.92,
+     "end": 10.587,
+     "text": "Tomatoes,"
+    },
+    {
+     "start": 10.613,
+     "end": 10.64,
+     "text": "and"
+    },
+    {
+     "start": 10.72,
+     "end": 10.96,
+     "text": "an"
+    },
+    {
+     "start": 11.04,
+     "end": 11.12,
+     "text": "A"
+    },
+    {
+     "start": 11.2,
+     "end": 11.44,
+     "text": "grade"
+    },
+    {
+     "start": 11.52,
+     "end": 11.6,
+     "text": "from"
+    },
+    {
+     "start": 11.68,
+     "end": 12.24,
+     "text": "CinemaScore"
+    },
+    {
+     "start": 12.32,
+     "end": 13.307,
+     "text": "audiences."
+    },
+    {
+     "start": 13.333,
+     "end": 13.36,
+     "text": "The"
+    },
+    {
+     "start": 13.4,
+     "end": 13.6,
+     "text": "Rotten"
+    },
+    {
+     "start": 13.68,
+     "end": 14.08,
+     "text": "Tomatoes"
+    },
+    {
+     "start": 14.2,
+     "end": 14.72,
+     "text": "consensus"
+    },
+    {
+     "start": 14.8,
+     "end": 15.04,
+     "text": "even"
+    },
+    {
+     "start": 15.16,
+     "end": 15.28,
+     "text": "calls"
+    },
+    {
+     "start": 15.32,
+     "end": 15.36,
+     "text": "it"
+    },
+    {
+     "start": 15.52,
+     "end": 15.56,
+     "text": "a"
+    },
+    {
+     "start": 15.6,
+     "end": 15.84,
+     "text": "blend"
+    },
+    {
+     "start": 15.96,
+     "end": 16.08,
+     "text": "of"
+    },
+    {
+     "start": 16.2,
+     "end": 16.32,
+     "text": "teen"
+    },
+    {
+     "start": 16.4,
+     "end": 16.88,
+     "text": "romance"
+    },
+    {
+     "start": 16.96,
+     "end": 17.04,
+     "text": "and"
+    },
+    {
+     "start": 17.12,
+     "end": 17.6,
+     "text": "superhero"
+    },
+    {
+     "start": 17.68,
+     "end": 18.64,
+     "text": "action."
+    }
+   ]
+  },
+  {
+   "start": 462.13000000000045,
+   "duration": 21.39,
+   "voice": "series/spider-man-far-from-home/voice/70618a80c64c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.12,
+     "text": "And"
+    },
+    {
+     "start": 0.16,
+     "end": 0.347,
+     "text": "the"
+    },
+    {
+     "start": 0.373,
+     "end": 0.507,
+     "text": "new"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "deal"
+    },
+    {
+     "start": 0.96,
+     "end": 1.02,
+     "text": "is"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "why"
+    },
+    {
+     "start": 1.28,
+     "end": 1.467,
+     "text": "the"
+    },
+    {
+     "start": 1.493,
+     "end": 1.8,
+     "text": "story"
+    },
+    {
+     "start": 1.84,
+     "end": 2.04,
+     "text": "kept"
+    },
+    {
+     "start": 2.08,
+     "end": 2.96,
+     "text": "going."
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "No"
+    },
+    {
+     "start": 3.24,
+     "end": 3.32,
+     "text": "Way"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "Home"
+    },
+    {
+     "start": 3.64,
+     "end": 3.88,
+     "text": "picks"
+    },
+    {
+     "start": 3.92,
+     "end": 4.04,
+     "text": "up"
+    },
+    {
+     "start": 4.08,
+     "end": 4.36,
+     "text": "the"
+    },
+    {
+     "start": 4.4,
+     "end": 4.76,
+     "text": "exposed"
+    },
+    {
+     "start": 4.8,
+     "end": 5.8,
+     "text": "identity,"
+    },
+    {
+     "start": 5.84,
+     "end": 6.027,
+     "text": "with"
+    },
+    {
+     "start": 6.053,
+     "end": 6.4,
+     "text": "Peter"
+    },
+    {
+     "start": 6.56,
+     "end": 6.827,
+     "text": "asking"
+    },
+    {
+     "start": 6.853,
+     "end": 7.12,
+     "text": "Doctor"
+    },
+    {
+     "start": 7.2,
+     "end": 7.48,
+     "text": "Strange"
+    },
+    {
+     "start": 7.52,
+     "end": 7.627,
+     "text": "for"
+    },
+    {
+     "start": 7.653,
+     "end": 7.68,
+     "text": "a"
+    },
+    {
+     "start": 7.84,
+     "end": 8.52,
+     "text": "spell,"
+    },
+    {
+     "start": 8.56,
+     "end": 8.62,
+     "text": "and"
+    },
+    {
+     "start": 8.64,
+     "end": 8.76,
+     "text": "it"
+    },
+    {
+     "start": 8.8,
+     "end": 9.08,
+     "text": "reached"
+    },
+    {
+     "start": 9.12,
+     "end": 9.44,
+     "text": "about"
+    },
+    {
+     "start": 9.52,
+     "end": 9.68,
+     "text": "one"
+    },
+    {
+     "start": 9.76,
+     "end": 10.04,
+     "text": "point"
+    },
+    {
+     "start": 10.08,
+     "end": 10.32,
+     "text": "nine"
+    },
+    {
+     "start": 10.36,
+     "end": 10.64,
+     "text": "one"
+    },
+    {
+     "start": 10.72,
+     "end": 11.04,
+     "text": "billion"
+    },
+    {
+     "start": 11.12,
+     "end": 12.28,
+     "text": "dollars."
+    },
+    {
+     "start": 12.32,
+     "end": 12.6,
+     "text": "Brand"
+    },
+    {
+     "start": 12.64,
+     "end": 12.773,
+     "text": "New"
+    },
+    {
+     "start": 12.8,
+     "end": 12.96,
+     "text": "Day"
+    },
+    {
+     "start": 13.04,
+     "end": 13.2,
+     "text": "then"
+    },
+    {
+     "start": 13.24,
+     "end": 13.44,
+     "text": "shows"
+    },
+    {
+     "start": 13.48,
+     "end": 13.52,
+     "text": "a"
+    },
+    {
+     "start": 13.6,
+     "end": 13.88,
+     "text": "world"
+    },
+    {
+     "start": 13.92,
+     "end": 14.053,
+     "text": "that"
+    },
+    {
+     "start": 14.08,
+     "end": 14.22,
+     "text": "has"
+    },
+    {
+     "start": 14.24,
+     "end": 14.72,
+     "text": "forgotten"
+    },
+    {
+     "start": 14.8,
+     "end": 15.04,
+     "text": "Peter"
+    },
+    {
+     "start": 15.12,
+     "end": 15.8,
+     "text": "Parker,"
+    },
+    {
+     "start": 15.84,
+     "end": 16,
+     "text": "set"
+    },
+    {
+     "start": 16.08,
+     "end": 16.4,
+     "text": "before"
+    },
+    {
+     "start": 16.44,
+     "end": 17.52,
+     "text": "Doomsday."
+    },
+    {
+     "start": 17.6,
+     "end": 17.76,
+     "text": "Far"
+    },
+    {
+     "start": 17.787,
+     "end": 18.027,
+     "text": "From"
+    },
+    {
+     "start": 18.053,
+     "end": 18.48,
+     "text": "Home"
+    },
+    {
+     "start": 18.56,
+     "end": 18.608,
+     "text": "is"
+    },
+    {
+     "start": 18.624,
+     "end": 18.8,
+     "text": "where"
+    },
+    {
+     "start": 18.88,
+     "end": 19.12,
+     "text": "that"
+    },
+    {
+     "start": 19.16,
+     "end": 19.6,
+     "text": "identity"
+    },
+    {
+     "start": 19.68,
+     "end": 20,
+     "text": "story"
+    },
+    {
+     "start": 20.08,
+     "end": 21.12,
+     "text": "starts."
+    }
+   ]
+  },
+  {
+   "start": 483.52000000000044,
+   "duration": 11.709999999999999,
+   "voice": "series/spider-man-far-from-home/voice/2b151798fef1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Next"
+    },
+    {
+     "start": 0.28,
+     "end": 0.347,
+     "text": "on"
+    },
+    {
+     "start": 0.373,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.6,
+     "end": 1.147,
+     "text": "road,"
+    },
+    {
+     "start": 1.173,
+     "end": 1.2,
+     "text": "the"
+    },
+    {
+     "start": 1.28,
+     "end": 1.52,
+     "text": "Disney"
+    },
+    {
+     "start": 1.6,
+     "end": 1.84,
+     "text": "Plus"
+    },
+    {
+     "start": 1.92,
+     "end": 2.14,
+     "text": "shows"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "you"
+    },
+    {
+     "start": 2.4,
+     "end": 3.06,
+     "text": "skipped,"
+    },
+    {
+     "start": 3.08,
+     "end": 3.307,
+     "text": "from"
+    },
+    {
+     "start": 3.333,
+     "end": 4.08,
+     "text": "WandaVision"
+    },
+    {
+     "start": 4.12,
+     "end": 4.24,
+     "text": "to"
+    },
+    {
+     "start": 4.32,
+     "end": 5.32,
+     "text": "She-Hulk."
+    },
+    {
+     "start": 5.36,
+     "end": 5.547,
+     "text": "Like"
+    },
+    {
+     "start": 5.573,
+     "end": 5.76,
+     "text": "this"
+    },
+    {
+     "start": 5.88,
+     "end": 6.04,
+     "text": "one"
+    },
+    {
+     "start": 6.08,
+     "end": 6.2,
+     "text": "if"
+    },
+    {
+     "start": 6.24,
+     "end": 6.8,
+     "text": "Mysterio"
+    },
+    {
+     "start": 6.84,
+     "end": 7.072,
+     "text": "fooled"
+    },
+    {
+     "start": 7.104,
+     "end": 7.2,
+     "text": "you"
+    },
+    {
+     "start": 7.48,
+     "end": 7.88,
+     "text": "too,"
+    },
+    {
+     "start": 7.92,
+     "end": 8.053,
+     "text": "share"
+    },
+    {
+     "start": 8.08,
+     "end": 8.18,
+     "text": "it"
+    },
+    {
+     "start": 8.2,
+     "end": 8.293,
+     "text": "with"
+    },
+    {
+     "start": 8.347,
+     "end": 8.4,
+     "text": "the"
+    },
+    {
+     "start": 8.44,
+     "end": 8.68,
+     "text": "friend"
+    },
+    {
+     "start": 8.72,
+     "end": 8.88,
+     "text": "who"
+    },
+    {
+     "start": 8.96,
+     "end": 9.2,
+     "text": "still"
+    },
+    {
+     "start": 9.28,
+     "end": 9.6,
+     "text": "trusts"
+    },
+    {
+     "start": 9.68,
+     "end": 10.36,
+     "text": "Fury,"
+    },
+    {
+     "start": 10.4,
+     "end": 10.46,
+     "text": "and"
+    },
+    {
+     "start": 10.48,
+     "end": 10.512,
+     "text": "I"
+    },
+    {
+     "start": 10.528,
+     "end": 10.6,
+     "text": "will"
+    },
+    {
+     "start": 10.64,
+     "end": 10.72,
+     "text": "see"
+    },
+    {
+     "start": 10.76,
+     "end": 10.853,
+     "text": "you"
+    },
+    {
+     "start": 10.88,
+     "end": 11.44,
+     "text": "there."
+    }
+   ]
+  },
+  {
+   "start": 495.2300000000004,
+   "duration": 20
+  }
+ ],
+ "total": 515.2300000000005
+}

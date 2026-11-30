@@ -84,3 +84,15 @@ npx tsx scripts/series.ts localize SLUG [--confirm]    # add the Hindi title/des
 - `render --beats A-B` renders only those beats for a quick look at a change. It does not touch `episode.mp4`, `cues.json` or `chapters.txt`.
 - The Remotion bundle is cached in `.cache/remotion/` and reused while `src/` is unchanged (`src/bundle.ts`). `public/` is linked into it, not copied. Set `REMOTION_BUNDLE_CACHE=0` to force a new bundle.
 - Chrome renders with the GPU on Windows (`gl: 'angle'`, 8 tabs). Measured on the production machine: 14.8 fps against 5.7 fps on theatre shots, 27.4 against 14.6 on stills. `RENDER_GL=software` goes back to the software renderer (4 tabs, bit-identical frames between runs). `RENDER_CONCURRENCY` sets the number of tabs (a number or a percentage). The table is in `src/bundle.ts`.
+
+## TV-show and bonus episodes (owner decision, 25 Nov 2026)
+
+- For the Disney+ series (WandaVision, The Falcon and the Winter Soldier, Hawkeye, Moon Knight, Ms. Marvel, She-Hulk, Loki, What If…?), do not download full episodes. Use the **official trailers and teasers** (Marvel Entertainment / Disney+ uploads) as the footage source, in clips of 6 s or less, the same as film clips. They live in `D:/Movies/MCU/Trailers/<Show>/` with a `sources.json` (title, URL, channel, upload date).
+- Add **comic-book panels and covers** as b-roll for these episodes: credit writer, artist, issue and publisher in the image ledger (`public/series/SLUG/images/images.json`) and the description, used as commentary.
+- The "shows you skipped" bonus now includes She-Hulk. Its controversy section follows the politics rule: neutral, sourced, both sides, and the owner approves every line.
+
+## Interview snippets (owner decision, 25 Nov 2026)
+
+- Use **interview and press-junket footage as video-only b-roll** (audio muted, narration on top), in clips of 6 s or less: cast and crew press junkets, official featurettes, talk-show and trade (Variety, THR, Empire, IGN, Fandango) interviews. Put a snippet on the line that names or quotes that person (e.g. the Russos' quote over a Russo interview shot).
+- Never imply the muted clip is the moment the quote was said unless it is; a lower-third names the person, not the quote's source.
+- Files live in `D:/Movies/MCU/Interviews/<Film or Show>/` with a `sources.json` (title, URL, channel, upload date). Credit the channel in the description.

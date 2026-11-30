@@ -1,0 +1,46 @@
+[
+  {
+    "file": "shorts/gunn-dc-exit/stills/superman.jpg",
+    "label": "Superman (2025) theatrical poster",
+    "credit": "DC Studios / Warner Bros. Pictures (via TMDB)",
+    "sourceUrl": "https://www.themoviedb.org/movie/1061474-superman/images/posters",
+    "imageUrl": "https://image.tmdb.org/t/p/original/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+    "width": 2000,
+    "height": 3000,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-11-13T16:05:07.343Z"
+  },
+  {
+    "file": "shorts/gunn-dc-exit/stills/gunn.jpg",
+    "label": "James Gunn (portrait)",
+    "credit": "Gage Skidmore / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Gunn_by_Gage_Skidmore_3.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/James_Gunn_by_Gage_Skidmore_3.jpg",
+    "width": 1664,
+    "height": 2136,
+    "rights": "CC BY-SA 3.0",
+    "retrievedAt": "2026-11-13T16:05:23.436Z"
+  },
+  {
+    "file": "shorts/gunn-dc-exit/stills/safran.jpg",
+    "label": "Peter Safran (portrait, 2025)",
+    "credit": "Patrick Cristiano / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peter_Safran_in_2025.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Peter_Safran_in_2025.jpg",
+    "width": 577,
+    "height": 607,
+    "rights": "CC BY-SA 4.0",
+    "retrievedAt": "2026-11-13T16:05:35.858Z"
+  },
+  {
+    "file": "shorts/gunn-dc-exit/stills/gotg.jpg",
+    "label": "Guardians of the Galaxy (2014) theatrical poster",
+    "credit": "Marvel Studios (via TMDB)",
+    "sourceUrl": "https://www.themoviedb.org/movie/118340-guardians-of-the-galaxy/images/posters",
+    "imageUrl": "https://image.tmdb.org/t/p/original/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+    "width": 2000,
+    "height": 3000,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-11-13T16:05:51.819Z"
+  }
+]

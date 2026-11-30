@@ -1,0 +1,9384 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 6.5
+  },
+  {
+   "start": 6.5,
+   "duration": 17.23,
+   "voice": "series/avengers-infinity-war/voice/8ee2f5966230.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.2,
+     "text": "My"
+    },
+    {
+     "start": 0.24,
+     "end": 0.6,
+     "text": "verdict"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "is"
+    },
+    {
+     "start": 0.88,
+     "end": 1.56,
+     "text": "simple."
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "This"
+    },
+    {
+     "start": 2.02,
+     "end": 2.08,
+     "text": "is"
+    },
+    {
+     "start": 2.16,
+     "end": 2.44,
+     "text": "the"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "best"
+    },
+    {
+     "start": 2.72,
+     "end": 3.36,
+     "text": "culmination"
+    },
+    {
+     "start": 3.44,
+     "end": 3.56,
+     "text": "of"
+    },
+    {
+     "start": 3.6,
+     "end": 3.84,
+     "text": "the"
+    },
+    {
+     "start": 3.88,
+     "end": 4.08,
+     "text": "past"
+    },
+    {
+     "start": 4.16,
+     "end": 4.88,
+     "text": "movies,"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "all"
+    },
+    {
+     "start": 5.2,
+     "end": 5.68,
+     "text": "combined"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "into"
+    },
+    {
+     "start": 6.16,
+     "end": 6.32,
+     "text": "one"
+    },
+    {
+     "start": 6.56,
+     "end": 7.36,
+     "text": "action-packed"
+    },
+    {
+     "start": 7.4,
+     "end": 8.16,
+     "text": "film."
+    },
+    {
+     "start": 8.24,
+     "end": 8.64,
+     "text": "Thanos"
+    },
+    {
+     "start": 8.693,
+     "end": 8.96,
+     "text": "became"
+    },
+    {
+     "start": 9.04,
+     "end": 9.28,
+     "text": "the"
+    },
+    {
+     "start": 9.32,
+     "end": 9.68,
+     "text": "greatest"
+    },
+    {
+     "start": 9.76,
+     "end": 10.08,
+     "text": "villain"
+    },
+    {
+     "start": 10.16,
+     "end": 10.32,
+     "text": "of"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "all"
+    },
+    {
+     "start": 10.64,
+     "end": 11.36,
+     "text": "time."
+    },
+    {
+     "start": 11.44,
+     "end": 11.627,
+     "text": "Nine"
+    },
+    {
+     "start": 11.68,
+     "end": 11.92,
+     "text": "point"
+    },
+    {
+     "start": 11.947,
+     "end": 12.08,
+     "text": "five"
+    },
+    {
+     "start": 12.32,
+     "end": 12.52,
+     "text": "out"
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "of"
+    },
+    {
+     "start": 12.68,
+     "end": 12.96,
+     "text": "ten."
+    },
+    {
+     "start": 13.6,
+     "end": 14.16,
+     "text": "Avengers:"
+    },
+    {
+     "start": 14.2,
+     "end": 14.68,
+     "text": "Infinity"
+    },
+    {
+     "start": 14.72,
+     "end": 15.04,
+     "text": "War"
+    },
+    {
+     "start": 15.12,
+     "end": 15.2,
+     "text": "is"
+    },
+    {
+     "start": 15.28,
+     "end": 15.44,
+     "text": "the"
+    },
+    {
+     "start": 15.48,
+     "end": 15.84,
+     "text": "day"
+    },
+    {
+     "start": 15.88,
+     "end": 16.32,
+     "text": "Thanos"
+    },
+    {
+     "start": 16.4,
+     "end": 16.88,
+     "text": "won."
+    }
+   ]
+  },
+  {
+   "start": 23.73,
+   "duration": 12.03,
+   "voice": "series/avengers-infinity-war/voice/99c3f84e8200.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "We"
+    },
+    {
+     "start": 0.2,
+     "end": 0.32,
+     "text": "will"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "trace"
+    },
+    {
+     "start": 0.84,
+     "end": 1.04,
+     "text": "ten"
+    },
+    {
+     "start": 1.08,
+     "end": 1.28,
+     "text": "years"
+    },
+    {
+     "start": 1.36,
+     "end": 1.48,
+     "text": "of"
+    },
+    {
+     "start": 1.52,
+     "end": 2.26,
+     "text": "setup,"
+    },
+    {
+     "start": 2.28,
+     "end": 2.36,
+     "text": "and"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "the"
+    },
+    {
+     "start": 2.56,
+     "end": 2.907,
+     "text": "choice"
+    },
+    {
+     "start": 2.933,
+     "end": 3.013,
+     "text": "to"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "make"
+    },
+    {
+     "start": 3.28,
+     "end": 3.72,
+     "text": "Thanos"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "the"
+    },
+    {
+     "start": 3.92,
+     "end": 4.76,
+     "text": "lead."
+    },
+    {
+     "start": 4.8,
+     "end": 5.12,
+     "text": "Then"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "two"
+    },
+    {
+     "start": 5.52,
+     "end": 5.84,
+     "text": "giant"
+    },
+    {
+     "start": 5.867,
+     "end": 6.853,
+     "text": "productions,"
+    },
+    {
+     "start": 6.88,
+     "end": 7.28,
+     "text": "heroes"
+    },
+    {
+     "start": 7.36,
+     "end": 7.6,
+     "text": "meeting"
+    },
+    {
+     "start": 7.68,
+     "end": 7.744,
+     "text": "for"
+    },
+    {
+     "start": 7.76,
+     "end": 8,
+     "text": "the"
+    },
+    {
+     "start": 8.08,
+     "end": 8.24,
+     "text": "first"
+    },
+    {
+     "start": 8.28,
+     "end": 9,
+     "text": "time,"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "the"
+    },
+    {
+     "start": 9.2,
+     "end": 9.48,
+     "text": "choice"
+    },
+    {
+     "start": 9.52,
+     "end": 9.707,
+     "text": "on"
+    },
+    {
+     "start": 9.733,
+     "end": 10.52,
+     "text": "Vormir,"
+    },
+    {
+     "start": 10.56,
+     "end": 10.693,
+     "text": "and"
+    },
+    {
+     "start": 10.747,
+     "end": 10.92,
+     "text": "the"
+    },
+    {
+     "start": 10.96,
+     "end": 11.76,
+     "text": "snap."
+    }
+   ]
+  },
+  {
+   "start": 35.76,
+   "duration": 18.67,
+   "voice": "series/avengers-infinity-war/voice/dad9adf895fd.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Infinity"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "War"
+    },
+    {
+     "start": 0.92,
+     "end": 1.04,
+     "text": "was"
+    },
+    {
+     "start": 1.12,
+     "end": 1.2,
+     "text": "the"
+    },
+    {
+     "start": 1.28,
+     "end": 1.84,
+     "text": "nineteenth"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "film"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "in"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "the"
+    },
+    {
+     "start": 2.64,
+     "end": 2.8,
+     "text": "Marvel"
+    },
+    {
+     "start": 2.88,
+     "end": 3.36,
+     "text": "Cinematic"
+    },
+    {
+     "start": 3.44,
+     "end": 4.453,
+     "text": "Universe."
+    },
+    {
+     "start": 4.507,
+     "end": 4.56,
+     "text": "It"
+    },
+    {
+     "start": 4.68,
+     "end": 5.04,
+     "text": "followed"
+    },
+    {
+     "start": 5.16,
+     "end": 5.28,
+     "text": "both"
+    },
+    {
+     "start": 5.36,
+     "end": 5.84,
+     "text": "Avengers"
+    },
+    {
+     "start": 6.32,
+     "end": 6.84,
+     "text": "films."
+    },
+    {
+     "start": 6.88,
+     "end": 7.04,
+     "text": "At"
+    },
+    {
+     "start": 7.12,
+     "end": 7.76,
+     "text": "D23"
+    },
+    {
+     "start": 7.84,
+     "end": 8.24,
+     "text": "Expo"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "in"
+    },
+    {
+     "start": 8.56,
+     "end": 8.72,
+     "text": "twenty"
+    },
+    {
+     "start": 8.8,
+     "end": 9.64,
+     "text": "seventeen,"
+    },
+    {
+     "start": 9.68,
+     "end": 10,
+     "text": "Marvel"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "showed"
+    },
+    {
+     "start": 10.4,
+     "end": 10.507,
+     "text": "a"
+    },
+    {
+     "start": 10.613,
+     "end": 10.72,
+     "text": "clip"
+    },
+    {
+     "start": 10.92,
+     "end": 11.36,
+     "text": "highlighting"
+    },
+    {
+     "start": 11.44,
+     "end": 11.6,
+     "text": "ten"
+    },
+    {
+     "start": 11.68,
+     "end": 12,
+     "text": "years"
+    },
+    {
+     "start": 12.08,
+     "end": 12.16,
+     "text": "of"
+    },
+    {
+     "start": 12.32,
+     "end": 12.64,
+     "text": "MCU"
+    },
+    {
+     "start": 12.72,
+     "end": 13.733,
+     "text": "films."
+    },
+    {
+     "start": 13.787,
+     "end": 13.84,
+     "text": "The"
+    },
+    {
+     "start": 14.027,
+     "end": 14.4,
+     "text": "crossover"
+    },
+    {
+     "start": 14.48,
+     "end": 14.56,
+     "text": "was"
+    },
+    {
+     "start": 14.64,
+     "end": 15.04,
+     "text": "collecting"
+    },
+    {
+     "start": 15.28,
+     "end": 15.36,
+     "text": "a"
+    },
+    {
+     "start": 15.44,
+     "end": 15.6,
+     "text": "decade"
+    },
+    {
+     "start": 15.68,
+     "end": 15.84,
+     "text": "of"
+    },
+    {
+     "start": 16.16,
+     "end": 16.48,
+     "text": "characters"
+    },
+    {
+     "start": 16.6,
+     "end": 16.72,
+     "text": "and"
+    },
+    {
+     "start": 17,
+     "end": 17.28,
+     "text": "unfinished"
+    },
+    {
+     "start": 17.8,
+     "end": 18.4,
+     "text": "business."
+    }
+   ]
+  },
+  {
+   "start": 54.43,
+   "duration": 18.990000000000002,
+   "voice": "series/avengers-infinity-war/voice/9cabbe872d81.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Marvel"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "later"
+    },
+    {
+     "start": 1,
+     "end": 1.2,
+     "text": "released"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "a"
+    },
+    {
+     "start": 1.48,
+     "end": 2.08,
+     "text": "compilation"
+    },
+    {
+     "start": 2.2,
+     "end": 2.32,
+     "text": "of"
+    },
+    {
+     "start": 2.4,
+     "end": 2.64,
+     "text": "earlier"
+    },
+    {
+     "start": 2.72,
+     "end": 3.36,
+     "text": "trailers"
+    },
+    {
+     "start": 3.48,
+     "end": 3.6,
+     "text": "paired"
+    },
+    {
+     "start": 3.72,
+     "end": 3.84,
+     "text": "with"
+    },
+    {
+     "start": 3.96,
+     "end": 4.08,
+     "text": "fan"
+    },
+    {
+     "start": 4.16,
+     "end": 4.56,
+     "text": "reaction"
+    },
+    {
+     "start": 5.12,
+     "end": 5.72,
+     "text": "videos."
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "The"
+    },
+    {
+     "start": 5.92,
+     "end": 6.16,
+     "text": "first"
+    },
+    {
+     "start": 6.2,
+     "end": 6.56,
+     "text": "teaser"
+    },
+    {
+     "start": 6.68,
+     "end": 7.04,
+     "text": "debuted"
+    },
+    {
+     "start": 7.12,
+     "end": 7.28,
+     "text": "on"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "Good"
+    },
+    {
+     "start": 7.52,
+     "end": 7.76,
+     "text": "Morning"
+    },
+    {
+     "start": 8.08,
+     "end": 8.4,
+     "text": "America"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "on"
+    },
+    {
+     "start": 8.76,
+     "end": 8.96,
+     "text": "November"
+    },
+    {
+     "start": 9.04,
+     "end": 9.72,
+     "text": "twenty-ninth,"
+    },
+    {
+     "start": 9.76,
+     "end": 10,
+     "text": "twenty"
+    },
+    {
+     "start": 10.08,
+     "end": 11.32,
+     "text": "seventeen."
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "It"
+    },
+    {
+     "start": 11.52,
+     "end": 11.92,
+     "text": "reached"
+    },
+    {
+     "start": 12,
+     "end": 12.16,
+     "text": "two"
+    },
+    {
+     "start": 12.24,
+     "end": 12.56,
+     "text": "hundred"
+    },
+    {
+     "start": 12.6,
+     "end": 12.88,
+     "text": "thirty"
+    },
+    {
+     "start": 13.04,
+     "end": 13.44,
+     "text": "million"
+    },
+    {
+     "start": 13.64,
+     "end": 13.84,
+     "text": "views"
+    },
+    {
+     "start": 13.88,
+     "end": 13.92,
+     "text": "in"
+    },
+    {
+     "start": 14,
+     "end": 14.24,
+     "text": "its"
+    },
+    {
+     "start": 14.36,
+     "end": 14.48,
+     "text": "first"
+    },
+    {
+     "start": 14.56,
+     "end": 15.04,
+     "text": "twenty-four"
+    },
+    {
+     "start": 15.12,
+     "end": 15.88,
+     "text": "hours,"
+    },
+    {
+     "start": 15.92,
+     "end": 16.16,
+     "text": "then"
+    },
+    {
+     "start": 16.28,
+     "end": 16.4,
+     "text": "the"
+    },
+    {
+     "start": 16.56,
+     "end": 16.72,
+     "text": "most"
+    },
+    {
+     "start": 16.8,
+     "end": 16.88,
+     "text": "for"
+    },
+    {
+     "start": 16.92,
+     "end": 16.96,
+     "text": "a"
+    },
+    {
+     "start": 17.04,
+     "end": 17.28,
+     "text": "trailer"
+    },
+    {
+     "start": 17.36,
+     "end": 17.44,
+     "text": "in"
+    },
+    {
+     "start": 17.52,
+     "end": 17.6,
+     "text": "that"
+    },
+    {
+     "start": 17.68,
+     "end": 18.72,
+     "text": "period."
+    }
+   ]
+  },
+  {
+   "start": 73.42,
+   "duration": 22.270000000000003,
+   "voice": "series/avengers-infinity-war/voice/9ad27b2c5ae3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Marvel"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "announced"
+    },
+    {
+     "start": 0.84,
+     "end": 0.88,
+     "text": "the"
+    },
+    {
+     "start": 0.96,
+     "end": 1.36,
+     "text": "project"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "in"
+    },
+    {
+     "start": 1.76,
+     "end": 2,
+     "text": "October"
+    },
+    {
+     "start": 2.08,
+     "end": 2.32,
+     "text": "twenty"
+    },
+    {
+     "start": 2.4,
+     "end": 3.04,
+     "text": "fourteen"
+    },
+    {
+     "start": 3.12,
+     "end": 3.36,
+     "text": "as"
+    },
+    {
+     "start": 3.44,
+     "end": 4.04,
+     "text": "Avengers:"
+    },
+    {
+     "start": 4.08,
+     "end": 4.56,
+     "text": "Infinity"
+    },
+    {
+     "start": 4.64,
+     "end": 5,
+     "text": "War,"
+    },
+    {
+     "start": 5.04,
+     "end": 5.28,
+     "text": "Part"
+    },
+    {
+     "start": 5.44,
+     "end": 6.28,
+     "text": "One."
+    },
+    {
+     "start": 6.32,
+     "end": 6.72,
+     "text": "Anthony"
+    },
+    {
+     "start": 6.8,
+     "end": 6.96,
+     "text": "and"
+    },
+    {
+     "start": 7.08,
+     "end": 7.2,
+     "text": "Joe"
+    },
+    {
+     "start": 7.24,
+     "end": 7.68,
+     "text": "Russo"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "were"
+    },
+    {
+     "start": 7.92,
+     "end": 8.16,
+     "text": "hired"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "to"
+    },
+    {
+     "start": 8.52,
+     "end": 8.72,
+     "text": "direct"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "in"
+    },
+    {
+     "start": 9.04,
+     "end": 9.36,
+     "text": "April"
+    },
+    {
+     "start": 9.52,
+     "end": 9.68,
+     "text": "twenty"
+    },
+    {
+     "start": 9.76,
+     "end": 10.84,
+     "text": "fifteen."
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "One"
+    },
+    {
+     "start": 11.04,
+     "end": 11.2,
+     "text": "month"
+    },
+    {
+     "start": 11.28,
+     "end": 11.96,
+     "text": "later,"
+    },
+    {
+     "start": 12,
+     "end": 12.4,
+     "text": "Christopher"
+    },
+    {
+     "start": 12.48,
+     "end": 12.88,
+     "text": "Markus"
+    },
+    {
+     "start": 12.96,
+     "end": 13.12,
+     "text": "and"
+    },
+    {
+     "start": 13.2,
+     "end": 13.52,
+     "text": "Stephen"
+    },
+    {
+     "start": 13.64,
+     "end": 14.16,
+     "text": "McFeely"
+    },
+    {
+     "start": 14.24,
+     "end": 14.48,
+     "text": "signed"
+    },
+    {
+     "start": 14.56,
+     "end": 14.72,
+     "text": "on"
+    },
+    {
+     "start": 14.76,
+     "end": 14.8,
+     "text": "to"
+    },
+    {
+     "start": 14.88,
+     "end": 15.12,
+     "text": "write"
+    },
+    {
+     "start": 15.2,
+     "end": 15.44,
+     "text": "both"
+    },
+    {
+     "start": 15.92,
+     "end": 16.44,
+     "text": "films."
+    },
+    {
+     "start": 16.48,
+     "end": 16.8,
+     "text": "Marvel"
+    },
+    {
+     "start": 16.88,
+     "end": 17.2,
+     "text": "shortened"
+    },
+    {
+     "start": 17.28,
+     "end": 17.36,
+     "text": "the"
+    },
+    {
+     "start": 17.44,
+     "end": 17.68,
+     "text": "first"
+    },
+    {
+     "start": 17.88,
+     "end": 18.08,
+     "text": "title"
+    },
+    {
+     "start": 18.16,
+     "end": 18.4,
+     "text": "to"
+    },
+    {
+     "start": 18.48,
+     "end": 19.04,
+     "text": "Avengers:"
+    },
+    {
+     "start": 19.32,
+     "end": 19.6,
+     "text": "Infinity"
+    },
+    {
+     "start": 19.68,
+     "end": 20,
+     "text": "War"
+    },
+    {
+     "start": 20.08,
+     "end": 20.16,
+     "text": "in"
+    },
+    {
+     "start": 20.24,
+     "end": 20.56,
+     "text": "July"
+    },
+    {
+     "start": 20.64,
+     "end": 20.88,
+     "text": "twenty"
+    },
+    {
+     "start": 20.96,
+     "end": 22,
+     "text": "sixteen."
+    }
+   ]
+  },
+  {
+   "start": 95.69,
+   "duration": 14.51,
+   "voice": "series/avengers-infinity-war/voice/9db5f18fb2c5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.2,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 0.8,
+     "text": "screenplay"
+    },
+    {
+     "start": 0.84,
+     "end": 1.12,
+     "text": "drew"
+    },
+    {
+     "start": 1.147,
+     "end": 1.36,
+     "text": "from"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "Jim"
+    },
+    {
+     "start": 1.68,
+     "end": 2.24,
+     "text": "Starlin's"
+    },
+    {
+     "start": 2.32,
+     "end": 2.8,
+     "text": "Infinity"
+    },
+    {
+     "start": 2.88,
+     "end": 3.28,
+     "text": "Gauntlet"
+    },
+    {
+     "start": 3.36,
+     "end": 3.92,
+     "text": "comic"
+    },
+    {
+     "start": 4,
+     "end": 4.187,
+     "text": "and"
+    },
+    {
+     "start": 4.213,
+     "end": 4.64,
+     "text": "Jonathan"
+    },
+    {
+     "start": 4.68,
+     "end": 5.28,
+     "text": "Hickman's"
+    },
+    {
+     "start": 5.36,
+     "end": 6.64,
+     "text": "Infinity."
+    },
+    {
+     "start": 6.68,
+     "end": 7.227,
+     "text": "Anthony"
+    },
+    {
+     "start": 7.253,
+     "end": 7.6,
+     "text": "Russo"
+    },
+    {
+     "start": 7.64,
+     "end": 8.107,
+     "text": "described"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "a"
+    },
+    {
+     "start": 8.267,
+     "end": 8.68,
+     "text": "nineteen"
+    },
+    {
+     "start": 8.72,
+     "end": 9.2,
+     "text": "nineties"
+    },
+    {
+     "start": 9.28,
+     "end": 9.68,
+     "text": "heist"
+    },
+    {
+     "start": 9.76,
+     "end": 10.64,
+     "text": "influence,"
+    },
+    {
+     "start": 10.68,
+     "end": 10.8,
+     "text": "with"
+    },
+    {
+     "start": 10.88,
+     "end": 11.28,
+     "text": "Thanos"
+    },
+    {
+     "start": 11.32,
+     "end": 11.6,
+     "text": "making"
+    },
+    {
+     "start": 11.68,
+     "end": 11.76,
+     "text": "a"
+    },
+    {
+     "start": 11.8,
+     "end": 12.56,
+     "text": "smash-and-grab"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "run"
+    },
+    {
+     "start": 12.88,
+     "end": 12.96,
+     "text": "at"
+    },
+    {
+     "start": 13,
+     "end": 13.12,
+     "text": "the"
+    },
+    {
+     "start": 13.2,
+     "end": 14.24,
+     "text": "Stones."
+    }
+   ]
+  },
+  {
+   "start": 110.2,
+   "duration": 7.55,
+   "voice": "series/avengers-infinity-war/voice/169e1ede7b88.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Kevin"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "Feige"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "said"
+    },
+    {
+     "start": 1.36,
+     "end": 1.56,
+     "text": "the"
+    },
+    {
+     "start": 1.6,
+     "end": 1.84,
+     "text": "two"
+    },
+    {
+     "start": 1.88,
+     "end": 2.24,
+     "text": "films"
+    },
+    {
+     "start": 2.28,
+     "end": 2.48,
+     "text": "were"
+    },
+    {
+     "start": 2.56,
+     "end": 2.933,
+     "text": "distinct"
+    },
+    {
+     "start": 2.96,
+     "end": 3.36,
+     "text": "projects"
+    },
+    {
+     "start": 3.44,
+     "end": 3.68,
+     "text": "with"
+    },
+    {
+     "start": 3.72,
+     "end": 4,
+     "text": "shared"
+    },
+    {
+     "start": 4.08,
+     "end": 4.933,
+     "text": "elements,"
+    },
+    {
+     "start": 4.96,
+     "end": 5.253,
+     "text": "not"
+    },
+    {
+     "start": 5.307,
+     "end": 5.52,
+     "text": "one"
+    },
+    {
+     "start": 5.56,
+     "end": 5.84,
+     "text": "story"
+    },
+    {
+     "start": 5.92,
+     "end": 6.04,
+     "text": "cut"
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "in"
+    },
+    {
+     "start": 6.24,
+     "end": 7.2,
+     "text": "half."
+    }
+   ]
+  },
+  {
+   "start": 117.75,
+   "duration": 19.55,
+   "voice": "series/avengers-infinity-war/voice/69cd974c79cf.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Inside"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.72,
+     "end": 1.2,
+     "text": "film,"
+    },
+    {
+     "start": 1.28,
+     "end": 1.44,
+     "text": "each"
+    },
+    {
+     "start": 1.52,
+     "end": 1.84,
+     "text": "Stone"
+    },
+    {
+     "start": 1.92,
+     "end": 2.24,
+     "text": "carries"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "a"
+    },
+    {
+     "start": 2.6,
+     "end": 2.8,
+     "text": "different"
+    },
+    {
+     "start": 3.2,
+     "end": 3.64,
+     "text": "route."
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "The"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "Space"
+    },
+    {
+     "start": 4.16,
+     "end": 4.48,
+     "text": "Stone"
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "begins"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "in"
+    },
+    {
+     "start": 5,
+     "end": 5.04,
+     "text": "the"
+    },
+    {
+     "start": 5.12,
+     "end": 6.04,
+     "text": "Tesseract."
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "The"
+    },
+    {
+     "start": 6.24,
+     "end": 6.48,
+     "text": "Mind"
+    },
+    {
+     "start": 6.56,
+     "end": 6.88,
+     "text": "Stone"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "is"
+    },
+    {
+     "start": 7.12,
+     "end": 7.28,
+     "text": "in"
+    },
+    {
+     "start": 7.72,
+     "end": 8.187,
+     "text": "Vision."
+    },
+    {
+     "start": 8.213,
+     "end": 8.24,
+     "text": "The"
+    },
+    {
+     "start": 8.48,
+     "end": 8.72,
+     "text": "Reality"
+    },
+    {
+     "start": 8.8,
+     "end": 9.04,
+     "text": "Stone"
+    },
+    {
+     "start": 9.12,
+     "end": 9.2,
+     "text": "is"
+    },
+    {
+     "start": 9.28,
+     "end": 9.52,
+     "text": "held"
+    },
+    {
+     "start": 9.64,
+     "end": 9.76,
+     "text": "on"
+    },
+    {
+     "start": 9.88,
+     "end": 10.76,
+     "text": "Knowhere."
+    },
+    {
+     "start": 10.8,
+     "end": 11.04,
+     "text": "Doctor"
+    },
+    {
+     "start": 11.12,
+     "end": 11.52,
+     "text": "Strange"
+    },
+    {
+     "start": 11.6,
+     "end": 11.84,
+     "text": "guards"
+    },
+    {
+     "start": 11.92,
+     "end": 12,
+     "text": "the"
+    },
+    {
+     "start": 12.08,
+     "end": 12.32,
+     "text": "Time"
+    },
+    {
+     "start": 12.4,
+     "end": 13.16,
+     "text": "Stone."
+    },
+    {
+     "start": 13.2,
+     "end": 13.28,
+     "text": "The"
+    },
+    {
+     "start": 13.36,
+     "end": 13.52,
+     "text": "Soul"
+    },
+    {
+     "start": 13.6,
+     "end": 13.92,
+     "text": "Stone"
+    },
+    {
+     "start": 14,
+     "end": 14.16,
+     "text": "is"
+    },
+    {
+     "start": 14.28,
+     "end": 14.4,
+     "text": "hidden"
+    },
+    {
+     "start": 14.48,
+     "end": 14.64,
+     "text": "on"
+    },
+    {
+     "start": 14.68,
+     "end": 15.68,
+     "text": "Vormir."
+    },
+    {
+     "start": 15.76,
+     "end": 16,
+     "text": "Thanos"
+    },
+    {
+     "start": 16.08,
+     "end": 16.56,
+     "text": "already"
+    },
+    {
+     "start": 16.64,
+     "end": 16.8,
+     "text": "has"
+    },
+    {
+     "start": 16.88,
+     "end": 16.96,
+     "text": "the"
+    },
+    {
+     "start": 17.08,
+     "end": 17.2,
+     "text": "Power"
+    },
+    {
+     "start": 17.36,
+     "end": 17.6,
+     "text": "Stone"
+    },
+    {
+     "start": 17.64,
+     "end": 17.68,
+     "text": "when"
+    },
+    {
+     "start": 17.76,
+     "end": 17.84,
+     "text": "the"
+    },
+    {
+     "start": 17.92,
+     "end": 18.16,
+     "text": "story"
+    },
+    {
+     "start": 18.24,
+     "end": 19.28,
+     "text": "begins."
+    }
+   ]
+  },
+  {
+   "start": 137.3,
+   "duration": 19.150000000000002,
+   "voice": "series/avengers-infinity-war/voice/b8da174953d8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "That"
+    },
+    {
+     "start": 0.32,
+     "end": 0.8,
+     "text": "opening"
+    },
+    {
+     "start": 0.88,
+     "end": 1.2,
+     "text": "skips"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "the"
+    },
+    {
+     "start": 1.48,
+     "end": 1.84,
+     "text": "conquest"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "of"
+    },
+    {
+     "start": 2.08,
+     "end": 2.72,
+     "text": "Xandar"
+    },
+    {
+     "start": 2.84,
+     "end": 2.96,
+     "text": "and"
+    },
+    {
+     "start": 3.04,
+     "end": 3.44,
+     "text": "starts"
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "after"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "the"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "Power"
+    },
+    {
+     "start": 4.24,
+     "end": 4.48,
+     "text": "Stone"
+    },
+    {
+     "start": 4.6,
+     "end": 4.72,
+     "text": "has"
+    },
+    {
+     "start": 4.84,
+     "end": 5.68,
+     "text": "fallen."
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "Thanos"
+    },
+    {
+     "start": 6.08,
+     "end": 6.32,
+     "text": "takes"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "the"
+    },
+    {
+     "start": 6.56,
+     "end": 6.8,
+     "text": "Space"
+    },
+    {
+     "start": 6.96,
+     "end": 7.12,
+     "text": "Stone"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "from"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "the"
+    },
+    {
+     "start": 7.48,
+     "end": 8.28,
+     "text": "Tesseract,"
+    },
+    {
+     "start": 8.32,
+     "end": 8.72,
+     "text": "defeats"
+    },
+    {
+     "start": 8.76,
+     "end": 9.4,
+     "text": "Hulk,"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "kills"
+    },
+    {
+     "start": 9.76,
+     "end": 10.453,
+     "text": "Loki,"
+    },
+    {
+     "start": 10.507,
+     "end": 10.56,
+     "text": "and"
+    },
+    {
+     "start": 10.68,
+     "end": 11.12,
+     "text": "destroys"
+    },
+    {
+     "start": 11.2,
+     "end": 11.28,
+     "text": "the"
+    },
+    {
+     "start": 11.36,
+     "end": 12,
+     "text": "Asgardian"
+    },
+    {
+     "start": 12.36,
+     "end": 12.773,
+     "text": "ship."
+    },
+    {
+     "start": 12.827,
+     "end": 12.88,
+     "text": "The"
+    },
+    {
+     "start": 13.04,
+     "end": 13.2,
+     "text": "film"
+    },
+    {
+     "start": 13.28,
+     "end": 13.68,
+     "text": "opens"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "with"
+    },
+    {
+     "start": 13.92,
+     "end": 14,
+     "text": "the"
+    },
+    {
+     "start": 14.04,
+     "end": 14.4,
+     "text": "chase"
+    },
+    {
+     "start": 14.48,
+     "end": 14.88,
+     "text": "already"
+    },
+    {
+     "start": 14.96,
+     "end": 15.2,
+     "text": "under"
+    },
+    {
+     "start": 15.64,
+     "end": 16.12,
+     "text": "way."
+    },
+    {
+     "start": 16.16,
+     "end": 16.987,
+     "text": "Next,"
+    },
+    {
+     "start": 17.093,
+     "end": 17.2,
+     "text": "why"
+    },
+    {
+     "start": 17.28,
+     "end": 17.68,
+     "text": "Thanos"
+    },
+    {
+     "start": 17.76,
+     "end": 17.92,
+     "text": "is"
+    },
+    {
+     "start": 18,
+     "end": 18.08,
+     "text": "the"
+    },
+    {
+     "start": 18.44,
+     "end": 18.88,
+     "text": "lead."
+    }
+   ]
+  },
+  {
+   "start": 156.45000000000002,
+   "duration": 5
+  },
+  {
+   "start": 161.45000000000002,
+   "duration": 18.35,
+   "voice": "series/avengers-infinity-war/voice/038adf3bb337.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Kevin"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "Feige"
+    },
+    {
+     "start": 0.88,
+     "end": 1.52,
+     "text": "said"
+    },
+    {
+     "start": 1.6,
+     "end": 2,
+     "text": "Thanos"
+    },
+    {
+     "start": 2.08,
+     "end": 2.48,
+     "text": "could"
+    },
+    {
+     "start": 2.52,
+     "end": 2.773,
+     "text": "almost"
+    },
+    {
+     "start": 2.827,
+     "end": 2.933,
+     "text": "be"
+    },
+    {
+     "start": 2.987,
+     "end": 3.16,
+     "text": "called"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "the"
+    },
+    {
+     "start": 3.44,
+     "end": 3.76,
+     "text": "film's"
+    },
+    {
+     "start": 3.8,
+     "end": 4,
+     "text": "main"
+    },
+    {
+     "start": 4.08,
+     "end": 5.12,
+     "text": "character."
+    },
+    {
+     "start": 5.2,
+     "end": 5.48,
+     "text": "Stephen"
+    },
+    {
+     "start": 5.52,
+     "end": 6,
+     "text": "McFeely"
+    },
+    {
+     "start": 6.08,
+     "end": 6.32,
+     "text": "went"
+    },
+    {
+     "start": 6.36,
+     "end": 7.16,
+     "text": "further."
+    },
+    {
+     "start": 7.2,
+     "end": 7.36,
+     "text": "He"
+    },
+    {
+     "start": 7.4,
+     "end": 7.6,
+     "text": "called"
+    },
+    {
+     "start": 7.68,
+     "end": 7.88,
+     "text": "this"
+    },
+    {
+     "start": 7.92,
+     "end": 8.48,
+     "text": "Thanos's"
+    },
+    {
+     "start": 8.56,
+     "end": 8.88,
+     "text": "hero"
+    },
+    {
+     "start": 8.92,
+     "end": 9.64,
+     "text": "journey"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "and"
+    },
+    {
+     "start": 9.84,
+     "end": 10.2,
+     "text": "described"
+    },
+    {
+     "start": 10.24,
+     "end": 10.52,
+     "text": "him"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "as"
+    },
+    {
+     "start": 10.72,
+     "end": 10.853,
+     "text": "the"
+    },
+    {
+     "start": 10.867,
+     "end": 12.28,
+     "text": "protagonist."
+    },
+    {
+     "start": 12.32,
+     "end": 12.52,
+     "text": "Six"
+    },
+    {
+     "start": 12.56,
+     "end": 13.413,
+     "text": "Stones."
+    },
+    {
+     "start": 13.44,
+     "end": 13.6,
+     "text": "One"
+    },
+    {
+     "start": 13.68,
+     "end": 14.52,
+     "text": "goal."
+    },
+    {
+     "start": 14.56,
+     "end": 15.16,
+     "text": "McFeely's"
+    },
+    {
+     "start": 15.2,
+     "end": 15.52,
+     "text": "view"
+    },
+    {
+     "start": 15.56,
+     "end": 15.66,
+     "text": "is"
+    },
+    {
+     "start": 15.68,
+     "end": 15.82,
+     "text": "that"
+    },
+    {
+     "start": 15.84,
+     "end": 16.08,
+     "text": "the"
+    },
+    {
+     "start": 16.133,
+     "end": 16.4,
+     "text": "film"
+    },
+    {
+     "start": 16.44,
+     "end": 16.88,
+     "text": "follows"
+    },
+    {
+     "start": 16.96,
+     "end": 18,
+     "text": "Thanos."
+    }
+   ]
+  },
+  {
+   "start": 179.8,
+   "duration": 15.469999999999999,
+   "voice": "series/avengers-infinity-war/voice/a82459c26474.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Josh"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "Brolin"
+    },
+    {
+     "start": 0.88,
+     "end": 1.28,
+     "text": "supplied"
+    },
+    {
+     "start": 1.36,
+     "end": 1.92,
+     "text": "Thanos's"
+    },
+    {
+     "start": 2.16,
+     "end": 2.4,
+     "text": "voice"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "and"
+    },
+    {
+     "start": 2.64,
+     "end": 3.04,
+     "text": "performed"
+    },
+    {
+     "start": 3.12,
+     "end": 3.44,
+     "text": "motion"
+    },
+    {
+     "start": 3.52,
+     "end": 3.84,
+     "text": "capture"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "on"
+    },
+    {
+     "start": 4.52,
+     "end": 5.013,
+     "text": "set."
+    },
+    {
+     "start": 5.067,
+     "end": 5.52,
+     "text": "McFeely"
+    },
+    {
+     "start": 5.72,
+     "end": 5.92,
+     "text": "said"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "the"
+    },
+    {
+     "start": 6.16,
+     "end": 6.4,
+     "text": "story"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "had"
+    },
+    {
+     "start": 6.64,
+     "end": 6.8,
+     "text": "to"
+    },
+    {
+     "start": 6.92,
+     "end": 7.04,
+     "text": "show"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "that"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "the"
+    },
+    {
+     "start": 7.44,
+     "end": 7.68,
+     "text": "things"
+    },
+    {
+     "start": 7.76,
+     "end": 8,
+     "text": "most"
+    },
+    {
+     "start": 8.08,
+     "end": 8.56,
+     "text": "important"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "to"
+    },
+    {
+     "start": 8.84,
+     "end": 9.2,
+     "text": "Thanos"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "were"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "not"
+    },
+    {
+     "start": 9.6,
+     "end": 9.92,
+     "text": "only"
+    },
+    {
+     "start": 10,
+     "end": 10.4,
+     "text": "power"
+    },
+    {
+     "start": 10.44,
+     "end": 10.48,
+     "text": "or"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "an"
+    },
+    {
+     "start": 10.72,
+     "end": 11.48,
+     "text": "idea,"
+    },
+    {
+     "start": 11.52,
+     "end": 11.68,
+     "text": "but"
+    },
+    {
+     "start": 11.76,
+     "end": 12.6,
+     "text": "people."
+    },
+    {
+     "start": 12.64,
+     "end": 12.8,
+     "text": "So"
+    },
+    {
+     "start": 12.92,
+     "end": 13.36,
+     "text": "Gamora"
+    },
+    {
+     "start": 13.44,
+     "end": 13.68,
+     "text": "sits"
+    },
+    {
+     "start": 13.76,
+     "end": 14.16,
+     "text": "inside"
+    },
+    {
+     "start": 14.24,
+     "end": 14.32,
+     "text": "his"
+    },
+    {
+     "start": 14.4,
+     "end": 15.2,
+     "text": "story."
+    }
+   ]
+  },
+  {
+   "start": 195.27,
+   "duration": 11.389999999999999,
+   "voice": "series/avengers-infinity-war/voice/c7e1312c37e3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 0.64,
+     "text": "opening"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "shows"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "the"
+    },
+    {
+     "start": 1.2,
+     "end": 1.68,
+     "text": "armour"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "as"
+    },
+    {
+     "start": 2.04,
+     "end": 2.32,
+     "text": "Thanos"
+    },
+    {
+     "start": 2.56,
+     "end": 2.8,
+     "text": "attacks"
+    },
+    {
+     "start": 2.84,
+     "end": 2.88,
+     "text": "the"
+    },
+    {
+     "start": 2.96,
+     "end": 3.52,
+     "text": "Asgardian"
+    },
+    {
+     "start": 3.6,
+     "end": 4.453,
+     "text": "ship."
+    },
+    {
+     "start": 4.507,
+     "end": 4.56,
+     "text": "For"
+    },
+    {
+     "start": 4.68,
+     "end": 4.8,
+     "text": "most"
+    },
+    {
+     "start": 4.84,
+     "end": 4.88,
+     "text": "of"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "the"
+    },
+    {
+     "start": 5.12,
+     "end": 5.573,
+     "text": "film,"
+    },
+    {
+     "start": 5.627,
+     "end": 5.68,
+     "text": "he"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "does"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "not"
+    },
+    {
+     "start": 6.2,
+     "end": 6.32,
+     "text": "wear"
+    },
+    {
+     "start": 6.4,
+     "end": 7.04,
+     "text": "it."
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "That"
+    },
+    {
+     "start": 7.36,
+     "end": 7.92,
+     "text": "symbolises"
+    },
+    {
+     "start": 8.04,
+     "end": 8.16,
+     "text": "his"
+    },
+    {
+     "start": 8.2,
+     "end": 8.64,
+     "text": "growing"
+    },
+    {
+     "start": 8.88,
+     "end": 9.12,
+     "text": "power"
+    },
+    {
+     "start": 9.2,
+     "end": 9.28,
+     "text": "as"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "he"
+    },
+    {
+     "start": 9.6,
+     "end": 9.84,
+     "text": "collects"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "the"
+    },
+    {
+     "start": 10.08,
+     "end": 11.12,
+     "text": "Stones."
+    }
+   ]
+  },
+  {
+   "start": 206.66,
+   "duration": 11.629999999999999,
+   "voice": "series/avengers-infinity-war/voice/dbc06df9666e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "That"
+    },
+    {
+     "start": 0.32,
+     "end": 0.88,
+     "text": "performance"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "passed"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "through"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "a"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "large"
+    },
+    {
+     "start": 2,
+     "end": 2.4,
+     "text": "effects"
+    },
+    {
+     "start": 2.92,
+     "end": 3.48,
+     "text": "pipeline."
+    },
+    {
+     "start": 3.52,
+     "end": 4,
+     "text": "Industrial"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "Light"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "and"
+    },
+    {
+     "start": 4.76,
+     "end": 5.227,
+     "text": "Magic,"
+    },
+    {
+     "start": 5.333,
+     "end": 6.107,
+     "text": "Framestore,"
+    },
+    {
+     "start": 6.213,
+     "end": 6.32,
+     "text": "Method"
+    },
+    {
+     "start": 6.4,
+     "end": 7.24,
+     "text": "Studios,"
+    },
+    {
+     "start": 7.28,
+     "end": 7.52,
+     "text": "Weta"
+    },
+    {
+     "start": 7.6,
+     "end": 8.08,
+     "text": "Digital"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "and"
+    },
+    {
+     "start": 8.48,
+     "end": 8.96,
+     "text": "D-neg"
+    },
+    {
+     "start": 9.04,
+     "end": 9.44,
+     "text": "created"
+    },
+    {
+     "start": 9.6,
+     "end": 9.76,
+     "text": "visual"
+    },
+    {
+     "start": 9.96,
+     "end": 10.16,
+     "text": "effects"
+    },
+    {
+     "start": 10.2,
+     "end": 10.24,
+     "text": "for"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "the"
+    },
+    {
+     "start": 10.84,
+     "end": 11.36,
+     "text": "film."
+    }
+   ]
+  },
+  {
+   "start": 218.29,
+   "duration": 7.55,
+   "voice": "series/avengers-infinity-war/voice/0d2123bb84e5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.96,
+     "text": "Cinesite,"
+    },
+    {
+     "start": 1.04,
+     "end": 1.36,
+     "text": "Digital"
+    },
+    {
+     "start": 1.44,
+     "end": 2.24,
+     "text": "Domain,"
+    },
+    {
+     "start": 2.32,
+     "end": 3.12,
+     "text": "Rise,"
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "Lola"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "V"
+    },
+    {
+     "start": 3.76,
+     "end": 3.88,
+     "text": "F"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "X"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "and"
+    },
+    {
+     "start": 4.44,
+     "end": 5.12,
+     "text": "Perception"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "also"
+    },
+    {
+     "start": 5.52,
+     "end": 5.92,
+     "text": "created"
+    },
+    {
+     "start": 6.08,
+     "end": 6.24,
+     "text": "visual"
+    },
+    {
+     "start": 6.48,
+     "end": 7.2,
+     "text": "effects."
+    }
+   ]
+  },
+  {
+   "start": 225.84,
+   "duration": 14.99,
+   "voice": "series/avengers-infinity-war/voice/336d64b4a75e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Joe"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "Russo"
+    },
+    {
+     "start": 0.72,
+     "end": 1.2,
+     "text": "described"
+    },
+    {
+     "start": 1.28,
+     "end": 1.68,
+     "text": "Thor"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "as"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "the"
+    },
+    {
+     "start": 2.12,
+     "end": 2.4,
+     "text": "film's"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "driving"
+    },
+    {
+     "start": 2.96,
+     "end": 3.28,
+     "text": "hero"
+    },
+    {
+     "start": 3.36,
+     "end": 4.04,
+     "text": "arc,"
+    },
+    {
+     "start": 4.08,
+     "end": 4.48,
+     "text": "standing"
+    },
+    {
+     "start": 4.68,
+     "end": 4.96,
+     "text": "directly"
+    },
+    {
+     "start": 5.04,
+     "end": 5.36,
+     "text": "against"
+    },
+    {
+     "start": 5.48,
+     "end": 5.84,
+     "text": "Thanos's"
+    },
+    {
+     "start": 5.92,
+     "end": 6.92,
+     "text": "argument."
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "He"
+    },
+    {
+     "start": 7.12,
+     "end": 7.6,
+     "text": "said"
+    },
+    {
+     "start": 7.72,
+     "end": 7.84,
+     "text": "Thor"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "would"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "have"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "been"
+    },
+    {
+     "start": 8.44,
+     "end": 8.56,
+     "text": "the"
+    },
+    {
+     "start": 8.68,
+     "end": 8.8,
+     "text": "main"
+    },
+    {
+     "start": 8.92,
+     "end": 9.52,
+     "text": "protagonist"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "if"
+    },
+    {
+     "start": 9.72,
+     "end": 9.76,
+     "text": "he"
+    },
+    {
+     "start": 9.84,
+     "end": 10,
+     "text": "had"
+    },
+    {
+     "start": 10.04,
+     "end": 10.24,
+     "text": "killed"
+    },
+    {
+     "start": 10.32,
+     "end": 11.653,
+     "text": "Thanos."
+    },
+    {
+     "start": 11.867,
+     "end": 12.133,
+     "text": "Next,"
+    },
+    {
+     "start": 12.187,
+     "end": 12.24,
+     "text": "how"
+    },
+    {
+     "start": 12.32,
+     "end": 12.4,
+     "text": "the"
+    },
+    {
+     "start": 12.68,
+     "end": 12.96,
+     "text": "production"
+    },
+    {
+     "start": 13.04,
+     "end": 13.36,
+     "text": "handled"
+    },
+    {
+     "start": 13.44,
+     "end": 13.68,
+     "text": "that"
+    },
+    {
+     "start": 13.76,
+     "end": 14.72,
+     "text": "scale."
+    }
+   ]
+  },
+  {
+   "start": 240.83,
+   "duration": 5.349999999999909
+  },
+  {
+   "start": 246.17999999999992,
+   "duration": 20.830000000000002,
+   "voice": "series/avengers-infinity-war/voice/993253027602.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.72,
+     "text": "production"
+    },
+    {
+     "start": 0.8,
+     "end": 1.04,
+     "text": "was"
+    },
+    {
+     "start": 1.2,
+     "end": 2.2,
+     "text": "huge."
+    },
+    {
+     "start": 2.24,
+     "end": 2.64,
+     "text": "Principal"
+    },
+    {
+     "start": 2.72,
+     "end": 3.28,
+     "text": "photography"
+    },
+    {
+     "start": 3.36,
+     "end": 3.68,
+     "text": "began"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "on"
+    },
+    {
+     "start": 3.92,
+     "end": 4.32,
+     "text": "January"
+    },
+    {
+     "start": 4.4,
+     "end": 5.08,
+     "text": "twenty-third,"
+    },
+    {
+     "start": 5.12,
+     "end": 5.44,
+     "text": "twenty"
+    },
+    {
+     "start": 5.52,
+     "end": 6.36,
+     "text": "seventeen,"
+    },
+    {
+     "start": 6.4,
+     "end": 6.56,
+     "text": "at"
+    },
+    {
+     "start": 6.68,
+     "end": 7.04,
+     "text": "Pinewood"
+    },
+    {
+     "start": 7.28,
+     "end": 7.52,
+     "text": "Atlanta"
+    },
+    {
+     "start": 7.6,
+     "end": 8.24,
+     "text": "Studios"
+    },
+    {
+     "start": 8.32,
+     "end": 8.48,
+     "text": "under"
+    },
+    {
+     "start": 8.52,
+     "end": 8.56,
+     "text": "the"
+    },
+    {
+     "start": 8.64,
+     "end": 8.96,
+     "text": "working"
+    },
+    {
+     "start": 9.04,
+     "end": 9.44,
+     "text": "title"
+    },
+    {
+     "start": 9.52,
+     "end": 9.84,
+     "text": "Mary"
+    },
+    {
+     "start": 9.92,
+     "end": 10.84,
+     "text": "Lou."
+    },
+    {
+     "start": 10.88,
+     "end": 11.36,
+     "text": "Infinity"
+    },
+    {
+     "start": 11.44,
+     "end": 11.68,
+     "text": "War"
+    },
+    {
+     "start": 11.76,
+     "end": 11.84,
+     "text": "and"
+    },
+    {
+     "start": 11.92,
+     "end": 12.4,
+     "text": "Endgame"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "were"
+    },
+    {
+     "start": 12.72,
+     "end": 12.88,
+     "text": "shot"
+    },
+    {
+     "start": 12.96,
+     "end": 14.2,
+     "text": "back-to-back."
+    },
+    {
+     "start": 14.24,
+     "end": 14.64,
+     "text": "Filming"
+    },
+    {
+     "start": 14.92,
+     "end": 15.2,
+     "text": "continued"
+    },
+    {
+     "start": 15.36,
+     "end": 15.52,
+     "text": "until"
+    },
+    {
+     "start": 15.6,
+     "end": 16.28,
+     "text": "July,"
+    },
+    {
+     "start": 16.32,
+     "end": 16.4,
+     "text": "with"
+    },
+    {
+     "start": 16.44,
+     "end": 16.48,
+     "text": "a"
+    },
+    {
+     "start": 16.56,
+     "end": 16.88,
+     "text": "large"
+    },
+    {
+     "start": 17.08,
+     "end": 17.28,
+     "text": "cast"
+    },
+    {
+     "start": 17.36,
+     "end": 17.76,
+     "text": "mostly"
+    },
+    {
+     "start": 17.88,
+     "end": 18.32,
+     "text": "reprising"
+    },
+    {
+     "start": 18.4,
+     "end": 18.64,
+     "text": "roles"
+    },
+    {
+     "start": 18.76,
+     "end": 18.88,
+     "text": "from"
+    },
+    {
+     "start": 18.96,
+     "end": 19.2,
+     "text": "earlier"
+    },
+    {
+     "start": 19.36,
+     "end": 19.52,
+     "text": "Marvel"
+    },
+    {
+     "start": 19.6,
+     "end": 20.56,
+     "text": "films."
+    }
+   ]
+  },
+  {
+   "start": 267.00999999999993,
+   "duration": 19.470000000000002,
+   "voice": "series/avengers-infinity-war/voice/aa3d87327737.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "In"
+    },
+    {
+     "start": 0.28,
+     "end": 0.56,
+     "text": "early"
+    },
+    {
+     "start": 0.6,
+     "end": 1.36,
+     "text": "February,"
+    },
+    {
+     "start": 1.44,
+     "end": 1.76,
+     "text": "Marvel"
+    },
+    {
+     "start": 1.8,
+     "end": 2.4,
+     "text": "confirmed"
+    },
+    {
+     "start": 2.44,
+     "end": 2.72,
+     "text": "Robert"
+    },
+    {
+     "start": 2.76,
+     "end": 3.12,
+     "text": "Downey"
+    },
+    {
+     "start": 3.16,
+     "end": 3.52,
+     "text": "Junior"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "as"
+    },
+    {
+     "start": 3.8,
+     "end": 4,
+     "text": "Tony"
+    },
+    {
+     "start": 4.08,
+     "end": 4.84,
+     "text": "Stark,"
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "Chris"
+    },
+    {
+     "start": 5.2,
+     "end": 5.52,
+     "text": "Pratt"
+    },
+    {
+     "start": 5.6,
+     "end": 5.76,
+     "text": "as"
+    },
+    {
+     "start": 5.8,
+     "end": 6.08,
+     "text": "Peter"
+    },
+    {
+     "start": 6.16,
+     "end": 6.76,
+     "text": "Quill,"
+    },
+    {
+     "start": 6.8,
+     "end": 6.987,
+     "text": "and"
+    },
+    {
+     "start": 7.013,
+     "end": 7.2,
+     "text": "Tom"
+    },
+    {
+     "start": 7.24,
+     "end": 7.76,
+     "text": "Holland"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "as"
+    },
+    {
+     "start": 7.96,
+     "end": 8.24,
+     "text": "Peter"
+    },
+    {
+     "start": 8.28,
+     "end": 9.24,
+     "text": "Parker."
+    },
+    {
+     "start": 9.28,
+     "end": 9.52,
+     "text": "The"
+    },
+    {
+     "start": 9.56,
+     "end": 10,
+     "text": "estimated"
+    },
+    {
+     "start": 10.027,
+     "end": 10.48,
+     "text": "production"
+    },
+    {
+     "start": 10.56,
+     "end": 10.88,
+     "text": "budget"
+    },
+    {
+     "start": 10.96,
+     "end": 11.32,
+     "text": "ranged"
+    },
+    {
+     "start": 11.36,
+     "end": 11.56,
+     "text": "from"
+    },
+    {
+     "start": 11.6,
+     "end": 11.8,
+     "text": "three"
+    },
+    {
+     "start": 11.84,
+     "end": 12.107,
+     "text": "hundred"
+    },
+    {
+     "start": 12.16,
+     "end": 12.84,
+     "text": "twenty-five"
+    },
+    {
+     "start": 12.88,
+     "end": 13.36,
+     "text": "million"
+    },
+    {
+     "start": 13.42,
+     "end": 13.6,
+     "text": "to"
+    },
+    {
+     "start": 13.64,
+     "end": 13.84,
+     "text": "four"
+    },
+    {
+     "start": 13.92,
+     "end": 14.24,
+     "text": "hundred"
+    },
+    {
+     "start": 14.32,
+     "end": 14.56,
+     "text": "million"
+    },
+    {
+     "start": 14.64,
+     "end": 15.413,
+     "text": "dollars,"
+    },
+    {
+     "start": 15.44,
+     "end": 15.72,
+     "text": "making"
+    },
+    {
+     "start": 15.76,
+     "end": 15.88,
+     "text": "it"
+    },
+    {
+     "start": 15.92,
+     "end": 16,
+     "text": "one"
+    },
+    {
+     "start": 16.04,
+     "end": 16.16,
+     "text": "of"
+    },
+    {
+     "start": 16.24,
+     "end": 16.4,
+     "text": "the"
+    },
+    {
+     "start": 16.48,
+     "end": 16.72,
+     "text": "most"
+    },
+    {
+     "start": 16.8,
+     "end": 17.36,
+     "text": "expensive"
+    },
+    {
+     "start": 17.44,
+     "end": 17.96,
+     "text": "films"
+    },
+    {
+     "start": 18,
+     "end": 18.16,
+     "text": "ever"
+    },
+    {
+     "start": 18.24,
+     "end": 19.2,
+     "text": "made."
+    }
+   ]
+  },
+  {
+   "start": 286.47999999999996,
+   "duration": 13.709999999999999,
+   "voice": "series/avengers-infinity-war/voice/c83c81250560.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Both"
+    },
+    {
+     "start": 0.4,
+     "end": 0.68,
+     "text": "films"
+    },
+    {
+     "start": 0.72,
+     "end": 1.013,
+     "text": "used"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "Arri"
+    },
+    {
+     "start": 1.24,
+     "end": 1.52,
+     "text": "Alexa"
+    },
+    {
+     "start": 1.56,
+     "end": 1.8,
+     "text": "IMAX"
+    },
+    {
+     "start": 1.84,
+     "end": 2.96,
+     "text": "two-dimensional"
+    },
+    {
+     "start": 3,
+     "end": 3.56,
+     "text": "cameras."
+    },
+    {
+     "start": 3.6,
+     "end": 4.88,
+     "text": "Infinity"
+    },
+    {
+     "start": 4.92,
+     "end": 5.04,
+     "text": "War"
+    },
+    {
+     "start": 5.08,
+     "end": 5.28,
+     "text": "was"
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "the"
+    },
+    {
+     "start": 5.64,
+     "end": 5.82,
+     "text": "first"
+    },
+    {
+     "start": 5.84,
+     "end": 6.36,
+     "text": "Hollywood"
+    },
+    {
+     "start": 6.4,
+     "end": 6.8,
+     "text": "feature"
+    },
+    {
+     "start": 6.84,
+     "end": 7.2,
+     "text": "shot"
+    },
+    {
+     "start": 7.28,
+     "end": 7.973,
+     "text": "entirely"
+    },
+    {
+     "start": 8.027,
+     "end": 8.24,
+     "text": "with"
+    },
+    {
+     "start": 8.28,
+     "end": 8.52,
+     "text": "IMAX"
+    },
+    {
+     "start": 8.56,
+     "end": 9,
+     "text": "digital"
+    },
+    {
+     "start": 9.04,
+     "end": 9.44,
+     "text": "cameras."
+    },
+    {
+     "start": 9.48,
+     "end": 9.68,
+     "text": "One"
+    },
+    {
+     "start": 9.76,
+     "end": 10.8,
+     "text": "camera"
+    },
+    {
+     "start": 10.88,
+     "end": 11.2,
+     "text": "system"
+    },
+    {
+     "start": 11.24,
+     "end": 11.72,
+     "text": "covered"
+    },
+    {
+     "start": 11.76,
+     "end": 12.053,
+     "text": "the"
+    },
+    {
+     "start": 12.107,
+     "end": 12.56,
+     "text": "whole"
+    },
+    {
+     "start": 12.6,
+     "end": 13.44,
+     "text": "shoot."
+    }
+   ]
+  },
+  {
+   "start": 300.18999999999994,
+   "duration": 22.03,
+   "voice": "series/avengers-infinity-war/voice/41604a51ff4a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Filming"
+    },
+    {
+     "start": 0.48,
+     "end": 1.12,
+     "text": "expanded"
+    },
+    {
+     "start": 1.2,
+     "end": 1.52,
+     "text": "beyond"
+    },
+    {
+     "start": 1.56,
+     "end": 1.6,
+     "text": "the"
+    },
+    {
+     "start": 1.68,
+     "end": 2.08,
+     "text": "Atlanta"
+    },
+    {
+     "start": 2.16,
+     "end": 3.227,
+     "text": "stages."
+    },
+    {
+     "start": 3.253,
+     "end": 3.28,
+     "text": "The"
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "production"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "shot"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "in"
+    },
+    {
+     "start": 4.32,
+     "end": 5.08,
+     "text": "Edinburgh,"
+    },
+    {
+     "start": 5.12,
+     "end": 5.76,
+     "text": "Glasgow"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "and"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "the"
+    },
+    {
+     "start": 6.16,
+     "end": 6.48,
+     "text": "Scottish"
+    },
+    {
+     "start": 6.6,
+     "end": 7.4,
+     "text": "Highlands,"
+    },
+    {
+     "start": 7.44,
+     "end": 7.68,
+     "text": "then"
+    },
+    {
+     "start": 7.76,
+     "end": 7.92,
+     "text": "in"
+    },
+    {
+     "start": 7.96,
+     "end": 8.32,
+     "text": "downtown"
+    },
+    {
+     "start": 8.76,
+     "end": 9.24,
+     "text": "Atlanta,"
+    },
+    {
+     "start": 9.28,
+     "end": 9.76,
+     "text": "Atlanta's"
+    },
+    {
+     "start": 9.84,
+     "end": 10.16,
+     "text": "Central"
+    },
+    {
+     "start": 10.24,
+     "end": 10.64,
+     "text": "Park"
+    },
+    {
+     "start": 10.72,
+     "end": 10.88,
+     "text": "and"
+    },
+    {
+     "start": 10.96,
+     "end": 11.96,
+     "text": "Queens."
+    },
+    {
+     "start": 12,
+     "end": 12.4,
+     "text": "Principal"
+    },
+    {
+     "start": 12.52,
+     "end": 13.04,
+     "text": "photography"
+    },
+    {
+     "start": 13.12,
+     "end": 13.6,
+     "text": "concluded"
+    },
+    {
+     "start": 13.68,
+     "end": 13.76,
+     "text": "on"
+    },
+    {
+     "start": 13.84,
+     "end": 14.16,
+     "text": "July"
+    },
+    {
+     "start": 14.28,
+     "end": 14.76,
+     "text": "fourteenth,"
+    },
+    {
+     "start": 14.8,
+     "end": 15.04,
+     "text": "twenty"
+    },
+    {
+     "start": 15.12,
+     "end": 16.28,
+     "text": "seventeen."
+    },
+    {
+     "start": 16.32,
+     "end": 16.4,
+     "text": "The"
+    },
+    {
+     "start": 16.48,
+     "end": 16.8,
+     "text": "final"
+    },
+    {
+     "start": 16.88,
+     "end": 17.2,
+     "text": "Thanos"
+    },
+    {
+     "start": 17.28,
+     "end": 17.6,
+     "text": "garden"
+    },
+    {
+     "start": 17.68,
+     "end": 18,
+     "text": "scene"
+    },
+    {
+     "start": 18.08,
+     "end": 18.32,
+     "text": "used"
+    },
+    {
+     "start": 18.4,
+     "end": 18.72,
+     "text": "footage"
+    },
+    {
+     "start": 18.76,
+     "end": 18.8,
+     "text": "of"
+    },
+    {
+     "start": 18.88,
+     "end": 18.96,
+     "text": "the"
+    },
+    {
+     "start": 19,
+     "end": 19.44,
+     "text": "Banaue"
+    },
+    {
+     "start": 19.48,
+     "end": 19.76,
+     "text": "Rice"
+    },
+    {
+     "start": 19.84,
+     "end": 20.24,
+     "text": "Terraces"
+    },
+    {
+     "start": 20.32,
+     "end": 20.4,
+     "text": "in"
+    },
+    {
+     "start": 20.44,
+     "end": 20.48,
+     "text": "the"
+    },
+    {
+     "start": 20.56,
+     "end": 21.76,
+     "text": "Philippines."
+    }
+   ]
+  },
+  {
+   "start": 322.2199999999999,
+   "duration": 20.35,
+   "voice": "series/avengers-infinity-war/voice/acca3c9de9f3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "Secrecy"
+    },
+    {
+     "start": 0.68,
+     "end": 1.2,
+     "text": "continued"
+    },
+    {
+     "start": 1.28,
+     "end": 1.5,
+     "text": "into"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "the"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "press"
+    },
+    {
+     "start": 2,
+     "end": 2.8,
+     "text": "tour."
+    },
+    {
+     "start": 2.84,
+     "end": 2.96,
+     "text": "In"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "early"
+    },
+    {
+     "start": 3.36,
+     "end": 4.04,
+     "text": "April,"
+    },
+    {
+     "start": 4.08,
+     "end": 4.12,
+     "text": "the"
+    },
+    {
+     "start": 4.16,
+     "end": 4.64,
+     "text": "Russos"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "showed"
+    },
+    {
+     "start": 5.04,
+     "end": 5.32,
+     "text": "only"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "a"
+    },
+    {
+     "start": 5.48,
+     "end": 5.84,
+     "text": "limited"
+    },
+    {
+     "start": 5.92,
+     "end": 6.16,
+     "text": "amount"
+    },
+    {
+     "start": 6.2,
+     "end": 6.32,
+     "text": "of"
+    },
+    {
+     "start": 6.36,
+     "end": 6.72,
+     "text": "footage"
+    },
+    {
+     "start": 6.8,
+     "end": 6.96,
+     "text": "at"
+    },
+    {
+     "start": 6.987,
+     "end": 7.2,
+     "text": "press"
+    },
+    {
+     "start": 7.28,
+     "end": 7.84,
+     "text": "screenings"
+    },
+    {
+     "start": 8,
+     "end": 8.04,
+     "text": "to"
+    },
+    {
+     "start": 8.08,
+     "end": 8.347,
+     "text": "reduce"
+    },
+    {
+     "start": 8.373,
+     "end": 8.56,
+     "text": "the"
+    },
+    {
+     "start": 8.613,
+     "end": 9.04,
+     "text": "chance"
+    },
+    {
+     "start": 9.12,
+     "end": 9.24,
+     "text": "of"
+    },
+    {
+     "start": 9.28,
+     "end": 9.8,
+     "text": "spoilers"
+    },
+    {
+     "start": 9.84,
+     "end": 10.92,
+     "text": "leaking."
+    },
+    {
+     "start": 10.96,
+     "end": 11.44,
+     "text": "Collider's"
+    },
+    {
+     "start": 11.52,
+     "end": 11.76,
+     "text": "Adam"
+    },
+    {
+     "start": 11.8,
+     "end": 12.24,
+     "text": "Chitwood"
+    },
+    {
+     "start": 12.32,
+     "end": 12.52,
+     "text": "called"
+    },
+    {
+     "start": 12.56,
+     "end": 12.84,
+     "text": "that"
+    },
+    {
+     "start": 12.88,
+     "end": 13.28,
+     "text": "highly"
+    },
+    {
+     "start": 13.36,
+     "end": 14.44,
+     "text": "unusual."
+    },
+    {
+     "start": 14.48,
+     "end": 14.76,
+     "text": "Most"
+    },
+    {
+     "start": 14.8,
+     "end": 15.12,
+     "text": "Marvel"
+    },
+    {
+     "start": 15.2,
+     "end": 15.48,
+     "text": "films"
+    },
+    {
+     "start": 15.52,
+     "end": 15.64,
+     "text": "were"
+    },
+    {
+     "start": 15.68,
+     "end": 16.08,
+     "text": "normally"
+    },
+    {
+     "start": 16.12,
+     "end": 16.32,
+     "text": "shown"
+    },
+    {
+     "start": 16.36,
+     "end": 16.453,
+     "text": "to"
+    },
+    {
+     "start": 16.48,
+     "end": 16.8,
+     "text": "press"
+    },
+    {
+     "start": 16.88,
+     "end": 17.08,
+     "text": "in"
+    },
+    {
+     "start": 17.12,
+     "end": 17.6,
+     "text": "full"
+    },
+    {
+     "start": 17.68,
+     "end": 17.92,
+     "text": "about"
+    },
+    {
+     "start": 18.08,
+     "end": 18.12,
+     "text": "a"
+    },
+    {
+     "start": 18.16,
+     "end": 18.4,
+     "text": "month"
+    },
+    {
+     "start": 18.48,
+     "end": 18.76,
+     "text": "before"
+    },
+    {
+     "start": 18.8,
+     "end": 20.08,
+     "text": "release."
+    }
+   ]
+  },
+  {
+   "start": 342.56999999999994,
+   "duration": 9.469999999999999,
+   "voice": "series/avengers-infinity-war/voice/1e07c80067c5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "this"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "production"
+    },
+    {
+     "start": 0.88,
+     "end": 1.2,
+     "text": "story"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "is"
+    },
+    {
+     "start": 1.44,
+     "end": 2.12,
+     "text": "useful,"
+    },
+    {
+     "start": 2.16,
+     "end": 2.72,
+     "text": "subscribe"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "and"
+    },
+    {
+     "start": 2.96,
+     "end": 3.12,
+     "text": "tap"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "the"
+    },
+    {
+     "start": 3.76,
+     "end": 4.28,
+     "text": "bell."
+    },
+    {
+     "start": 4.32,
+     "end": 5.08,
+     "text": "Next,"
+    },
+    {
+     "start": 5.12,
+     "end": 5.52,
+     "text": "heroes"
+    },
+    {
+     "start": 5.64,
+     "end": 5.76,
+     "text": "from"
+    },
+    {
+     "start": 5.84,
+     "end": 6.16,
+     "text": "different"
+    },
+    {
+     "start": 6.24,
+     "end": 6.48,
+     "text": "corners"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "of"
+    },
+    {
+     "start": 6.68,
+     "end": 6.72,
+     "text": "the"
+    },
+    {
+     "start": 6.8,
+     "end": 7.36,
+     "text": "universe"
+    },
+    {
+     "start": 7.48,
+     "end": 7.6,
+     "text": "meet"
+    },
+    {
+     "start": 7.64,
+     "end": 7.68,
+     "text": "for"
+    },
+    {
+     "start": 7.76,
+     "end": 7.92,
+     "text": "the"
+    },
+    {
+     "start": 8.04,
+     "end": 8.16,
+     "text": "first"
+    },
+    {
+     "start": 8.24,
+     "end": 9.2,
+     "text": "time."
+    }
+   ]
+  },
+  {
+   "start": 352.03999999999996,
+   "duration": 19.790000000000003,
+   "voice": "series/avengers-infinity-war/voice/3149ba240cb3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Thor's"
+    },
+    {
+     "start": 0.44,
+     "end": 0.773,
+     "text": "route"
+    },
+    {
+     "start": 0.8,
+     "end": 1.16,
+     "text": "begins"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "with"
+    },
+    {
+     "start": 1.413,
+     "end": 1.467,
+     "text": "the"
+    },
+    {
+     "start": 1.52,
+     "end": 2.04,
+     "text": "Guardians"
+    },
+    {
+     "start": 2.08,
+     "end": 2.8,
+     "text": "answering"
+    },
+    {
+     "start": 2.88,
+     "end": 3.12,
+     "text": "the"
+    },
+    {
+     "start": 3.147,
+     "end": 3.44,
+     "text": "Asgardian"
+    },
+    {
+     "start": 3.52,
+     "end": 3.893,
+     "text": "ship's"
+    },
+    {
+     "start": 3.947,
+     "end": 4.4,
+     "text": "distress"
+    },
+    {
+     "start": 4.44,
+     "end": 5.24,
+     "text": "call."
+    },
+    {
+     "start": 5.28,
+     "end": 5.52,
+     "text": "They"
+    },
+    {
+     "start": 5.6,
+     "end": 5.813,
+     "text": "rescue"
+    },
+    {
+     "start": 5.84,
+     "end": 6.36,
+     "text": "him,"
+    },
+    {
+     "start": 6.4,
+     "end": 6.68,
+     "text": "then"
+    },
+    {
+     "start": 6.72,
+     "end": 7.56,
+     "text": "split."
+    },
+    {
+     "start": 7.6,
+     "end": 7.84,
+     "text": "Thor"
+    },
+    {
+     "start": 7.92,
+     "end": 8.16,
+     "text": "takes"
+    },
+    {
+     "start": 8.24,
+     "end": 8.6,
+     "text": "Rocket"
+    },
+    {
+     "start": 8.64,
+     "end": 8.8,
+     "text": "and"
+    },
+    {
+     "start": 8.853,
+     "end": 9.2,
+     "text": "Groot"
+    },
+    {
+     "start": 9.28,
+     "end": 9.52,
+     "text": "toward"
+    },
+    {
+     "start": 9.6,
+     "end": 10.16,
+     "text": "Nidavellir"
+    },
+    {
+     "start": 10.18,
+     "end": 10.24,
+     "text": "to"
+    },
+    {
+     "start": 10.32,
+     "end": 10.64,
+     "text": "find"
+    },
+    {
+     "start": 10.72,
+     "end": 11.2,
+     "text": "Eitri"
+    },
+    {
+     "start": 11.253,
+     "end": 11.4,
+     "text": "and"
+    },
+    {
+     "start": 11.44,
+     "end": 11.68,
+     "text": "build"
+    },
+    {
+     "start": 11.76,
+     "end": 13,
+     "text": "Stormbreaker."
+    },
+    {
+     "start": 13.04,
+     "end": 13.573,
+     "text": "Quill,"
+    },
+    {
+     "start": 13.627,
+     "end": 14.2,
+     "text": "Gamora,"
+    },
+    {
+     "start": 14.24,
+     "end": 14.68,
+     "text": "Drax"
+    },
+    {
+     "start": 14.72,
+     "end": 14.84,
+     "text": "and"
+    },
+    {
+     "start": 14.88,
+     "end": 15.36,
+     "text": "Mantis"
+    },
+    {
+     "start": 15.44,
+     "end": 15.6,
+     "text": "go"
+    },
+    {
+     "start": 15.64,
+     "end": 15.76,
+     "text": "to"
+    },
+    {
+     "start": 15.84,
+     "end": 16.6,
+     "text": "Knowhere,"
+    },
+    {
+     "start": 16.64,
+     "end": 16.8,
+     "text": "where"
+    },
+    {
+     "start": 16.84,
+     "end": 17.28,
+     "text": "Thanos"
+    },
+    {
+     "start": 17.36,
+     "end": 17.76,
+     "text": "already"
+    },
+    {
+     "start": 17.84,
+     "end": 18.04,
+     "text": "has"
+    },
+    {
+     "start": 18.08,
+     "end": 18.16,
+     "text": "the"
+    },
+    {
+     "start": 18.2,
+     "end": 18.64,
+     "text": "Reality"
+    },
+    {
+     "start": 18.72,
+     "end": 19.52,
+     "text": "Stone."
+    }
+   ]
+  },
+  {
+   "start": 371.83,
+   "duration": 3.4200000000000728
+  },
+  {
+   "start": 375.25000000000006,
+   "duration": 18.91,
+   "voice": "series/avengers-infinity-war/voice/06fe38fef9af.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "On"
+    },
+    {
+     "start": 0.28,
+     "end": 0.96,
+     "text": "Earth,"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "Bruce"
+    },
+    {
+     "start": 1.36,
+     "end": 1.76,
+     "text": "Banner"
+    },
+    {
+     "start": 1.84,
+     "end": 2.04,
+     "text": "warns"
+    },
+    {
+     "start": 2.08,
+     "end": 2.32,
+     "text": "Doctor"
+    },
+    {
+     "start": 2.4,
+     "end": 2.88,
+     "text": "Strange"
+    },
+    {
+     "start": 2.92,
+     "end": 3.08,
+     "text": "and"
+    },
+    {
+     "start": 3.12,
+     "end": 3.52,
+     "text": "Wong"
+    },
+    {
+     "start": 3.6,
+     "end": 3.88,
+     "text": "about"
+    },
+    {
+     "start": 3.92,
+     "end": 5.04,
+     "text": "Thanos."
+    },
+    {
+     "start": 5.093,
+     "end": 5.253,
+     "text": "They"
+    },
+    {
+     "start": 5.267,
+     "end": 5.4,
+     "text": "bring"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "in"
+    },
+    {
+     "start": 5.6,
+     "end": 5.84,
+     "text": "Tony"
+    },
+    {
+     "start": 6,
+     "end": 6.92,
+     "text": "Stark."
+    },
+    {
+     "start": 6.96,
+     "end": 7.28,
+     "text": "Ebony"
+    },
+    {
+     "start": 7.32,
+     "end": 7.6,
+     "text": "Maw"
+    },
+    {
+     "start": 7.64,
+     "end": 8.12,
+     "text": "captures"
+    },
+    {
+     "start": 8.16,
+     "end": 9.16,
+     "text": "Strange."
+    },
+    {
+     "start": 9.2,
+     "end": 9.52,
+     "text": "Tony"
+    },
+    {
+     "start": 9.573,
+     "end": 9.707,
+     "text": "and"
+    },
+    {
+     "start": 9.733,
+     "end": 10,
+     "text": "Peter"
+    },
+    {
+     "start": 10.04,
+     "end": 10.4,
+     "text": "Parker"
+    },
+    {
+     "start": 10.56,
+     "end": 10.76,
+     "text": "sneak"
+    },
+    {
+     "start": 10.8,
+     "end": 11.12,
+     "text": "aboard"
+    },
+    {
+     "start": 11.16,
+     "end": 11.413,
+     "text": "Maw's"
+    },
+    {
+     "start": 11.44,
+     "end": 12,
+     "text": "ship"
+    },
+    {
+     "start": 12.08,
+     "end": 12.24,
+     "text": "while"
+    },
+    {
+     "start": 12.32,
+     "end": 12.64,
+     "text": "Wong"
+    },
+    {
+     "start": 12.72,
+     "end": 12.96,
+     "text": "stays"
+    },
+    {
+     "start": 13.04,
+     "end": 13.48,
+     "text": "behind"
+    },
+    {
+     "start": 13.52,
+     "end": 13.64,
+     "text": "to"
+    },
+    {
+     "start": 13.66,
+     "end": 13.84,
+     "text": "guard"
+    },
+    {
+     "start": 13.92,
+     "end": 14,
+     "text": "the"
+    },
+    {
+     "start": 14.04,
+     "end": 15.08,
+     "text": "Sanctum."
+    },
+    {
+     "start": 15.12,
+     "end": 15.2,
+     "text": "On"
+    },
+    {
+     "start": 15.28,
+     "end": 16.027,
+     "text": "Titan,"
+    },
+    {
+     "start": 16.053,
+     "end": 16.12,
+     "text": "they"
+    },
+    {
+     "start": 16.16,
+     "end": 16.427,
+     "text": "meet"
+    },
+    {
+     "start": 16.453,
+     "end": 17,
+     "text": "Quill,"
+    },
+    {
+     "start": 17.04,
+     "end": 17.4,
+     "text": "Drax"
+    },
+    {
+     "start": 17.44,
+     "end": 17.56,
+     "text": "and"
+    },
+    {
+     "start": 17.6,
+     "end": 18.64,
+     "text": "Mantis."
+    }
+   ]
+  },
+  {
+   "start": 394.1600000000001,
+   "duration": 18.19,
+   "voice": "series/avengers-infinity-war/voice/c35afb788467.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "A"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "third"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "group"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "forms"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "around"
+    },
+    {
+     "start": 1.52,
+     "end": 2.48,
+     "text": "Vision."
+    },
+    {
+     "start": 2.56,
+     "end": 2.88,
+     "text": "Proxima"
+    },
+    {
+     "start": 3,
+     "end": 3.36,
+     "text": "Midnight"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "and"
+    },
+    {
+     "start": 3.72,
+     "end": 4,
+     "text": "Corvus"
+    },
+    {
+     "start": 4.08,
+     "end": 4.4,
+     "text": "Glaive"
+    },
+    {
+     "start": 4.48,
+     "end": 4.88,
+     "text": "attack"
+    },
+    {
+     "start": 4.96,
+     "end": 5.28,
+     "text": "Wanda"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "and"
+    },
+    {
+     "start": 5.52,
+     "end": 5.84,
+     "text": "Vision"
+    },
+    {
+     "start": 5.92,
+     "end": 6,
+     "text": "in"
+    },
+    {
+     "start": 6.08,
+     "end": 6.64,
+     "text": "Edinburgh"
+    },
+    {
+     "start": 6.68,
+     "end": 6.72,
+     "text": "for"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "the"
+    },
+    {
+     "start": 7,
+     "end": 7.12,
+     "text": "Mind"
+    },
+    {
+     "start": 7.2,
+     "end": 8.107,
+     "text": "Stone."
+    },
+    {
+     "start": 8.213,
+     "end": 8.32,
+     "text": "Steve"
+    },
+    {
+     "start": 8.36,
+     "end": 8.92,
+     "text": "Rogers,"
+    },
+    {
+     "start": 8.96,
+     "end": 9.36,
+     "text": "Natasha"
+    },
+    {
+     "start": 9.44,
+     "end": 10,
+     "text": "Romanoff"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "and"
+    },
+    {
+     "start": 10.24,
+     "end": 10.48,
+     "text": "Sam"
+    },
+    {
+     "start": 10.72,
+     "end": 10.96,
+     "text": "Wilson"
+    },
+    {
+     "start": 11.08,
+     "end": 11.36,
+     "text": "rescue"
+    },
+    {
+     "start": 11.44,
+     "end": 12.027,
+     "text": "them."
+    },
+    {
+     "start": 12.053,
+     "end": 12.08,
+     "text": "The"
+    },
+    {
+     "start": 12.24,
+     "end": 12.4,
+     "text": "group"
+    },
+    {
+     "start": 12.6,
+     "end": 13.04,
+     "text": "eventually"
+    },
+    {
+     "start": 13.08,
+     "end": 13.36,
+     "text": "reaches"
+    },
+    {
+     "start": 13.4,
+     "end": 14.28,
+     "text": "Wakanda,"
+    },
+    {
+     "start": 14.32,
+     "end": 14.48,
+     "text": "where"
+    },
+    {
+     "start": 14.56,
+     "end": 14.88,
+     "text": "Shuri"
+    },
+    {
+     "start": 14.96,
+     "end": 15.2,
+     "text": "tries"
+    },
+    {
+     "start": 15.28,
+     "end": 15.36,
+     "text": "to"
+    },
+    {
+     "start": 15.52,
+     "end": 15.68,
+     "text": "remove"
+    },
+    {
+     "start": 15.76,
+     "end": 15.84,
+     "text": "the"
+    },
+    {
+     "start": 15.92,
+     "end": 16.24,
+     "text": "Stone"
+    },
+    {
+     "start": 16.48,
+     "end": 16.72,
+     "text": "without"
+    },
+    {
+     "start": 16.76,
+     "end": 17.04,
+     "text": "killing"
+    },
+    {
+     "start": 17.44,
+     "end": 17.92,
+     "text": "Vision."
+    }
+   ]
+  },
+  {
+   "start": 412.3500000000001,
+   "duration": 2.899999999999636
+  },
+  {
+   "start": 415.2499999999997,
+   "duration": 8.03,
+   "voice": "series/avengers-infinity-war/voice/e240d19a56fe.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.64,
+     "text": "Wakanda"
+    },
+    {
+     "start": 0.72,
+     "end": 1.28,
+     "text": "battle"
+    },
+    {
+     "start": 1.333,
+     "end": 1.627,
+     "text": "joins"
+    },
+    {
+     "start": 1.68,
+     "end": 2.12,
+     "text": "another"
+    },
+    {
+     "start": 2.16,
+     "end": 2.28,
+     "text": "set"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "of"
+    },
+    {
+     "start": 2.52,
+     "end": 3.333,
+     "text": "films."
+    },
+    {
+     "start": 3.36,
+     "end": 3.92,
+     "text": "T'Challa"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "and"
+    },
+    {
+     "start": 4.133,
+     "end": 4.187,
+     "text": "the"
+    },
+    {
+     "start": 4.24,
+     "end": 4.8,
+     "text": "Wakandan"
+    },
+    {
+     "start": 4.88,
+     "end": 5.32,
+     "text": "forces"
+    },
+    {
+     "start": 5.36,
+     "end": 5.72,
+     "text": "defend"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "the"
+    },
+    {
+     "start": 5.88,
+     "end": 6.2,
+     "text": "city"
+    },
+    {
+     "start": 6.24,
+     "end": 6.36,
+     "text": "with"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "the"
+    },
+    {
+     "start": 6.52,
+     "end": 7.76,
+     "text": "Avengers."
+    }
+   ]
+  },
+  {
+   "start": 423.2799999999997,
+   "duration": 11.79,
+   "voice": "series/avengers-infinity-war/voice/4ce8628c7aec.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 0.64,
+     "text": "actors"
+    },
+    {
+     "start": 0.76,
+     "end": 0.88,
+     "text": "playing"
+    },
+    {
+     "start": 0.92,
+     "end": 1.68,
+     "text": "Wakandans"
+    },
+    {
+     "start": 1.76,
+     "end": 2.24,
+     "text": "improvised"
+    },
+    {
+     "start": 2.36,
+     "end": 2.48,
+     "text": "their"
+    },
+    {
+     "start": 2.6,
+     "end": 2.72,
+     "text": "war"
+    },
+    {
+     "start": 2.88,
+     "end": 3.04,
+     "text": "chants"
+    },
+    {
+     "start": 3.12,
+     "end": 3.28,
+     "text": "on"
+    },
+    {
+     "start": 3.72,
+     "end": 4.2,
+     "text": "set."
+    },
+    {
+     "start": 4.24,
+     "end": 4.48,
+     "text": "Black"
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "Panther"
+    },
+    {
+     "start": 4.88,
+     "end": 5.04,
+     "text": "was"
+    },
+    {
+     "start": 5.12,
+     "end": 5.36,
+     "text": "filming"
+    },
+    {
+     "start": 5.4,
+     "end": 5.44,
+     "text": "at"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "the"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "same"
+    },
+    {
+     "start": 6,
+     "end": 6.827,
+     "text": "time."
+    },
+    {
+     "start": 6.853,
+     "end": 6.88,
+     "text": "The"
+    },
+    {
+     "start": 6.96,
+     "end": 7.36,
+     "text": "Russos"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "had"
+    },
+    {
+     "start": 7.6,
+     "end": 7.76,
+     "text": "not"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "seen"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "its"
+    },
+    {
+     "start": 8.24,
+     "end": 8.56,
+     "text": "footage"
+    },
+    {
+     "start": 8.76,
+     "end": 9.013,
+     "text": "yet,"
+    },
+    {
+     "start": 9.067,
+     "end": 9.12,
+     "text": "and"
+    },
+    {
+     "start": 9.2,
+     "end": 9.28,
+     "text": "called"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "the"
+    },
+    {
+     "start": 9.64,
+     "end": 9.84,
+     "text": "moment"
+    },
+    {
+     "start": 9.92,
+     "end": 10.72,
+     "text": "incredibly"
+    },
+    {
+     "start": 10.8,
+     "end": 11.52,
+     "text": "cool."
+    }
+   ]
+  },
+  {
+   "start": 435.0699999999997,
+   "duration": 2.949999999999818
+  },
+  {
+   "start": 438.0199999999995,
+   "duration": 20.91,
+   "voice": "series/avengers-infinity-war/voice/cca6907c7679.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "These"
+    },
+    {
+     "start": 0.32,
+     "end": 0.72,
+     "text": "strands"
+    },
+    {
+     "start": 0.92,
+     "end": 1.12,
+     "text": "remain"
+    },
+    {
+     "start": 1.2,
+     "end": 1.6,
+     "text": "separate"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "for"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "most"
+    },
+    {
+     "start": 2.12,
+     "end": 2.16,
+     "text": "of"
+    },
+    {
+     "start": 2.24,
+     "end": 2.28,
+     "text": "the"
+    },
+    {
+     "start": 2.32,
+     "end": 3.547,
+     "text": "runtime."
+    },
+    {
+     "start": 3.653,
+     "end": 3.76,
+     "text": "Tony"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "stays"
+    },
+    {
+     "start": 4.12,
+     "end": 4.16,
+     "text": "with"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "the"
+    },
+    {
+     "start": 4.52,
+     "end": 4.72,
+     "text": "Titan"
+    },
+    {
+     "start": 4.92,
+     "end": 5.12,
+     "text": "group"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "while"
+    },
+    {
+     "start": 5.52,
+     "end": 5.76,
+     "text": "Steve"
+    },
+    {
+     "start": 5.84,
+     "end": 6.08,
+     "text": "stays"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "with"
+    },
+    {
+     "start": 6.28,
+     "end": 6.32,
+     "text": "the"
+    },
+    {
+     "start": 6.36,
+     "end": 6.8,
+     "text": "Wakanda"
+    },
+    {
+     "start": 7.24,
+     "end": 7.76,
+     "text": "group."
+    },
+    {
+     "start": 7.88,
+     "end": 8,
+     "text": "Thor"
+    },
+    {
+     "start": 8.08,
+     "end": 8.24,
+     "text": "meets"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "the"
+    },
+    {
+     "start": 8.56,
+     "end": 9.04,
+     "text": "Guardians"
+    },
+    {
+     "start": 9.12,
+     "end": 9.2,
+     "text": "and"
+    },
+    {
+     "start": 9.36,
+     "end": 9.52,
+     "text": "later"
+    },
+    {
+     "start": 9.56,
+     "end": 9.84,
+     "text": "reaches"
+    },
+    {
+     "start": 9.92,
+     "end": 11.12,
+     "text": "Wakanda."
+    },
+    {
+     "start": 11.2,
+     "end": 11.52,
+     "text": "Strange"
+    },
+    {
+     "start": 11.6,
+     "end": 11.68,
+     "text": "and"
+    },
+    {
+     "start": 11.76,
+     "end": 12.08,
+     "text": "Peter"
+    },
+    {
+     "start": 12.16,
+     "end": 12.4,
+     "text": "fight"
+    },
+    {
+     "start": 12.48,
+     "end": 12.72,
+     "text": "beside"
+    },
+    {
+     "start": 12.8,
+     "end": 13.04,
+     "text": "Tony"
+    },
+    {
+     "start": 13.12,
+     "end": 13.2,
+     "text": "on"
+    },
+    {
+     "start": 13.28,
+     "end": 14.373,
+     "text": "Titan."
+    },
+    {
+     "start": 14.427,
+     "end": 14.48,
+     "text": "The"
+    },
+    {
+     "start": 14.6,
+     "end": 14.72,
+     "text": "two"
+    },
+    {
+     "start": 14.8,
+     "end": 15.04,
+     "text": "main"
+    },
+    {
+     "start": 15.2,
+     "end": 15.76,
+     "text": "battlefields"
+    },
+    {
+     "start": 15.84,
+     "end": 16.24,
+     "text": "finally"
+    },
+    {
+     "start": 16.32,
+     "end": 16.48,
+     "text": "move"
+    },
+    {
+     "start": 16.56,
+     "end": 16.8,
+     "text": "toward"
+    },
+    {
+     "start": 16.88,
+     "end": 16.96,
+     "text": "the"
+    },
+    {
+     "start": 17.04,
+     "end": 17.28,
+     "text": "same"
+    },
+    {
+     "start": 17.76,
+     "end": 18.28,
+     "text": "loss."
+    },
+    {
+     "start": 18.32,
+     "end": 19.013,
+     "text": "Next,"
+    },
+    {
+     "start": 19.067,
+     "end": 19.12,
+     "text": "the"
+    },
+    {
+     "start": 19.28,
+     "end": 19.44,
+     "text": "choice"
+    },
+    {
+     "start": 19.52,
+     "end": 19.6,
+     "text": "on"
+    },
+    {
+     "start": 19.68,
+     "end": 20.64,
+     "text": "Vormir."
+    }
+   ]
+  },
+  {
+   "start": 458.92999999999955,
+   "duration": 17.470000000000002,
+   "voice": "series/avengers-infinity-war/voice/2bf2e4c857d6.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "Soul"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "Stone"
+    },
+    {
+     "start": 0.88,
+     "end": 1.24,
+     "text": "forces"
+    },
+    {
+     "start": 1.28,
+     "end": 1.48,
+     "text": "the"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "film"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "to"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "slow"
+    },
+    {
+     "start": 2.2,
+     "end": 3.04,
+     "text": "down."
+    },
+    {
+     "start": 3.12,
+     "end": 3.48,
+     "text": "Thanos"
+    },
+    {
+     "start": 3.52,
+     "end": 3.92,
+     "text": "captures"
+    },
+    {
+     "start": 4,
+     "end": 4.56,
+     "text": "Gamora"
+    },
+    {
+     "start": 4.64,
+     "end": 4.853,
+     "text": "after"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "the"
+    },
+    {
+     "start": 5.04,
+     "end": 5.48,
+     "text": "Guardians"
+    },
+    {
+     "start": 5.52,
+     "end": 5.8,
+     "text": "reach"
+    },
+    {
+     "start": 5.84,
+     "end": 6.96,
+     "text": "Knowhere."
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "She"
+    },
+    {
+     "start": 7.2,
+     "end": 7.64,
+     "text": "reveals"
+    },
+    {
+     "start": 7.68,
+     "end": 8.04,
+     "text": "Vormir's"
+    },
+    {
+     "start": 8.08,
+     "end": 8.64,
+     "text": "location"
+    },
+    {
+     "start": 8.72,
+     "end": 8.853,
+     "text": "to"
+    },
+    {
+     "start": 8.88,
+     "end": 9.2,
+     "text": "save"
+    },
+    {
+     "start": 9.24,
+     "end": 9.6,
+     "text": "Nebula"
+    },
+    {
+     "start": 9.68,
+     "end": 9.88,
+     "text": "from"
+    },
+    {
+     "start": 9.92,
+     "end": 11,
+     "text": "torture."
+    },
+    {
+     "start": 11.04,
+     "end": 11.2,
+     "text": "On"
+    },
+    {
+     "start": 11.24,
+     "end": 11.96,
+     "text": "Vormir,"
+    },
+    {
+     "start": 12,
+     "end": 12.16,
+     "text": "Red"
+    },
+    {
+     "start": 12.24,
+     "end": 12.4,
+     "text": "Skull"
+    },
+    {
+     "start": 12.44,
+     "end": 12.8,
+     "text": "explains"
+    },
+    {
+     "start": 12.88,
+     "end": 13.12,
+     "text": "that"
+    },
+    {
+     "start": 13.16,
+     "end": 13.28,
+     "text": "the"
+    },
+    {
+     "start": 13.36,
+     "end": 13.6,
+     "text": "Stone"
+    },
+    {
+     "start": 13.64,
+     "end": 14.14,
+     "text": "requires"
+    },
+    {
+     "start": 14.16,
+     "end": 14.373,
+     "text": "its"
+    },
+    {
+     "start": 14.4,
+     "end": 14.8,
+     "text": "seeker"
+    },
+    {
+     "start": 14.88,
+     "end": 15,
+     "text": "to"
+    },
+    {
+     "start": 15.02,
+     "end": 15.653,
+     "text": "sacrifice"
+    },
+    {
+     "start": 15.707,
+     "end": 15.96,
+     "text": "someone"
+    },
+    {
+     "start": 16,
+     "end": 16.16,
+     "text": "he"
+    },
+    {
+     "start": 16.2,
+     "end": 17.2,
+     "text": "loves."
+    }
+   ]
+  },
+  {
+   "start": 476.3999999999996,
+   "duration": 3.8299999999999272
+  },
+  {
+   "start": 480.2299999999995,
+   "duration": 14.43,
+   "voice": "series/avengers-infinity-war/voice/d5a48963717c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Thanos"
+    },
+    {
+     "start": 0.44,
+     "end": 1.12,
+     "text": "sacrifices"
+    },
+    {
+     "start": 1.2,
+     "end": 1.84,
+     "text": "Gamora"
+    },
+    {
+     "start": 1.92,
+     "end": 2.08,
+     "text": "and"
+    },
+    {
+     "start": 2.12,
+     "end": 2.4,
+     "text": "wakes"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "with"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "the"
+    },
+    {
+     "start": 2.76,
+     "end": 2.96,
+     "text": "Soul"
+    },
+    {
+     "start": 3.04,
+     "end": 3.96,
+     "text": "Stone."
+    },
+    {
+     "start": 4,
+     "end": 4.56,
+     "text": "McFeely"
+    },
+    {
+     "start": 4.76,
+     "end": 4.96,
+     "text": "said"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "the"
+    },
+    {
+     "start": 5.24,
+     "end": 5.36,
+     "text": "film"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "had"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "to"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "show"
+    },
+    {
+     "start": 6.12,
+     "end": 6.24,
+     "text": "what"
+    },
+    {
+     "start": 6.28,
+     "end": 6.56,
+     "text": "meant"
+    },
+    {
+     "start": 6.64,
+     "end": 6.88,
+     "text": "most"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "to"
+    },
+    {
+     "start": 7.36,
+     "end": 7.72,
+     "text": "him."
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "It"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "was"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "not"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "just"
+    },
+    {
+     "start": 8.72,
+     "end": 8.96,
+     "text": "power"
+    },
+    {
+     "start": 9,
+     "end": 9.04,
+     "text": "or"
+    },
+    {
+     "start": 9.12,
+     "end": 9.28,
+     "text": "an"
+    },
+    {
+     "start": 9.36,
+     "end": 10.12,
+     "text": "ideal;"
+    },
+    {
+     "start": 10.16,
+     "end": 10.24,
+     "text": "it"
+    },
+    {
+     "start": 10.36,
+     "end": 10.48,
+     "text": "was"
+    },
+    {
+     "start": 10.92,
+     "end": 11.44,
+     "text": "people."
+    },
+    {
+     "start": 11.52,
+     "end": 11.6,
+     "text": "On"
+    },
+    {
+     "start": 11.68,
+     "end": 12.44,
+     "text": "Vormir,"
+    },
+    {
+     "start": 12.48,
+     "end": 12.64,
+     "text": "that"
+    },
+    {
+     "start": 12.72,
+     "end": 13.12,
+     "text": "means"
+    },
+    {
+     "start": 13.24,
+     "end": 14.08,
+     "text": "Gamora."
+    }
+   ]
+  },
+  {
+   "start": 494.6599999999995,
+   "duration": 20.990000000000002,
+   "voice": "series/avengers-infinity-war/voice/8932630119cc.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "scene"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "does"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "not"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "end"
+    },
+    {
+     "start": 1.32,
+     "end": 1.44,
+     "text": "his"
+    },
+    {
+     "start": 1.88,
+     "end": 2.36,
+     "text": "mission."
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "It"
+    },
+    {
+     "start": 2.56,
+     "end": 2.8,
+     "text": "sends"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "him"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "to"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "Titan"
+    },
+    {
+     "start": 3.72,
+     "end": 3.84,
+     "text": "with"
+    },
+    {
+     "start": 3.96,
+     "end": 4.08,
+     "text": "four"
+    },
+    {
+     "start": 4.16,
+     "end": 4.64,
+     "text": "Stones"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "and"
+    },
+    {
+     "start": 4.96,
+     "end": 5.2,
+     "text": "two"
+    },
+    {
+     "start": 5.28,
+     "end": 5.52,
+     "text": "still"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "to"
+    },
+    {
+     "start": 5.76,
+     "end": 6.68,
+     "text": "take."
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "The"
+    },
+    {
+     "start": 7,
+     "end": 7.2,
+     "text": "heroes"
+    },
+    {
+     "start": 7.28,
+     "end": 7.52,
+     "text": "there"
+    },
+    {
+     "start": 7.6,
+     "end": 7.92,
+     "text": "nearly"
+    },
+    {
+     "start": 8.12,
+     "end": 8.32,
+     "text": "remove"
+    },
+    {
+     "start": 8.36,
+     "end": 8.4,
+     "text": "the"
+    },
+    {
+     "start": 8.48,
+     "end": 9.24,
+     "text": "gauntlet,"
+    },
+    {
+     "start": 9.28,
+     "end": 9.44,
+     "text": "but"
+    },
+    {
+     "start": 9.48,
+     "end": 9.84,
+     "text": "Nebula"
+    },
+    {
+     "start": 9.92,
+     "end": 10.56,
+     "text": "realises"
+    },
+    {
+     "start": 10.68,
+     "end": 11.04,
+     "text": "Gamora"
+    },
+    {
+     "start": 11.12,
+     "end": 11.28,
+     "text": "is"
+    },
+    {
+     "start": 11.36,
+     "end": 12.28,
+     "text": "dead."
+    },
+    {
+     "start": 12.32,
+     "end": 12.56,
+     "text": "Quill"
+    },
+    {
+     "start": 12.64,
+     "end": 13.04,
+     "text": "attacks"
+    },
+    {
+     "start": 13.12,
+     "end": 13.44,
+     "text": "Thanos"
+    },
+    {
+     "start": 13.52,
+     "end": 13.6,
+     "text": "in"
+    },
+    {
+     "start": 13.68,
+     "end": 14.28,
+     "text": "anger,"
+    },
+    {
+     "start": 14.32,
+     "end": 14.48,
+     "text": "and"
+    },
+    {
+     "start": 14.56,
+     "end": 14.88,
+     "text": "Thanos"
+    },
+    {
+     "start": 14.96,
+     "end": 15.24,
+     "text": "breaks"
+    },
+    {
+     "start": 15.28,
+     "end": 15.44,
+     "text": "their"
+    },
+    {
+     "start": 15.92,
+     "end": 16.44,
+     "text": "hold."
+    },
+    {
+     "start": 16.48,
+     "end": 17.16,
+     "text": "Next,"
+    },
+    {
+     "start": 17.2,
+     "end": 17.44,
+     "text": "all"
+    },
+    {
+     "start": 17.56,
+     "end": 17.68,
+     "text": "six"
+    },
+    {
+     "start": 17.76,
+     "end": 18.08,
+     "text": "routes"
+    },
+    {
+     "start": 18.16,
+     "end": 18.4,
+     "text": "close"
+    },
+    {
+     "start": 18.48,
+     "end": 18.8,
+     "text": "around"
+    },
+    {
+     "start": 18.88,
+     "end": 19.12,
+     "text": "one"
+    },
+    {
+     "start": 19.4,
+     "end": 19.68,
+     "text": "completed"
+    },
+    {
+     "start": 19.76,
+     "end": 20.72,
+     "text": "snap."
+    }
+   ]
+  },
+  {
+   "start": 515.6499999999995,
+   "duration": 4.389999999999418
+  },
+  {
+   "start": 520.0399999999989,
+   "duration": 16.91,
+   "voice": "series/avengers-infinity-war/voice/8cc3a7432727.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Doctor"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "Strange"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "looks"
+    },
+    {
+     "start": 1.28,
+     "end": 1.44,
+     "text": "through"
+    },
+    {
+     "start": 1.52,
+     "end": 1.92,
+     "text": "millions"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "of"
+    },
+    {
+     "start": 2.16,
+     "end": 2.56,
+     "text": "possible"
+    },
+    {
+     "start": 2.64,
+     "end": 3.2,
+     "text": "futures"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "and"
+    },
+    {
+     "start": 3.44,
+     "end": 3.68,
+     "text": "sees"
+    },
+    {
+     "start": 3.76,
+     "end": 4.08,
+     "text": "only"
+    },
+    {
+     "start": 4.16,
+     "end": 4.56,
+     "text": "one"
+    },
+    {
+     "start": 4.6,
+     "end": 4.64,
+     "text": "in"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "which"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "the"
+    },
+    {
+     "start": 5.12,
+     "end": 5.6,
+     "text": "Avengers"
+    },
+    {
+     "start": 6.08,
+     "end": 6.6,
+     "text": "win."
+    },
+    {
+     "start": 6.64,
+     "end": 6.88,
+     "text": "After"
+    },
+    {
+     "start": 6.96,
+     "end": 7.28,
+     "text": "Thanos"
+    },
+    {
+     "start": 7.36,
+     "end": 7.68,
+     "text": "wounds"
+    },
+    {
+     "start": 7.76,
+     "end": 8.44,
+     "text": "Tony,"
+    },
+    {
+     "start": 8.48,
+     "end": 8.88,
+     "text": "Strange"
+    },
+    {
+     "start": 8.96,
+     "end": 9.12,
+     "text": "gives"
+    },
+    {
+     "start": 9.2,
+     "end": 9.28,
+     "text": "up"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "the"
+    },
+    {
+     "start": 9.56,
+     "end": 9.68,
+     "text": "Time"
+    },
+    {
+     "start": 9.76,
+     "end": 10,
+     "text": "Stone"
+    },
+    {
+     "start": 10.04,
+     "end": 10.08,
+     "text": "in"
+    },
+    {
+     "start": 10.16,
+     "end": 10.64,
+     "text": "exchange"
+    },
+    {
+     "start": 10.72,
+     "end": 10.8,
+     "text": "for"
+    },
+    {
+     "start": 10.96,
+     "end": 11.2,
+     "text": "Tony's"
+    },
+    {
+     "start": 11.28,
+     "end": 12.2,
+     "text": "life."
+    },
+    {
+     "start": 12.24,
+     "end": 12.4,
+     "text": "When"
+    },
+    {
+     "start": 12.56,
+     "end": 12.72,
+     "text": "Tony"
+    },
+    {
+     "start": 12.8,
+     "end": 13.12,
+     "text": "asks"
+    },
+    {
+     "start": 13.2,
+     "end": 13.84,
+     "text": "why,"
+    },
+    {
+     "start": 13.92,
+     "end": 14.24,
+     "text": "Strange"
+    },
+    {
+     "start": 14.32,
+     "end": 14.8,
+     "text": "says"
+    },
+    {
+     "start": 14.88,
+     "end": 14.96,
+     "text": "they"
+    },
+    {
+     "start": 15,
+     "end": 15.04,
+     "text": "are"
+    },
+    {
+     "start": 15.12,
+     "end": 15.2,
+     "text": "in"
+    },
+    {
+     "start": 15.28,
+     "end": 15.36,
+     "text": "the"
+    },
+    {
+     "start": 15.44,
+     "end": 16.64,
+     "text": "endgame."
+    }
+   ]
+  },
+  {
+   "start": 536.9499999999989,
+   "duration": 3.2100000000000364
+  },
+  {
+   "start": 540.159999999999,
+   "duration": 20.03,
+   "voice": "series/avengers-infinity-war/voice/964f8f06e077.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "In"
+    },
+    {
+     "start": 0.16,
+     "end": 1.12,
+     "text": "Wakanda,"
+    },
+    {
+     "start": 1.16,
+     "end": 1.44,
+     "text": "Shuri"
+    },
+    {
+     "start": 1.52,
+     "end": 1.92,
+     "text": "cannot"
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "finish"
+    },
+    {
+     "start": 2.32,
+     "end": 2.8,
+     "text": "separating"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "the"
+    },
+    {
+     "start": 3.08,
+     "end": 3.2,
+     "text": "Mind"
+    },
+    {
+     "start": 3.28,
+     "end": 3.6,
+     "text": "Stone"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "from"
+    },
+    {
+     "start": 3.84,
+     "end": 4.24,
+     "text": "Vision"
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "before"
+    },
+    {
+     "start": 4.64,
+     "end": 4.96,
+     "text": "Thanos"
+    },
+    {
+     "start": 5.04,
+     "end": 6.32,
+     "text": "arrives."
+    },
+    {
+     "start": 6.4,
+     "end": 6.56,
+     "text": "Wanda"
+    },
+    {
+     "start": 6.72,
+     "end": 7.2,
+     "text": "destroys"
+    },
+    {
+     "start": 7.4,
+     "end": 7.6,
+     "text": "Vision"
+    },
+    {
+     "start": 7.68,
+     "end": 7.84,
+     "text": "and"
+    },
+    {
+     "start": 7.88,
+     "end": 7.92,
+     "text": "the"
+    },
+    {
+     "start": 8,
+     "end": 9,
+     "text": "Stone."
+    },
+    {
+     "start": 9.04,
+     "end": 9.36,
+     "text": "Thanos"
+    },
+    {
+     "start": 9.44,
+     "end": 9.76,
+     "text": "uses"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "the"
+    },
+    {
+     "start": 10.04,
+     "end": 10.16,
+     "text": "Time"
+    },
+    {
+     "start": 10.24,
+     "end": 10.48,
+     "text": "Stone"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "to"
+    },
+    {
+     "start": 10.84,
+     "end": 11.04,
+     "text": "reverse"
+    },
+    {
+     "start": 11.12,
+     "end": 11.28,
+     "text": "that"
+    },
+    {
+     "start": 11.36,
+     "end": 11.96,
+     "text": "act,"
+    },
+    {
+     "start": 12,
+     "end": 12.16,
+     "text": "takes"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "the"
+    },
+    {
+     "start": 12.44,
+     "end": 12.56,
+     "text": "Mind"
+    },
+    {
+     "start": 12.72,
+     "end": 12.88,
+     "text": "Stone"
+    },
+    {
+     "start": 12.96,
+     "end": 13.04,
+     "text": "from"
+    },
+    {
+     "start": 13.32,
+     "end": 13.653,
+     "text": "Vision,"
+    },
+    {
+     "start": 13.707,
+     "end": 13.76,
+     "text": "and"
+    },
+    {
+     "start": 13.88,
+     "end": 14.24,
+     "text": "completes"
+    },
+    {
+     "start": 14.32,
+     "end": 14.4,
+     "text": "the"
+    },
+    {
+     "start": 14.44,
+     "end": 15.48,
+     "text": "gauntlet."
+    },
+    {
+     "start": 15.52,
+     "end": 15.76,
+     "text": "Every"
+    },
+    {
+     "start": 15.84,
+     "end": 16.08,
+     "text": "route"
+    },
+    {
+     "start": 16.36,
+     "end": 16.72,
+     "text": "established"
+    },
+    {
+     "start": 16.8,
+     "end": 17.2,
+     "text": "earlier"
+    },
+    {
+     "start": 17.28,
+     "end": 17.36,
+     "text": "has"
+    },
+    {
+     "start": 17.44,
+     "end": 17.68,
+     "text": "now"
+    },
+    {
+     "start": 17.88,
+     "end": 18.08,
+     "text": "closed"
+    },
+    {
+     "start": 18.16,
+     "end": 18.48,
+     "text": "around"
+    },
+    {
+     "start": 18.56,
+     "end": 18.72,
+     "text": "one"
+    },
+    {
+     "start": 19.2,
+     "end": 19.76,
+     "text": "hand."
+    }
+   ]
+  },
+  {
+   "start": 560.1899999999989,
+   "duration": 17.55,
+   "voice": "series/avengers-infinity-war/voice/e50317fa3335.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Thor's"
+    },
+    {
+     "start": 0.48,
+     "end": 0.88,
+     "text": "parallel"
+    },
+    {
+     "start": 0.96,
+     "end": 1.36,
+     "text": "mission"
+    },
+    {
+     "start": 1.4,
+     "end": 1.76,
+     "text": "reaches"
+    },
+    {
+     "start": 1.8,
+     "end": 1.84,
+     "text": "the"
+    },
+    {
+     "start": 1.92,
+     "end": 2.56,
+     "text": "battlefield"
+    },
+    {
+     "start": 2.64,
+     "end": 3.44,
+     "text": "too."
+    },
+    {
+     "start": 3.52,
+     "end": 3.8,
+     "text": "After"
+    },
+    {
+     "start": 3.84,
+     "end": 4.2,
+     "text": "Eitri"
+    },
+    {
+     "start": 4.24,
+     "end": 4.52,
+     "text": "helps"
+    },
+    {
+     "start": 4.56,
+     "end": 4.88,
+     "text": "create"
+    },
+    {
+     "start": 4.96,
+     "end": 6,
+     "text": "Stormbreaker,"
+    },
+    {
+     "start": 6.08,
+     "end": 6.52,
+     "text": "he,"
+    },
+    {
+     "start": 6.56,
+     "end": 7,
+     "text": "Rocket"
+    },
+    {
+     "start": 7.04,
+     "end": 7.2,
+     "text": "and"
+    },
+    {
+     "start": 7.253,
+     "end": 7.64,
+     "text": "Groot"
+    },
+    {
+     "start": 7.68,
+     "end": 8,
+     "text": "arrive"
+    },
+    {
+     "start": 8.04,
+     "end": 8.12,
+     "text": "in"
+    },
+    {
+     "start": 8.16,
+     "end": 9.08,
+     "text": "Wakanda."
+    },
+    {
+     "start": 9.12,
+     "end": 9.48,
+     "text": "Thor"
+    },
+    {
+     "start": 9.52,
+     "end": 9.84,
+     "text": "strikes"
+    },
+    {
+     "start": 9.88,
+     "end": 10.24,
+     "text": "Thanos"
+    },
+    {
+     "start": 10.28,
+     "end": 10.44,
+     "text": "with"
+    },
+    {
+     "start": 10.48,
+     "end": 10.64,
+     "text": "it"
+    },
+    {
+     "start": 10.693,
+     "end": 10.84,
+     "text": "and"
+    },
+    {
+     "start": 10.88,
+     "end": 11.52,
+     "text": "severely"
+    },
+    {
+     "start": 11.56,
+     "end": 11.84,
+     "text": "wounds"
+    },
+    {
+     "start": 11.893,
+     "end": 12.52,
+     "text": "him."
+    },
+    {
+     "start": 12.56,
+     "end": 12.6,
+     "text": "The"
+    },
+    {
+     "start": 12.64,
+     "end": 13.12,
+     "text": "attack"
+    },
+    {
+     "start": 13.227,
+     "end": 13.72,
+     "text": "lands,"
+    },
+    {
+     "start": 13.74,
+     "end": 13.8,
+     "text": "but"
+    },
+    {
+     "start": 13.84,
+     "end": 13.973,
+     "text": "it"
+    },
+    {
+     "start": 14.027,
+     "end": 14.14,
+     "text": "does"
+    },
+    {
+     "start": 14.16,
+     "end": 14.36,
+     "text": "not"
+    },
+    {
+     "start": 14.4,
+     "end": 14.72,
+     "text": "prevent"
+    },
+    {
+     "start": 14.76,
+     "end": 15.04,
+     "text": "the"
+    },
+    {
+     "start": 15.06,
+     "end": 15.467,
+     "text": "completed"
+    },
+    {
+     "start": 15.493,
+     "end": 15.92,
+     "text": "gauntlet"
+    },
+    {
+     "start": 15.952,
+     "end": 16.12,
+     "text": "from"
+    },
+    {
+     "start": 16.16,
+     "end": 16.36,
+     "text": "being"
+    },
+    {
+     "start": 16.4,
+     "end": 17.28,
+     "text": "used."
+    }
+   ]
+  },
+  {
+   "start": 577.7399999999989,
+   "duration": 6.239999999999782
+  },
+  {
+   "start": 583.9799999999987,
+   "duration": 2.9600000000000364
+  },
+  {
+   "start": 586.9399999999987,
+   "duration": 4.989999999999999,
+   "voice": "series/avengers-infinity-war/voice/69822c2fce3a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "final"
+    },
+    {
+     "start": 0.56,
+     "end": 1.12,
+     "text": "exchange"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "gives"
+    },
+    {
+     "start": 1.6,
+     "end": 1.76,
+     "text": "Thor"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "a"
+    },
+    {
+     "start": 2.24,
+     "end": 2.56,
+     "text": "hit"
+    },
+    {
+     "start": 2.68,
+     "end": 2.8,
+     "text": "and"
+    },
+    {
+     "start": 2.92,
+     "end": 3.28,
+     "text": "Thanos"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "the"
+    },
+    {
+     "start": 3.52,
+     "end": 3.84,
+     "text": "last"
+    },
+    {
+     "start": 3.92,
+     "end": 4.72,
+     "text": "word."
+    }
+   ]
+  },
+  {
+   "start": 591.9299999999987,
+   "duration": 4.200000000000728
+  },
+  {
+   "start": 596.1299999999994,
+   "duration": 25.470000000000002,
+   "voice": "series/avengers-infinity-war/voice/814f47024d53.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.6,
+     "text": "Thanos"
+    },
+    {
+     "start": 0.64,
+     "end": 1.6,
+     "text": "snaps."
+    },
+    {
+     "start": 1.68,
+     "end": 1.88,
+     "text": "Half"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "of"
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "all"
+    },
+    {
+     "start": 2.56,
+     "end": 2.96,
+     "text": "life"
+    },
+    {
+     "start": 3.04,
+     "end": 3.32,
+     "text": "begins"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "to"
+    },
+    {
+     "start": 3.52,
+     "end": 4.8,
+     "text": "disintegrate."
+    },
+    {
+     "start": 4.88,
+     "end": 5.547,
+     "text": "Bucky,"
+    },
+    {
+     "start": 5.573,
+     "end": 6.84,
+     "text": "T'Challa,"
+    },
+    {
+     "start": 6.88,
+     "end": 7.56,
+     "text": "Groot,"
+    },
+    {
+     "start": 7.6,
+     "end": 8.36,
+     "text": "Wanda,"
+    },
+    {
+     "start": 8.4,
+     "end": 9.08,
+     "text": "Sam,"
+    },
+    {
+     "start": 9.12,
+     "end": 9.96,
+     "text": "Mantis,"
+    },
+    {
+     "start": 10,
+     "end": 10.68,
+     "text": "Drax,"
+    },
+    {
+     "start": 10.72,
+     "end": 11.36,
+     "text": "Quill,"
+    },
+    {
+     "start": 11.44,
+     "end": 11.92,
+     "text": "Strange"
+    },
+    {
+     "start": 12,
+     "end": 12.2,
+     "text": "and"
+    },
+    {
+     "start": 12.24,
+     "end": 12.8,
+     "text": "Peter"
+    },
+    {
+     "start": 12.84,
+     "end": 12.92,
+     "text": "are"
+    },
+    {
+     "start": 12.96,
+     "end": 13.36,
+     "text": "among"
+    },
+    {
+     "start": 13.4,
+     "end": 13.66,
+     "text": "those"
+    },
+    {
+     "start": 13.68,
+     "end": 13.76,
+     "text": "who"
+    },
+    {
+     "start": 13.84,
+     "end": 14.92,
+     "text": "vanish."
+    },
+    {
+     "start": 14.96,
+     "end": 15.28,
+     "text": "Tony"
+    },
+    {
+     "start": 15.36,
+     "end": 15.467,
+     "text": "and"
+    },
+    {
+     "start": 15.493,
+     "end": 15.84,
+     "text": "Nebula"
+    },
+    {
+     "start": 15.92,
+     "end": 16.24,
+     "text": "remain"
+    },
+    {
+     "start": 16.32,
+     "end": 16.44,
+     "text": "on"
+    },
+    {
+     "start": 16.48,
+     "end": 17.44,
+     "text": "Titan."
+    },
+    {
+     "start": 17.52,
+     "end": 18.12,
+     "text": "Banner,"
+    },
+    {
+     "start": 18.16,
+     "end": 18.76,
+     "text": "Steve,"
+    },
+    {
+     "start": 18.8,
+     "end": 19.64,
+     "text": "Natasha,"
+    },
+    {
+     "start": 19.68,
+     "end": 20.36,
+     "text": "Rhodey,"
+    },
+    {
+     "start": 20.4,
+     "end": 21.08,
+     "text": "Rocket,"
+    },
+    {
+     "start": 21.12,
+     "end": 21.72,
+     "text": "Thor,"
+    },
+    {
+     "start": 21.76,
+     "end": 22.32,
+     "text": "Okoye"
+    },
+    {
+     "start": 22.4,
+     "end": 22.6,
+     "text": "and"
+    },
+    {
+     "start": 22.64,
+     "end": 23.36,
+     "text": "M'Baku"
+    },
+    {
+     "start": 23.4,
+     "end": 23.72,
+     "text": "remain"
+    },
+    {
+     "start": 23.76,
+     "end": 23.88,
+     "text": "in"
+    },
+    {
+     "start": 23.92,
+     "end": 25.2,
+     "text": "Wakanda."
+    }
+   ]
+  },
+  {
+   "start": 621.5999999999995,
+   "duration": 7.55,
+   "voice": "series/avengers-infinity-war/voice/1d6b82bdf71e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.28,
+     "text": "Peter"
+    },
+    {
+     "start": 0.32,
+     "end": 0.773,
+     "text": "Parker's"
+    },
+    {
+     "start": 0.8,
+     "end": 1,
+     "text": "death"
+    },
+    {
+     "start": 1.04,
+     "end": 1.493,
+     "text": "scene"
+    },
+    {
+     "start": 1.6,
+     "end": 1.66,
+     "text": "was"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "not"
+    },
+    {
+     "start": 2,
+     "end": 2.128,
+     "text": "as"
+    },
+    {
+     "start": 2.144,
+     "end": 2.36,
+     "text": "drawn"
+    },
+    {
+     "start": 2.4,
+     "end": 2.6,
+     "text": "out"
+    },
+    {
+     "start": 2.64,
+     "end": 2.693,
+     "text": "in"
+    },
+    {
+     "start": 2.72,
+     "end": 2.96,
+     "text": "the"
+    },
+    {
+     "start": 3,
+     "end": 3.8,
+     "text": "script."
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "Robert"
+    },
+    {
+     "start": 4.12,
+     "end": 4.4,
+     "text": "Downey"
+    },
+    {
+     "start": 4.48,
+     "end": 4.88,
+     "text": "Junior"
+    },
+    {
+     "start": 4.92,
+     "end": 5.227,
+     "text": "helped"
+    },
+    {
+     "start": 5.253,
+     "end": 5.52,
+     "text": "coach"
+    },
+    {
+     "start": 5.6,
+     "end": 5.84,
+     "text": "Tom"
+    },
+    {
+     "start": 5.88,
+     "end": 6.24,
+     "text": "Holland"
+    },
+    {
+     "start": 6.28,
+     "end": 6.453,
+     "text": "through"
+    },
+    {
+     "start": 6.48,
+     "end": 7.28,
+     "text": "it."
+    }
+   ]
+  },
+  {
+   "start": 629.1499999999994,
+   "duration": 2.6500000000005457
+  },
+  {
+   "start": 631.8,
+   "duration": 15.469999999999999,
+   "voice": "series/avengers-infinity-war/voice/fbc19b962a55.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "last"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "image"
+    },
+    {
+     "start": 0.96,
+     "end": 1.28,
+     "text": "belongs"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "to"
+    },
+    {
+     "start": 1.52,
+     "end": 2.56,
+     "text": "Thanos."
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "He"
+    },
+    {
+     "start": 2.827,
+     "end": 3.04,
+     "text": "watches"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "a"
+    },
+    {
+     "start": 3.32,
+     "end": 3.76,
+     "text": "sunrise"
+    },
+    {
+     "start": 3.8,
+     "end": 3.84,
+     "text": "on"
+    },
+    {
+     "start": 3.92,
+     "end": 3.96,
+     "text": "a"
+    },
+    {
+     "start": 4,
+     "end": 4.32,
+     "text": "remote"
+    },
+    {
+     "start": 4.4,
+     "end": 4.8,
+     "text": "planet"
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "after"
+    },
+    {
+     "start": 5.2,
+     "end": 5.68,
+     "text": "completing"
+    },
+    {
+     "start": 5.72,
+     "end": 5.76,
+     "text": "the"
+    },
+    {
+     "start": 5.84,
+     "end": 6.96,
+     "text": "objective."
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "In"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "the"
+    },
+    {
+     "start": 7.44,
+     "end": 7.6,
+     "text": "orange"
+    },
+    {
+     "start": 7.68,
+     "end": 7.92,
+     "text": "Soul"
+    },
+    {
+     "start": 8,
+     "end": 8.56,
+     "text": "World,"
+    },
+    {
+     "start": 8.68,
+     "end": 8.8,
+     "text": "young"
+    },
+    {
+     "start": 8.92,
+     "end": 9.28,
+     "text": "Gamora"
+    },
+    {
+     "start": 9.36,
+     "end": 9.76,
+     "text": "asks"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "what"
+    },
+    {
+     "start": 10,
+     "end": 10.08,
+     "text": "it"
+    },
+    {
+     "start": 10.16,
+     "end": 11.093,
+     "text": "cost."
+    },
+    {
+     "start": 11.147,
+     "end": 11.2,
+     "text": "The"
+    },
+    {
+     "start": 11.28,
+     "end": 11.52,
+     "text": "film"
+    },
+    {
+     "start": 11.6,
+     "end": 11.76,
+     "text": "gives"
+    },
+    {
+     "start": 11.84,
+     "end": 11.92,
+     "text": "him"
+    },
+    {
+     "start": 11.96,
+     "end": 12,
+     "text": "the"
+    },
+    {
+     "start": 12.08,
+     "end": 12.4,
+     "text": "answer"
+    },
+    {
+     "start": 12.48,
+     "end": 13.48,
+     "text": "alone."
+    },
+    {
+     "start": 13.52,
+     "end": 14.24,
+     "text": "Then,"
+    },
+    {
+     "start": 14.32,
+     "end": 14.4,
+     "text": "my"
+    },
+    {
+     "start": 14.76,
+     "end": 15.2,
+     "text": "take."
+    }
+   ]
+  },
+  {
+   "start": 647.27,
+   "duration": 2.449999999999818
+  },
+  {
+   "start": 649.7199999999998,
+   "duration": 16.91,
+   "voice": "series/avengers-infinity-war/voice/3f03005377d2.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "My"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "take"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "is"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "nine"
+    },
+    {
+     "start": 1.28,
+     "end": 1.6,
+     "text": "point"
+    },
+    {
+     "start": 1.64,
+     "end": 1.84,
+     "text": "five"
+    },
+    {
+     "start": 1.92,
+     "end": 2.04,
+     "text": "out"
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "of"
+    },
+    {
+     "start": 2.28,
+     "end": 3.04,
+     "text": "ten."
+    },
+    {
+     "start": 3.12,
+     "end": 3.28,
+     "text": "For"
+    },
+    {
+     "start": 3.36,
+     "end": 3.88,
+     "text": "me,"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "this"
+    },
+    {
+     "start": 4.16,
+     "end": 4.34,
+     "text": "is"
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "the"
+    },
+    {
+     "start": 4.64,
+     "end": 4.76,
+     "text": "best"
+    },
+    {
+     "start": 4.8,
+     "end": 5.4,
+     "text": "culmination"
+    },
+    {
+     "start": 5.44,
+     "end": 5.573,
+     "text": "of"
+    },
+    {
+     "start": 5.627,
+     "end": 5.76,
+     "text": "the"
+    },
+    {
+     "start": 5.84,
+     "end": 6,
+     "text": "past"
+    },
+    {
+     "start": 6.08,
+     "end": 6.84,
+     "text": "movies,"
+    },
+    {
+     "start": 6.88,
+     "end": 7.04,
+     "text": "all"
+    },
+    {
+     "start": 7.12,
+     "end": 7.52,
+     "text": "combined"
+    },
+    {
+     "start": 7.56,
+     "end": 7.893,
+     "text": "into"
+    },
+    {
+     "start": 7.92,
+     "end": 8.24,
+     "text": "one"
+    },
+    {
+     "start": 8.32,
+     "end": 9.08,
+     "text": "action-packed"
+    },
+    {
+     "start": 9.12,
+     "end": 9.867,
+     "text": "film."
+    },
+    {
+     "start": 9.893,
+     "end": 10.04,
+     "text": "And"
+    },
+    {
+     "start": 10.08,
+     "end": 10.52,
+     "text": "Thanos"
+    },
+    {
+     "start": 10.56,
+     "end": 10.88,
+     "text": "became"
+    },
+    {
+     "start": 11,
+     "end": 11.227,
+     "text": "the"
+    },
+    {
+     "start": 11.253,
+     "end": 11.6,
+     "text": "greatest"
+    },
+    {
+     "start": 11.64,
+     "end": 11.88,
+     "text": "villain"
+    },
+    {
+     "start": 11.92,
+     "end": 12.12,
+     "text": "of"
+    },
+    {
+     "start": 12.16,
+     "end": 12.32,
+     "text": "all"
+    },
+    {
+     "start": 12.4,
+     "end": 13.16,
+     "text": "time."
+    },
+    {
+     "start": 13.2,
+     "end": 13.36,
+     "text": "That"
+    },
+    {
+     "start": 13.44,
+     "end": 13.5,
+     "text": "is"
+    },
+    {
+     "start": 13.52,
+     "end": 13.68,
+     "text": "my"
+    },
+    {
+     "start": 13.733,
+     "end": 14.6,
+     "text": "take."
+    },
+    {
+     "start": 14.64,
+     "end": 15.227,
+     "text": "Now,"
+    },
+    {
+     "start": 15.253,
+     "end": 15.467,
+     "text": "what"
+    },
+    {
+     "start": 15.52,
+     "end": 15.88,
+     "text": "happened"
+    },
+    {
+     "start": 15.92,
+     "end": 16.64,
+     "text": "next."
+    }
+   ]
+  },
+  {
+   "start": 666.6299999999998,
+   "duration": 22.35,
+   "voice": "series/avengers-infinity-war/voice/832c342273aa.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.28,
+     "text": "Box"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "Office"
+    },
+    {
+     "start": 0.72,
+     "end": 1.04,
+     "text": "Mojo"
+    },
+    {
+     "start": 1.12,
+     "end": 1.413,
+     "text": "lists"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "a"
+    },
+    {
+     "start": 1.6,
+     "end": 2.08,
+     "text": "domestic"
+    },
+    {
+     "start": 2.16,
+     "end": 2.64,
+     "text": "opening"
+    },
+    {
+     "start": 2.72,
+     "end": 2.84,
+     "text": "of"
+    },
+    {
+     "start": 2.88,
+     "end": 3.2,
+     "text": "about"
+    },
+    {
+     "start": 3.24,
+     "end": 3.387,
+     "text": "two"
+    },
+    {
+     "start": 3.44,
+     "end": 3.76,
+     "text": "hundred"
+    },
+    {
+     "start": 3.84,
+     "end": 4.56,
+     "text": "fifty-seven"
+    },
+    {
+     "start": 4.6,
+     "end": 4.907,
+     "text": "point"
+    },
+    {
+     "start": 4.933,
+     "end": 5.2,
+     "text": "seven"
+    },
+    {
+     "start": 5.28,
+     "end": 5.6,
+     "text": "million"
+    },
+    {
+     "start": 5.68,
+     "end": 6.747,
+     "text": "dollars."
+    },
+    {
+     "start": 6.773,
+     "end": 6.987,
+     "text": "Its"
+    },
+    {
+     "start": 7.013,
+     "end": 7.52,
+     "text": "original"
+    },
+    {
+     "start": 7.6,
+     "end": 8,
+     "text": "worldwide"
+    },
+    {
+     "start": 8.053,
+     "end": 8.44,
+     "text": "release"
+    },
+    {
+     "start": 8.48,
+     "end": 8.76,
+     "text": "reached"
+    },
+    {
+     "start": 8.8,
+     "end": 9.08,
+     "text": "about"
+    },
+    {
+     "start": 9.12,
+     "end": 9.307,
+     "text": "two"
+    },
+    {
+     "start": 9.36,
+     "end": 9.64,
+     "text": "point"
+    },
+    {
+     "start": 9.68,
+     "end": 9.92,
+     "text": "zero"
+    },
+    {
+     "start": 10,
+     "end": 10.24,
+     "text": "four"
+    },
+    {
+     "start": 10.32,
+     "end": 10.56,
+     "text": "eight"
+    },
+    {
+     "start": 10.64,
+     "end": 11.733,
+     "text": "billion."
+    },
+    {
+     "start": 11.787,
+     "end": 11.84,
+     "text": "The"
+    },
+    {
+     "start": 11.92,
+     "end": 12.6,
+     "text": "all-releases"
+    },
+    {
+     "start": 12.64,
+     "end": 13.12,
+     "text": "total"
+    },
+    {
+     "start": 13.2,
+     "end": 13.248,
+     "text": "is"
+    },
+    {
+     "start": 13.264,
+     "end": 13.52,
+     "text": "about"
+    },
+    {
+     "start": 13.56,
+     "end": 13.707,
+     "text": "two"
+    },
+    {
+     "start": 13.76,
+     "end": 14.04,
+     "text": "point"
+    },
+    {
+     "start": 14.08,
+     "end": 14.32,
+     "text": "zero"
+    },
+    {
+     "start": 14.36,
+     "end": 14.68,
+     "text": "five"
+    },
+    {
+     "start": 14.72,
+     "end": 14.88,
+     "text": "two"
+    },
+    {
+     "start": 14.92,
+     "end": 15.56,
+     "text": "billion,"
+    },
+    {
+     "start": 15.6,
+     "end": 16.04,
+     "text": "including"
+    },
+    {
+     "start": 16.08,
+     "end": 16.26,
+     "text": "the"
+    },
+    {
+     "start": 16.28,
+     "end": 16.58,
+     "text": "twenty"
+    },
+    {
+     "start": 16.6,
+     "end": 16.88,
+     "text": "twenty"
+    },
+    {
+     "start": 16.96,
+     "end": 18.293,
+     "text": "re-release."
+    },
+    {
+     "start": 18.347,
+     "end": 18.48,
+     "text": "The"
+    },
+    {
+     "start": 18.56,
+     "end": 18.8,
+     "text": "site"
+    },
+    {
+     "start": 18.88,
+     "end": 19.02,
+     "text": "lists"
+    },
+    {
+     "start": 19.04,
+     "end": 19.2,
+     "text": "a"
+    },
+    {
+     "start": 19.253,
+     "end": 19.44,
+     "text": "three"
+    },
+    {
+     "start": 19.52,
+     "end": 19.84,
+     "text": "hundred"
+    },
+    {
+     "start": 19.92,
+     "end": 20.24,
+     "text": "fifty"
+    },
+    {
+     "start": 20.32,
+     "end": 20.72,
+     "text": "million"
+    },
+    {
+     "start": 20.76,
+     "end": 21.04,
+     "text": "dollar"
+    },
+    {
+     "start": 21.12,
+     "end": 22.08,
+     "text": "budget."
+    }
+   ]
+  },
+  {
+   "start": 688.9799999999998,
+   "duration": 19.07,
+   "voice": "series/avengers-infinity-war/voice/bfae890b860b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.2,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "film"
+    },
+    {
+     "start": 0.48,
+     "end": 0.72,
+     "text": "became"
+    },
+    {
+     "start": 0.8,
+     "end": 1.12,
+     "text": "the"
+    },
+    {
+     "start": 1.2,
+     "end": 1.573,
+     "text": "fastest"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "to"
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "reach"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "one"
+    },
+    {
+     "start": 2.4,
+     "end": 2.72,
+     "text": "billion"
+    },
+    {
+     "start": 2.76,
+     "end": 3.28,
+     "text": "dollars"
+    },
+    {
+     "start": 3.36,
+     "end": 4.2,
+     "text": "worldwide,"
+    },
+    {
+     "start": 4.24,
+     "end": 4.52,
+     "text": "doing"
+    },
+    {
+     "start": 4.56,
+     "end": 4.773,
+     "text": "it"
+    },
+    {
+     "start": 4.827,
+     "end": 4.92,
+     "text": "in"
+    },
+    {
+     "start": 4.96,
+     "end": 5.36,
+     "text": "eleven"
+    },
+    {
+     "start": 5.44,
+     "end": 6.373,
+     "text": "days."
+    },
+    {
+     "start": 6.427,
+     "end": 6.507,
+     "text": "It"
+    },
+    {
+     "start": 6.533,
+     "end": 6.92,
+     "text": "crossed"
+    },
+    {
+     "start": 6.96,
+     "end": 7.12,
+     "text": "two"
+    },
+    {
+     "start": 7.16,
+     "end": 7.52,
+     "text": "billion"
+    },
+    {
+     "start": 7.6,
+     "end": 7.787,
+     "text": "in"
+    },
+    {
+     "start": 7.813,
+     "end": 8.24,
+     "text": "forty-eight"
+    },
+    {
+     "start": 8.32,
+     "end": 8.92,
+     "text": "days"
+    },
+    {
+     "start": 8.94,
+     "end": 9.013,
+     "text": "and"
+    },
+    {
+     "start": 9.04,
+     "end": 9.3,
+     "text": "was"
+    },
+    {
+     "start": 9.36,
+     "end": 9.4,
+     "text": "the"
+    },
+    {
+     "start": 9.44,
+     "end": 9.8,
+     "text": "fourth"
+    },
+    {
+     "start": 9.84,
+     "end": 10,
+     "text": "film"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "to"
+    },
+    {
+     "start": 10.24,
+     "end": 10.48,
+     "text": "pass"
+    },
+    {
+     "start": 10.52,
+     "end": 10.72,
+     "text": "that"
+    },
+    {
+     "start": 10.8,
+     "end": 11.64,
+     "text": "mark."
+    },
+    {
+     "start": 11.68,
+     "end": 11.88,
+     "text": "Its"
+    },
+    {
+     "start": 11.92,
+     "end": 12.4,
+     "text": "worldwide"
+    },
+    {
+     "start": 12.48,
+     "end": 12.8,
+     "text": "opening"
+    },
+    {
+     "start": 12.84,
+     "end": 13.2,
+     "text": "weekend"
+    },
+    {
+     "start": 13.227,
+     "end": 13.34,
+     "text": "was"
+    },
+    {
+     "start": 13.36,
+     "end": 13.68,
+     "text": "about"
+    },
+    {
+     "start": 13.72,
+     "end": 13.96,
+     "text": "six"
+    },
+    {
+     "start": 14,
+     "end": 14.32,
+     "text": "hundred"
+    },
+    {
+     "start": 14.36,
+     "end": 14.68,
+     "text": "forty"
+    },
+    {
+     "start": 14.72,
+     "end": 15.04,
+     "text": "point"
+    },
+    {
+     "start": 15.12,
+     "end": 15.36,
+     "text": "five"
+    },
+    {
+     "start": 15.44,
+     "end": 15.68,
+     "text": "million"
+    },
+    {
+     "start": 15.76,
+     "end": 16.6,
+     "text": "dollars,"
+    },
+    {
+     "start": 16.64,
+     "end": 16.96,
+     "text": "then"
+    },
+    {
+     "start": 17.08,
+     "end": 17.28,
+     "text": "the"
+    },
+    {
+     "start": 17.36,
+     "end": 17.76,
+     "text": "largest"
+    },
+    {
+     "start": 17.84,
+     "end": 18.8,
+     "text": "ever."
+    }
+   ]
+  },
+  {
+   "start": 708.0499999999998,
+   "duration": 20.59,
+   "voice": "series/avengers-infinity-war/voice/e15fd1dd8213.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "In"
+    },
+    {
+     "start": 0.24,
+     "end": 0.96,
+     "text": "India,"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "the"
+    },
+    {
+     "start": 1.28,
+     "end": 1.44,
+     "text": "film"
+    },
+    {
+     "start": 1.52,
+     "end": 1.76,
+     "text": "opened"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "on"
+    },
+    {
+     "start": 1.96,
+     "end": 2.4,
+     "text": "nearly"
+    },
+    {
+     "start": 2.52,
+     "end": 2.64,
+     "text": "two"
+    },
+    {
+     "start": 2.72,
+     "end": 3.12,
+     "text": "thousand"
+    },
+    {
+     "start": 3.2,
+     "end": 3.68,
+     "text": "screens"
+    },
+    {
+     "start": 3.8,
+     "end": 3.92,
+     "text": "in"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "four"
+    },
+    {
+     "start": 4.24,
+     "end": 5.24,
+     "text": "languages,"
+    },
+    {
+     "start": 5.28,
+     "end": 5.44,
+     "text": "the"
+    },
+    {
+     "start": 5.52,
+     "end": 5.84,
+     "text": "biggest"
+    },
+    {
+     "start": 6.04,
+     "end": 6.24,
+     "text": "release"
+    },
+    {
+     "start": 6.36,
+     "end": 6.48,
+     "text": "there"
+    },
+    {
+     "start": 6.52,
+     "end": 6.56,
+     "text": "for"
+    },
+    {
+     "start": 6.64,
+     "end": 6.68,
+     "text": "a"
+    },
+    {
+     "start": 6.72,
+     "end": 7.12,
+     "text": "Hollywood"
+    },
+    {
+     "start": 7.56,
+     "end": 8.04,
+     "text": "film."
+    },
+    {
+     "start": 8.08,
+     "end": 8.4,
+     "text": "IMAX"
+    },
+    {
+     "start": 8.48,
+     "end": 8.72,
+     "text": "brought"
+    },
+    {
+     "start": 8.84,
+     "end": 8.96,
+     "text": "in"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "one"
+    },
+    {
+     "start": 9.2,
+     "end": 9.52,
+     "text": "hundred"
+    },
+    {
+     "start": 9.6,
+     "end": 10,
+     "text": "forty"
+    },
+    {
+     "start": 10.08,
+     "end": 10.4,
+     "text": "million"
+    },
+    {
+     "start": 10.48,
+     "end": 10.88,
+     "text": "dollars"
+    },
+    {
+     "start": 11.04,
+     "end": 11.92,
+     "text": "worldwide,"
+    },
+    {
+     "start": 12,
+     "end": 12.08,
+     "text": "the"
+    },
+    {
+     "start": 12.2,
+     "end": 12.56,
+     "text": "largest"
+    },
+    {
+     "start": 12.72,
+     "end": 12.88,
+     "text": "total"
+    },
+    {
+     "start": 12.96,
+     "end": 13.04,
+     "text": "for"
+    },
+    {
+     "start": 13.2,
+     "end": 13.333,
+     "text": "a"
+    },
+    {
+     "start": 13.467,
+     "end": 13.6,
+     "text": "Marvel"
+    },
+    {
+     "start": 13.68,
+     "end": 13.76,
+     "text": "film"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "in"
+    },
+    {
+     "start": 14.04,
+     "end": 14.16,
+     "text": "that"
+    },
+    {
+     "start": 14.64,
+     "end": 15.147,
+     "text": "format."
+    },
+    {
+     "start": 15.173,
+     "end": 15.76,
+     "text": "Fandango"
+    },
+    {
+     "start": 15.88,
+     "end": 16,
+     "text": "said"
+    },
+    {
+     "start": 16.08,
+     "end": 16.32,
+     "text": "its"
+    },
+    {
+     "start": 16.4,
+     "end": 16.64,
+     "text": "first"
+    },
+    {
+     "start": 16.8,
+     "end": 17.2,
+     "text": "twenty-four"
+    },
+    {
+     "start": 17.28,
+     "end": 17.6,
+     "text": "hours"
+    },
+    {
+     "start": 17.68,
+     "end": 17.76,
+     "text": "set"
+    },
+    {
+     "start": 18,
+     "end": 18.133,
+     "text": "a"
+    },
+    {
+     "start": 18.267,
+     "end": 18.72,
+     "text": "superhero"
+    },
+    {
+     "start": 18.8,
+     "end": 19.36,
+     "text": "pre-sales"
+    },
+    {
+     "start": 19.44,
+     "end": 20.32,
+     "text": "record."
+    }
+   ]
+  },
+  {
+   "start": 728.6399999999999,
+   "duration": 17.55,
+   "voice": "series/avengers-infinity-war/voice/607e4909dcac.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.36,
+     "text": "Rotten"
+    },
+    {
+     "start": 0.4,
+     "end": 0.94,
+     "text": "Tomatoes"
+    },
+    {
+     "start": 0.96,
+     "end": 1.24,
+     "text": "lists"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "an"
+    },
+    {
+     "start": 1.4,
+     "end": 2.16,
+     "text": "eighty-five"
+    },
+    {
+     "start": 2.2,
+     "end": 2.48,
+     "text": "percent"
+    },
+    {
+     "start": 2.56,
+     "end": 3.387,
+     "text": "Tomatometer"
+    },
+    {
+     "start": 3.413,
+     "end": 3.64,
+     "text": "from"
+    },
+    {
+     "start": 3.68,
+     "end": 3.88,
+     "text": "four"
+    },
+    {
+     "start": 3.92,
+     "end": 4.24,
+     "text": "hundred"
+    },
+    {
+     "start": 4.32,
+     "end": 4.88,
+     "text": "eighty-six"
+    },
+    {
+     "start": 4.96,
+     "end": 5.8,
+     "text": "reviews,"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "with"
+    },
+    {
+     "start": 5.96,
+     "end": 6,
+     "text": "a"
+    },
+    {
+     "start": 6.027,
+     "end": 6.28,
+     "text": "critics"
+    },
+    {
+     "start": 6.32,
+     "end": 6.76,
+     "text": "average"
+    },
+    {
+     "start": 6.8,
+     "end": 7,
+     "text": "of"
+    },
+    {
+     "start": 7.04,
+     "end": 7.28,
+     "text": "seven"
+    },
+    {
+     "start": 7.36,
+     "end": 7.64,
+     "text": "point"
+    },
+    {
+     "start": 7.68,
+     "end": 8,
+     "text": "seven"
+    },
+    {
+     "start": 8.08,
+     "end": 8.2,
+     "text": "out"
+    },
+    {
+     "start": 8.24,
+     "end": 8.427,
+     "text": "of"
+    },
+    {
+     "start": 8.453,
+     "end": 9.24,
+     "text": "ten."
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "The"
+    },
+    {
+     "start": 9.44,
+     "end": 9.8,
+     "text": "audience"
+    },
+    {
+     "start": 9.84,
+     "end": 10.24,
+     "text": "score"
+    },
+    {
+     "start": 10.32,
+     "end": 10.54,
+     "text": "is"
+    },
+    {
+     "start": 10.56,
+     "end": 11.147,
+     "text": "ninety-two"
+    },
+    {
+     "start": 11.2,
+     "end": 12.28,
+     "text": "percent."
+    },
+    {
+     "start": 12.32,
+     "end": 12.48,
+     "text": "The"
+    },
+    {
+     "start": 12.56,
+     "end": 12.68,
+     "text": "film"
+    },
+    {
+     "start": 12.72,
+     "end": 13.04,
+     "text": "later"
+    },
+    {
+     "start": 13.093,
+     "end": 13.48,
+     "text": "received"
+    },
+    {
+     "start": 13.52,
+     "end": 13.627,
+     "text": "an"
+    },
+    {
+     "start": 13.68,
+     "end": 14.16,
+     "text": "Academy"
+    },
+    {
+     "start": 14.24,
+     "end": 14.44,
+     "text": "Award"
+    },
+    {
+     "start": 14.48,
+     "end": 15.12,
+     "text": "nomination"
+    },
+    {
+     "start": 15.18,
+     "end": 15.387,
+     "text": "for"
+    },
+    {
+     "start": 15.413,
+     "end": 15.68,
+     "text": "Best"
+    },
+    {
+     "start": 15.76,
+     "end": 16.08,
+     "text": "Visual"
+    },
+    {
+     "start": 16.16,
+     "end": 17.28,
+     "text": "Effects."
+    }
+   ]
+  },
+  {
+   "start": 746.1899999999998,
+   "duration": 14.27,
+   "voice": "series/avengers-infinity-war/voice/49b54e6d7e41.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "Metacritic"
+    },
+    {
+     "start": 0.68,
+     "end": 0.88,
+     "text": "gave"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "the"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "film"
+    },
+    {
+     "start": 1.44,
+     "end": 2.08,
+     "text": "sixty-eight"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "out"
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "of"
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "one"
+    },
+    {
+     "start": 2.76,
+     "end": 3.2,
+     "text": "hundred"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "from"
+    },
+    {
+     "start": 3.52,
+     "end": 4.08,
+     "text": "fifty-four"
+    },
+    {
+     "start": 4.2,
+     "end": 5.16,
+     "text": "critics."
+    },
+    {
+     "start": 5.2,
+     "end": 5.76,
+     "text": "CinemaScore"
+    },
+    {
+     "start": 5.84,
+     "end": 6.48,
+     "text": "audiences"
+    },
+    {
+     "start": 6.52,
+     "end": 6.64,
+     "text": "gave"
+    },
+    {
+     "start": 6.68,
+     "end": 6.72,
+     "text": "it"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "an"
+    },
+    {
+     "start": 7.2,
+     "end": 7.88,
+     "text": "A."
+    },
+    {
+     "start": 7.92,
+     "end": 8.32,
+     "text": "PostTrak"
+    },
+    {
+     "start": 8.4,
+     "end": 8.96,
+     "text": "reported"
+    },
+    {
+     "start": 9.04,
+     "end": 9.6,
+     "text": "eighty-seven"
+    },
+    {
+     "start": 9.68,
+     "end": 10.08,
+     "text": "percent"
+    },
+    {
+     "start": 10.16,
+     "end": 10.48,
+     "text": "overall"
+    },
+    {
+     "start": 10.56,
+     "end": 11.24,
+     "text": "positive,"
+    },
+    {
+     "start": 11.28,
+     "end": 11.36,
+     "text": "with"
+    },
+    {
+     "start": 11.44,
+     "end": 11.52,
+     "text": "a"
+    },
+    {
+     "start": 11.64,
+     "end": 12.16,
+     "text": "sixty-eight"
+    },
+    {
+     "start": 12.36,
+     "end": 12.56,
+     "text": "percent"
+    },
+    {
+     "start": 12.64,
+     "end": 13.04,
+     "text": "definite"
+    },
+    {
+     "start": 13.48,
+     "end": 14,
+     "text": "recommend."
+    }
+   ]
+  },
+  {
+   "start": 760.4599999999998,
+   "duration": 7.2299999999999995,
+   "voice": "series/avengers-infinity-war/voice/599571b9d635.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Avengers:"
+    },
+    {
+     "start": 0.64,
+     "end": 1.2,
+     "text": "Endgame"
+    },
+    {
+     "start": 1.28,
+     "end": 1.44,
+     "text": "came"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "in"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "twenty"
+    },
+    {
+     "start": 2,
+     "end": 3.08,
+     "text": "nineteen."
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "It"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "was"
+    },
+    {
+     "start": 3.48,
+     "end": 3.6,
+     "text": "shot"
+    },
+    {
+     "start": 3.68,
+     "end": 4.24,
+     "text": "back-to-back"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "with"
+    },
+    {
+     "start": 4.48,
+     "end": 4.96,
+     "text": "Infinity"
+    },
+    {
+     "start": 5.04,
+     "end": 5.4,
+     "text": "War,"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "as"
+    },
+    {
+     "start": 5.6,
+     "end": 5.64,
+     "text": "a"
+    },
+    {
+     "start": 5.68,
+     "end": 6,
+     "text": "direct"
+    },
+    {
+     "start": 6.08,
+     "end": 6.96,
+     "text": "sequel."
+    }
+   ]
+  },
+  {
+   "start": 767.6899999999998,
+   "duration": 14.11,
+   "voice": "series/avengers-infinity-war/voice/6940b608cba3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "One"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "more"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "thing"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "about"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "the"
+    },
+    {
+     "start": 1.48,
+     "end": 2.053,
+     "text": "credits."
+    },
+    {
+     "start": 2.107,
+     "end": 2.16,
+     "text": "The"
+    },
+    {
+     "start": 2.28,
+     "end": 2.72,
+     "text": "post-credit"
+    },
+    {
+     "start": 2.8,
+     "end": 3.12,
+     "text": "scene"
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "shows"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "the"
+    },
+    {
+     "start": 3.68,
+     "end": 4,
+     "text": "snap"
+    },
+    {
+     "start": 4.08,
+     "end": 4.4,
+     "text": "reaching"
+    },
+    {
+     "start": 4.52,
+     "end": 4.64,
+     "text": "Nick"
+    },
+    {
+     "start": 4.72,
+     "end": 5.12,
+     "text": "Fury"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "and"
+    },
+    {
+     "start": 5.36,
+     "end": 5.68,
+     "text": "Maria"
+    },
+    {
+     "start": 5.72,
+     "end": 6.44,
+     "text": "Hill."
+    },
+    {
+     "start": 6.48,
+     "end": 6.8,
+     "text": "Both"
+    },
+    {
+     "start": 6.88,
+     "end": 7.04,
+     "text": "are"
+    },
+    {
+     "start": 7.12,
+     "end": 7.68,
+     "text": "uncredited"
+    },
+    {
+     "start": 7.76,
+     "end": 8.853,
+     "text": "cameos."
+    },
+    {
+     "start": 8.987,
+     "end": 9.12,
+     "text": "Before"
+    },
+    {
+     "start": 9.16,
+     "end": 9.44,
+     "text": "Fury"
+    },
+    {
+     "start": 9.56,
+     "end": 10.52,
+     "text": "disintegrates,"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "he"
+    },
+    {
+     "start": 10.72,
+     "end": 10.88,
+     "text": "sends"
+    },
+    {
+     "start": 10.96,
+     "end": 11.12,
+     "text": "an"
+    },
+    {
+     "start": 11.4,
+     "end": 11.68,
+     "text": "emergency"
+    },
+    {
+     "start": 11.76,
+     "end": 12.16,
+     "text": "signal"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "on"
+    },
+    {
+     "start": 12.36,
+     "end": 12.4,
+     "text": "a"
+    },
+    {
+     "start": 12.68,
+     "end": 12.96,
+     "text": "modified"
+    },
+    {
+     "start": 13.04,
+     "end": 13.84,
+     "text": "pager."
+    }
+   ]
+  },
+  {
+   "start": 781.7999999999998,
+   "duration": 20.43,
+   "voice": "series/avengers-infinity-war/voice/dd51c20bca35.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "road"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "now"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "also"
+    },
+    {
+     "start": 1.2,
+     "end": 1.64,
+     "text": "circles"
+    },
+    {
+     "start": 1.68,
+     "end": 2,
+     "text": "toward"
+    },
+    {
+     "start": 2.08,
+     "end": 2.64,
+     "text": "Avengers:"
+    },
+    {
+     "start": 2.72,
+     "end": 3.76,
+     "text": "Doomsday."
+    },
+    {
+     "start": 3.84,
+     "end": 4.24,
+     "text": "Anthony"
+    },
+    {
+     "start": 4.32,
+     "end": 4.48,
+     "text": "and"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "Joe"
+    },
+    {
+     "start": 4.76,
+     "end": 5.24,
+     "text": "Russo"
+    },
+    {
+     "start": 5.28,
+     "end": 5.413,
+     "text": "are"
+    },
+    {
+     "start": 5.44,
+     "end": 5.8,
+     "text": "directing"
+    },
+    {
+     "start": 5.84,
+     "end": 6.56,
+     "text": "it."
+    },
+    {
+     "start": 6.64,
+     "end": 6.92,
+     "text": "Robert"
+    },
+    {
+     "start": 6.96,
+     "end": 7.2,
+     "text": "Downey"
+    },
+    {
+     "start": 7.28,
+     "end": 7.68,
+     "text": "Junior"
+    },
+    {
+     "start": 7.72,
+     "end": 8.06,
+     "text": "plays"
+    },
+    {
+     "start": 8.08,
+     "end": 8.4,
+     "text": "Victor"
+    },
+    {
+     "start": 8.44,
+     "end": 8.64,
+     "text": "von"
+    },
+    {
+     "start": 8.72,
+     "end": 9.4,
+     "text": "Doom,"
+    },
+    {
+     "start": 9.44,
+     "end": 9.8,
+     "text": "Doctor"
+    },
+    {
+     "start": 9.84,
+     "end": 10.6,
+     "text": "Doom."
+    },
+    {
+     "start": 10.64,
+     "end": 10.88,
+     "text": "Chris"
+    },
+    {
+     "start": 10.92,
+     "end": 11.48,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 11.52,
+     "end": 11.66,
+     "text": "is"
+    },
+    {
+     "start": 11.68,
+     "end": 12,
+     "text": "listed"
+    },
+    {
+     "start": 12.08,
+     "end": 12.3,
+     "text": "as"
+    },
+    {
+     "start": 12.32,
+     "end": 13,
+     "text": "Thor,"
+    },
+    {
+     "start": 13.04,
+     "end": 13.16,
+     "text": "and"
+    },
+    {
+     "start": 13.2,
+     "end": 13.36,
+     "text": "Tom"
+    },
+    {
+     "start": 13.44,
+     "end": 14.24,
+     "text": "Hiddleston"
+    },
+    {
+     "start": 14.256,
+     "end": 14.288,
+     "text": "as"
+    },
+    {
+     "start": 14.304,
+     "end": 15.24,
+     "text": "Loki."
+    },
+    {
+     "start": 15.28,
+     "end": 15.456,
+     "text": "Its"
+    },
+    {
+     "start": 15.472,
+     "end": 15.88,
+     "text": "United"
+    },
+    {
+     "start": 15.92,
+     "end": 16.2,
+     "text": "States"
+    },
+    {
+     "start": 16.24,
+     "end": 16.64,
+     "text": "release"
+    },
+    {
+     "start": 16.72,
+     "end": 16.78,
+     "text": "is"
+    },
+    {
+     "start": 16.8,
+     "end": 17.2,
+     "text": "scheduled"
+    },
+    {
+     "start": 17.28,
+     "end": 17.413,
+     "text": "for"
+    },
+    {
+     "start": 17.467,
+     "end": 17.893,
+     "text": "December"
+    },
+    {
+     "start": 17.947,
+     "end": 18.72,
+     "text": "eighteenth,"
+    },
+    {
+     "start": 18.8,
+     "end": 19.02,
+     "text": "twenty"
+    },
+    {
+     "start": 19.04,
+     "end": 20.16,
+     "text": "twenty-six."
+    }
+   ]
+  },
+  {
+   "start": 802.2299999999998,
+   "duration": 11.07,
+   "voice": "series/avengers-infinity-war/voice/0ace1c9595fe.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Next"
+    },
+    {
+     "start": 0.28,
+     "end": 0.36,
+     "text": "on"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.64,
+     "end": 1.36,
+     "text": "road:"
+    },
+    {
+     "start": 1.44,
+     "end": 2,
+     "text": "Ant-Man"
+    },
+    {
+     "start": 2.08,
+     "end": 2.14,
+     "text": "and"
+    },
+    {
+     "start": 2.16,
+     "end": 2.4,
+     "text": "the"
+    },
+    {
+     "start": 2.56,
+     "end": 3.12,
+     "text": "Wasp,"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "the"
+    },
+    {
+     "start": 3.387,
+     "end": 4,
+     "text": "twentieth"
+    },
+    {
+     "start": 4.04,
+     "end": 4.28,
+     "text": "film"
+    },
+    {
+     "start": 4.32,
+     "end": 4.453,
+     "text": "in"
+    },
+    {
+     "start": 4.507,
+     "end": 4.56,
+     "text": "the"
+    },
+    {
+     "start": 4.6,
+     "end": 4.88,
+     "text": "Marvel"
+    },
+    {
+     "start": 4.96,
+     "end": 5.48,
+     "text": "Cinematic"
+    },
+    {
+     "start": 5.52,
+     "end": 6.6,
+     "text": "Universe."
+    },
+    {
+     "start": 6.64,
+     "end": 7.12,
+     "text": "Peyton"
+    },
+    {
+     "start": 7.2,
+     "end": 7.36,
+     "text": "Reed"
+    },
+    {
+     "start": 7.4,
+     "end": 8.36,
+     "text": "directs."
+    },
+    {
+     "start": 8.4,
+     "end": 9,
+     "text": "Like,"
+    },
+    {
+     "start": 9.04,
+     "end": 9.64,
+     "text": "share,"
+    },
+    {
+     "start": 9.68,
+     "end": 9.84,
+     "text": "and"
+    },
+    {
+     "start": 9.867,
+     "end": 9.92,
+     "text": "see"
+    },
+    {
+     "start": 10,
+     "end": 10.08,
+     "text": "you"
+    },
+    {
+     "start": 10.16,
+     "end": 10.8,
+     "text": "there."
+    }
+   ]
+  },
+  {
+   "start": 813.2999999999998,
+   "duration": 20
+  }
+ ],
+ "total": 833.2999999999998
+}

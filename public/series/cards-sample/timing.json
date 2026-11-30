@@ -1,0 +1,1700 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 15.87,
+   "voice": "series/captain-america-winter-soldier/voice/9a49c7dbe8e6.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Writers"
+    },
+    {
+     "start": 0.56,
+     "end": 1.04,
+     "text": "Christopher"
+    },
+    {
+     "start": 1.12,
+     "end": 1.52,
+     "text": "Markus"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "and"
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "Stephen"
+    },
+    {
+     "start": 2.16,
+     "end": 2.88,
+     "text": "McFeely"
+    },
+    {
+     "start": 2.96,
+     "end": 3.28,
+     "text": "started"
+    },
+    {
+     "start": 3.32,
+     "end": 3.36,
+     "text": "on"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "the"
+    },
+    {
+     "start": 3.6,
+     "end": 4,
+     "text": "sequel"
+    },
+    {
+     "start": 4.2,
+     "end": 4.4,
+     "text": "before"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "The"
+    },
+    {
+     "start": 4.68,
+     "end": 4.8,
+     "text": "First"
+    },
+    {
+     "start": 4.88,
+     "end": 5.28,
+     "text": "Avenger"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "even"
+    },
+    {
+     "start": 5.72,
+     "end": 5.84,
+     "text": "came"
+    },
+    {
+     "start": 5.92,
+     "end": 6.52,
+     "text": "out,"
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "just"
+    },
+    {
+     "start": 6.8,
+     "end": 7.12,
+     "text": "hoping"
+    },
+    {
+     "start": 7.16,
+     "end": 7.28,
+     "text": "there'd"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "be"
+    },
+    {
+     "start": 7.52,
+     "end": 7.56,
+     "text": "a"
+    },
+    {
+     "start": 7.6,
+     "end": 7.84,
+     "text": "second"
+    },
+    {
+     "start": 7.92,
+     "end": 8.853,
+     "text": "one."
+    },
+    {
+     "start": 8.907,
+     "end": 8.96,
+     "text": "They"
+    },
+    {
+     "start": 9.08,
+     "end": 9.2,
+     "text": "wanted"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "the"
+    },
+    {
+     "start": 9.48,
+     "end": 9.6,
+     "text": "Winter"
+    },
+    {
+     "start": 9.68,
+     "end": 10,
+     "text": "Soldier"
+    },
+    {
+     "start": 10.08,
+     "end": 10.4,
+     "text": "story"
+    },
+    {
+     "start": 10.48,
+     "end": 10.64,
+     "text": "from"
+    },
+    {
+     "start": 10.72,
+     "end": 10.8,
+     "text": "Ed"
+    },
+    {
+     "start": 10.88,
+     "end": 11.44,
+     "text": "Brubaker's"
+    },
+    {
+     "start": 11.56,
+     "end": 12.267,
+     "text": "comics,"
+    },
+    {
+     "start": 12.293,
+     "end": 12.32,
+     "text": "but"
+    },
+    {
+     "start": 12.4,
+     "end": 12.48,
+     "text": "it"
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "took"
+    },
+    {
+     "start": 12.8,
+     "end": 12.96,
+     "text": "them"
+    },
+    {
+     "start": 13.04,
+     "end": 13.36,
+     "text": "six"
+    },
+    {
+     "start": 13.44,
+     "end": 13.68,
+     "text": "months"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "to"
+    },
+    {
+     "start": 13.92,
+     "end": 14.16,
+     "text": "believe"
+    },
+    {
+     "start": 14.2,
+     "end": 14.24,
+     "text": "they"
+    },
+    {
+     "start": 14.32,
+     "end": 14.4,
+     "text": "could"
+    },
+    {
+     "start": 14.48,
+     "end": 14.56,
+     "text": "pull"
+    },
+    {
+     "start": 14.64,
+     "end": 14.72,
+     "text": "it"
+    },
+    {
+     "start": 14.8,
+     "end": 15.6,
+     "text": "off."
+    }
+   ]
+  },
+  {
+   "start": 15.87,
+   "duration": 13.15,
+   "voice": "series/captain-america-winter-soldier/voice/9a8313ef3750.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Their"
+    },
+    {
+     "start": 0.48,
+     "end": 1.12,
+     "text": "secret?"
+    },
+    {
+     "start": 1.16,
+     "end": 2.08,
+     "text": "Nineteen-seventies"
+    },
+    {
+     "start": 2.2,
+     "end": 2.72,
+     "text": "conspiracy"
+    },
+    {
+     "start": 2.8,
+     "end": 3.44,
+     "text": "thrillers,"
+    },
+    {
+     "start": 3.56,
+     "end": 3.68,
+     "text": "like"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "Three"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "Days"
+    },
+    {
+     "start": 4.2,
+     "end": 4.24,
+     "text": "of"
+    },
+    {
+     "start": 4.32,
+     "end": 4.36,
+     "text": "the"
+    },
+    {
+     "start": 4.4,
+     "end": 5.44,
+     "text": "Condor."
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "As"
+    },
+    {
+     "start": 5.68,
+     "end": 6,
+     "text": "Markus"
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "put"
+    },
+    {
+     "start": 6.24,
+     "end": 6.64,
+     "text": "it,"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "if"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "you"
+    },
+    {
+     "start": 7.08,
+     "end": 7.2,
+     "text": "drop"
+    },
+    {
+     "start": 7.24,
+     "end": 7.28,
+     "text": "a"
+    },
+    {
+     "start": 7.36,
+     "end": 7.6,
+     "text": "man"
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "from"
+    },
+    {
+     "start": 7.8,
+     "end": 7.84,
+     "text": "the"
+    },
+    {
+     "start": 7.92,
+     "end": 8.8,
+     "text": "nineteen-forties"
+    },
+    {
+     "start": 8.88,
+     "end": 9.12,
+     "text": "into"
+    },
+    {
+     "start": 9.24,
+     "end": 9.44,
+     "text": "today's"
+    },
+    {
+     "start": 9.52,
+     "end": 10.16,
+     "text": "world,"
+    },
+    {
+     "start": 10.24,
+     "end": 10.72,
+     "text": "everything"
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "is"
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "going"
+    },
+    {
+     "start": 11.08,
+     "end": 11.12,
+     "text": "to"
+    },
+    {
+     "start": 11.2,
+     "end": 11.28,
+     "text": "look"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "like"
+    },
+    {
+     "start": 11.48,
+     "end": 11.52,
+     "text": "a"
+    },
+    {
+     "start": 11.6,
+     "end": 12.8,
+     "text": "conspiracy."
+    }
+   ]
+  },
+  {
+   "start": 29.02,
+   "duration": 7.1499999999999995,
+   "voice": "series/captain-america-winter-soldier/voice/7e22c30b8e9f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "when"
+    },
+    {
+     "start": 0.36,
+     "end": 0.4,
+     "text": "they"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "got"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "stuck"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "on"
+    },
+    {
+     "start": 1.12,
+     "end": 1.2,
+     "text": "the"
+    },
+    {
+     "start": 1.32,
+     "end": 1.44,
+     "text": "third"
+    },
+    {
+     "start": 1.6,
+     "end": 2.12,
+     "text": "act,"
+    },
+    {
+     "start": 2.16,
+     "end": 2.4,
+     "text": "Kevin"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "Feige"
+    },
+    {
+     "start": 2.92,
+     "end": 3.04,
+     "text": "gave"
+    },
+    {
+     "start": 3.12,
+     "end": 3.28,
+     "text": "them"
+    },
+    {
+     "start": 3.4,
+     "end": 3.52,
+     "text": "the"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "big"
+    },
+    {
+     "start": 3.84,
+     "end": 4.72,
+     "text": "idea."
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "Bring"
+    },
+    {
+     "start": 4.96,
+     "end": 5.28,
+     "text": "down"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "S.H.I.E.L.D."
+    },
+    {
+     "start": 5.68,
+     "end": 6.88,
+     "text": "itself."
+    }
+   ]
+  },
+  {
+   "start": 36.17,
+   "duration": 12.99,
+   "voice": "series/captain-america-winter-soldier/voice/56c99a1de26e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "They"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "also"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "cut"
+    },
+    {
+     "start": 0.84,
+     "end": 0.88,
+     "text": "a"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "few"
+    },
+    {
+     "start": 1.36,
+     "end": 2,
+     "text": "things."
+    },
+    {
+     "start": 2.04,
+     "end": 2.48,
+     "text": "Hawkeye"
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "was"
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "in"
+    },
+    {
+     "start": 2.88,
+     "end": 3.12,
+     "text": "early"
+    },
+    {
+     "start": 3.4,
+     "end": 3.84,
+     "text": "plans,"
+    },
+    {
+     "start": 3.96,
+     "end": 4.08,
+     "text": "but"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "he"
+    },
+    {
+     "start": 4.28,
+     "end": 4.4,
+     "text": "didn't"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "have"
+    },
+    {
+     "start": 4.64,
+     "end": 4.88,
+     "text": "enough"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "to"
+    },
+    {
+     "start": 5.32,
+     "end": 5.68,
+     "text": "do,"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "so"
+    },
+    {
+     "start": 5.96,
+     "end": 6.08,
+     "text": "his"
+    },
+    {
+     "start": 6.24,
+     "end": 6.4,
+     "text": "parts"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "went"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "to"
+    },
+    {
+     "start": 6.84,
+     "end": 6.96,
+     "text": "Black"
+    },
+    {
+     "start": 7.04,
+     "end": 7.733,
+     "text": "Widow."
+    },
+    {
+     "start": 7.787,
+     "end": 7.84,
+     "text": "And"
+    },
+    {
+     "start": 7.88,
+     "end": 7.92,
+     "text": "the"
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "Red"
+    },
+    {
+     "start": 8.24,
+     "end": 8.56,
+     "text": "Skull"
+    },
+    {
+     "start": 8.64,
+     "end": 8.88,
+     "text": "stayed"
+    },
+    {
+     "start": 8.96,
+     "end": 9.44,
+     "text": "out,"
+    },
+    {
+     "start": 9.52,
+     "end": 9.6,
+     "text": "because"
+    },
+    {
+     "start": 9.64,
+     "end": 9.68,
+     "text": "he"
+    },
+    {
+     "start": 9.76,
+     "end": 10,
+     "text": "was"
+    },
+    {
+     "start": 10.12,
+     "end": 10.24,
+     "text": "too"
+    },
+    {
+     "start": 10.4,
+     "end": 11.04,
+     "text": "fantastical"
+    },
+    {
+     "start": 11.12,
+     "end": 11.2,
+     "text": "for"
+    },
+    {
+     "start": 11.28,
+     "end": 11.36,
+     "text": "a"
+    },
+    {
+     "start": 11.52,
+     "end": 11.84,
+     "text": "grounded"
+    },
+    {
+     "start": 11.92,
+     "end": 12.64,
+     "text": "thriller."
+    }
+   ]
+  },
+  {
+   "start": 49.160000000000004,
+   "duration": 15.23,
+   "voice": "series/captain-america-winter-soldier/voice/7732af7d76e4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Marvel's"
+    },
+    {
+     "start": 0.64,
+     "end": 1.04,
+     "text": "shortlist"
+    },
+    {
+     "start": 1.16,
+     "end": 1.28,
+     "text": "had"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "three"
+    },
+    {
+     "start": 1.68,
+     "end": 2.64,
+     "text": "names."
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "One"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "was"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "a"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "pair"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "of"
+    },
+    {
+     "start": 3.52,
+     "end": 4.24,
+     "text": "brothers,"
+    },
+    {
+     "start": 4.32,
+     "end": 4.72,
+     "text": "Anthony"
+    },
+    {
+     "start": 4.8,
+     "end": 4.96,
+     "text": "and"
+    },
+    {
+     "start": 5.08,
+     "end": 5.2,
+     "text": "Joe"
+    },
+    {
+     "start": 5.28,
+     "end": 6.08,
+     "text": "Russo,"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "best"
+    },
+    {
+     "start": 6.36,
+     "end": 6.48,
+     "text": "known"
+    },
+    {
+     "start": 6.52,
+     "end": 6.56,
+     "text": "for"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "the"
+    },
+    {
+     "start": 6.8,
+     "end": 7.12,
+     "text": "TV"
+    },
+    {
+     "start": 7.2,
+     "end": 7.52,
+     "text": "comedy"
+    },
+    {
+     "start": 8.08,
+     "end": 8.747,
+     "text": "Community."
+    },
+    {
+     "start": 8.853,
+     "end": 8.96,
+     "text": "Marvel"
+    },
+    {
+     "start": 9.08,
+     "end": 9.2,
+     "text": "took"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "notice"
+    },
+    {
+     "start": 9.8,
+     "end": 9.92,
+     "text": "because"
+    },
+    {
+     "start": 10,
+     "end": 10.08,
+     "text": "of"
+    },
+    {
+     "start": 10.16,
+     "end": 10.347,
+     "text": "a"
+    },
+    {
+     "start": 10.533,
+     "end": 10.72,
+     "text": "Community"
+    },
+    {
+     "start": 10.8,
+     "end": 11.2,
+     "text": "paintball"
+    },
+    {
+     "start": 11.28,
+     "end": 11.76,
+     "text": "episode"
+    },
+    {
+     "start": 11.84,
+     "end": 11.92,
+     "text": "that"
+    },
+    {
+     "start": 12.04,
+     "end": 12.16,
+     "text": "made"
+    },
+    {
+     "start": 12.24,
+     "end": 12.4,
+     "text": "fun"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "of"
+    },
+    {
+     "start": 12.72,
+     "end": 12.88,
+     "text": "Kevin"
+    },
+    {
+     "start": 12.96,
+     "end": 13.36,
+     "text": "Feige's"
+    },
+    {
+     "start": 13.44,
+     "end": 13.6,
+     "text": "love"
+    },
+    {
+     "start": 13.68,
+     "end": 13.76,
+     "text": "of"
+    },
+    {
+     "start": 13.84,
+     "end": 14.08,
+     "text": "Star"
+    },
+    {
+     "start": 14.16,
+     "end": 14.96,
+     "text": "Wars."
+    }
+   ]
+  },
+  {
+   "start": 64.39,
+   "duration": 13.389999999999999,
+   "voice": "series/captain-america-winter-soldier/voice/87e192b996d1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "brothers"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "spent"
+    },
+    {
+     "start": 1,
+     "end": 1.12,
+     "text": "two"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "months"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "on"
+    },
+    {
+     "start": 1.76,
+     "end": 2.64,
+     "text": "storyboards,"
+    },
+    {
+     "start": 2.72,
+     "end": 3.28,
+     "text": "rewrites"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "and"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "an"
+    },
+    {
+     "start": 3.68,
+     "end": 4.52,
+     "text": "animatic,"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "a"
+    },
+    {
+     "start": 4.76,
+     "end": 4.88,
+     "text": "rough"
+    },
+    {
+     "start": 4.96,
+     "end": 5.36,
+     "text": "cartoon"
+    },
+    {
+     "start": 5.44,
+     "end": 5.68,
+     "text": "version"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "of"
+    },
+    {
+     "start": 5.88,
+     "end": 5.92,
+     "text": "the"
+    },
+    {
+     "start": 6,
+     "end": 6.84,
+     "text": "film."
+    },
+    {
+     "start": 6.88,
+     "end": 7.2,
+     "text": "Anthony"
+    },
+    {
+     "start": 7.32,
+     "end": 7.44,
+     "text": "even"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "told"
+    },
+    {
+     "start": 7.8,
+     "end": 7.92,
+     "text": "his"
+    },
+    {
+     "start": 8.08,
+     "end": 8.24,
+     "text": "wife"
+    },
+    {
+     "start": 8.32,
+     "end": 8.48,
+     "text": "that"
+    },
+    {
+     "start": 8.56,
+     "end": 8.64,
+     "text": "if"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "they"
+    },
+    {
+     "start": 8.88,
+     "end": 9.04,
+     "text": "didn't"
+    },
+    {
+     "start": 9.12,
+     "end": 9.28,
+     "text": "get"
+    },
+    {
+     "start": 9.4,
+     "end": 9.52,
+     "text": "this"
+    },
+    {
+     "start": 9.76,
+     "end": 10.027,
+     "text": "job,"
+    },
+    {
+     "start": 10.053,
+     "end": 10.08,
+     "text": "he"
+    },
+    {
+     "start": 10.16,
+     "end": 10.4,
+     "text": "would"
+    },
+    {
+     "start": 10.48,
+     "end": 10.8,
+     "text": "rethink"
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "his"
+    },
+    {
+     "start": 11.04,
+     "end": 12.053,
+     "text": "career."
+    },
+    {
+     "start": 12.107,
+     "end": 12.16,
+     "text": "They"
+    },
+    {
+     "start": 12.24,
+     "end": 12.4,
+     "text": "got"
+    },
+    {
+     "start": 12.72,
+     "end": 13.12,
+     "text": "it."
+    }
+   ]
+  },
+  {
+   "start": 77.78,
+   "duration": 5.1499999999999995,
+   "voice": "series/captain-america-winter-soldier/voice/f4b7b9737ca7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "But"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "a"
+    },
+    {
+     "start": 0.32,
+     "end": 0.8,
+     "text": "seventies"
+    },
+    {
+     "start": 0.88,
+     "end": 1.28,
+     "text": "thriller"
+    },
+    {
+     "start": 1.48,
+     "end": 1.68,
+     "text": "needed"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "one"
+    },
+    {
+     "start": 2.04,
+     "end": 2.16,
+     "text": "more"
+    },
+    {
+     "start": 2.24,
+     "end": 3,
+     "text": "thing."
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "A"
+    },
+    {
+     "start": 3.28,
+     "end": 3.84,
+     "text": "seventies"
+    },
+    {
+     "start": 3.92,
+     "end": 4.88,
+     "text": "legend."
+    }
+   ]
+  },
+  {
+   "start": 82.93,
+   "duration": 13.549999999999999,
+   "voice": "series/captain-america-winter-soldier/voice/f82238a2460b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "So"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "they"
+    },
+    {
+     "start": 0.6,
+     "end": 0.8,
+     "text": "cast"
+    },
+    {
+     "start": 1,
+     "end": 1.2,
+     "text": "Robert"
+    },
+    {
+     "start": 1.28,
+     "end": 2.133,
+     "text": "Redford,"
+    },
+    {
+     "start": 2.187,
+     "end": 2.24,
+     "text": "the"
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "star"
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "of"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "Three"
+    },
+    {
+     "start": 2.96,
+     "end": 3.12,
+     "text": "Days"
+    },
+    {
+     "start": 3.16,
+     "end": 3.2,
+     "text": "of"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "the"
+    },
+    {
+     "start": 3.48,
+     "end": 3.68,
+     "text": "Condor"
+    },
+    {
+     "start": 3.8,
+     "end": 4.52,
+     "text": "itself,"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "as"
+    },
+    {
+     "start": 4.8,
+     "end": 5.36,
+     "text": "Alexander"
+    },
+    {
+     "start": 5.4,
+     "end": 6.347,
+     "text": "Pierce."
+    },
+    {
+     "start": 6.373,
+     "end": 6.4,
+     "text": "The"
+    },
+    {
+     "start": 6.56,
+     "end": 6.96,
+     "text": "directors"
+    },
+    {
+     "start": 7.12,
+     "end": 7.28,
+     "text": "wanted"
+    },
+    {
+     "start": 7.4,
+     "end": 7.52,
+     "text": "an"
+    },
+    {
+     "start": 7.6,
+     "end": 7.92,
+     "text": "acting"
+    },
+    {
+     "start": 8,
+     "end": 8.4,
+     "text": "legend"
+    },
+    {
+     "start": 8.44,
+     "end": 8.48,
+     "text": "in"
+    },
+    {
+     "start": 8.52,
+     "end": 8.56,
+     "text": "a"
+    },
+    {
+     "start": 8.64,
+     "end": 8.96,
+     "text": "villain's"
+    },
+    {
+     "start": 9.32,
+     "end": 9.72,
+     "text": "role."
+    },
+    {
+     "start": 9.76,
+     "end": 10.16,
+     "text": "Redford"
+    },
+    {
+     "start": 10.32,
+     "end": 10.48,
+     "text": "said"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "he"
+    },
+    {
+     "start": 10.76,
+     "end": 10.88,
+     "text": "wanted"
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "to"
+    },
+    {
+     "start": 11.12,
+     "end": 11.36,
+     "text": "try"
+    },
+    {
+     "start": 11.48,
+     "end": 11.6,
+     "text": "this"
+    },
+    {
+     "start": 11.68,
+     "end": 11.84,
+     "text": "new"
+    },
+    {
+     "start": 11.92,
+     "end": 12,
+     "text": "kind"
+    },
+    {
+     "start": 12.08,
+     "end": 12.16,
+     "text": "of"
+    },
+    {
+     "start": 12.24,
+     "end": 13.28,
+     "text": "filmmaking."
+    }
+   ]
+  },
+  {
+   "start": 96.48,
+   "duration": 9.629999999999999,
+   "voice": "series/captain-america-winter-soldier/voice/b138bbdc7bd8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Anthony"
+    },
+    {
+     "start": 0.48,
+     "end": 0.88,
+     "text": "Mackie"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "came"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "in"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "as"
+    },
+    {
+     "start": 1.52,
+     "end": 1.76,
+     "text": "Sam"
+    },
+    {
+     "start": 2.08,
+     "end": 2.44,
+     "text": "Wilson,"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "the"
+    },
+    {
+     "start": 2.6,
+     "end": 3.56,
+     "text": "Falcon."
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "And"
+    },
+    {
+     "start": 3.76,
+     "end": 4.24,
+     "text": "Sebastian"
+    },
+    {
+     "start": 4.4,
+     "end": 4.72,
+     "text": "Stan"
+    },
+    {
+     "start": 4.8,
+     "end": 5.04,
+     "text": "came"
+    },
+    {
+     "start": 5.12,
+     "end": 5.28,
+     "text": "back"
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "as"
+    },
+    {
+     "start": 5.56,
+     "end": 5.84,
+     "text": "Bucky"
+    },
+    {
+     "start": 5.88,
+     "end": 6.6,
+     "text": "Barnes,"
+    },
+    {
+     "start": 6.64,
+     "end": 6.8,
+     "text": "the"
+    },
+    {
+     "start": 6.92,
+     "end": 7.04,
+     "text": "best"
+    },
+    {
+     "start": 7.12,
+     "end": 7.44,
+     "text": "friend"
+    },
+    {
+     "start": 7.52,
+     "end": 7.92,
+     "text": "everyone"
+    },
+    {
+     "start": 8.04,
+     "end": 8.16,
+     "text": "thought"
+    },
+    {
+     "start": 8.28,
+     "end": 8.4,
+     "text": "was"
+    },
+    {
+     "start": 8.56,
+     "end": 9.28,
+     "text": "dead."
+    }
+   ]
+  },
+  {
+   "start": 106.11,
+   "duration": 13.23,
+   "voice": "series/captain-america-winter-soldier/voice/ca015a281cc4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Fun"
+    },
+    {
+     "start": 0.32,
+     "end": 1.12,
+     "text": "fact."
+    },
+    {
+     "start": 1.2,
+     "end": 1.52,
+     "text": "Marvel"
+    },
+    {
+     "start": 1.72,
+     "end": 2,
+     "text": "considered"
+    },
+    {
+     "start": 2.08,
+     "end": 2.56,
+     "text": "actresses"
+    },
+    {
+     "start": 2.64,
+     "end": 2.88,
+     "text": "like"
+    },
+    {
+     "start": 2.96,
+     "end": 3.28,
+     "text": "Emilia"
+    },
+    {
+     "start": 3.36,
+     "end": 3.84,
+     "text": "Clarke"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "and"
+    },
+    {
+     "start": 4.16,
+     "end": 4.4,
+     "text": "Mary"
+    },
+    {
+     "start": 4.64,
+     "end": 4.88,
+     "text": "Elizabeth"
+    },
+    {
+     "start": 4.92,
+     "end": 5.44,
+     "text": "Winstead"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "for"
+    },
+    {
+     "start": 5.64,
+     "end": 5.68,
+     "text": "a"
+    },
+    {
+     "start": 5.76,
+     "end": 5.92,
+     "text": "love"
+    },
+    {
+     "start": 6,
+     "end": 6.32,
+     "text": "interest"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "for"
+    },
+    {
+     "start": 6.56,
+     "end": 7.4,
+     "text": "Steve."
+    },
+    {
+     "start": 7.44,
+     "end": 8.2,
+     "text": "Instead,"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "Emily"
+    },
+    {
+     "start": 8.56,
+     "end": 9.04,
+     "text": "VanCamp"
+    },
+    {
+     "start": 9.12,
+     "end": 9.2,
+     "text": "got"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "the"
+    },
+    {
+     "start": 9.48,
+     "end": 9.6,
+     "text": "part"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "of"
+    },
+    {
+     "start": 9.8,
+     "end": 10.08,
+     "text": "Sharon"
+    },
+    {
+     "start": 10.16,
+     "end": 10.773,
+     "text": "Carter,"
+    },
+    {
+     "start": 10.827,
+     "end": 10.88,
+     "text": "the"
+    },
+    {
+     "start": 10.96,
+     "end": 11.28,
+     "text": "agent"
+    },
+    {
+     "start": 11.36,
+     "end": 11.84,
+     "text": "secretly"
+    },
+    {
+     "start": 11.96,
+     "end": 12.16,
+     "text": "guarding"
+    },
+    {
+     "start": 12.24,
+     "end": 12.96,
+     "text": "him."
+    }
+   ]
+  }
+ ],
+ "total": 119.34
+}

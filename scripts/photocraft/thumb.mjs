@@ -22,6 +22,9 @@ export function layout(s) {
   // Darken the text side so the hook reads at phone size.
   steps.push({cmd: 'shape.create', params: {kind: 'rect', rect: [0, 0, W, H], name: 'text shade',
     fill: {gradient: {stops: [[0, [0, 0, 0, 1]], [1, [0, 0, 0, 1]]], opacityStops: [[0, s.shade ?? 0.85], [0.6, 0]], angle: 0, style: 'linear'}}}});
+  // Optional bottom shade for a title along the bottom edge ("shadeBottom": opacity at the bottom).
+  if (s.shadeBottom) steps.push({cmd: 'shape.create', params: {kind: 'rect', rect: [0, 0, W, H], name: 'bottom shade',
+    fill: {gradient: {stops: [[0, [0, 0, 0, 1]], [1, [0, 0, 0, 1]]], opacityStops: [[0, 0], [0.55, 0], [1, s.shadeBottom]], angle: s.shadeBottomAngle ?? 90, style: 'linear'}}}});
   // Hero: a cutout PNG (rembg) placed over the plate, with a rim glow to separate it from the background.
   for (const h of [].concat(s.hero || [])) {
     steps.push({cmd: 'file.placeEmbedded', params: {path: resolve(h.path), scale: h.scale ?? 100, fit: false, center: h.center ?? [900, 380]}});
@@ -37,7 +40,8 @@ export function layout(s) {
   s.lines.forEach((l, i) => {
     const size = l.size ?? 160;
     y += size * 0.9;
-    steps.push({cmd: 'type.create', params: {x: s.left ?? 40, y, text: l.text, name: `line ${i + 1}`, font, size, color: l.color || '#ffffff'}});
+    const centred = s.align === 'center';
+    steps.push({cmd: 'type.create', params: {x: centred ? W / 2 : s.left ?? 40, y, text: l.text, name: `line ${i + 1}`, font, size, color: l.color || '#ffffff', ...(centred ? {align: 'center'} : {})}});
     steps.push({cmd: 'layer.layerStyle.stroke', params: {size: l.stroke ?? 14, position: 'outside', color: '#000000'}});
     if (l.gradient) steps.push({cmd: 'layer.layerStyle.gradientOverlay', params: {from: l.gradient[0], to: l.gradient[1], angle: 90, add: true}});
     if (l.glow) steps.push({cmd: 'layer.layerStyle.outerGlow', params: {color: l.glow, opacity: 85, size: 34, spread: 10, add: true}});

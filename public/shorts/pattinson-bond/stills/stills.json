@@ -1,0 +1,79 @@
+[
+  {
+    "file": "shorts/pattinson-bond/stills/pattinson.jpg",
+    "label": "Robert Pattinson (portrait, Berlinale 2025)",
+    "credit": "Harald Krichel / Wikimedia Commons (CC BY-SA 4.0)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Robert_Pattinson-65808.jpg/1920px-Robert_Pattinson-65808.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "width": 1920,
+    "height": 2559,
+    "rights": "CC BY-SA 4.0 (Wikimedia Commons); attribution in the description",
+    "retrievedAt": "2026-11-16T16:44:54.668Z"
+  },
+  {
+    "file": "shorts/pattinson-bond/stills/villeneuve.jpg",
+    "label": "Denis Villeneuve (portrait, San Diego Comic-Con 2017)",
+    "credit": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Denis_Villeneuve_by_Gage_Skidmore.jpg/1920px-Denis_Villeneuve_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "width": 1920,
+    "height": 2579,
+    "rights": "CC BY-SA 3.0 (Wikimedia Commons); attribution in the description",
+    "retrievedAt": "2026-11-16T16:45:08.755Z"
+  },
+  {
+    "file": "shorts/pattinson-bond/stills/twilight.jpg",
+    "label": "Twilight (2008) theatrical poster",
+    "credit": "Summit Entertainment (via TMDB)",
+    "sourceUrl": "https://www.themoviedb.org/movie/8966-twilight/images/posters",
+    "imageUrl": "https://image.tmdb.org/t/p/original/3Gkb6jm6962ADUPaCBqzz9CTbn9.jpg",
+    "width": 1000,
+    "height": 1500,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-11-16T16:45:12.378Z"
+  },
+  {
+    "file": "shorts/pattinson-bond/stills/no-time-to-die.jpg",
+    "label": "No Time to Die (2021) theatrical poster",
+    "credit": "MGM / Eon Productions / Universal Pictures (via TMDB)",
+    "sourceUrl": "https://www.themoviedb.org/movie/370172-no-time-to-die/images/posters",
+    "imageUrl": "https://image.tmdb.org/t/p/original/iUgygt3fscRoKWCV1d0C7FbM9TP.jpg",
+    "width": 2000,
+    "height": 3000,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-11-16T16:45:15.756Z"
+  },
+  {
+    "file": "shorts/pattinson-bond/stills/the-batman.jpg",
+    "label": "The Batman (2022) theatrical poster",
+    "credit": "Warner Bros. Pictures / DC (via TMDB)",
+    "sourceUrl": "https://www.themoviedb.org/movie/414906-the-batman/images/posters",
+    "imageUrl": "https://image.tmdb.org/t/p/original/djCPA8NYhhsDT1DVTViOgH4INqY.jpg",
+    "width": 2000,
+    "height": 3000,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-11-16T16:45:19.217Z"
+  },
+  {
+    "file": "shorts/pattinson-bond/stills/craig-wide.jpg",
+    "label": "Daniel Craig (portrait, 2024) (cropped to the face)",
+    "credit": "Harald Krichel / Wikimedia Commons (CC BY-SA 4.0)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daniel_Craig-62900.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Daniel_Craig-62900.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "width": 1607,
+    "height": 660,
+    "rights": "CC BY-SA 4.0 (Wikimedia Commons); attribution in the description",
+    "retrievedAt": "2026-11-16T16:45:02.591Z"
+  },
+  {
+    "file": "shorts/pattinson-bond/stills/pattinson-wide.jpg",
+    "label": "Robert Pattinson (portrait, Berlinale 2025) (cropped to the face)",
+    "credit": "Harald Krichel / Wikimedia Commons (CC BY-SA 4.0)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Robert_Pattinson-65808.jpg/1920px-Robert_Pattinson-65808.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "width": 1920,
+    "height": 789,
+    "rights": "CC BY-SA 4.0 (Wikimedia Commons); attribution in the description",
+    "retrievedAt": "2026-11-16T16:44:54.668Z"
+  }
+]

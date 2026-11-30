@@ -8,5 +8,23 @@ import {episode as avengers} from './avengers';
 import {episode as ironMan3DarkWorld} from './iron-man-3-dark-world';
 import {episode as winterSoldier} from './captain-america-winter-soldier';
 import {episode as ageOfUltron} from './avengers-age-of-ultron';
+import {episode as guardians} from './guardians-of-the-galaxy';
+import {episode as antMan} from './ant-man';
+import {episode as civilWar} from './captain-america-civil-war';
+import {episode as doctorStrange} from './doctor-strange';
+import {episode as guardiansVol2} from './guardians-of-the-galaxy-vol-2';
+import {episode as spiderManHomecoming} from './spider-man-homecoming';
+import {episode as thorRagnarok} from './thor-ragnarok';
+import {episode as blackPanther} from './black-panther';
+import {episode as avengersInfinityWar} from './avengers-infinity-war';
+import {episode as antManAndTheWasp} from './ant-man-and-the-wasp';
+import {episode as captainMarvel} from './captain-marvel';
+import {episode as avengersEndgame} from './avengers-endgame';
+import {episode as spiderManFarFromHome} from './spider-man-far-from-home';
+// A two-minute sample of the evidence look, not an episode: never package or upload it.
+import {episode as blackWidow} from './black-widow';
+import {episode as shangChi} from './shang-chi';
+import {episode as eternals} from './eternals';
+import {episode as cardsSample} from './cards-sample';
 
-export const EPISODES: Episode[] = [ironMan, incredibleHulk, ironMan2, thor, captainAmerica, avengers, ironMan3DarkWorld, winterSoldier, ageOfUltron];
+export const EPISODES: Episode[] = [ironMan, incredibleHulk, ironMan2, thor, captainAmerica, avengers, ironMan3DarkWorld, winterSoldier, ageOfUltron, guardians, antMan, civilWar, doctorStrange, guardiansVol2, spiderManHomecoming, thorRagnarok, blackPanther, avengersInfinityWar, antManAndTheWasp, captainMarvel, avengersEndgame, spiderManFarFromHome, blackWidow, shangChi, eternals, cardsSample];

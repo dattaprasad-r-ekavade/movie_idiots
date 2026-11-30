@@ -1,0 +1,35 @@
+[
+  {
+    "file": "shorts/doomsday-imax/stills/doomsday-poster.jpg",
+    "label": "Avengers: Doomsday (2026) official teaser poster",
+    "credit": "Marvel Studios / Walt Disney Studios Motion Pictures (via TMDB)",
+    "sourceUrl": "https://www.themoviedb.org/movie/1003596-avengers-doomsday/images/posters",
+    "imageUrl": "https://image.tmdb.org/t/p/original/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+    "width": 2000,
+    "height": 3000,
+    "rights": "Copyrighted publicity art; used as transformative commentary under fair dealing for criticism/review",
+    "retrievedAt": "2026-11-21T00:00:00.000Z"
+  },
+  {
+    "file": "shorts/doomsday-imax/stills/bfi-imax.jpg",
+    "label": "BFI IMAX cinema, Waterloo, London",
+    "credit": "Matt Brown, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BFI_IMAX,_Waterloo.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/BFI_IMAX%2C_Waterloo.jpg/1920px-BFI_IMAX%2C_Waterloo.jpg",
+    "width": 1920,
+    "height": 1440,
+    "rights": "CC BY 2.0",
+    "retrievedAt": "2026-11-21T11:50:41.353Z"
+  },
+  {
+    "file": "shorts/doomsday-imax/stills/dune3-poster.jpg",
+    "label": "Dune: Part Three (2026): Hindi-title poster, two figures before a sun",
+    "credit": "Warner Bros. Pictures / Legendary (via TMDB)",
+    "sourceUrl": "https://www.themoviedb.org/search?query=Dune%20Part%20Three (file https://image.tmdb.org/t/p/original/q2oFnkbhYsDKsYMMl8PyGOAPfjY.jpg)",
+    "imageUrl": "https://image.tmdb.org/t/p/original/q2oFnkbhYsDKsYMMl8PyGOAPfjY.jpg",
+    "width": 260,
+    "height": 385,
+    "rights": "Copyrighted; Warner Bros. Pictures / Legendary. Used under fair dealing for news commentary",
+    "retrievedAt": "2026-11-21T11:50:48.066Z"
+  }
+]

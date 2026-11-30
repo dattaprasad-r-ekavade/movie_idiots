@@ -1,0 +1,6001 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 6.199999999999996
+  },
+  {
+   "start": 6.199999999999996,
+   "duration": 13.549999999999999,
+   "voice": "series/thor-ragnarok/voice/b202736d69ab.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Here's"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "my"
+    },
+    {
+     "start": 0.56,
+     "end": 1.2,
+     "text": "verdict."
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "This"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "is"
+    },
+    {
+     "start": 2.04,
+     "end": 2.16,
+     "text": "the"
+    },
+    {
+     "start": 2.24,
+     "end": 2.64,
+     "text": "perfect"
+    },
+    {
+     "start": 2.84,
+     "end": 3.04,
+     "text": "reset"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "for"
+    },
+    {
+     "start": 3.28,
+     "end": 3.52,
+     "text": "Thor's"
+    },
+    {
+     "start": 3.6,
+     "end": 4.56,
+     "text": "character."
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "The"
+    },
+    {
+     "start": 4.96,
+     "end": 5.2,
+     "text": "settings"
+    },
+    {
+     "start": 5.24,
+     "end": 5.28,
+     "text": "and"
+    },
+    {
+     "start": 5.44,
+     "end": 5.76,
+     "text": "themes"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "are"
+    },
+    {
+     "start": 6.04,
+     "end": 6.16,
+     "text": "the"
+    },
+    {
+     "start": 6.28,
+     "end": 6.4,
+     "text": "best"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "to"
+    },
+    {
+     "start": 6.68,
+     "end": 6.96,
+     "text": "explore"
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "and"
+    },
+    {
+     "start": 7.2,
+     "end": 7.92,
+     "text": "enjoy,"
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "and"
+    },
+    {
+     "start": 8.12,
+     "end": 8.16,
+     "text": "it"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "is"
+    },
+    {
+     "start": 8.44,
+     "end": 8.56,
+     "text": "the"
+    },
+    {
+     "start": 8.64,
+     "end": 8.88,
+     "text": "most"
+    },
+    {
+     "start": 8.96,
+     "end": 9.44,
+     "text": "entertaining"
+    },
+    {
+     "start": 9.52,
+     "end": 9.76,
+     "text": "Thor"
+    },
+    {
+     "start": 9.92,
+     "end": 10.56,
+     "text": "movie."
+    },
+    {
+     "start": 10.64,
+     "end": 10.8,
+     "text": "Nine"
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "out"
+    },
+    {
+     "start": 11.04,
+     "end": 11.12,
+     "text": "of"
+    },
+    {
+     "start": 11.2,
+     "end": 11.84,
+     "text": "ten."
+    },
+    {
+     "start": 12,
+     "end": 12.4,
+     "text": "Thor:"
+    },
+    {
+     "start": 12.44,
+     "end": 13.2,
+     "text": "Ragnarok."
+    }
+   ]
+  },
+  {
+   "start": 19.749999999999993,
+   "duration": 14.59,
+   "voice": "series/thor-ragnarok/voice/5c5838479d82.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "To"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "see"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "how"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "that"
+    },
+    {
+     "start": 1.08,
+     "end": 1.28,
+     "text": "reset"
+    },
+    {
+     "start": 1.36,
+     "end": 2.04,
+     "text": "happened,"
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "we'll"
+    },
+    {
+     "start": 2.44,
+     "end": 2.64,
+     "text": "follow"
+    },
+    {
+     "start": 2.72,
+     "end": 2.96,
+     "text": "five"
+    },
+    {
+     "start": 3.04,
+     "end": 4.053,
+     "text": "things."
+    },
+    {
+     "start": 4.107,
+     "end": 4.16,
+     "text": "A"
+    },
+    {
+     "start": 4.2,
+     "end": 4.48,
+     "text": "bored"
+    },
+    {
+     "start": 4.56,
+     "end": 4.88,
+     "text": "leading"
+    },
+    {
+     "start": 5.24,
+     "end": 5.653,
+     "text": "man."
+    },
+    {
+     "start": 5.707,
+     "end": 5.76,
+     "text": "An"
+    },
+    {
+     "start": 5.84,
+     "end": 6.48,
+     "text": "improvising"
+    },
+    {
+     "start": 7,
+     "end": 7.573,
+     "text": "director."
+    },
+    {
+     "start": 7.627,
+     "end": 7.68,
+     "text": "A"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "punk"
+    },
+    {
+     "start": 8.16,
+     "end": 9.08,
+     "text": "goddess."
+    },
+    {
+     "start": 9.12,
+     "end": 9.28,
+     "text": "A"
+    },
+    {
+     "start": 9.44,
+     "end": 9.76,
+     "text": "borrowed"
+    },
+    {
+     "start": 9.8,
+     "end": 10,
+     "text": "Hulk"
+    },
+    {
+     "start": 10.08,
+     "end": 10.92,
+     "text": "story."
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "And"
+    },
+    {
+     "start": 11.12,
+     "end": 11.2,
+     "text": "an"
+    },
+    {
+     "start": 11.28,
+     "end": 11.68,
+     "text": "ending"
+    },
+    {
+     "start": 11.76,
+     "end": 11.84,
+     "text": "that"
+    },
+    {
+     "start": 11.92,
+     "end": 12.12,
+     "text": "turns"
+    },
+    {
+     "start": 12.16,
+     "end": 12.24,
+     "text": "a"
+    },
+    {
+     "start": 12.32,
+     "end": 12.8,
+     "text": "kingdom"
+    },
+    {
+     "start": 12.88,
+     "end": 13.12,
+     "text": "into"
+    },
+    {
+     "start": 13.24,
+     "end": 13.36,
+     "text": "its"
+    },
+    {
+     "start": 13.8,
+     "end": 14.32,
+     "text": "people."
+    }
+   ]
+  },
+  {
+   "start": 34.33999999999999,
+   "duration": 15.23,
+   "voice": "series/thor-ragnarok/voice/44398666f44f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.56,
+     "text": "rebuild"
+    },
+    {
+     "start": 0.64,
+     "end": 1.04,
+     "text": "began"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "with"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "Chris"
+    },
+    {
+     "start": 1.64,
+     "end": 2.84,
+     "text": "Hemsworth."
+    },
+    {
+     "start": 2.88,
+     "end": 3.12,
+     "text": "After"
+    },
+    {
+     "start": 3.28,
+     "end": 3.44,
+     "text": "playing"
+    },
+    {
+     "start": 3.52,
+     "end": 3.84,
+     "text": "Thor"
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "four"
+    },
+    {
+     "start": 4.44,
+     "end": 4.76,
+     "text": "times,"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "he"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "had"
+    },
+    {
+     "start": 5.16,
+     "end": 5.28,
+     "text": "grown"
+    },
+    {
+     "start": 5.32,
+     "end": 5.36,
+     "text": "a"
+    },
+    {
+     "start": 5.48,
+     "end": 5.6,
+     "text": "bit"
+    },
+    {
+     "start": 5.68,
+     "end": 6.52,
+     "text": "bored."
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "He"
+    },
+    {
+     "start": 6.84,
+     "end": 7.04,
+     "text": "wanted"
+    },
+    {
+     "start": 7.2,
+     "end": 7.44,
+     "text": "risks"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "and"
+    },
+    {
+     "start": 7.72,
+     "end": 8.96,
+     "text": "experiments."
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "So"
+    },
+    {
+     "start": 9.24,
+     "end": 9.36,
+     "text": "this"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "Thor"
+    },
+    {
+     "start": 9.76,
+     "end": 10,
+     "text": "gets"
+    },
+    {
+     "start": 10.08,
+     "end": 10.4,
+     "text": "shorter"
+    },
+    {
+     "start": 10.68,
+     "end": 10.987,
+     "text": "hair,"
+    },
+    {
+     "start": 11.013,
+     "end": 11.04,
+     "text": "a"
+    },
+    {
+     "start": 11.12,
+     "end": 11.36,
+     "text": "different"
+    },
+    {
+     "start": 11.44,
+     "end": 12.16,
+     "text": "outfit,"
+    },
+    {
+     "start": 12.24,
+     "end": 12.373,
+     "text": "a"
+    },
+    {
+     "start": 12.507,
+     "end": 12.64,
+     "text": "broken"
+    },
+    {
+     "start": 12.96,
+     "end": 13.32,
+     "text": "hammer,"
+    },
+    {
+     "start": 13.36,
+     "end": 13.52,
+     "text": "and"
+    },
+    {
+     "start": 13.6,
+     "end": 13.76,
+     "text": "one"
+    },
+    {
+     "start": 13.92,
+     "end": 14.08,
+     "text": "less"
+    },
+    {
+     "start": 14.16,
+     "end": 14.96,
+     "text": "eye."
+    }
+   ]
+  },
+  {
+   "start": 49.56999999999999,
+   "duration": 16.11,
+   "voice": "series/thor-ragnarok/voice/c8eaab60a9e5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "The"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "film"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "is"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "set"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "four"
+    },
+    {
+     "start": 1.28,
+     "end": 1.52,
+     "text": "years"
+    },
+    {
+     "start": 1.6,
+     "end": 1.84,
+     "text": "after"
+    },
+    {
+     "start": 1.88,
+     "end": 1.92,
+     "text": "The"
+    },
+    {
+     "start": 2,
+     "end": 2.24,
+     "text": "Dark"
+    },
+    {
+     "start": 2.32,
+     "end": 2.933,
+     "text": "World,"
+    },
+    {
+     "start": 2.987,
+     "end": 3.04,
+     "text": "and"
+    },
+    {
+     "start": 3.08,
+     "end": 3.6,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "wanted"
+    },
+    {
+     "start": 4,
+     "end": 4.4,
+     "text": "something"
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "lighter"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "than"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "the"
+    },
+    {
+     "start": 5.2,
+     "end": 5.52,
+     "text": "earlier"
+    },
+    {
+     "start": 5.64,
+     "end": 5.76,
+     "text": "Thor"
+    },
+    {
+     "start": 6.24,
+     "end": 6.76,
+     "text": "films."
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "He"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "said"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "the"
+    },
+    {
+     "start": 7.28,
+     "end": 7.52,
+     "text": "earlier"
+    },
+    {
+     "start": 7.6,
+     "end": 7.84,
+     "text": "films"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "had"
+    },
+    {
+     "start": 8.08,
+     "end": 8.4,
+     "text": "done"
+    },
+    {
+     "start": 8.48,
+     "end": 8.88,
+     "text": "regal"
+    },
+    {
+     "start": 8.96,
+     "end": 9.2,
+     "text": "and"
+    },
+    {
+     "start": 9.24,
+     "end": 10.267,
+     "text": "Shakespeare."
+    },
+    {
+     "start": 10.293,
+     "end": 10.32,
+     "text": "He"
+    },
+    {
+     "start": 10.4,
+     "end": 10.64,
+     "text": "wanted"
+    },
+    {
+     "start": 10.68,
+     "end": 10.72,
+     "text": "to"
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "get"
+    },
+    {
+     "start": 10.96,
+     "end": 11.12,
+     "text": "back"
+    },
+    {
+     "start": 11.2,
+     "end": 11.28,
+     "text": "to"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "more"
+    },
+    {
+     "start": 11.48,
+     "end": 11.52,
+     "text": "of"
+    },
+    {
+     "start": 11.6,
+     "end": 11.68,
+     "text": "a"
+    },
+    {
+     "start": 11.8,
+     "end": 11.92,
+     "text": "sense"
+    },
+    {
+     "start": 12,
+     "end": 12.04,
+     "text": "of"
+    },
+    {
+     "start": 12.08,
+     "end": 12.72,
+     "text": "adventure"
+    },
+    {
+     "start": 12.84,
+     "end": 12.96,
+     "text": "and"
+    },
+    {
+     "start": 13.04,
+     "end": 13.627,
+     "text": "fun,"
+    },
+    {
+     "start": 13.653,
+     "end": 13.68,
+     "text": "and"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "to"
+    },
+    {
+     "start": 13.92,
+     "end": 14,
+     "text": "do"
+    },
+    {
+     "start": 14.24,
+     "end": 14.48,
+     "text": "something"
+    },
+    {
+     "start": 15.12,
+     "end": 15.84,
+     "text": "unexpected."
+    }
+   ]
+  },
+  {
+   "start": 65.67999999999999,
+   "duration": 18.830000000000002,
+   "voice": "series/thor-ragnarok/voice/89bac978e87d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "By"
+    },
+    {
+     "start": 0.32,
+     "end": 0.72,
+     "text": "October"
+    },
+    {
+     "start": 0.8,
+     "end": 1.04,
+     "text": "twenty"
+    },
+    {
+     "start": 1.12,
+     "end": 2,
+     "text": "fifteen,"
+    },
+    {
+     "start": 2.08,
+     "end": 2.36,
+     "text": "Taika"
+    },
+    {
+     "start": 2.4,
+     "end": 2.92,
+     "text": "Waititi"
+    },
+    {
+     "start": 2.96,
+     "end": 3.16,
+     "text": "had"
+    },
+    {
+     "start": 3.2,
+     "end": 3.68,
+     "text": "entered"
+    },
+    {
+     "start": 3.72,
+     "end": 4.533,
+     "text": "negotiations"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "to"
+    },
+    {
+     "start": 4.68,
+     "end": 5.547,
+     "text": "direct."
+    },
+    {
+     "start": 5.573,
+     "end": 5.82,
+     "text": "His"
+    },
+    {
+     "start": 5.84,
+     "end": 6.24,
+     "text": "pitch"
+    },
+    {
+     "start": 6.267,
+     "end": 6.64,
+     "text": "included"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "a"
+    },
+    {
+     "start": 6.84,
+     "end": 7.2,
+     "text": "sizzle"
+    },
+    {
+     "start": 7.24,
+     "end": 7.6,
+     "text": "reel"
+    },
+    {
+     "start": 7.64,
+     "end": 7.86,
+     "text": "built"
+    },
+    {
+     "start": 7.88,
+     "end": 8.12,
+     "text": "from"
+    },
+    {
+     "start": 8.16,
+     "end": 8.44,
+     "text": "other"
+    },
+    {
+     "start": 8.48,
+     "end": 9.08,
+     "text": "films,"
+    },
+    {
+     "start": 9.1,
+     "end": 9.627,
+     "text": "including"
+    },
+    {
+     "start": 9.653,
+     "end": 9.84,
+     "text": "Big"
+    },
+    {
+     "start": 9.893,
+     "end": 10.24,
+     "text": "Trouble"
+    },
+    {
+     "start": 10.32,
+     "end": 10.427,
+     "text": "in"
+    },
+    {
+     "start": 10.453,
+     "end": 10.72,
+     "text": "Little"
+    },
+    {
+     "start": 10.76,
+     "end": 11.56,
+     "text": "China,"
+    },
+    {
+     "start": 11.6,
+     "end": 11.76,
+     "text": "with"
+    },
+    {
+     "start": 11.8,
+     "end": 12,
+     "text": "Led"
+    },
+    {
+     "start": 12.08,
+     "end": 12.62,
+     "text": "Zeppelin's"
+    },
+    {
+     "start": 12.64,
+     "end": 13.08,
+     "text": "Immigrant"
+    },
+    {
+     "start": 13.12,
+     "end": 13.4,
+     "text": "Song"
+    },
+    {
+     "start": 13.44,
+     "end": 13.8,
+     "text": "driving"
+    },
+    {
+     "start": 13.84,
+     "end": 14.68,
+     "text": "it."
+    },
+    {
+     "start": 14.72,
+     "end": 14.96,
+     "text": "Kevin"
+    },
+    {
+     "start": 15.04,
+     "end": 15.36,
+     "text": "Feige"
+    },
+    {
+     "start": 15.4,
+     "end": 15.76,
+     "text": "said"
+    },
+    {
+     "start": 15.8,
+     "end": 16.04,
+     "text": "that"
+    },
+    {
+     "start": 16.08,
+     "end": 16.32,
+     "text": "reel"
+    },
+    {
+     "start": 16.4,
+     "end": 16.92,
+     "text": "defined"
+    },
+    {
+     "start": 16.96,
+     "end": 17.16,
+     "text": "what"
+    },
+    {
+     "start": 17.2,
+     "end": 17.44,
+     "text": "Taika"
+    },
+    {
+     "start": 17.52,
+     "end": 17.68,
+     "text": "would"
+    },
+    {
+     "start": 17.76,
+     "end": 18.56,
+     "text": "do."
+    }
+   ]
+  },
+  {
+   "start": 84.50999999999999,
+   "duration": 19.150000000000002,
+   "voice": "series/thor-ragnarok/voice/a38ada31b36c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "The"
+    },
+    {
+     "start": 0.28,
+     "end": 0.56,
+     "text": "script"
+    },
+    {
+     "start": 0.6,
+     "end": 0.8,
+     "text": "had"
+    },
+    {
+     "start": 0.88,
+     "end": 1.28,
+     "text": "already"
+    },
+    {
+     "start": 1.36,
+     "end": 1.72,
+     "text": "changed"
+    },
+    {
+     "start": 1.76,
+     "end": 2.72,
+     "text": "hands."
+    },
+    {
+     "start": 2.76,
+     "end": 3.04,
+     "text": "Marvel"
+    },
+    {
+     "start": 3.12,
+     "end": 3.6,
+     "text": "announced"
+    },
+    {
+     "start": 3.68,
+     "end": 3.92,
+     "text": "Craig"
+    },
+    {
+     "start": 4,
+     "end": 4.28,
+     "text": "Kyle"
+    },
+    {
+     "start": 4.32,
+     "end": 4.5,
+     "text": "and"
+    },
+    {
+     "start": 4.52,
+     "end": 5.04,
+     "text": "Christopher"
+    },
+    {
+     "start": 5.12,
+     "end": 5.44,
+     "text": "Yost"
+    },
+    {
+     "start": 5.48,
+     "end": 5.6,
+     "text": "as"
+    },
+    {
+     "start": 5.68,
+     "end": 6.16,
+     "text": "writers"
+    },
+    {
+     "start": 6.24,
+     "end": 6.36,
+     "text": "in"
+    },
+    {
+     "start": 6.4,
+     "end": 6.92,
+     "text": "January"
+    },
+    {
+     "start": 6.94,
+     "end": 7.2,
+     "text": "twenty"
+    },
+    {
+     "start": 7.24,
+     "end": 8.28,
+     "text": "fourteen."
+    },
+    {
+     "start": 8.32,
+     "end": 8.56,
+     "text": "Eric"
+    },
+    {
+     "start": 8.587,
+     "end": 9.08,
+     "text": "Pearson"
+    },
+    {
+     "start": 9.12,
+     "end": 9.4,
+     "text": "joined"
+    },
+    {
+     "start": 9.44,
+     "end": 9.64,
+     "text": "in"
+    },
+    {
+     "start": 9.68,
+     "end": 9.92,
+     "text": "early"
+    },
+    {
+     "start": 9.94,
+     "end": 10.24,
+     "text": "twenty"
+    },
+    {
+     "start": 10.28,
+     "end": 10.72,
+     "text": "sixteen"
+    },
+    {
+     "start": 10.8,
+     "end": 10.933,
+     "text": "to"
+    },
+    {
+     "start": 10.96,
+     "end": 11.413,
+     "text": "rewrite"
+    },
+    {
+     "start": 11.467,
+     "end": 12.027,
+     "text": "it."
+    },
+    {
+     "start": 12.053,
+     "end": 12.12,
+     "text": "He"
+    },
+    {
+     "start": 12.16,
+     "end": 12.32,
+     "text": "was"
+    },
+    {
+     "start": 12.36,
+     "end": 12.68,
+     "text": "told"
+    },
+    {
+     "start": 12.72,
+     "end": 12.896,
+     "text": "not"
+    },
+    {
+     "start": 12.912,
+     "end": 12.96,
+     "text": "to"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "be"
+    },
+    {
+     "start": 13.173,
+     "end": 13.707,
+     "text": "restrained"
+    },
+    {
+     "start": 13.733,
+     "end": 13.893,
+     "text": "by"
+    },
+    {
+     "start": 13.947,
+     "end": 14.08,
+     "text": "the"
+    },
+    {
+     "start": 14.12,
+     "end": 14.44,
+     "text": "earlier"
+    },
+    {
+     "start": 14.48,
+     "end": 15.152,
+     "text": "films,"
+    },
+    {
+     "start": 15.168,
+     "end": 15.32,
+     "text": "while"
+    },
+    {
+     "start": 15.36,
+     "end": 15.92,
+     "text": "Waititi"
+    },
+    {
+     "start": 16,
+     "end": 16.14,
+     "text": "asked"
+    },
+    {
+     "start": 16.16,
+     "end": 16.336,
+     "text": "him"
+    },
+    {
+     "start": 16.352,
+     "end": 16.4,
+     "text": "to"
+    },
+    {
+     "start": 16.48,
+     "end": 16.72,
+     "text": "make"
+    },
+    {
+     "start": 16.8,
+     "end": 17.1,
+     "text": "Thor"
+    },
+    {
+     "start": 17.16,
+     "end": 17.22,
+     "text": "the"
+    },
+    {
+     "start": 17.28,
+     "end": 17.76,
+     "text": "coolest"
+    },
+    {
+     "start": 17.8,
+     "end": 18.88,
+     "text": "character."
+    }
+   ]
+  },
+  {
+   "start": 103.66,
+   "duration": 8.11,
+   "voice": "series/thor-ragnarok/voice/ea5dcc0fbaf6.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.56,
+     "text": "director"
+    },
+    {
+     "start": 0.64,
+     "end": 1.12,
+     "text": "described"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.48,
+     "end": 1.68,
+     "text": "plan"
+    },
+    {
+     "start": 1.84,
+     "end": 2.68,
+     "text": "plainly:"
+    },
+    {
+     "start": 2.72,
+     "end": 3.44,
+     "text": "dismantle"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "and"
+    },
+    {
+     "start": 3.88,
+     "end": 4.16,
+     "text": "destroy"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "the"
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "old"
+    },
+    {
+     "start": 4.64,
+     "end": 5.4,
+     "text": "idea,"
+    },
+    {
+     "start": 5.44,
+     "end": 5.68,
+     "text": "then"
+    },
+    {
+     "start": 5.8,
+     "end": 6.08,
+     "text": "rebuild"
+    },
+    {
+     "start": 6.16,
+     "end": 6.32,
+     "text": "it"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "in"
+    },
+    {
+     "start": 6.64,
+     "end": 6.747,
+     "text": "a"
+    },
+    {
+     "start": 6.853,
+     "end": 6.96,
+     "text": "fresh"
+    },
+    {
+     "start": 7.04,
+     "end": 7.84,
+     "text": "way."
+    }
+   ]
+  },
+  {
+   "start": 111.77,
+   "duration": 14.35,
+   "voice": "series/thor-ragnarok/voice/1639b0fd66ba.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "next"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "part"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "of"
+    },
+    {
+     "start": 0.84,
+     "end": 0.88,
+     "text": "the"
+    },
+    {
+     "start": 0.96,
+     "end": 1.44,
+     "text": "rebuild"
+    },
+    {
+     "start": 1.56,
+     "end": 1.68,
+     "text": "was"
+    },
+    {
+     "start": 1.8,
+     "end": 1.92,
+     "text": "how"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "they"
+    },
+    {
+     "start": 2.52,
+     "end": 3,
+     "text": "worked."
+    },
+    {
+     "start": 3.04,
+     "end": 3.52,
+     "text": "Waititi"
+    },
+    {
+     "start": 3.68,
+     "end": 3.84,
+     "text": "said"
+    },
+    {
+     "start": 3.92,
+     "end": 4.2,
+     "text": "eighty"
+    },
+    {
+     "start": 4.24,
+     "end": 4.64,
+     "text": "percent"
+    },
+    {
+     "start": 4.68,
+     "end": 4.72,
+     "text": "of"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "the"
+    },
+    {
+     "start": 5.04,
+     "end": 5.28,
+     "text": "dialogue"
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "was"
+    },
+    {
+     "start": 5.6,
+     "end": 6.613,
+     "text": "improvised."
+    },
+    {
+     "start": 6.667,
+     "end": 6.72,
+     "text": "The"
+    },
+    {
+     "start": 6.8,
+     "end": 6.96,
+     "text": "aim"
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "was"
+    },
+    {
+     "start": 7.28,
+     "end": 7.387,
+     "text": "a"
+    },
+    {
+     "start": 7.493,
+     "end": 7.6,
+     "text": "very"
+    },
+    {
+     "start": 7.68,
+     "end": 8.12,
+     "text": "loose,"
+    },
+    {
+     "start": 8.16,
+     "end": 8.88,
+     "text": "collaborative"
+    },
+    {
+     "start": 8.96,
+     "end": 9.627,
+     "text": "mood."
+    },
+    {
+     "start": 9.653,
+     "end": 9.68,
+     "text": "He"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "would"
+    },
+    {
+     "start": 9.92,
+     "end": 10.16,
+     "text": "stand"
+    },
+    {
+     "start": 10.32,
+     "end": 10.72,
+     "text": "behind"
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "or"
+    },
+    {
+     "start": 10.96,
+     "end": 11.28,
+     "text": "beside"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "the"
+    },
+    {
+     "start": 11.72,
+     "end": 12,
+     "text": "camera"
+    },
+    {
+     "start": 12.08,
+     "end": 12.24,
+     "text": "and"
+    },
+    {
+     "start": 12.36,
+     "end": 12.48,
+     "text": "throw"
+    },
+    {
+     "start": 12.56,
+     "end": 12.88,
+     "text": "lines"
+    },
+    {
+     "start": 12.92,
+     "end": 12.96,
+     "text": "at"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "the"
+    },
+    {
+     "start": 13.56,
+     "end": 14.08,
+     "text": "actors."
+    }
+   ]
+  },
+  {
+   "start": 126.11999999999999,
+   "duration": 13.15,
+   "voice": "series/thor-ragnarok/voice/b7ef2365c610.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Jeff"
+    },
+    {
+     "start": 0.4,
+     "end": 0.88,
+     "text": "Goldblum"
+    },
+    {
+     "start": 1,
+     "end": 1.12,
+     "text": "was"
+    },
+    {
+     "start": 1.2,
+     "end": 1.68,
+     "text": "encouraged"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "to"
+    },
+    {
+     "start": 1.92,
+     "end": 2.56,
+     "text": "improvise"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "and"
+    },
+    {
+     "start": 2.8,
+     "end": 2.96,
+     "text": "make"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "the"
+    },
+    {
+     "start": 3.28,
+     "end": 3.76,
+     "text": "Grandmaster"
+    },
+    {
+     "start": 3.88,
+     "end": 4,
+     "text": "his"
+    },
+    {
+     "start": 4.08,
+     "end": 4.8,
+     "text": "own."
+    },
+    {
+     "start": 4.92,
+     "end": 5.28,
+     "text": "Goldblum"
+    },
+    {
+     "start": 5.4,
+     "end": 5.76,
+     "text": "described"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "the"
+    },
+    {
+     "start": 6.16,
+     "end": 6.4,
+     "text": "character"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "as"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "a"
+    },
+    {
+     "start": 6.84,
+     "end": 7.44,
+     "text": "hedonist"
+    },
+    {
+     "start": 7.48,
+     "end": 7.52,
+     "text": "and"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "a"
+    },
+    {
+     "start": 7.76,
+     "end": 8.08,
+     "text": "pleasure"
+    },
+    {
+     "start": 8.16,
+     "end": 8.56,
+     "text": "seeker"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "who"
+    },
+    {
+     "start": 8.8,
+     "end": 9.04,
+     "text": "rules"
+    },
+    {
+     "start": 9.08,
+     "end": 9.973,
+     "text": "Sakaar."
+    },
+    {
+     "start": 10.027,
+     "end": 10.08,
+     "text": "The"
+    },
+    {
+     "start": 10.2,
+     "end": 10.32,
+     "text": "film"
+    },
+    {
+     "start": 10.4,
+     "end": 10.96,
+     "text": "introduces"
+    },
+    {
+     "start": 11.04,
+     "end": 11.12,
+     "text": "him"
+    },
+    {
+     "start": 11.2,
+     "end": 11.28,
+     "text": "with"
+    },
+    {
+     "start": 11.32,
+     "end": 11.36,
+     "text": "a"
+    },
+    {
+     "start": 11.56,
+     "end": 11.92,
+     "text": "recorded"
+    },
+    {
+     "start": 12.36,
+     "end": 12.88,
+     "text": "welcome."
+    }
+   ]
+  },
+  {
+   "start": 139.26999999999998,
+   "duration": 4.4699999999998
+  },
+  {
+   "start": 143.73999999999978,
+   "duration": 13.389999999999999,
+   "voice": "series/thor-ragnarok/voice/032d0295d000.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "That"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "method"
+    },
+    {
+     "start": 0.72,
+     "end": 1.28,
+     "text": "continued"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "after"
+    },
+    {
+     "start": 1.64,
+     "end": 1.68,
+     "text": "the"
+    },
+    {
+     "start": 1.76,
+     "end": 2,
+     "text": "main"
+    },
+    {
+     "start": 2.44,
+     "end": 2.92,
+     "text": "shoot."
+    },
+    {
+     "start": 2.96,
+     "end": 3.44,
+     "text": "Goldblum"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "and"
+    },
+    {
+     "start": 3.68,
+     "end": 4.32,
+     "text": "Waititi"
+    },
+    {
+     "start": 4.4,
+     "end": 5.04,
+     "text": "improvised"
+    },
+    {
+     "start": 5.12,
+     "end": 5.52,
+     "text": "several"
+    },
+    {
+     "start": 5.72,
+     "end": 5.92,
+     "text": "versions"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "of"
+    },
+    {
+     "start": 6.12,
+     "end": 6.16,
+     "text": "the"
+    },
+    {
+     "start": 6.32,
+     "end": 6.96,
+     "text": "Grandmaster's"
+    },
+    {
+     "start": 7.08,
+     "end": 7.6,
+     "text": "post-credit"
+    },
+    {
+     "start": 8.04,
+     "end": 8.52,
+     "text": "scene."
+    },
+    {
+     "start": 8.56,
+     "end": 8.72,
+     "text": "One"
+    },
+    {
+     "start": 8.8,
+     "end": 9.2,
+     "text": "unused"
+    },
+    {
+     "start": 9.28,
+     "end": 9.68,
+     "text": "version"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "had"
+    },
+    {
+     "start": 9.92,
+     "end": 9.947,
+     "text": "a"
+    },
+    {
+     "start": 9.973,
+     "end": 10.56,
+     "text": "Sakaarian"
+    },
+    {
+     "start": 10.76,
+     "end": 10.96,
+     "text": "national"
+    },
+    {
+     "start": 11.04,
+     "end": 11.44,
+     "text": "anthem"
+    },
+    {
+     "start": 11.52,
+     "end": 12,
+     "text": "invented"
+    },
+    {
+     "start": 12.04,
+     "end": 12.08,
+     "text": "on"
+    },
+    {
+     "start": 12.16,
+     "end": 12.24,
+     "text": "the"
+    },
+    {
+     "start": 12.32,
+     "end": 13.12,
+     "text": "spot."
+    }
+   ]
+  },
+  {
+   "start": 157.12999999999977,
+   "duration": 15.469999999999999,
+   "voice": "series/thor-ragnarok/voice/9632a4a6ad32.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.533,
+     "text": "Anthony"
+    },
+    {
+     "start": 0.64,
+     "end": 1.04,
+     "text": "Hopkins"
+    },
+    {
+     "start": 1.12,
+     "end": 1.227,
+     "text": "and"
+    },
+    {
+     "start": 1.253,
+     "end": 1.408,
+     "text": "his"
+    },
+    {
+     "start": 1.424,
+     "end": 1.84,
+     "text": "ability"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "to"
+    },
+    {
+     "start": 2.08,
+     "end": 2.907,
+     "text": "improvise"
+    },
+    {
+     "start": 2.96,
+     "end": 3.24,
+     "text": "also"
+    },
+    {
+     "start": 3.28,
+     "end": 3.8,
+     "text": "surprised"
+    },
+    {
+     "start": 3.84,
+     "end": 4.84,
+     "text": "Waititi."
+    },
+    {
+     "start": 4.88,
+     "end": 5,
+     "text": "The"
+    },
+    {
+     "start": 5.04,
+     "end": 5.4,
+     "text": "director"
+    },
+    {
+     "start": 5.44,
+     "end": 5.68,
+     "text": "then"
+    },
+    {
+     "start": 5.76,
+     "end": 5.973,
+     "text": "joined"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "the"
+    },
+    {
+     "start": 6.28,
+     "end": 6.48,
+     "text": "cast"
+    },
+    {
+     "start": 6.52,
+     "end": 7.12,
+     "text": "himself"
+    },
+    {
+     "start": 7.2,
+     "end": 7.34,
+     "text": "as"
+    },
+    {
+     "start": 7.36,
+     "end": 8.12,
+     "text": "Korg,"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "a"
+    },
+    {
+     "start": 8.32,
+     "end": 9.12,
+     "text": "soft-spoken"
+    },
+    {
+     "start": 9.2,
+     "end": 9.4,
+     "text": "rock"
+    },
+    {
+     "start": 9.44,
+     "end": 10.52,
+     "text": "gladiator."
+    },
+    {
+     "start": 10.56,
+     "end": 10.68,
+     "text": "He"
+    },
+    {
+     "start": 10.72,
+     "end": 11,
+     "text": "based"
+    },
+    {
+     "start": 11.04,
+     "end": 11.227,
+     "text": "that"
+    },
+    {
+     "start": 11.253,
+     "end": 11.52,
+     "text": "voice"
+    },
+    {
+     "start": 11.6,
+     "end": 11.68,
+     "text": "on"
+    },
+    {
+     "start": 11.76,
+     "end": 12.4,
+     "text": "Polynesian"
+    },
+    {
+     "start": 12.48,
+     "end": 13.16,
+     "text": "bouncers"
+    },
+    {
+     "start": 13.2,
+     "end": 13.32,
+     "text": "and"
+    },
+    {
+     "start": 13.36,
+     "end": 13.5,
+     "text": "his"
+    },
+    {
+     "start": 13.52,
+     "end": 13.84,
+     "text": "friend"
+    },
+    {
+     "start": 13.92,
+     "end": 14.24,
+     "text": "Rhys"
+    },
+    {
+     "start": 14.28,
+     "end": 15.2,
+     "text": "Darby."
+    }
+   ]
+  },
+  {
+   "start": 172.59999999999977,
+   "duration": 3.0700000000000003,
+   "voice": "series/thor-ragnarok/voice/405e86e655a1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Korg"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "even"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "tries"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "to"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "start"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "a"
+    },
+    {
+     "start": 1.88,
+     "end": 2.72,
+     "text": "revolution."
+    }
+   ]
+  },
+  {
+   "start": 175.66999999999976,
+   "duration": 3.9099999999998545
+  },
+  {
+   "start": 179.57999999999961,
+   "duration": 15.07,
+   "voice": "series/thor-ragnarok/voice/dadb47a91e55.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.52,
+     "end": 0.64,
+     "text": "film"
+    },
+    {
+     "start": 0.72,
+     "end": 1.12,
+     "text": "changes"
+    },
+    {
+     "start": 1.24,
+     "end": 1.36,
+     "text": "shape"
+    },
+    {
+     "start": 1.52,
+     "end": 2.453,
+     "text": "again."
+    },
+    {
+     "start": 2.507,
+     "end": 2.56,
+     "text": "An"
+    },
+    {
+     "start": 2.64,
+     "end": 3.2,
+     "text": "Asgardian"
+    },
+    {
+     "start": 3.28,
+     "end": 3.44,
+     "text": "play"
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "about"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "The"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "Dark"
+    },
+    {
+     "start": 4.24,
+     "end": 4.64,
+     "text": "World"
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "casts"
+    },
+    {
+     "start": 5.24,
+     "end": 5.36,
+     "text": "Matt"
+    },
+    {
+     "start": 5.4,
+     "end": 5.68,
+     "text": "Damon"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "as"
+    },
+    {
+     "start": 5.92,
+     "end": 6.68,
+     "text": "Loki,"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "Chris"
+    },
+    {
+     "start": 6.96,
+     "end": 7.44,
+     "text": "Hemsworth's"
+    },
+    {
+     "start": 7.52,
+     "end": 7.84,
+     "text": "brother"
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "Luke"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "as"
+    },
+    {
+     "start": 8.8,
+     "end": 9.16,
+     "text": "Thor,"
+    },
+    {
+     "start": 9.2,
+     "end": 9.36,
+     "text": "and"
+    },
+    {
+     "start": 9.48,
+     "end": 9.6,
+     "text": "Sam"
+    },
+    {
+     "start": 9.68,
+     "end": 10,
+     "text": "Neill"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "as"
+    },
+    {
+     "start": 10.32,
+     "end": 11.24,
+     "text": "Odin."
+    },
+    {
+     "start": 11.28,
+     "end": 11.52,
+     "text": "Damon"
+    },
+    {
+     "start": 11.6,
+     "end": 11.76,
+     "text": "flew"
+    },
+    {
+     "start": 11.84,
+     "end": 11.92,
+     "text": "to"
+    },
+    {
+     "start": 12.2,
+     "end": 12.48,
+     "text": "Atlanta"
+    },
+    {
+     "start": 12.56,
+     "end": 12.72,
+     "text": "just"
+    },
+    {
+     "start": 12.8,
+     "end": 12.88,
+     "text": "to"
+    },
+    {
+     "start": 13,
+     "end": 13.12,
+     "text": "shoot"
+    },
+    {
+     "start": 13.16,
+     "end": 13.2,
+     "text": "the"
+    },
+    {
+     "start": 13.28,
+     "end": 13.68,
+     "text": "cameo"
+    },
+    {
+     "start": 13.72,
+     "end": 13.76,
+     "text": "on"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "a"
+    },
+    {
+     "start": 13.96,
+     "end": 14.8,
+     "text": "lark."
+    }
+   ]
+  },
+  {
+   "start": 194.6499999999996,
+   "duration": 11.15,
+   "voice": "series/thor-ragnarok/voice/7cd162a61058.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Doctor"
+    },
+    {
+     "start": 0.4,
+     "end": 0.8,
+     "text": "Strange"
+    },
+    {
+     "start": 0.88,
+     "end": 1.2,
+     "text": "appears"
+    },
+    {
+     "start": 1.28,
+     "end": 1.68,
+     "text": "briefly"
+    },
+    {
+     "start": 1.76,
+     "end": 2.56,
+     "text": "too."
+    },
+    {
+     "start": 2.68,
+     "end": 3.12,
+     "text": "Waititi"
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "filmed"
+    },
+    {
+     "start": 3.52,
+     "end": 3.84,
+     "text": "Thor's"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "meeting"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "with"
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "him"
+    },
+    {
+     "start": 4.76,
+     "end": 4.96,
+     "text": "before"
+    },
+    {
+     "start": 5,
+     "end": 5.04,
+     "text": "the"
+    },
+    {
+     "start": 5.2,
+     "end": 5.36,
+     "text": "Doctor"
+    },
+    {
+     "start": 5.44,
+     "end": 5.76,
+     "text": "Strange"
+    },
+    {
+     "start": 5.84,
+     "end": 6.08,
+     "text": "sets"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "were"
+    },
+    {
+     "start": 6.36,
+     "end": 7.16,
+     "text": "demolished,"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "and"
+    },
+    {
+     "start": 7.4,
+     "end": 7.52,
+     "text": "that"
+    },
+    {
+     "start": 7.68,
+     "end": 7.84,
+     "text": "scene"
+    },
+    {
+     "start": 7.92,
+     "end": 8.24,
+     "text": "also"
+    },
+    {
+     "start": 8.36,
+     "end": 8.48,
+     "text": "played"
+    },
+    {
+     "start": 8.56,
+     "end": 8.8,
+     "text": "during"
+    },
+    {
+     "start": 8.84,
+     "end": 8.88,
+     "text": "the"
+    },
+    {
+     "start": 8.96,
+     "end": 9.28,
+     "text": "credits"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "of"
+    },
+    {
+     "start": 9.52,
+     "end": 9.76,
+     "text": "Doctor"
+    },
+    {
+     "start": 9.84,
+     "end": 10.88,
+     "text": "Strange."
+    }
+   ]
+  },
+  {
+   "start": 205.7999999999996,
+   "duration": 9.469999999999999,
+   "voice": "series/thor-ragnarok/voice/144075ffebf1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "On"
+    },
+    {
+     "start": 0.24,
+     "end": 1.04,
+     "text": "Sakaar,"
+    },
+    {
+     "start": 1.12,
+     "end": 1.44,
+     "text": "Stan"
+    },
+    {
+     "start": 1.48,
+     "end": 1.68,
+     "text": "Lee"
+    },
+    {
+     "start": 1.707,
+     "end": 2,
+     "text": "plays"
+    },
+    {
+     "start": 2.04,
+     "end": 2.08,
+     "text": "the"
+    },
+    {
+     "start": 2.16,
+     "end": 2.4,
+     "text": "man"
+    },
+    {
+     "start": 2.44,
+     "end": 2.56,
+     "text": "who"
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "cuts"
+    },
+    {
+     "start": 3,
+     "end": 3.4,
+     "text": "Thor's"
+    },
+    {
+     "start": 3.42,
+     "end": 4.28,
+     "text": "hair."
+    },
+    {
+     "start": 4.32,
+     "end": 4.36,
+     "text": "A"
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "new"
+    },
+    {
+     "start": 4.64,
+     "end": 5.16,
+     "text": "haircut"
+    },
+    {
+     "start": 5.2,
+     "end": 5.26,
+     "text": "is"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "a"
+    },
+    {
+     "start": 5.387,
+     "end": 5.68,
+     "text": "small"
+    },
+    {
+     "start": 5.76,
+     "end": 6.6,
+     "text": "change."
+    },
+    {
+     "start": 6.64,
+     "end": 7.008,
+     "text": "Hela's"
+    },
+    {
+     "start": 7.024,
+     "end": 7.52,
+     "text": "arrival"
+    },
+    {
+     "start": 7.6,
+     "end": 7.66,
+     "text": "is"
+    },
+    {
+     "start": 7.68,
+     "end": 7.84,
+     "text": "a"
+    },
+    {
+     "start": 7.96,
+     "end": 8.12,
+     "text": "much"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "bigger"
+    },
+    {
+     "start": 8.48,
+     "end": 9.2,
+     "text": "one."
+    }
+   ]
+  },
+  {
+   "start": 215.2699999999996,
+   "duration": 17.310000000000002,
+   "voice": "series/thor-ragnarok/voice/e94d482259eb.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Cate"
+    },
+    {
+     "start": 0.32,
+     "end": 0.8,
+     "text": "Blanchett"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "plays"
+    },
+    {
+     "start": 1.16,
+     "end": 1.88,
+     "text": "Hela,"
+    },
+    {
+     "start": 1.92,
+     "end": 2.32,
+     "text": "Thor's"
+    },
+    {
+     "start": 2.4,
+     "end": 2.64,
+     "text": "older"
+    },
+    {
+     "start": 2.72,
+     "end": 3.2,
+     "text": "sister"
+    },
+    {
+     "start": 3.24,
+     "end": 3.28,
+     "text": "and"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "the"
+    },
+    {
+     "start": 3.52,
+     "end": 3.84,
+     "text": "goddess"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "of"
+    },
+    {
+     "start": 4.08,
+     "end": 5,
+     "text": "death."
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "The"
+    },
+    {
+     "start": 5.32,
+     "end": 5.52,
+     "text": "writers"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "made"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "her"
+    },
+    {
+     "start": 5.92,
+     "end": 6.4,
+     "text": "family"
+    },
+    {
+     "start": 6.44,
+     "end": 6.48,
+     "text": "so"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "the"
+    },
+    {
+     "start": 6.72,
+     "end": 6.96,
+     "text": "final"
+    },
+    {
+     "start": 7.04,
+     "end": 7.52,
+     "text": "conflict"
+    },
+    {
+     "start": 7.6,
+     "end": 7.92,
+     "text": "carried"
+    },
+    {
+     "start": 8.04,
+     "end": 8.16,
+     "text": "more"
+    },
+    {
+     "start": 8.24,
+     "end": 9.4,
+     "text": "impact."
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "Eric"
+    },
+    {
+     "start": 9.76,
+     "end": 10.16,
+     "text": "Pearson"
+    },
+    {
+     "start": 10.24,
+     "end": 10.48,
+     "text": "said"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "she"
+    },
+    {
+     "start": 10.72,
+     "end": 11.28,
+     "text": "represents"
+    },
+    {
+     "start": 11.4,
+     "end": 11.6,
+     "text": "Thor's"
+    },
+    {
+     "start": 11.68,
+     "end": 12.4,
+     "text": "family,"
+    },
+    {
+     "start": 12.48,
+     "end": 12.96,
+     "text": "Asgard's"
+    },
+    {
+     "start": 13.04,
+     "end": 13.653,
+     "text": "rule,"
+    },
+    {
+     "start": 13.707,
+     "end": 13.76,
+     "text": "and"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "what"
+    },
+    {
+     "start": 13.96,
+     "end": 14,
+     "text": "he"
+    },
+    {
+     "start": 14.08,
+     "end": 14.16,
+     "text": "has"
+    },
+    {
+     "start": 14.24,
+     "end": 14.4,
+     "text": "been"
+    },
+    {
+     "start": 14.48,
+     "end": 14.96,
+     "text": "told"
+    },
+    {
+     "start": 15.04,
+     "end": 15.12,
+     "text": "and"
+    },
+    {
+     "start": 15.2,
+     "end": 15.28,
+     "text": "what"
+    },
+    {
+     "start": 15.32,
+     "end": 15.36,
+     "text": "he"
+    },
+    {
+     "start": 15.44,
+     "end": 15.68,
+     "text": "has"
+    },
+    {
+     "start": 15.8,
+     "end": 15.92,
+     "text": "not"
+    },
+    {
+     "start": 16,
+     "end": 16.08,
+     "text": "been"
+    },
+    {
+     "start": 16.16,
+     "end": 17.04,
+     "text": "told."
+    }
+   ]
+  },
+  {
+   "start": 232.57999999999961,
+   "duration": 13.07,
+   "voice": "series/thor-ragnarok/voice/b4f2906c3f0b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Blanchett"
+    },
+    {
+     "start": 0.613,
+     "end": 0.8,
+     "text": "drew"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "on"
+    },
+    {
+     "start": 1.12,
+     "end": 1.6,
+     "text": "Siouxsie"
+    },
+    {
+     "start": 1.68,
+     "end": 2,
+     "text": "Sioux"
+    },
+    {
+     "start": 2.24,
+     "end": 2.4,
+     "text": "and"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "punk"
+    },
+    {
+     "start": 2.8,
+     "end": 3.307,
+     "text": "imagery"
+    },
+    {
+     "start": 3.333,
+     "end": 3.48,
+     "text": "from"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "the"
+    },
+    {
+     "start": 3.68,
+     "end": 4.24,
+     "text": "seventies"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "and"
+    },
+    {
+     "start": 4.48,
+     "end": 5.52,
+     "text": "eighties."
+    },
+    {
+     "start": 5.6,
+     "end": 5.76,
+     "text": "She"
+    },
+    {
+     "start": 5.84,
+     "end": 6.04,
+     "text": "worked"
+    },
+    {
+     "start": 6.08,
+     "end": 6.2,
+     "text": "with"
+    },
+    {
+     "start": 6.24,
+     "end": 6.48,
+     "text": "stunt"
+    },
+    {
+     "start": 6.56,
+     "end": 7.04,
+     "text": "performer"
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "Zoe"
+    },
+    {
+     "start": 7.44,
+     "end": 7.92,
+     "text": "Bell"
+    },
+    {
+     "start": 8,
+     "end": 8.12,
+     "text": "and"
+    },
+    {
+     "start": 8.16,
+     "end": 8.76,
+     "text": "Hemsworth's"
+    },
+    {
+     "start": 8.8,
+     "end": 9.2,
+     "text": "trainer"
+    },
+    {
+     "start": 9.28,
+     "end": 9.44,
+     "text": "Luke"
+    },
+    {
+     "start": 9.52,
+     "end": 10.36,
+     "text": "Zocchi,"
+    },
+    {
+     "start": 10.4,
+     "end": 10.507,
+     "text": "and"
+    },
+    {
+     "start": 10.533,
+     "end": 10.64,
+     "text": "she"
+    },
+    {
+     "start": 10.72,
+     "end": 11.067,
+     "text": "studied"
+    },
+    {
+     "start": 11.093,
+     "end": 11.6,
+     "text": "capoeira"
+    },
+    {
+     "start": 11.62,
+     "end": 11.72,
+     "text": "for"
+    },
+    {
+     "start": 11.76,
+     "end": 11.84,
+     "text": "the"
+    },
+    {
+     "start": 11.88,
+     "end": 12.8,
+     "text": "role."
+    }
+   ]
+  },
+  {
+   "start": 245.6499999999996,
+   "duration": 3.39,
+   "voice": "series/thor-ragnarok/voice/14a0822e7e88.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Her"
+    },
+    {
+     "start": 0.24,
+     "end": 0.72,
+     "text": "entrance"
+    },
+    {
+     "start": 0.76,
+     "end": 0.96,
+     "text": "gives"
+    },
+    {
+     "start": 1.04,
+     "end": 1.36,
+     "text": "Thor"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "a"
+    },
+    {
+     "start": 1.6,
+     "end": 2.08,
+     "text": "one-word"
+    },
+    {
+     "start": 2.16,
+     "end": 3.12,
+     "text": "choice."
+    }
+   ]
+  },
+  {
+   "start": 249.0399999999996,
+   "duration": 2.759999999999991
+  },
+  {
+   "start": 251.79999999999959,
+   "duration": 13.629999999999999,
+   "voice": "series/thor-ragnarok/voice/fdd258511a6a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Thor"
+    },
+    {
+     "start": 0.44,
+     "end": 0.613,
+     "text": "does"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "not"
+    },
+    {
+     "start": 0.96,
+     "end": 1.84,
+     "text": "kneel."
+    },
+    {
+     "start": 1.867,
+     "end": 2.32,
+     "text": "Mjolnir"
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "is"
+    },
+    {
+     "start": 2.613,
+     "end": 3.56,
+     "text": "destroyed,"
+    },
+    {
+     "start": 3.6,
+     "end": 3.72,
+     "text": "and"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "the"
+    },
+    {
+     "start": 3.92,
+     "end": 4.24,
+     "text": "version"
+    },
+    {
+     "start": 4.32,
+     "end": 4.38,
+     "text": "of"
+    },
+    {
+     "start": 4.4,
+     "end": 4.72,
+     "text": "Thor"
+    },
+    {
+     "start": 4.8,
+     "end": 5,
+     "text": "built"
+    },
+    {
+     "start": 5.04,
+     "end": 5.32,
+     "text": "around"
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "his"
+    },
+    {
+     "start": 5.6,
+     "end": 6.293,
+     "text": "hammer"
+    },
+    {
+     "start": 6.4,
+     "end": 6.496,
+     "text": "has"
+    },
+    {
+     "start": 6.528,
+     "end": 6.6,
+     "text": "to"
+    },
+    {
+     "start": 6.62,
+     "end": 6.933,
+     "text": "find"
+    },
+    {
+     "start": 6.987,
+     "end": 7.28,
+     "text": "another"
+    },
+    {
+     "start": 7.36,
+     "end": 8.36,
+     "text": "answer."
+    },
+    {
+     "start": 8.4,
+     "end": 8.8,
+     "text": "Waititi"
+    },
+    {
+     "start": 8.88,
+     "end": 9.2,
+     "text": "said"
+    },
+    {
+     "start": 9.24,
+     "end": 9.56,
+     "text": "stripping"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "the"
+    },
+    {
+     "start": 9.72,
+     "end": 10.16,
+     "text": "character"
+    },
+    {
+     "start": 10.2,
+     "end": 10.52,
+     "text": "down"
+    },
+    {
+     "start": 10.56,
+     "end": 10.853,
+     "text": "let"
+    },
+    {
+     "start": 10.907,
+     "end": 11.2,
+     "text": "Thor"
+    },
+    {
+     "start": 11.227,
+     "end": 11.32,
+     "text": "end"
+    },
+    {
+     "start": 11.36,
+     "end": 11.6,
+     "text": "the"
+    },
+    {
+     "start": 11.68,
+     "end": 12,
+     "text": "film"
+    },
+    {
+     "start": 12.02,
+     "end": 12.08,
+     "text": "as"
+    },
+    {
+     "start": 12.107,
+     "end": 12.133,
+     "text": "a"
+    },
+    {
+     "start": 12.16,
+     "end": 13.36,
+     "text": "refugee."
+    }
+   ]
+  },
+  {
+   "start": 265.4299999999996,
+   "duration": 12.19,
+   "voice": "series/thor-ragnarok/voice/7f9328eebddb.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.2,
+     "end": 0.32,
+     "text": "you're"
+    },
+    {
+     "start": 0.44,
+     "end": 0.8,
+     "text": "enjoying"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "this"
+    },
+    {
+     "start": 1.12,
+     "end": 1.52,
+     "text": "rebuilt"
+    },
+    {
+     "start": 1.6,
+     "end": 2.16,
+     "text": "Thor,"
+    },
+    {
+     "start": 2.48,
+     "end": 2.8,
+     "text": "subscribe"
+    },
+    {
+     "start": 2.96,
+     "end": 3.12,
+     "text": "and"
+    },
+    {
+     "start": 3.24,
+     "end": 3.36,
+     "text": "tap"
+    },
+    {
+     "start": 3.4,
+     "end": 3.44,
+     "text": "the"
+    },
+    {
+     "start": 3.52,
+     "end": 4.32,
+     "text": "bell."
+    },
+    {
+     "start": 4.56,
+     "end": 5.04,
+     "text": "Next,"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "the"
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "Planet"
+    },
+    {
+     "start": 5.6,
+     "end": 5.84,
+     "text": "Hulk"
+    },
+    {
+     "start": 5.92,
+     "end": 6.96,
+     "text": "story."
+    },
+    {
+     "start": 7.04,
+     "end": 7.36,
+     "text": "Marvel"
+    },
+    {
+     "start": 7.48,
+     "end": 7.6,
+     "text": "had"
+    },
+    {
+     "start": 7.72,
+     "end": 7.84,
+     "text": "no"
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "plans"
+    },
+    {
+     "start": 8.2,
+     "end": 8.24,
+     "text": "to"
+    },
+    {
+     "start": 8.32,
+     "end": 8.64,
+     "text": "adapt"
+    },
+    {
+     "start": 8.68,
+     "end": 8.72,
+     "text": "it"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "at"
+    },
+    {
+     "start": 8.92,
+     "end": 8.96,
+     "text": "the"
+    },
+    {
+     "start": 9.04,
+     "end": 9.64,
+     "text": "time,"
+    },
+    {
+     "start": 9.68,
+     "end": 10.08,
+     "text": "yet"
+    },
+    {
+     "start": 10.12,
+     "end": 10.72,
+     "text": "Ragnarok"
+    },
+    {
+     "start": 10.8,
+     "end": 11.04,
+     "text": "borrows"
+    },
+    {
+     "start": 11.12,
+     "end": 11.28,
+     "text": "from"
+    },
+    {
+     "start": 11.56,
+     "end": 11.92,
+     "text": "it."
+    }
+   ]
+  },
+  {
+   "start": 277.6199999999996,
+   "duration": 14.51,
+   "voice": "series/thor-ragnarok/voice/b496777484f8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Hulk's"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "road"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "to"
+    },
+    {
+     "start": 0.96,
+     "end": 1.52,
+     "text": "Sakaar"
+    },
+    {
+     "start": 1.56,
+     "end": 1.84,
+     "text": "began"
+    },
+    {
+     "start": 1.92,
+     "end": 2.04,
+     "text": "at"
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "the"
+    },
+    {
+     "start": 2.32,
+     "end": 2.52,
+     "text": "end"
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "of"
+    },
+    {
+     "start": 2.8,
+     "end": 2.933,
+     "text": "Age"
+    },
+    {
+     "start": 2.987,
+     "end": 3.08,
+     "text": "of"
+    },
+    {
+     "start": 3.12,
+     "end": 4.12,
+     "text": "Ultron."
+    },
+    {
+     "start": 4.16,
+     "end": 4.52,
+     "text": "Marvel"
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "moved"
+    },
+    {
+     "start": 4.853,
+     "end": 5.02,
+     "text": "his"
+    },
+    {
+     "start": 5.04,
+     "end": 5.48,
+     "text": "Quinjet"
+    },
+    {
+     "start": 5.52,
+     "end": 5.58,
+     "text": "to"
+    },
+    {
+     "start": 5.6,
+     "end": 5.8,
+     "text": "an"
+    },
+    {
+     "start": 5.84,
+     "end": 6.04,
+     "text": "Earth"
+    },
+    {
+     "start": 6.08,
+     "end": 6.72,
+     "text": "location"
+    },
+    {
+     "start": 6.74,
+     "end": 6.8,
+     "text": "to"
+    },
+    {
+     "start": 6.88,
+     "end": 7.12,
+     "text": "keep"
+    },
+    {
+     "start": 7.16,
+     "end": 7.32,
+     "text": "his"
+    },
+    {
+     "start": 7.36,
+     "end": 7.64,
+     "text": "fate"
+    },
+    {
+     "start": 7.68,
+     "end": 8.48,
+     "text": "ambiguous"
+    },
+    {
+     "start": 8.533,
+     "end": 8.68,
+     "text": "and"
+    },
+    {
+     "start": 8.72,
+     "end": 8.92,
+     "text": "stop"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "the"
+    },
+    {
+     "start": 9.08,
+     "end": 10.2,
+     "text": "rumors."
+    },
+    {
+     "start": 10.24,
+     "end": 10.32,
+     "text": "At"
+    },
+    {
+     "start": 10.36,
+     "end": 10.4,
+     "text": "the"
+    },
+    {
+     "start": 10.48,
+     "end": 11.08,
+     "text": "time,"
+    },
+    {
+     "start": 11.12,
+     "end": 11.28,
+     "text": "the"
+    },
+    {
+     "start": 11.32,
+     "end": 11.6,
+     "text": "studio"
+    },
+    {
+     "start": 11.68,
+     "end": 11.88,
+     "text": "had"
+    },
+    {
+     "start": 11.92,
+     "end": 12.08,
+     "text": "no"
+    },
+    {
+     "start": 12.16,
+     "end": 12.4,
+     "text": "plan"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "for"
+    },
+    {
+     "start": 12.64,
+     "end": 12.68,
+     "text": "a"
+    },
+    {
+     "start": 12.72,
+     "end": 13,
+     "text": "Planet"
+    },
+    {
+     "start": 13.04,
+     "end": 13.28,
+     "text": "Hulk"
+    },
+    {
+     "start": 13.36,
+     "end": 14.16,
+     "text": "film."
+    }
+   ]
+  },
+  {
+   "start": 292.1299999999996,
+   "duration": 4.460000000000036
+  },
+  {
+   "start": 296.58999999999963,
+   "duration": 15.629999999999999,
+   "voice": "series/thor-ragnarok/voice/598f99165563.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "But"
+    },
+    {
+     "start": 0.24,
+     "end": 0.373,
+     "text": "the"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "Planet"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "Hulk"
+    },
+    {
+     "start": 1.04,
+     "end": 1.68,
+     "text": "storyline"
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "still"
+    },
+    {
+     "start": 2.16,
+     "end": 2.4,
+     "text": "shaped"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "this"
+    },
+    {
+     "start": 2.76,
+     "end": 3.52,
+     "text": "film."
+    },
+    {
+     "start": 3.6,
+     "end": 4.08,
+     "text": "Executive"
+    },
+    {
+     "start": 4.107,
+     "end": 4.6,
+     "text": "producer"
+    },
+    {
+     "start": 4.64,
+     "end": 4.88,
+     "text": "Brad"
+    },
+    {
+     "start": 4.96,
+     "end": 5.68,
+     "text": "Winderbaum"
+    },
+    {
+     "start": 5.707,
+     "end": 5.92,
+     "text": "looked"
+    },
+    {
+     "start": 5.96,
+     "end": 6.04,
+     "text": "at"
+    },
+    {
+     "start": 6.08,
+     "end": 6.28,
+     "text": "its"
+    },
+    {
+     "start": 6.32,
+     "end": 6.88,
+     "text": "gladiator"
+    },
+    {
+     "start": 6.907,
+     "end": 7.36,
+     "text": "planet"
+    },
+    {
+     "start": 7.413,
+     "end": 7.547,
+     "text": "and"
+    },
+    {
+     "start": 7.573,
+     "end": 7.813,
+     "text": "called"
+    },
+    {
+     "start": 7.867,
+     "end": 8,
+     "text": "it"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "a"
+    },
+    {
+     "start": 8.24,
+     "end": 8.4,
+     "text": "no"
+    },
+    {
+     "start": 8.44,
+     "end": 9.253,
+     "text": "brainer,"
+    },
+    {
+     "start": 9.307,
+     "end": 9.36,
+     "text": "a"
+    },
+    {
+     "start": 9.4,
+     "end": 9.68,
+     "text": "Thor"
+    },
+    {
+     "start": 9.707,
+     "end": 10.92,
+     "text": "predicament."
+    },
+    {
+     "start": 10.96,
+     "end": 11.36,
+     "text": "Waititi"
+    },
+    {
+     "start": 11.44,
+     "end": 11.72,
+     "text": "called"
+    },
+    {
+     "start": 11.76,
+     "end": 12.24,
+     "text": "Sakaar"
+    },
+    {
+     "start": 12.32,
+     "end": 12.48,
+     "text": "the"
+    },
+    {
+     "start": 12.52,
+     "end": 12.92,
+     "text": "biggest"
+    },
+    {
+     "start": 12.96,
+     "end": 13.24,
+     "text": "shift"
+    },
+    {
+     "start": 13.28,
+     "end": 13.36,
+     "text": "for"
+    },
+    {
+     "start": 13.44,
+     "end": 13.6,
+     "text": "the"
+    },
+    {
+     "start": 13.64,
+     "end": 13.84,
+     "text": "film"
+    },
+    {
+     "start": 13.867,
+     "end": 13.96,
+     "text": "and"
+    },
+    {
+     "start": 14,
+     "end": 14.14,
+     "text": "its"
+    },
+    {
+     "start": 14.16,
+     "end": 15.36,
+     "text": "characters."
+    }
+   ]
+  },
+  {
+   "start": 312.21999999999963,
+   "duration": 15.79,
+   "voice": "series/thor-ragnarok/voice/bb2f7e7bca50.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "That"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "shift"
+    },
+    {
+     "start": 0.88,
+     "end": 1.2,
+     "text": "also"
+    },
+    {
+     "start": 1.24,
+     "end": 1.44,
+     "text": "gives"
+    },
+    {
+     "start": 1.52,
+     "end": 1.84,
+     "text": "Hulk"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "a"
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "new"
+    },
+    {
+     "start": 2.84,
+     "end": 3.48,
+     "text": "direction."
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "Mark"
+    },
+    {
+     "start": 3.8,
+     "end": 4.24,
+     "text": "Ruffalo"
+    },
+    {
+     "start": 4.44,
+     "end": 4.64,
+     "text": "said"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "this"
+    },
+    {
+     "start": 4.96,
+     "end": 5.2,
+     "text": "Hulk"
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "had"
+    },
+    {
+     "start": 5.6,
+     "end": 6.24,
+     "text": "swagger"
+    },
+    {
+     "start": 6.28,
+     "end": 6.32,
+     "text": "and"
+    },
+    {
+     "start": 6.4,
+     "end": 6.64,
+     "text": "was"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "much"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "more"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "of"
+    },
+    {
+     "start": 7.28,
+     "end": 7.44,
+     "text": "a"
+    },
+    {
+     "start": 7.6,
+     "end": 7.76,
+     "text": "character"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "than"
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "the"
+    },
+    {
+     "start": 8.16,
+     "end": 8.48,
+     "text": "green"
+    },
+    {
+     "start": 8.56,
+     "end": 8.8,
+     "text": "rage"
+    },
+    {
+     "start": 8.88,
+     "end": 9.2,
+     "text": "machine"
+    },
+    {
+     "start": 9.24,
+     "end": 9.28,
+     "text": "in"
+    },
+    {
+     "start": 9.36,
+     "end": 9.4,
+     "text": "the"
+    },
+    {
+     "start": 9.44,
+     "end": 9.92,
+     "text": "Avengers"
+    },
+    {
+     "start": 10.4,
+     "end": 10.92,
+     "text": "films."
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "He"
+    },
+    {
+     "start": 11.12,
+     "end": 11.2,
+     "text": "can"
+    },
+    {
+     "start": 11.28,
+     "end": 11.96,
+     "text": "talk,"
+    },
+    {
+     "start": 12,
+     "end": 12.68,
+     "text": "choose,"
+    },
+    {
+     "start": 12.72,
+     "end": 13.413,
+     "text": "sulk,"
+    },
+    {
+     "start": 13.467,
+     "end": 13.52,
+     "text": "and"
+    },
+    {
+     "start": 13.76,
+     "end": 14,
+     "text": "reject"
+    },
+    {
+     "start": 14.16,
+     "end": 14.32,
+     "text": "Banner"
+    },
+    {
+     "start": 14.44,
+     "end": 14.56,
+     "text": "by"
+    },
+    {
+     "start": 15,
+     "end": 15.52,
+     "text": "name."
+    }
+   ]
+  },
+  {
+   "start": 328.00999999999965,
+   "duration": 5.039999999999964
+  },
+  {
+   "start": 333.0499999999996,
+   "duration": 18.830000000000002,
+   "voice": "series/thor-ragnarok/voice/8b0657ae011e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Industrial"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "Light"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "and"
+    },
+    {
+     "start": 1.04,
+     "end": 1.44,
+     "text": "Magic"
+    },
+    {
+     "start": 1.52,
+     "end": 2.08,
+     "text": "captured"
+    },
+    {
+     "start": 2.16,
+     "end": 2.587,
+     "text": "ninety"
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "different"
+    },
+    {
+     "start": 3.04,
+     "end": 3.52,
+     "text": "Ruffalo"
+    },
+    {
+     "start": 3.56,
+     "end": 4.16,
+     "text": "expressions"
+    },
+    {
+     "start": 4.24,
+     "end": 4.36,
+     "text": "for"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "a"
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "new"
+    },
+    {
+     "start": 4.88,
+     "end": 5.2,
+     "text": "Hulk"
+    },
+    {
+     "start": 5.28,
+     "end": 5.64,
+     "text": "facial"
+    },
+    {
+     "start": 5.68,
+     "end": 6.72,
+     "text": "library."
+    },
+    {
+     "start": 6.8,
+     "end": 7,
+     "text": "That"
+    },
+    {
+     "start": 7.04,
+     "end": 7.28,
+     "text": "range"
+    },
+    {
+     "start": 7.36,
+     "end": 7.76,
+     "text": "supports"
+    },
+    {
+     "start": 7.84,
+     "end": 7.88,
+     "text": "a"
+    },
+    {
+     "start": 7.92,
+     "end": 8.2,
+     "text": "Hulk"
+    },
+    {
+     "start": 8.24,
+     "end": 8.44,
+     "text": "with"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "more"
+    },
+    {
+     "start": 8.72,
+     "end": 9.28,
+     "text": "dialogue"
+    },
+    {
+     "start": 9.36,
+     "end": 9.56,
+     "text": "and"
+    },
+    {
+     "start": 9.6,
+     "end": 10.04,
+     "text": "ordinary"
+    },
+    {
+     "start": 10.08,
+     "end": 11.013,
+     "text": "reactions,"
+    },
+    {
+     "start": 11.04,
+     "end": 11.16,
+     "text": "not"
+    },
+    {
+     "start": 11.2,
+     "end": 11.44,
+     "text": "only"
+    },
+    {
+     "start": 11.52,
+     "end": 11.84,
+     "text": "arena"
+    },
+    {
+     "start": 11.92,
+     "end": 13.08,
+     "text": "rage."
+    },
+    {
+     "start": 13.12,
+     "end": 13.68,
+     "text": "Ragnarok"
+    },
+    {
+     "start": 13.76,
+     "end": 14.08,
+     "text": "starts"
+    },
+    {
+     "start": 14.16,
+     "end": 14.24,
+     "text": "a"
+    },
+    {
+     "start": 14.32,
+     "end": 14.64,
+     "text": "Hulk"
+    },
+    {
+     "start": 14.72,
+     "end": 15.04,
+     "text": "arc"
+    },
+    {
+     "start": 15.12,
+     "end": 15.333,
+     "text": "that"
+    },
+    {
+     "start": 15.36,
+     "end": 15.893,
+     "text": "continues"
+    },
+    {
+     "start": 15.92,
+     "end": 16.24,
+     "text": "through"
+    },
+    {
+     "start": 16.24,
+     "end": 16.64,
+     "text": "Infinity"
+    },
+    {
+     "start": 16.68,
+     "end": 17.04,
+     "text": "War"
+    },
+    {
+     "start": 17.12,
+     "end": 17.307,
+     "text": "and"
+    },
+    {
+     "start": 17.333,
+     "end": 18.56,
+     "text": "Endgame."
+    }
+   ]
+  },
+  {
+   "start": 351.8799999999996,
+   "duration": 2.43,
+   "voice": "series/thor-ragnarok/voice/9246f79e8270.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Now"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "the"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "arena"
+    },
+    {
+     "start": 1.08,
+     "end": 2.08,
+     "text": "reunion."
+    }
+   ]
+  },
+  {
+   "start": 354.3099999999996,
+   "duration": 6.040000000000418
+  },
+  {
+   "start": 360.35,
+   "duration": 14.11,
+   "voice": "series/thor-ragnarok/voice/085be6c02bfb.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Sakaar"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "also"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "brings"
+    },
+    {
+     "start": 1.28,
+     "end": 1.76,
+     "text": "Valkyrie"
+    },
+    {
+     "start": 1.88,
+     "end": 2,
+     "text": "into"
+    },
+    {
+     "start": 2.04,
+     "end": 2.08,
+     "text": "the"
+    },
+    {
+     "start": 2.16,
+     "end": 3.12,
+     "text": "story."
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "Tessa"
+    },
+    {
+     "start": 3.44,
+     "end": 3.84,
+     "text": "Thompson"
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "said"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "the"
+    },
+    {
+     "start": 4.4,
+     "end": 4.72,
+     "text": "comics"
+    },
+    {
+     "start": 4.8,
+     "end": 4.96,
+     "text": "left"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "the"
+    },
+    {
+     "start": 5.2,
+     "end": 5.84,
+     "text": "filmmakers"
+    },
+    {
+     "start": 5.92,
+     "end": 6.32,
+     "text": "plenty"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "of"
+    },
+    {
+     "start": 6.56,
+     "end": 6.8,
+     "text": "room"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "to"
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "build"
+    },
+    {
+     "start": 7.24,
+     "end": 7.36,
+     "text": "this"
+    },
+    {
+     "start": 7.84,
+     "end": 8.36,
+     "text": "version."
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "The"
+    },
+    {
+     "start": 8.64,
+     "end": 8.8,
+     "text": "planet"
+    },
+    {
+     "start": 8.88,
+     "end": 9.44,
+     "text": "itself"
+    },
+    {
+     "start": 9.52,
+     "end": 9.68,
+     "text": "sits"
+    },
+    {
+     "start": 9.76,
+     "end": 10,
+     "text": "among"
+    },
+    {
+     "start": 10.08,
+     "end": 10.64,
+     "text": "wormholes"
+    },
+    {
+     "start": 10.72,
+     "end": 10.8,
+     "text": "that"
+    },
+    {
+     "start": 10.84,
+     "end": 10.88,
+     "text": "have"
+    },
+    {
+     "start": 10.96,
+     "end": 11.12,
+     "text": "been"
+    },
+    {
+     "start": 11.24,
+     "end": 11.52,
+     "text": "throwing"
+    },
+    {
+     "start": 11.6,
+     "end": 11.84,
+     "text": "lost"
+    },
+    {
+     "start": 11.96,
+     "end": 12.08,
+     "text": "things"
+    },
+    {
+     "start": 12.16,
+     "end": 12.32,
+     "text": "into"
+    },
+    {
+     "start": 12.4,
+     "end": 12.48,
+     "text": "it"
+    },
+    {
+     "start": 12.56,
+     "end": 12.72,
+     "text": "for"
+    },
+    {
+     "start": 12.88,
+     "end": 13.84,
+     "text": "ages."
+    }
+   ]
+  },
+  {
+   "start": 374.46000000000004,
+   "duration": 3.47,
+   "voice": "series/thor-ragnarok/voice/e08a6f9fdb7e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "But"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "the"
+    },
+    {
+     "start": 0.4,
+     "end": 0.72,
+     "text": "biggest"
+    },
+    {
+     "start": 0.92,
+     "end": 1.12,
+     "text": "change"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "is"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "still"
+    },
+    {
+     "start": 1.88,
+     "end": 2.08,
+     "text": "waiting"
+    },
+    {
+     "start": 2.2,
+     "end": 2.32,
+     "text": "back"
+    },
+    {
+     "start": 2.72,
+     "end": 3.2,
+     "text": "home."
+    }
+   ]
+  },
+  {
+   "start": 377.93000000000006,
+   "duration": 4.35,
+   "voice": "series/thor-ragnarok/voice/01267fc45ffa.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.28,
+     "text": "Back"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "on"
+    },
+    {
+     "start": 0.48,
+     "end": 1.4,
+     "text": "Asgard,"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "Thor"
+    },
+    {
+     "start": 1.72,
+     "end": 2.12,
+     "text": "faces"
+    },
+    {
+     "start": 2.16,
+     "end": 2.52,
+     "text": "Hela"
+    },
+    {
+     "start": 2.56,
+     "end": 2.96,
+     "text": "without"
+    },
+    {
+     "start": 3.04,
+     "end": 3.18,
+     "text": "his"
+    },
+    {
+     "start": 3.2,
+     "end": 4.08,
+     "text": "hammer."
+    }
+   ]
+  },
+  {
+   "start": 382.2800000000001,
+   "duration": 4.03,
+   "voice": "series/thor-ragnarok/voice/13fc4859dd6f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "In"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "a"
+    },
+    {
+     "start": 0.64,
+     "end": 1.08,
+     "text": "vision,"
+    },
+    {
+     "start": 1.12,
+     "end": 1.44,
+     "text": "Odin"
+    },
+    {
+     "start": 1.52,
+     "end": 1.84,
+     "text": "asks"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "him"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "a"
+    },
+    {
+     "start": 2.32,
+     "end": 2.64,
+     "text": "simple"
+    },
+    {
+     "start": 2.72,
+     "end": 3.76,
+     "text": "question."
+    }
+   ]
+  },
+  {
+   "start": 386.31000000000006,
+   "duration": 4.969999999999345
+  },
+  {
+   "start": 391.2799999999994,
+   "duration": 3.71,
+   "voice": "series/thor-ragnarok/voice/57b929aaa519.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Then"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "he"
+    },
+    {
+     "start": 0.4,
+     "end": 0.88,
+     "text": "reminds"
+    },
+    {
+     "start": 0.96,
+     "end": 1.36,
+     "text": "Thor"
+    },
+    {
+     "start": 1.48,
+     "end": 1.6,
+     "text": "what"
+    },
+    {
+     "start": 1.68,
+     "end": 2.16,
+     "text": "Asgard"
+    },
+    {
+     "start": 2.24,
+     "end": 2.56,
+     "text": "really"
+    },
+    {
+     "start": 2.72,
+     "end": 3.44,
+     "text": "is."
+    }
+   ]
+  },
+  {
+   "start": 394.9899999999994,
+   "duration": 3.619999999999891
+  },
+  {
+   "start": 398.6099999999993,
+   "duration": 13.549999999999999,
+   "voice": "series/thor-ragnarok/voice/9aa2d682383e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "The"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "people"
+    },
+    {
+     "start": 0.8,
+     "end": 1.12,
+     "text": "escape"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "while"
+    },
+    {
+     "start": 1.48,
+     "end": 1.84,
+     "text": "giant"
+    },
+    {
+     "start": 1.92,
+     "end": 2.4,
+     "text": "Surtur"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "rises"
+    },
+    {
+     "start": 2.92,
+     "end": 2.96,
+     "text": "at"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "the"
+    },
+    {
+     "start": 3.2,
+     "end": 3.96,
+     "text": "end."
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "The"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "realm"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "is"
+    },
+    {
+     "start": 4.84,
+     "end": 5.28,
+     "text": "destroyed"
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "behind"
+    },
+    {
+     "start": 5.64,
+     "end": 5.68,
+     "text": "the"
+    },
+    {
+     "start": 5.8,
+     "end": 6.24,
+     "text": "refugee"
+    },
+    {
+     "start": 6.64,
+     "end": 7.08,
+     "text": "ship."
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "Thor"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "has"
+    },
+    {
+     "start": 7.6,
+     "end": 7.84,
+     "text": "lost"
+    },
+    {
+     "start": 7.92,
+     "end": 8.773,
+     "text": "Asgard,"
+    },
+    {
+     "start": 8.827,
+     "end": 8.88,
+     "text": "the"
+    },
+    {
+     "start": 9.2,
+     "end": 9.56,
+     "text": "hammer,"
+    },
+    {
+     "start": 9.6,
+     "end": 9.76,
+     "text": "and"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "the"
+    },
+    {
+     "start": 10,
+     "end": 10.16,
+     "text": "old"
+    },
+    {
+     "start": 10.24,
+     "end": 10.56,
+     "text": "version"
+    },
+    {
+     "start": 10.6,
+     "end": 10.64,
+     "text": "of"
+    },
+    {
+     "start": 10.72,
+     "end": 11.627,
+     "text": "himself,"
+    },
+    {
+     "start": 11.653,
+     "end": 11.68,
+     "text": "but"
+    },
+    {
+     "start": 11.76,
+     "end": 11.84,
+     "text": "the"
+    },
+    {
+     "start": 11.92,
+     "end": 12.24,
+     "text": "people"
+    },
+    {
+     "start": 12.32,
+     "end": 13.28,
+     "text": "remain."
+    }
+   ]
+  },
+  {
+   "start": 412.1599999999993,
+   "duration": 2.35,
+   "voice": "series/thor-ragnarok/voice/59027a001e26.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "So"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "where"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "does"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "that"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "leave"
+    },
+    {
+     "start": 1.12,
+     "end": 2,
+     "text": "Thor?"
+    }
+   ]
+  },
+  {
+   "start": 414.5099999999993,
+   "duration": 15.469999999999999,
+   "voice": "series/thor-ragnarok/voice/b22114cc42dd.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Here's"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "my"
+    },
+    {
+     "start": 0.68,
+     "end": 0.96,
+     "text": "verdict"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "after"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "that"
+    },
+    {
+     "start": 1.52,
+     "end": 2.427,
+     "text": "journey."
+    },
+    {
+     "start": 2.533,
+     "end": 2.667,
+     "text": "Thor:"
+    },
+    {
+     "start": 2.693,
+     "end": 3.28,
+     "text": "Ragnarok"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "is"
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "the"
+    },
+    {
+     "start": 4,
+     "end": 4.24,
+     "text": "perfect"
+    },
+    {
+     "start": 4.48,
+     "end": 4.72,
+     "text": "reset"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "for"
+    },
+    {
+     "start": 5,
+     "end": 5.2,
+     "text": "Thor's"
+    },
+    {
+     "start": 5.68,
+     "end": 6.24,
+     "text": "character."
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "Its"
+    },
+    {
+     "start": 6.64,
+     "end": 6.88,
+     "text": "settings"
+    },
+    {
+     "start": 7,
+     "end": 7.12,
+     "text": "and"
+    },
+    {
+     "start": 7.32,
+     "end": 7.52,
+     "text": "themes"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "are"
+    },
+    {
+     "start": 7.8,
+     "end": 7.92,
+     "text": "the"
+    },
+    {
+     "start": 8.04,
+     "end": 8.16,
+     "text": "best"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "to"
+    },
+    {
+     "start": 8.48,
+     "end": 8.88,
+     "text": "explore"
+    },
+    {
+     "start": 8.92,
+     "end": 8.96,
+     "text": "and"
+    },
+    {
+     "start": 9.04,
+     "end": 9.96,
+     "text": "enjoy."
+    },
+    {
+     "start": 10,
+     "end": 10.04,
+     "text": "It"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "is"
+    },
+    {
+     "start": 10.24,
+     "end": 10.4,
+     "text": "the"
+    },
+    {
+     "start": 10.48,
+     "end": 10.8,
+     "text": "most"
+    },
+    {
+     "start": 10.88,
+     "end": 11.6,
+     "text": "entertaining"
+    },
+    {
+     "start": 11.68,
+     "end": 11.92,
+     "text": "Thor"
+    },
+    {
+     "start": 12.32,
+     "end": 12.76,
+     "text": "movie."
+    },
+    {
+     "start": 12.8,
+     "end": 12.96,
+     "text": "My"
+    },
+    {
+     "start": 13.04,
+     "end": 13.44,
+     "text": "score"
+    },
+    {
+     "start": 13.52,
+     "end": 13.76,
+     "text": "is"
+    },
+    {
+     "start": 13.84,
+     "end": 14.08,
+     "text": "nine"
+    },
+    {
+     "start": 14.16,
+     "end": 14.24,
+     "text": "out"
+    },
+    {
+     "start": 14.32,
+     "end": 14.4,
+     "text": "of"
+    },
+    {
+     "start": 14.48,
+     "end": 15.2,
+     "text": "ten."
+    }
+   ]
+  },
+  {
+   "start": 429.97999999999934,
+   "duration": 21.71,
+   "voice": "series/thor-ragnarok/voice/3e25ec55b0c8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "The"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "film"
+    },
+    {
+     "start": 0.56,
+     "end": 0.907,
+     "text": "opened"
+    },
+    {
+     "start": 0.933,
+     "end": 1.013,
+     "text": "to"
+    },
+    {
+     "start": 1.04,
+     "end": 1.52,
+     "text": "about"
+    },
+    {
+     "start": 1.56,
+     "end": 1.68,
+     "text": "one"
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "hundred"
+    },
+    {
+     "start": 2.16,
+     "end": 2.56,
+     "text": "twenty-two"
+    },
+    {
+     "start": 2.72,
+     "end": 3,
+     "text": "point"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "seven"
+    },
+    {
+     "start": 3.36,
+     "end": 3.68,
+     "text": "million"
+    },
+    {
+     "start": 3.72,
+     "end": 4.16,
+     "text": "dollars"
+    },
+    {
+     "start": 4.24,
+     "end": 4.36,
+     "text": "in"
+    },
+    {
+     "start": 4.4,
+     "end": 4.6,
+     "text": "North"
+    },
+    {
+     "start": 4.64,
+     "end": 5.56,
+     "text": "America,"
+    },
+    {
+     "start": 5.6,
+     "end": 5.92,
+     "text": "the"
+    },
+    {
+     "start": 6,
+     "end": 6.32,
+     "text": "largest"
+    },
+    {
+     "start": 6.4,
+     "end": 6.8,
+     "text": "opening"
+    },
+    {
+     "start": 6.86,
+     "end": 7.08,
+     "text": "for"
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "any"
+    },
+    {
+     "start": 7.44,
+     "end": 7.76,
+     "text": "Thor"
+    },
+    {
+     "start": 7.8,
+     "end": 8.613,
+     "text": "film."
+    },
+    {
+     "start": 8.667,
+     "end": 8.747,
+     "text": "It"
+    },
+    {
+     "start": 8.773,
+     "end": 9,
+     "text": "reached"
+    },
+    {
+     "start": 9.04,
+     "end": 9.4,
+     "text": "about"
+    },
+    {
+     "start": 9.44,
+     "end": 9.6,
+     "text": "eight"
+    },
+    {
+     "start": 9.64,
+     "end": 10,
+     "text": "hundred"
+    },
+    {
+     "start": 10.08,
+     "end": 10.72,
+     "text": "fifty-five"
+    },
+    {
+     "start": 10.8,
+     "end": 11.28,
+     "text": "million"
+    },
+    {
+     "start": 11.36,
+     "end": 12.08,
+     "text": "worldwide"
+    },
+    {
+     "start": 12.16,
+     "end": 12.24,
+     "text": "on"
+    },
+    {
+     "start": 12.28,
+     "end": 12.32,
+     "text": "a"
+    },
+    {
+     "start": 12.373,
+     "end": 12.8,
+     "text": "reported"
+    },
+    {
+     "start": 12.88,
+     "end": 13.28,
+     "text": "budget"
+    },
+    {
+     "start": 13.36,
+     "end": 13.52,
+     "text": "of"
+    },
+    {
+     "start": 13.6,
+     "end": 13.72,
+     "text": "one"
+    },
+    {
+     "start": 13.76,
+     "end": 14.2,
+     "text": "hundred"
+    },
+    {
+     "start": 14.24,
+     "end": 14.52,
+     "text": "eighty"
+    },
+    {
+     "start": 14.56,
+     "end": 15.56,
+     "text": "million."
+    },
+    {
+     "start": 15.6,
+     "end": 15.92,
+     "text": "Rotten"
+    },
+    {
+     "start": 16,
+     "end": 16.48,
+     "text": "Tomatoes"
+    },
+    {
+     "start": 16.56,
+     "end": 16.84,
+     "text": "lists"
+    },
+    {
+     "start": 16.88,
+     "end": 17.52,
+     "text": "ninety-three"
+    },
+    {
+     "start": 17.6,
+     "end": 18.267,
+     "text": "percent"
+    },
+    {
+     "start": 18.293,
+     "end": 18.52,
+     "text": "from"
+    },
+    {
+     "start": 18.56,
+     "end": 18.72,
+     "text": "four"
+    },
+    {
+     "start": 18.8,
+     "end": 19.2,
+     "text": "hundred"
+    },
+    {
+     "start": 19.24,
+     "end": 20,
+     "text": "thirty-seven"
+    },
+    {
+     "start": 20.04,
+     "end": 20.28,
+     "text": "critic"
+    },
+    {
+     "start": 20.32,
+     "end": 21.44,
+     "text": "reviews."
+    }
+   ]
+  },
+  {
+   "start": 451.6899999999993,
+   "duration": 13.549999999999999,
+   "voice": "series/thor-ragnarok/voice/331a89bec85e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.72,
+     "text": "Ragnarok"
+    },
+    {
+     "start": 0.8,
+     "end": 1.12,
+     "text": "also"
+    },
+    {
+     "start": 1.32,
+     "end": 1.52,
+     "text": "points"
+    },
+    {
+     "start": 1.6,
+     "end": 2,
+     "text": "straight"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "at"
+    },
+    {
+     "start": 2.4,
+     "end": 2.64,
+     "text": "Infinity"
+    },
+    {
+     "start": 2.72,
+     "end": 3.653,
+     "text": "War."
+    },
+    {
+     "start": 3.707,
+     "end": 3.76,
+     "text": "The"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "first"
+    },
+    {
+     "start": 4.16,
+     "end": 4.72,
+     "text": "post-credit"
+    },
+    {
+     "start": 4.8,
+     "end": 5.04,
+     "text": "scene"
+    },
+    {
+     "start": 5.12,
+     "end": 5.76,
+     "text": "introduces"
+    },
+    {
+     "start": 5.84,
+     "end": 6.32,
+     "text": "Sanctuary"
+    },
+    {
+     "start": 6.64,
+     "end": 7,
+     "text": "Two,"
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "the"
+    },
+    {
+     "start": 7.2,
+     "end": 7.44,
+     "text": "ship"
+    },
+    {
+     "start": 7.52,
+     "end": 7.84,
+     "text": "belonging"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "to"
+    },
+    {
+     "start": 8.12,
+     "end": 8.4,
+     "text": "Thanos"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "in"
+    },
+    {
+     "start": 8.64,
+     "end": 8.8,
+     "text": "that"
+    },
+    {
+     "start": 8.88,
+     "end": 9.8,
+     "text": "film."
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "The"
+    },
+    {
+     "start": 10,
+     "end": 10.56,
+     "text": "Asgardian"
+    },
+    {
+     "start": 10.68,
+     "end": 11.12,
+     "text": "refugee"
+    },
+    {
+     "start": 11.28,
+     "end": 11.44,
+     "text": "ship"
+    },
+    {
+     "start": 11.52,
+     "end": 11.76,
+     "text": "meets"
+    },
+    {
+     "start": 11.84,
+     "end": 11.92,
+     "text": "it"
+    },
+    {
+     "start": 12,
+     "end": 12.08,
+     "text": "in"
+    },
+    {
+     "start": 12.12,
+     "end": 12.16,
+     "text": "the"
+    },
+    {
+     "start": 12.24,
+     "end": 13.28,
+     "text": "dark."
+    }
+   ]
+  },
+  {
+   "start": 465.2399999999993,
+   "duration": 15.549999999999999,
+   "voice": "series/thor-ragnarok/voice/e1e59d6d794d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.12,
+     "text": "On"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.28,
+     "end": 0.48,
+     "text": "road"
+    },
+    {
+     "start": 0.56,
+     "end": 0.64,
+     "text": "to"
+    },
+    {
+     "start": 0.72,
+     "end": 1.52,
+     "text": "Doomsday,"
+    },
+    {
+     "start": 1.6,
+     "end": 1.84,
+     "text": "both"
+    },
+    {
+     "start": 1.92,
+     "end": 2.28,
+     "text": "brothers"
+    },
+    {
+     "start": 2.32,
+     "end": 3.3,
+     "text": "return."
+    },
+    {
+     "start": 3.32,
+     "end": 3.52,
+     "text": "Chris"
+    },
+    {
+     "start": 3.6,
+     "end": 4.12,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 4.16,
+     "end": 4.288,
+     "text": "is"
+    },
+    {
+     "start": 4.304,
+     "end": 4.36,
+     "text": "in"
+    },
+    {
+     "start": 4.4,
+     "end": 4.64,
+     "text": "the"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "cast"
+    },
+    {
+     "start": 5.12,
+     "end": 5.18,
+     "text": "as"
+    },
+    {
+     "start": 5.2,
+     "end": 5.88,
+     "text": "Thor,"
+    },
+    {
+     "start": 5.92,
+     "end": 6.107,
+     "text": "and"
+    },
+    {
+     "start": 6.133,
+     "end": 6.32,
+     "text": "Tom"
+    },
+    {
+     "start": 6.36,
+     "end": 7.04,
+     "text": "Hiddleston"
+    },
+    {
+     "start": 7.06,
+     "end": 7.1,
+     "text": "is"
+    },
+    {
+     "start": 7.12,
+     "end": 7.173,
+     "text": "in"
+    },
+    {
+     "start": 7.2,
+     "end": 7.44,
+     "text": "the"
+    },
+    {
+     "start": 7.52,
+     "end": 7.76,
+     "text": "cast"
+    },
+    {
+     "start": 7.92,
+     "end": 7.968,
+     "text": "as"
+    },
+    {
+     "start": 7.984,
+     "end": 8.84,
+     "text": "Loki."
+    },
+    {
+     "start": 8.88,
+     "end": 9.387,
+     "text": "Avengers:"
+    },
+    {
+     "start": 9.413,
+     "end": 10.08,
+     "text": "Doomsday"
+    },
+    {
+     "start": 10.16,
+     "end": 10.208,
+     "text": "is"
+    },
+    {
+     "start": 10.224,
+     "end": 10.56,
+     "text": "scheduled"
+    },
+    {
+     "start": 10.6,
+     "end": 10.7,
+     "text": "for"
+    },
+    {
+     "start": 10.72,
+     "end": 11.173,
+     "text": "release"
+    },
+    {
+     "start": 11.2,
+     "end": 11.307,
+     "text": "in"
+    },
+    {
+     "start": 11.333,
+     "end": 11.44,
+     "text": "the"
+    },
+    {
+     "start": 11.52,
+     "end": 11.88,
+     "text": "United"
+    },
+    {
+     "start": 11.92,
+     "end": 12.36,
+     "text": "States"
+    },
+    {
+     "start": 12.4,
+     "end": 12.533,
+     "text": "on"
+    },
+    {
+     "start": 12.587,
+     "end": 12.96,
+     "text": "December"
+    },
+    {
+     "start": 13.04,
+     "end": 13.8,
+     "text": "eighteenth,"
+    },
+    {
+     "start": 13.84,
+     "end": 14.06,
+     "text": "twenty"
+    },
+    {
+     "start": 14.08,
+     "end": 15.28,
+     "text": "twenty-six."
+    }
+   ]
+  },
+  {
+   "start": 480.78999999999934,
+   "duration": 5.069999999999999,
+   "voice": "series/thor-ragnarok/voice/b583531946a1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Next"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "up"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "is"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "Black"
+    },
+    {
+     "start": 1.2,
+     "end": 2,
+     "text": "Panther,"
+    },
+    {
+     "start": 2.08,
+     "end": 2.213,
+     "text": "where"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.4,
+     "end": 2.64,
+     "text": "road"
+    },
+    {
+     "start": 2.72,
+     "end": 3.04,
+     "text": "leaves"
+    },
+    {
+     "start": 3.2,
+     "end": 3.56,
+     "text": "Asgard"
+    },
+    {
+     "start": 3.6,
+     "end": 3.72,
+     "text": "for"
+    },
+    {
+     "start": 3.76,
+     "end": 4.8,
+     "text": "Wakanda."
+    }
+   ]
+  },
+  {
+   "start": 485.85999999999933,
+   "duration": 6.59,
+   "voice": "series/thor-ragnarok/voice/ecc4a376e482.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "this"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "version"
+    },
+    {
+     "start": 0.8,
+     "end": 1.04,
+     "text": "worked"
+    },
+    {
+     "start": 1.12,
+     "end": 1.2,
+     "text": "for"
+    },
+    {
+     "start": 1.28,
+     "end": 1.76,
+     "text": "you,"
+    },
+    {
+     "start": 1.88,
+     "end": 2,
+     "text": "like"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "the"
+    },
+    {
+     "start": 2.36,
+     "end": 2.56,
+     "text": "video"
+    },
+    {
+     "start": 2.68,
+     "end": 2.8,
+     "text": "and"
+    },
+    {
+     "start": 2.92,
+     "end": 3.04,
+     "text": "share"
+    },
+    {
+     "start": 3.08,
+     "end": 3.12,
+     "text": "it"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "with"
+    },
+    {
+     "start": 3.4,
+     "end": 3.52,
+     "text": "your"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "fellow"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "Thor"
+    },
+    {
+     "start": 4.16,
+     "end": 4.96,
+     "text": "fan."
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "See"
+    },
+    {
+     "start": 5.16,
+     "end": 5.2,
+     "text": "you"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "in"
+    },
+    {
+     "start": 5.4,
+     "end": 6.32,
+     "text": "Wakanda."
+    }
+   ]
+  },
+  {
+   "start": 492.4499999999993,
+   "duration": 20
+  }
+ ],
+ "total": 512.4499999999994
+}
