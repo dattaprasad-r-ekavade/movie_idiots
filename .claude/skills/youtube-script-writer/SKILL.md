@@ -42,5 +42,6 @@ The first nine episodes share one chapter order and the same stock sentences ("H
 
 ## 5. Output and checks
 - Edit the `.ts` beats directly. Do not write a separate table.
+- Before you report, run the `humanizer` skill's checks on every `say` line, with `docs/channel-voice.md` as the voice sample. Remove fake contrasts, one-line closers, forced triads, quotable sayings, hype words and stock rehooks ("But here's where it gets interesting"). Keep every claim.
 - After the edit, list every claim to verify, marked `[verify]`, with the source it should match. Send the script to an independent review agent (claims against `SOURCES`, audience fit) before voicing.
 - Report: word count, estimated length, the thesis in one sentence, the share of first-person opinion, the hook pattern used, and where each re-hook falls.

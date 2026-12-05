@@ -25,6 +25,12 @@ import {episode as spiderManFarFromHome} from './spider-man-far-from-home';
 import {episode as blackWidow} from './black-widow';
 import {episode as shangChi} from './shang-chi';
 import {episode as eternals} from './eternals';
+import {episode as lokiWhatIf} from './loki-what-if';
+import {episode as spiderManNoWayHome} from './spider-man-no-way-home';
+import {episode as doctorStrangeMultiverseOfMadness} from './doctor-strange-multiverse-of-madness';
+import {episode as loveAndThunderWakandaForever} from './love-and-thunder-wakanda-forever';
+import {episode as quantumaniaTheMarvels} from './quantumania-the-marvels';
+import {episode as guardiansVol3} from './guardians-of-the-galaxy-vol-3';
 import {episode as cardsSample} from './cards-sample';
 
-export const EPISODES: Episode[] = [ironMan, incredibleHulk, ironMan2, thor, captainAmerica, avengers, ironMan3DarkWorld, winterSoldier, ageOfUltron, guardians, antMan, civilWar, doctorStrange, guardiansVol2, spiderManHomecoming, thorRagnarok, blackPanther, avengersInfinityWar, antManAndTheWasp, captainMarvel, avengersEndgame, spiderManFarFromHome, blackWidow, shangChi, eternals, cardsSample];
+export const EPISODES: Episode[] = [ironMan, incredibleHulk, ironMan2, thor, captainAmerica, avengers, ironMan3DarkWorld, winterSoldier, ageOfUltron, guardians, antMan, civilWar, doctorStrange, guardiansVol2, spiderManHomecoming, thorRagnarok, blackPanther, avengersInfinityWar, antManAndTheWasp, captainMarvel, avengersEndgame, spiderManFarFromHome, blackWidow, shangChi, eternals, lokiWhatIf, spiderManNoWayHome, doctorStrangeMultiverseOfMadness, loveAndThunderWakandaForever, quantumaniaTheMarvels, guardiansVol3, cardsSample];

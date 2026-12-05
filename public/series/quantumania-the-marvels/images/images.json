@@ -1,0 +1,47 @@
+[
+  {
+    "file": "poster-theatrical.jpg",
+    "label": "The Marvels (2023): theatrical poster",
+    "credit": "Marvel Studios / Disney",
+    "sourceUrl": "https://www.themoviedb.org/movie/609681-the-marvels/images/posters",
+    "imageUrl": "https://image.tmdb.org/t/p/original/3fMGKkIInCIiZsVxZzjg7Go0Wke.jpg",
+    "width": 2000,
+    "height": 3000,
+    "rights": "Copyrighted image, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-04T12:00:00.000Z",
+    "source": "https://www.themoviedb.org/movie/609681-the-marvels/images/posters"
+  },
+  {
+    "file": "art-quantumania-keyart.jpg",
+    "label": "Ant-Man and the Wasp: Quantumania (2023): key art with Kang (thumbnail)",
+    "credit": "Marvel Studios / Disney",
+    "sourceUrl": "https://www.themoviedb.org/movie/640146-ant-man-and-the-wasp-quantumania/images/backdrops",
+    "imageUrl": "https://image.tmdb.org/t/p/original/gMJngTNfaqCSCqGD4y8lVMZXKDn.jpg",
+    "width": 3840,
+    "height": 2160,
+    "rights": "Copyrighted image, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-04T12:00:00.000Z",
+    "source": "https://www.themoviedb.org/movie/640146-ant-man-and-the-wasp-quantumania/images/backdrops"
+  },
+  {
+    "file": "still-spongebob-squirrel-jokes.png",
+    "label": "SpongeBob SquarePants, \"Squirrel Jokes\" (2001): the \"Oh brother, this guy stinks\" audience frame (thumbnail meme)",
+    "credit": "Nickelodeon",
+    "sourceUrl": "https://knowyourmeme.com/memes/oh-brother-this-guy-stinks",
+    "imageUrl": "https://www.youtube.com/watch?v=IxOby9fQrpU",
+    "width": 960,
+    "height": 720,
+    "rights": "Copyrighted image, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-04T12:00:00.000Z",
+    "source": "https://knowyourmeme.com/memes/oh-brother-this-guy-stinks"
+  },
+  {
+    "file": "doom-teaser-poster.jpg",
+    "label": "Avengers: Doomsday (2026) official teaser poster: Doctor Doom in front of green stained glass, hand on his mask (textless date version)",
+    "source": "https://www.themoviedb.org/movie/1003596-avengers-doomsday/images/posters (file https://image.tmdb.org/t/p/original/jzPwsojjFStf5lR5Nm07w2hH56G.jpg); matches the teaser poster on https://en.wikipedia.org/wiki/Avengers:_Doomsday (file copied from public/series/captain-marvel/images/doom-teaser-poster.jpg)",
+    "credit": "Marvel Studios / Walt Disney Studios Motion Pictures (via TMDB)",
+    "rights": "Copyrighted (Marvel Studios / Disney); used as commentary under fair dealing for criticism/review",
+    "width": 2000,
+    "height": 3000
+  }
+]

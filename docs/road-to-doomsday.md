@@ -85,6 +85,16 @@ npx tsx scripts/series.ts localize SLUG [--confirm]    # add the Hindi title/des
 - The Remotion bundle is cached in `.cache/remotion/` and reused while `src/` is unchanged (`src/bundle.ts`). `public/` is linked into it, not copied. Set `REMOTION_BUNDLE_CACHE=0` to force a new bundle.
 - Chrome renders with the GPU on Windows (`gl: 'angle'`, 8 tabs). Measured on the production machine: 14.8 fps against 5.7 fps on theatre shots, 27.4 against 14.6 on stills. `RENDER_GL=software` goes back to the software renderer (4 tabs, bit-identical frames between runs). `RENDER_CONCURRENCY` sets the number of tabs (a number or a percentage). The table is in `src/bundle.ts`.
 
+## Full-frame film, tighter voice, colour range (owner decision, 30 Nov 2026)
+
+From the episode after Eternals (first: Loki and What If...?):
+- Set `screen: 'full'` in the episode file. Dialogue clips and b-roll fill the 1920x1080 frame with a slow push. The theatre stays for the cold open (beats before the title card), the "My take" chapter and the mascot host. Episodes up to Eternals keep the theatre (default `screen: 'theatre'`).
+- `series voice` keeps the paid take in `voice/` and plays a tightened copy from `voice/tight/`: pauses over 0.5 s are cut to 0.3 s, and the tail ends 0.15 s after the last word. Breath after a beat is 0.18 s, or 0.4 s before a new chapter (was 0.35 s everywhere). On Eternals this saved about 5 s, so check that the episode still runs 8:00 or more.
+- `series render` converts the Remotion output (full-range, untagged) to limited-range BT.709 yuv420p before FilmCraft, as the Shorts do.
+- Tested 30 Nov on Eternals beats 0-13 (`draft-beats0-13.mp4`); not used for the uploaded Eternals.
+
+- From No Way Home (2 Dec): full-frame b-roll cuts hard (the old fade from black gave one black frame at every cut), and `Clip.gamma` lifts dark shots. `projects/series/spider-man-no-way-home/build.py` builds the episode file from `picks.json`, `head.ts.txt` and `beats.ts.txt`; `gamma.json` holds the measured lifts.
+
 ## TV-show and bonus episodes (owner decision, 25 Nov 2026)
 
 - For the Disney+ series (WandaVision, The Falcon and the Winter Soldier, Hawkeye, Moon Knight, Ms. Marvel, She-Hulk, Loki, What If…?), do not download full episodes. Use the **official trailers and teasers** (Marvel Entertainment / Disney+ uploads) as the footage source, in clips of 6 s or less, the same as film clips. They live in `D:/Movies/MCU/Trailers/<Show>/` with a `sources.json` (title, URL, channel, upload date).

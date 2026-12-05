@@ -1,0 +1,6189 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 3.5
+  },
+  {
+   "start": 3.5,
+   "duration": 19.62,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/7d216eaa1047.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "That's"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "Doctor"
+    },
+    {
+     "start": 0.72,
+     "end": 1.52,
+     "text": "Strange,"
+    },
+    {
+     "start": 1.64,
+     "end": 1.84,
+     "text": "turning"
+    },
+    {
+     "start": 1.88,
+     "end": 1.92,
+     "text": "on"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "a"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "kid"
+    },
+    {
+     "start": 2.36,
+     "end": 2.4,
+     "text": "in"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "the"
+    },
+    {
+     "start": 2.8,
+     "end": 2.96,
+     "text": "first"
+    },
+    {
+     "start": 3.12,
+     "end": 3.36,
+     "text": "five"
+    },
+    {
+     "start": 3.44,
+     "end": 4.32,
+     "text": "minutes."
+    },
+    {
+     "start": 4.36,
+     "end": 4.4,
+     "text": "In"
+    },
+    {
+     "start": 4.48,
+     "end": 4.52,
+     "text": "the"
+    },
+    {
+     "start": 4.56,
+     "end": 4.88,
+     "text": "version"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "they"
+    },
+    {
+     "start": 5.12,
+     "end": 5.36,
+     "text": "first"
+    },
+    {
+     "start": 5.44,
+     "end": 5.92,
+     "text": "shot,"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "he"
+    },
+    {
+     "start": 6.16,
+     "end": 6.96,
+     "text": "didn't."
+    },
+    {
+     "start": 7.04,
+     "end": 7.36,
+     "text": "So-cheel"
+    },
+    {
+     "start": 7.4,
+     "end": 7.76,
+     "text": "Gomez"
+    },
+    {
+     "start": 7.92,
+     "end": 8.08,
+     "text": "says"
+    },
+    {
+     "start": 8.32,
+     "end": 8.72,
+     "text": "Defender"
+    },
+    {
+     "start": 8.8,
+     "end": 9.12,
+     "text": "Strange"
+    },
+    {
+     "start": 9.24,
+     "end": 9.36,
+     "text": "was"
+    },
+    {
+     "start": 9.44,
+     "end": 9.84,
+     "text": "actually"
+    },
+    {
+     "start": 9.92,
+     "end": 10.24,
+     "text": "saving"
+    },
+    {
+     "start": 10.32,
+     "end": 10.88,
+     "text": "her."
+    },
+    {
+     "start": 10.92,
+     "end": 10.96,
+     "text": "The"
+    },
+    {
+     "start": 11.04,
+     "end": 11.68,
+     "text": "reshoots"
+    },
+    {
+     "start": 11.76,
+     "end": 11.84,
+     "text": "made"
+    },
+    {
+     "start": 11.92,
+     "end": 12,
+     "text": "him"
+    },
+    {
+     "start": 12.04,
+     "end": 12.08,
+     "text": "the"
+    },
+    {
+     "start": 12.16,
+     "end": 13.12,
+     "text": "betrayer."
+    },
+    {
+     "start": 13.24,
+     "end": 13.36,
+     "text": "That"
+    },
+    {
+     "start": 13.44,
+     "end": 13.68,
+     "text": "one"
+    },
+    {
+     "start": 13.88,
+     "end": 14.08,
+     "text": "change"
+    },
+    {
+     "start": 14.24,
+     "end": 14.56,
+     "text": "rebuilt"
+    },
+    {
+     "start": 14.68,
+     "end": 14.8,
+     "text": "the"
+    },
+    {
+     "start": 14.96,
+     "end": 15.12,
+     "text": "whole"
+    },
+    {
+     "start": 15.2,
+     "end": 16,
+     "text": "film."
+    },
+    {
+     "start": 16.08,
+     "end": 16.16,
+     "text": "So"
+    },
+    {
+     "start": 16.24,
+     "end": 16.32,
+     "text": "how"
+    },
+    {
+     "start": 16.4,
+     "end": 16.48,
+     "text": "did"
+    },
+    {
+     "start": 16.56,
+     "end": 16.64,
+     "text": "a"
+    },
+    {
+     "start": 16.8,
+     "end": 16.96,
+     "text": "Doctor"
+    },
+    {
+     "start": 17.04,
+     "end": 17.36,
+     "text": "Strange"
+    },
+    {
+     "start": 17.52,
+     "end": 17.68,
+     "text": "movie"
+    },
+    {
+     "start": 17.84,
+     "end": 18,
+     "text": "get"
+    },
+    {
+     "start": 18.12,
+     "end": 18.24,
+     "text": "this"
+    },
+    {
+     "start": 18.32,
+     "end": 19.44,
+     "text": "complicated?"
+    }
+   ]
+  },
+  {
+   "start": 23.12,
+   "duration": 3.3800000000000003,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/d724e8df321d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "This"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "is"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "Doctor"
+    },
+    {
+     "start": 0.8,
+     "end": 1.28,
+     "text": "Strange"
+    },
+    {
+     "start": 1.32,
+     "end": 1.36,
+     "text": "in"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "the"
+    },
+    {
+     "start": 1.6,
+     "end": 2.16,
+     "text": "Multiverse"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "of"
+    },
+    {
+     "start": 2.44,
+     "end": 3.2,
+     "text": "Madness."
+    }
+   ]
+  },
+  {
+   "start": 26.5,
+   "duration": 15.52,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/0b2acf577eee.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "My"
+    },
+    {
+     "start": 0.24,
+     "end": 0.56,
+     "text": "score"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "is"
+    },
+    {
+     "start": 0.92,
+     "end": 1.04,
+     "text": "six"
+    },
+    {
+     "start": 1.08,
+     "end": 1.12,
+     "text": "and"
+    },
+    {
+     "start": 1.2,
+     "end": 1.24,
+     "text": "a"
+    },
+    {
+     "start": 1.28,
+     "end": 2.24,
+     "text": "half."
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "There's"
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "a"
+    },
+    {
+     "start": 2.76,
+     "end": 2.88,
+     "text": "good"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "movie"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "in"
+    },
+    {
+     "start": 3.48,
+     "end": 3.84,
+     "text": "here,"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "with"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "a"
+    },
+    {
+     "start": 4.28,
+     "end": 4.4,
+     "text": "good"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "script"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "in"
+    },
+    {
+     "start": 5.2,
+     "end": 5.56,
+     "text": "it."
+    },
+    {
+     "start": 5.6,
+     "end": 5.76,
+     "text": "It's"
+    },
+    {
+     "start": 5.84,
+     "end": 6.08,
+     "text": "just"
+    },
+    {
+     "start": 6.2,
+     "end": 6.32,
+     "text": "too"
+    },
+    {
+     "start": 6.4,
+     "end": 7.04,
+     "text": "convoluted"
+    },
+    {
+     "start": 7.16,
+     "end": 7.28,
+     "text": "by"
+    },
+    {
+     "start": 7.4,
+     "end": 7.76,
+     "text": "rewrites"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "and"
+    },
+    {
+     "start": 8.16,
+     "end": 9.16,
+     "text": "reshoots."
+    },
+    {
+     "start": 9.2,
+     "end": 9.36,
+     "text": "So"
+    },
+    {
+     "start": 9.68,
+     "end": 10.053,
+     "text": "first,"
+    },
+    {
+     "start": 10.107,
+     "end": 10.24,
+     "text": "let's"
+    },
+    {
+     "start": 10.36,
+     "end": 10.48,
+     "text": "find"
+    },
+    {
+     "start": 10.6,
+     "end": 10.72,
+     "text": "that"
+    },
+    {
+     "start": 10.84,
+     "end": 10.96,
+     "text": "good"
+    },
+    {
+     "start": 11.32,
+     "end": 11.72,
+     "text": "movie."
+    },
+    {
+     "start": 11.76,
+     "end": 11.92,
+     "text": "Then"
+    },
+    {
+     "start": 12,
+     "end": 12.16,
+     "text": "let's"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "look"
+    },
+    {
+     "start": 12.44,
+     "end": 12.56,
+     "text": "at"
+    },
+    {
+     "start": 12.64,
+     "end": 13.04,
+     "text": "everything"
+    },
+    {
+     "start": 13.12,
+     "end": 13.2,
+     "text": "that"
+    },
+    {
+     "start": 13.28,
+     "end": 13.44,
+     "text": "got"
+    },
+    {
+     "start": 13.48,
+     "end": 13.68,
+     "text": "piled"
+    },
+    {
+     "start": 13.76,
+     "end": 13.92,
+     "text": "on"
+    },
+    {
+     "start": 14,
+     "end": 14.08,
+     "text": "top"
+    },
+    {
+     "start": 14.16,
+     "end": 14.24,
+     "text": "of"
+    },
+    {
+     "start": 14.32,
+     "end": 15.12,
+     "text": "it."
+    }
+   ]
+  },
+  {
+   "start": 42.019999999999996,
+   "duration": 17.62,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/3cb60ba1522f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "January"
+    },
+    {
+     "start": 0.667,
+     "end": 0.96,
+     "text": "twenty"
+    },
+    {
+     "start": 0.987,
+     "end": 1.84,
+     "text": "twenty."
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "Scott"
+    },
+    {
+     "start": 2.24,
+     "end": 2.96,
+     "text": "Derrickson,"
+    },
+    {
+     "start": 2.98,
+     "end": 3.04,
+     "text": "who"
+    },
+    {
+     "start": 3.12,
+     "end": 3.4,
+     "text": "directed"
+    },
+    {
+     "start": 3.44,
+     "end": 3.68,
+     "text": "the"
+    },
+    {
+     "start": 3.72,
+     "end": 4.04,
+     "text": "first"
+    },
+    {
+     "start": 4.08,
+     "end": 4.64,
+     "text": "film,"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "leaves"
+    },
+    {
+     "start": 5,
+     "end": 5.2,
+     "text": "over"
+    },
+    {
+     "start": 5.28,
+     "end": 5.68,
+     "text": "creative"
+    },
+    {
+     "start": 5.76,
+     "end": 6.84,
+     "text": "differences."
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "He"
+    },
+    {
+     "start": 7,
+     "end": 7.32,
+     "text": "later"
+    },
+    {
+     "start": 7.36,
+     "end": 7.56,
+     "text": "said"
+    },
+    {
+     "start": 7.6,
+     "end": 7.76,
+     "text": "he"
+    },
+    {
+     "start": 7.8,
+     "end": 8.16,
+     "text": "wanted"
+    },
+    {
+     "start": 8.32,
+     "end": 8.36,
+     "text": "a"
+    },
+    {
+     "start": 8.4,
+     "end": 8.88,
+     "text": "genuine"
+    },
+    {
+     "start": 8.92,
+     "end": 9.28,
+     "text": "horror"
+    },
+    {
+     "start": 9.307,
+     "end": 9.467,
+     "text": "film,"
+    },
+    {
+     "start": 9.493,
+     "end": 9.56,
+     "text": "of"
+    },
+    {
+     "start": 9.6,
+     "end": 10.52,
+     "text": "sorts."
+    },
+    {
+     "start": 10.56,
+     "end": 10.8,
+     "text": "Sam"
+    },
+    {
+     "start": 10.84,
+     "end": 11.12,
+     "text": "Raimi"
+    },
+    {
+     "start": 11.2,
+     "end": 11.48,
+     "text": "takes"
+    },
+    {
+     "start": 11.52,
+     "end": 12.213,
+     "text": "over."
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "He"
+    },
+    {
+     "start": 12.4,
+     "end": 12.6,
+     "text": "hadn't"
+    },
+    {
+     "start": 12.64,
+     "end": 12.8,
+     "text": "made"
+    },
+    {
+     "start": 12.88,
+     "end": 12.907,
+     "text": "a"
+    },
+    {
+     "start": 12.933,
+     "end": 13.28,
+     "text": "feature"
+    },
+    {
+     "start": 13.36,
+     "end": 13.48,
+     "text": "in"
+    },
+    {
+     "start": 13.52,
+     "end": 13.8,
+     "text": "nine"
+    },
+    {
+     "start": 13.84,
+     "end": 14.512,
+     "text": "years,"
+    },
+    {
+     "start": 14.528,
+     "end": 14.6,
+     "text": "and"
+    },
+    {
+     "start": 14.64,
+     "end": 14.8,
+     "text": "he"
+    },
+    {
+     "start": 14.84,
+     "end": 15.28,
+     "text": "said"
+    },
+    {
+     "start": 15.36,
+     "end": 15.44,
+     "text": "he"
+    },
+    {
+     "start": 15.48,
+     "end": 15.66,
+     "text": "was"
+    },
+    {
+     "start": 15.68,
+     "end": 16,
+     "text": "hungry"
+    },
+    {
+     "start": 16.08,
+     "end": 16.2,
+     "text": "to"
+    },
+    {
+     "start": 16.22,
+     "end": 16.36,
+     "text": "make"
+    },
+    {
+     "start": 16.4,
+     "end": 16.64,
+     "text": "another"
+    },
+    {
+     "start": 16.72,
+     "end": 17.44,
+     "text": "movie."
+    }
+   ]
+  },
+  {
+   "start": 59.64,
+   "duration": 17.62,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/acef35a6efe3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "horror"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "that"
+    },
+    {
+     "start": 0.84,
+     "end": 1.28,
+     "text": "Derrick-son"
+    },
+    {
+     "start": 1.76,
+     "end": 2.28,
+     "text": "wanted?"
+    },
+    {
+     "start": 2.32,
+     "end": 2.64,
+     "text": "Raimi"
+    },
+    {
+     "start": 2.72,
+     "end": 2.96,
+     "text": "says"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "that"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "was"
+    },
+    {
+     "start": 3.44,
+     "end": 3.68,
+     "text": "still"
+    },
+    {
+     "start": 3.72,
+     "end": 3.76,
+     "text": "the"
+    },
+    {
+     "start": 3.84,
+     "end": 4.24,
+     "text": "mandate"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "when"
+    },
+    {
+     "start": 4.44,
+     "end": 4.48,
+     "text": "he"
+    },
+    {
+     "start": 4.56,
+     "end": 5.48,
+     "text": "arrived."
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "But"
+    },
+    {
+     "start": 5.64,
+     "end": 5.68,
+     "text": "he"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "also"
+    },
+    {
+     "start": 6.08,
+     "end": 6.32,
+     "text": "says"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "he"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "was"
+    },
+    {
+     "start": 6.72,
+     "end": 7.04,
+     "text": "working"
+    },
+    {
+     "start": 7.12,
+     "end": 7.44,
+     "text": "within"
+    },
+    {
+     "start": 7.48,
+     "end": 7.52,
+     "text": "the"
+    },
+    {
+     "start": 7.6,
+     "end": 7.92,
+     "text": "Marvel"
+    },
+    {
+     "start": 8,
+     "end": 8.92,
+     "text": "box."
+    },
+    {
+     "start": 8.96,
+     "end": 9.2,
+     "text": "Kevin"
+    },
+    {
+     "start": 9.28,
+     "end": 9.68,
+     "text": "Fye-ghee"
+    },
+    {
+     "start": 9.76,
+     "end": 10.08,
+     "text": "later"
+    },
+    {
+     "start": 10.16,
+     "end": 10.4,
+     "text": "praised"
+    },
+    {
+     "start": 10.48,
+     "end": 10.56,
+     "text": "the"
+    },
+    {
+     "start": 10.64,
+     "end": 10.88,
+     "text": "film"
+    },
+    {
+     "start": 10.92,
+     "end": 10.96,
+     "text": "for"
+    },
+    {
+     "start": 11.04,
+     "end": 11.28,
+     "text": "its"
+    },
+    {
+     "start": 11.4,
+     "end": 11.52,
+     "text": "Sam"
+    },
+    {
+     "start": 11.6,
+     "end": 12,
+     "text": "Raimi"
+    },
+    {
+     "start": 12.08,
+     "end": 12.92,
+     "text": "stamp."
+    },
+    {
+     "start": 12.96,
+     "end": 13.12,
+     "text": "So"
+    },
+    {
+     "start": 13.2,
+     "end": 13.36,
+     "text": "from"
+    },
+    {
+     "start": 13.48,
+     "end": 13.6,
+     "text": "day"
+    },
+    {
+     "start": 13.68,
+     "end": 14.133,
+     "text": "one,"
+    },
+    {
+     "start": 14.187,
+     "end": 14.24,
+     "text": "the"
+    },
+    {
+     "start": 14.36,
+     "end": 14.48,
+     "text": "job"
+    },
+    {
+     "start": 14.52,
+     "end": 14.56,
+     "text": "was"
+    },
+    {
+     "start": 14.8,
+     "end": 14.853,
+     "text": "a"
+    },
+    {
+     "start": 14.907,
+     "end": 15.12,
+     "text": "horror"
+    },
+    {
+     "start": 15.28,
+     "end": 15.44,
+     "text": "film"
+    },
+    {
+     "start": 15.52,
+     "end": 16,
+     "text": "inside"
+    },
+    {
+     "start": 16.08,
+     "end": 16.16,
+     "text": "the"
+    },
+    {
+     "start": 16.32,
+     "end": 16.48,
+     "text": "Marvel"
+    },
+    {
+     "start": 16.56,
+     "end": 17.44,
+     "text": "box."
+    }
+   ]
+  },
+  {
+   "start": 77.26,
+   "duration": 15.379999999999999,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/0ca951224fc7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.44,
+     "end": 0.64,
+     "text": "writer"
+    },
+    {
+     "start": 0.72,
+     "end": 1.04,
+     "text": "Michael"
+    },
+    {
+     "start": 1.12,
+     "end": 1.8,
+     "text": "Waldron,"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "fresh"
+    },
+    {
+     "start": 2.2,
+     "end": 2.32,
+     "text": "from"
+    },
+    {
+     "start": 2.36,
+     "end": 3,
+     "text": "Loki,"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "was"
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "given"
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "three"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "weeks"
+    },
+    {
+     "start": 4.12,
+     "end": 4.16,
+     "text": "to"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "write"
+    },
+    {
+     "start": 4.48,
+     "end": 4.52,
+     "text": "a"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "new"
+    },
+    {
+     "start": 4.8,
+     "end": 5.68,
+     "text": "draft."
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "His"
+    },
+    {
+     "start": 6.24,
+     "end": 6.72,
+     "text": "words:"
+    },
+    {
+     "start": 6.88,
+     "end": 7.04,
+     "text": "writing"
+    },
+    {
+     "start": 7.08,
+     "end": 7.12,
+     "text": "a"
+    },
+    {
+     "start": 7.28,
+     "end": 7.44,
+     "text": "movie"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "in"
+    },
+    {
+     "start": 7.8,
+     "end": 7.92,
+     "text": "three"
+    },
+    {
+     "start": 8,
+     "end": 8.32,
+     "text": "weeks"
+    },
+    {
+     "start": 8.4,
+     "end": 8.56,
+     "text": "is"
+    },
+    {
+     "start": 8.64,
+     "end": 9.04,
+     "text": "almost"
+    },
+    {
+     "start": 9.12,
+     "end": 10.36,
+     "text": "impossible."
+    },
+    {
+     "start": 10.4,
+     "end": 10.64,
+     "text": "Then"
+    },
+    {
+     "start": 10.68,
+     "end": 10.96,
+     "text": "Covid"
+    },
+    {
+     "start": 11,
+     "end": 11.28,
+     "text": "shut"
+    },
+    {
+     "start": 11.36,
+     "end": 11.76,
+     "text": "everything"
+    },
+    {
+     "start": 12.04,
+     "end": 12.4,
+     "text": "down,"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "and"
+    },
+    {
+     "start": 12.64,
+     "end": 12.8,
+     "text": "that"
+    },
+    {
+     "start": 12.84,
+     "end": 12.96,
+     "text": "gave"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "them"
+    },
+    {
+     "start": 13.2,
+     "end": 13.6,
+     "text": "permission"
+    },
+    {
+     "start": 13.68,
+     "end": 13.76,
+     "text": "to"
+    },
+    {
+     "start": 13.84,
+     "end": 14,
+     "text": "start"
+    },
+    {
+     "start": 14.08,
+     "end": 14.24,
+     "text": "from"
+    },
+    {
+     "start": 14.32,
+     "end": 15.2,
+     "text": "scratch."
+    }
+   ]
+  },
+  {
+   "start": 92.64,
+   "duration": 22.1,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/f78bccea1dfa.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.12,
+     "text": "And"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "date"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "kept"
+    },
+    {
+     "start": 0.96,
+     "end": 1.92,
+     "text": "moving."
+    },
+    {
+     "start": 2,
+     "end": 2.267,
+     "text": "May"
+    },
+    {
+     "start": 2.293,
+     "end": 2.533,
+     "text": "twenty"
+    },
+    {
+     "start": 2.56,
+     "end": 3.2,
+     "text": "twenty-one"
+    },
+    {
+     "start": 3.24,
+     "end": 3.52,
+     "text": "became"
+    },
+    {
+     "start": 3.6,
+     "end": 4.52,
+     "text": "November."
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "Then"
+    },
+    {
+     "start": 4.8,
+     "end": 5.12,
+     "text": "March"
+    },
+    {
+     "start": 5.2,
+     "end": 5.413,
+     "text": "twenty"
+    },
+    {
+     "start": 5.44,
+     "end": 6.44,
+     "text": "twenty-two."
+    },
+    {
+     "start": 6.48,
+     "end": 6.64,
+     "text": "Then"
+    },
+    {
+     "start": 6.72,
+     "end": 7.6,
+     "text": "May."
+    },
+    {
+     "start": 7.68,
+     "end": 8,
+     "text": "Somewhere"
+    },
+    {
+     "start": 8.08,
+     "end": 8.213,
+     "text": "in"
+    },
+    {
+     "start": 8.267,
+     "end": 8.68,
+     "text": "there,"
+    },
+    {
+     "start": 8.72,
+     "end": 9.36,
+     "text": "Spider-Man:"
+    },
+    {
+     "start": 9.4,
+     "end": 9.52,
+     "text": "No"
+    },
+    {
+     "start": 9.6,
+     "end": 9.76,
+     "text": "Way"
+    },
+    {
+     "start": 9.8,
+     "end": 10.08,
+     "text": "Home"
+    },
+    {
+     "start": 10.16,
+     "end": 10.453,
+     "text": "jumped"
+    },
+    {
+     "start": 10.507,
+     "end": 10.6,
+     "text": "in"
+    },
+    {
+     "start": 10.64,
+     "end": 11.56,
+     "text": "front."
+    },
+    {
+     "start": 11.6,
+     "end": 11.76,
+     "text": "Now"
+    },
+    {
+     "start": 11.84,
+     "end": 12.2,
+     "text": "Strange"
+    },
+    {
+     "start": 12.24,
+     "end": 12.36,
+     "text": "had"
+    },
+    {
+     "start": 12.4,
+     "end": 12.48,
+     "text": "to"
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "know"
+    },
+    {
+     "start": 12.72,
+     "end": 13,
+     "text": "about"
+    },
+    {
+     "start": 13.04,
+     "end": 13.08,
+     "text": "the"
+    },
+    {
+     "start": 13.12,
+     "end": 13.72,
+     "text": "multiverse"
+    },
+    {
+     "start": 13.76,
+     "end": 14.587,
+     "text": "already,"
+    },
+    {
+     "start": 14.613,
+     "end": 14.747,
+     "text": "and"
+    },
+    {
+     "start": 14.773,
+     "end": 14.96,
+     "text": "had"
+    },
+    {
+     "start": 15.04,
+     "end": 15.44,
+     "text": "already"
+    },
+    {
+     "start": 15.48,
+     "end": 15.893,
+     "text": "mentored"
+    },
+    {
+     "start": 15.947,
+     "end": 16,
+     "text": "a"
+    },
+    {
+     "start": 16.04,
+     "end": 17.227,
+     "text": "teenager."
+    },
+    {
+     "start": 17.28,
+     "end": 17.6,
+     "text": "Waldron"
+    },
+    {
+     "start": 17.68,
+     "end": 18.08,
+     "text": "says"
+    },
+    {
+     "start": 18.12,
+     "end": 18.2,
+     "text": "it"
+    },
+    {
+     "start": 18.24,
+     "end": 18.52,
+     "text": "wasn't"
+    },
+    {
+     "start": 18.56,
+     "end": 18.64,
+     "text": "a"
+    },
+    {
+     "start": 18.72,
+     "end": 19.16,
+     "text": "seismic"
+    },
+    {
+     "start": 19.2,
+     "end": 19.867,
+     "text": "change."
+    },
+    {
+     "start": 19.893,
+     "end": 19.96,
+     "text": "But"
+    },
+    {
+     "start": 20,
+     "end": 20.12,
+     "text": "it"
+    },
+    {
+     "start": 20.16,
+     "end": 20.46,
+     "text": "was"
+    },
+    {
+     "start": 20.48,
+     "end": 20.64,
+     "text": "one"
+    },
+    {
+     "start": 20.72,
+     "end": 20.96,
+     "text": "more"
+    },
+    {
+     "start": 21,
+     "end": 21.92,
+     "text": "change."
+    }
+   ]
+  },
+  {
+   "start": 114.74000000000001,
+   "duration": 12.48,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/40e3dfa18315.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "So"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "what"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "was"
+    },
+    {
+     "start": 0.64,
+     "end": 1.6,
+     "text": "locked?"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "Not"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "a"
+    },
+    {
+     "start": 2,
+     "end": 2.96,
+     "text": "plot."
+    },
+    {
+     "start": 3.08,
+     "end": 3.2,
+     "text": "Doctor"
+    },
+    {
+     "start": 3.28,
+     "end": 4,
+     "text": "Strange,"
+    },
+    {
+     "start": 4.04,
+     "end": 4.08,
+     "text": "a"
+    },
+    {
+     "start": 4.16,
+     "end": 5.12,
+     "text": "multiverse,"
+    },
+    {
+     "start": 5.2,
+     "end": 5.84,
+     "text": "Wanda,"
+    },
+    {
+     "start": 5.96,
+     "end": 6.08,
+     "text": "and"
+    },
+    {
+     "start": 6.16,
+     "end": 6.56,
+     "text": "America"
+    },
+    {
+     "start": 6.64,
+     "end": 7.6,
+     "text": "Chavez."
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "That"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "was"
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "the"
+    },
+    {
+     "start": 8.28,
+     "end": 9.04,
+     "text": "list."
+    },
+    {
+     "start": 9.16,
+     "end": 9.28,
+     "text": "And"
+    },
+    {
+     "start": 9.36,
+     "end": 9.52,
+     "text": "one"
+    },
+    {
+     "start": 9.64,
+     "end": 9.76,
+     "text": "name"
+    },
+    {
+     "start": 9.8,
+     "end": 9.84,
+     "text": "on"
+    },
+    {
+     "start": 9.92,
+     "end": 10.08,
+     "text": "that"
+    },
+    {
+     "start": 10.24,
+     "end": 10.4,
+     "text": "list"
+    },
+    {
+     "start": 10.48,
+     "end": 10.72,
+     "text": "caused"
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "the"
+    },
+    {
+     "start": 10.96,
+     "end": 11.2,
+     "text": "next"
+    },
+    {
+     "start": 11.64,
+     "end": 12.08,
+     "text": "problem."
+    }
+   ]
+  },
+  {
+   "start": 127.22000000000001,
+   "duration": 15.86,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/4838ac3b57ff.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Waldron's"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "early"
+    },
+    {
+     "start": 0.96,
+     "end": 1.44,
+     "text": "version"
+    },
+    {
+     "start": 1.52,
+     "end": 1.72,
+     "text": "had"
+    },
+    {
+     "start": 1.76,
+     "end": 2.12,
+     "text": "Wanda"
+    },
+    {
+     "start": 2.16,
+     "end": 2.267,
+     "text": "in"
+    },
+    {
+     "start": 2.293,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.4,
+     "end": 3.08,
+     "text": "group,"
+    },
+    {
+     "start": 3.12,
+     "end": 3.387,
+     "text": "and"
+    },
+    {
+     "start": 3.413,
+     "end": 3.64,
+     "text": "maybe"
+    },
+    {
+     "start": 3.68,
+     "end": 3.92,
+     "text": "she"
+    },
+    {
+     "start": 4,
+     "end": 4.2,
+     "text": "turns"
+    },
+    {
+     "start": 4.24,
+     "end": 4.347,
+     "text": "at"
+    },
+    {
+     "start": 4.373,
+     "end": 4.4,
+     "text": "the"
+    },
+    {
+     "start": 4.48,
+     "end": 5.32,
+     "text": "end."
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "He"
+    },
+    {
+     "start": 5.56,
+     "end": 5.8,
+     "text": "moved"
+    },
+    {
+     "start": 5.84,
+     "end": 6.04,
+     "text": "her"
+    },
+    {
+     "start": 6.08,
+     "end": 6.32,
+     "text": "turn"
+    },
+    {
+     "start": 6.36,
+     "end": 6.52,
+     "text": "to"
+    },
+    {
+     "start": 6.58,
+     "end": 6.72,
+     "text": "the"
+    },
+    {
+     "start": 6.8,
+     "end": 7.093,
+     "text": "very"
+    },
+    {
+     "start": 7.147,
+     "end": 7.653,
+     "text": "start,"
+    },
+    {
+     "start": 7.68,
+     "end": 7.8,
+     "text": "and"
+    },
+    {
+     "start": 7.84,
+     "end": 8.08,
+     "text": "made"
+    },
+    {
+     "start": 8.16,
+     "end": 8.28,
+     "text": "her"
+    },
+    {
+     "start": 8.32,
+     "end": 8.48,
+     "text": "the"
+    },
+    {
+     "start": 8.52,
+     "end": 8.72,
+     "text": "main"
+    },
+    {
+     "start": 8.8,
+     "end": 9.56,
+     "text": "villain."
+    },
+    {
+     "start": 9.6,
+     "end": 10,
+     "text": "Elizabeth"
+    },
+    {
+     "start": 10.08,
+     "end": 10.44,
+     "text": "Olsen"
+    },
+    {
+     "start": 10.48,
+     "end": 10.92,
+     "text": "says"
+    },
+    {
+     "start": 10.94,
+     "end": 11.28,
+     "text": "Marvel"
+    },
+    {
+     "start": 11.32,
+     "end": 11.52,
+     "text": "told"
+    },
+    {
+     "start": 11.6,
+     "end": 11.8,
+     "text": "her"
+    },
+    {
+     "start": 11.84,
+     "end": 12.12,
+     "text": "three"
+    },
+    {
+     "start": 12.16,
+     "end": 12.44,
+     "text": "weeks"
+    },
+    {
+     "start": 12.48,
+     "end": 12.76,
+     "text": "before"
+    },
+    {
+     "start": 12.8,
+     "end": 13.653,
+     "text": "filming."
+    },
+    {
+     "start": 13.68,
+     "end": 13.84,
+     "text": "She"
+    },
+    {
+     "start": 13.92,
+     "end": 14.36,
+     "text": "thought"
+    },
+    {
+     "start": 14.4,
+     "end": 14.528,
+     "text": "she"
+    },
+    {
+     "start": 14.544,
+     "end": 14.587,
+     "text": "was"
+    },
+    {
+     "start": 14.613,
+     "end": 14.693,
+     "text": "one"
+    },
+    {
+     "start": 14.747,
+     "end": 14.8,
+     "text": "of"
+    },
+    {
+     "start": 14.827,
+     "end": 14.96,
+     "text": "the"
+    },
+    {
+     "start": 15.04,
+     "end": 15.36,
+     "text": "good"
+    },
+    {
+     "start": 15.36,
+     "end": 15.68,
+     "text": "guys."
+    }
+   ]
+  },
+  {
+   "start": 143.08,
+   "duration": 20.5,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/9cfe4df25f1f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "She"
+    },
+    {
+     "start": 0.24,
+     "end": 0.56,
+     "text": "wrapped"
+    },
+    {
+     "start": 0.64,
+     "end": 1.28,
+     "text": "WandaVision"
+    },
+    {
+     "start": 1.32,
+     "end": 1.36,
+     "text": "on"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "a"
+    },
+    {
+     "start": 1.92,
+     "end": 2.4,
+     "text": "Wednesday,"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "and"
+    },
+    {
+     "start": 2.6,
+     "end": 2.8,
+     "text": "flew"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "to"
+    },
+    {
+     "start": 3.16,
+     "end": 3.36,
+     "text": "London"
+    },
+    {
+     "start": 3.4,
+     "end": 3.44,
+     "text": "on"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "the"
+    },
+    {
+     "start": 3.68,
+     "end": 4.587,
+     "text": "Friday."
+    },
+    {
+     "start": 4.613,
+     "end": 4.64,
+     "text": "The"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "film"
+    },
+    {
+     "start": 5.12,
+     "end": 5.28,
+     "text": "team"
+    },
+    {
+     "start": 5.36,
+     "end": 5.68,
+     "text": "couldn't"
+    },
+    {
+     "start": 5.8,
+     "end": 5.92,
+     "text": "watch"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "the"
+    },
+    {
+     "start": 6.16,
+     "end": 6.48,
+     "text": "finished"
+    },
+    {
+     "start": 6.56,
+     "end": 7.24,
+     "text": "show."
+    },
+    {
+     "start": 7.28,
+     "end": 7.76,
+     "text": "Waldron"
+    },
+    {
+     "start": 7.88,
+     "end": 8,
+     "text": "did"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "have"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "the"
+    },
+    {
+     "start": 8.4,
+     "end": 8.8,
+     "text": "scripts"
+    },
+    {
+     "start": 8.88,
+     "end": 9.04,
+     "text": "and"
+    },
+    {
+     "start": 9.12,
+     "end": 9.36,
+     "text": "early"
+    },
+    {
+     "start": 9.44,
+     "end": 10.12,
+     "text": "cuts."
+    },
+    {
+     "start": 10.16,
+     "end": 10.24,
+     "text": "But"
+    },
+    {
+     "start": 10.32,
+     "end": 10.64,
+     "text": "Olsen"
+    },
+    {
+     "start": 10.72,
+     "end": 11.12,
+     "text": "says"
+    },
+    {
+     "start": 11.2,
+     "end": 11.36,
+     "text": "some"
+    },
+    {
+     "start": 11.44,
+     "end": 11.76,
+     "text": "beats"
+    },
+    {
+     "start": 11.84,
+     "end": 12,
+     "text": "didn't"
+    },
+    {
+     "start": 12.08,
+     "end": 12.32,
+     "text": "really"
+    },
+    {
+     "start": 12.44,
+     "end": 12.56,
+     "text": "make"
+    },
+    {
+     "start": 12.64,
+     "end": 12.96,
+     "text": "sense"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "with"
+    },
+    {
+     "start": 13.2,
+     "end": 13.28,
+     "text": "what"
+    },
+    {
+     "start": 13.32,
+     "end": 13.36,
+     "text": "she"
+    },
+    {
+     "start": 13.44,
+     "end": 13.52,
+     "text": "had"
+    },
+    {
+     "start": 13.6,
+     "end": 13.84,
+     "text": "just"
+    },
+    {
+     "start": 14.2,
+     "end": 14.587,
+     "text": "played,"
+    },
+    {
+     "start": 14.613,
+     "end": 14.64,
+     "text": "and"
+    },
+    {
+     "start": 14.72,
+     "end": 14.8,
+     "text": "she"
+    },
+    {
+     "start": 14.92,
+     "end": 15.04,
+     "text": "kept"
+    },
+    {
+     "start": 15.12,
+     "end": 15.44,
+     "text": "asking"
+    },
+    {
+     "start": 15.52,
+     "end": 15.84,
+     "text": "Raimi"
+    },
+    {
+     "start": 15.92,
+     "end": 16,
+     "text": "to"
+    },
+    {
+     "start": 16.16,
+     "end": 16.32,
+     "text": "change"
+    },
+    {
+     "start": 16.4,
+     "end": 17.013,
+     "text": "them."
+    },
+    {
+     "start": 17.067,
+     "end": 17.12,
+     "text": "At"
+    },
+    {
+     "start": 17.2,
+     "end": 17.28,
+     "text": "one"
+    },
+    {
+     "start": 17.36,
+     "end": 17.733,
+     "text": "point,"
+    },
+    {
+     "start": 17.787,
+     "end": 17.84,
+     "text": "she"
+    },
+    {
+     "start": 18.08,
+     "end": 18.373,
+     "text": "says,"
+    },
+    {
+     "start": 18.427,
+     "end": 18.48,
+     "text": "she"
+    },
+    {
+     "start": 18.6,
+     "end": 18.72,
+     "text": "just"
+    },
+    {
+     "start": 18.8,
+     "end": 19.12,
+     "text": "stopped"
+    },
+    {
+     "start": 19.28,
+     "end": 19.44,
+     "text": "reading"
+    },
+    {
+     "start": 19.52,
+     "end": 20.32,
+     "text": "drafts."
+    }
+   ]
+  },
+  {
+   "start": 163.58,
+   "duration": 4.099999999999909
+  },
+  {
+   "start": 167.67999999999992,
+   "duration": 11.68,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/ee3ec4b478b1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "That"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "line"
+    },
+    {
+     "start": 0.72,
+     "end": 1.04,
+     "text": "stands"
+    },
+    {
+     "start": 1.08,
+     "end": 1.12,
+     "text": "on"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "a"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "whole"
+    },
+    {
+     "start": 1.76,
+     "end": 2.16,
+     "text": "TV"
+    },
+    {
+     "start": 2.56,
+     "end": 3,
+     "text": "show."
+    },
+    {
+     "start": 3.04,
+     "end": 3.52,
+     "text": "Esquire's"
+    },
+    {
+     "start": 3.72,
+     "end": 3.92,
+     "text": "review"
+    },
+    {
+     "start": 4,
+     "end": 4.24,
+     "text": "said"
+    },
+    {
+     "start": 4.347,
+     "end": 4.56,
+     "text": "Wanda"
+    },
+    {
+     "start": 4.64,
+     "end": 4.96,
+     "text": "spends"
+    },
+    {
+     "start": 5.04,
+     "end": 5.36,
+     "text": "almost"
+    },
+    {
+     "start": 5.4,
+     "end": 5.44,
+     "text": "the"
+    },
+    {
+     "start": 5.52,
+     "end": 6.16,
+     "text": "entire"
+    },
+    {
+     "start": 6.32,
+     "end": 6.48,
+     "text": "film"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "in"
+    },
+    {
+     "start": 6.72,
+     "end": 7.12,
+     "text": "demonic"
+    },
+    {
+     "start": 7.2,
+     "end": 8.133,
+     "text": "possession."
+    },
+    {
+     "start": 8.187,
+     "end": 8.24,
+     "text": "And"
+    },
+    {
+     "start": 8.28,
+     "end": 8.4,
+     "text": "she's"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "not"
+    },
+    {
+     "start": 8.68,
+     "end": 8.8,
+     "text": "even"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "the"
+    },
+    {
+     "start": 9.04,
+     "end": 9.28,
+     "text": "only"
+    },
+    {
+     "start": 9.44,
+     "end": 9.76,
+     "text": "story"
+    },
+    {
+     "start": 9.88,
+     "end": 10.24,
+     "text": "competing"
+    },
+    {
+     "start": 10.28,
+     "end": 10.32,
+     "text": "for"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "the"
+    },
+    {
+     "start": 10.56,
+     "end": 11.28,
+     "text": "screen."
+    }
+   ]
+  },
+  {
+   "start": 179.35999999999993,
+   "duration": 16.02,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/19a6a891e0f9.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Here's"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "good"
+    },
+    {
+     "start": 0.72,
+     "end": 1.56,
+     "text": "movie."
+    },
+    {
+     "start": 1.6,
+     "end": 1.84,
+     "text": "Strip"
+    },
+    {
+     "start": 1.88,
+     "end": 1.92,
+     "text": "it"
+    },
+    {
+     "start": 2,
+     "end": 2.427,
+     "text": "down,"
+    },
+    {
+     "start": 2.453,
+     "end": 2.48,
+     "text": "and"
+    },
+    {
+     "start": 2.56,
+     "end": 2.8,
+     "text": "it's"
+    },
+    {
+     "start": 2.88,
+     "end": 3.04,
+     "text": "two"
+    },
+    {
+     "start": 3.12,
+     "end": 4.027,
+     "text": "choices."
+    },
+    {
+     "start": 4.053,
+     "end": 4.08,
+     "text": "In"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "the"
+    },
+    {
+     "start": 4.36,
+     "end": 4.48,
+     "text": "first"
+    },
+    {
+     "start": 4.56,
+     "end": 5,
+     "text": "scene,"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "a"
+    },
+    {
+     "start": 5.2,
+     "end": 5.52,
+     "text": "Strange"
+    },
+    {
+     "start": 5.6,
+     "end": 6.08,
+     "text": "decides"
+    },
+    {
+     "start": 6.2,
+     "end": 6.32,
+     "text": "the"
+    },
+    {
+     "start": 6.4,
+     "end": 6.64,
+     "text": "only"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "way"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "to"
+    },
+    {
+     "start": 7.04,
+     "end": 7.28,
+     "text": "save"
+    },
+    {
+     "start": 7.36,
+     "end": 7.84,
+     "text": "everyone"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "is"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "to"
+    },
+    {
+     "start": 8.28,
+     "end": 8.4,
+     "text": "take"
+    },
+    {
+     "start": 8.44,
+     "end": 8.48,
+     "text": "a"
+    },
+    {
+     "start": 8.56,
+     "end": 8.88,
+     "text": "kid's"
+    },
+    {
+     "start": 9.32,
+     "end": 9.84,
+     "text": "power."
+    },
+    {
+     "start": 9.92,
+     "end": 10.16,
+     "text": "Christine"
+    },
+    {
+     "start": 10.24,
+     "end": 10.48,
+     "text": "even"
+    },
+    {
+     "start": 10.52,
+     "end": 10.8,
+     "text": "tells"
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "our"
+    },
+    {
+     "start": 11.04,
+     "end": 11.36,
+     "text": "Strange"
+    },
+    {
+     "start": 11.44,
+     "end": 11.52,
+     "text": "the"
+    },
+    {
+     "start": 11.6,
+     "end": 11.92,
+     "text": "problem"
+    },
+    {
+     "start": 11.96,
+     "end": 12,
+     "text": "at"
+    },
+    {
+     "start": 12.08,
+     "end": 12.16,
+     "text": "her"
+    },
+    {
+     "start": 12.24,
+     "end": 13,
+     "text": "wedding."
+    },
+    {
+     "start": 13.04,
+     "end": 13.28,
+     "text": "He"
+    },
+    {
+     "start": 13.36,
+     "end": 13.68,
+     "text": "always"
+    },
+    {
+     "start": 13.76,
+     "end": 13.92,
+     "text": "has"
+    },
+    {
+     "start": 13.96,
+     "end": 14,
+     "text": "to"
+    },
+    {
+     "start": 14.08,
+     "end": 14.16,
+     "text": "be"
+    },
+    {
+     "start": 14.2,
+     "end": 14.24,
+     "text": "the"
+    },
+    {
+     "start": 14.32,
+     "end": 14.56,
+     "text": "one"
+    },
+    {
+     "start": 14.72,
+     "end": 14.88,
+     "text": "holding"
+    },
+    {
+     "start": 14.92,
+     "end": 14.96,
+     "text": "the"
+    },
+    {
+     "start": 15.04,
+     "end": 15.84,
+     "text": "knife."
+    }
+   ]
+  },
+  {
+   "start": 195.37999999999994,
+   "duration": 4.1,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/fabf338e2a00.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Then,"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "at"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "the"
+    },
+    {
+     "start": 0.96,
+     "end": 1.52,
+     "text": "end,"
+    },
+    {
+     "start": 1.64,
+     "end": 1.76,
+     "text": "our"
+    },
+    {
+     "start": 1.96,
+     "end": 2.16,
+     "text": "Strange"
+    },
+    {
+     "start": 2.24,
+     "end": 2.48,
+     "text": "makes"
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "the"
+    },
+    {
+     "start": 2.72,
+     "end": 2.88,
+     "text": "other"
+    },
+    {
+     "start": 2.96,
+     "end": 3.92,
+     "text": "choice."
+    }
+   ]
+  },
+  {
+   "start": 199.47999999999993,
+   "duration": 4.800000000000182
+  },
+  {
+   "start": 204.28000000000011,
+   "duration": 22.779999999999998,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/cb88fddc01be.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "A"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "man"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "who"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "can't"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "let"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "go"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "of"
+    },
+    {
+     "start": 1.88,
+     "end": 2.32,
+     "text": "control"
+    },
+    {
+     "start": 2.44,
+     "end": 2.72,
+     "text": "learns"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "to"
+    },
+    {
+     "start": 3,
+     "end": 3.12,
+     "text": "trust"
+    },
+    {
+     "start": 3.28,
+     "end": 3.32,
+     "text": "a"
+    },
+    {
+     "start": 3.36,
+     "end": 4.28,
+     "text": "kid."
+    },
+    {
+     "start": 4.32,
+     "end": 4.72,
+     "text": "So-cheel"
+    },
+    {
+     "start": 4.76,
+     "end": 5.2,
+     "text": "Gomez"
+    },
+    {
+     "start": 5.28,
+     "end": 5.84,
+     "text": "reportedly"
+    },
+    {
+     "start": 5.92,
+     "end": 6.24,
+     "text": "beat"
+    },
+    {
+     "start": 6.32,
+     "end": 6.72,
+     "text": "thousands"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "of"
+    },
+    {
+     "start": 6.96,
+     "end": 7.28,
+     "text": "actors"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "for"
+    },
+    {
+     "start": 7.74,
+     "end": 8.34,
+     "text": "America."
+    },
+    {
+     "start": 8.38,
+     "end": 8.78,
+     "text": "Waldron"
+    },
+    {
+     "start": 8.86,
+     "end": 9.26,
+     "text": "says"
+    },
+    {
+     "start": 9.34,
+     "end": 9.5,
+     "text": "she"
+    },
+    {
+     "start": 9.58,
+     "end": 9.82,
+     "text": "ends"
+    },
+    {
+     "start": 9.94,
+     "end": 10.06,
+     "text": "this"
+    },
+    {
+     "start": 10.18,
+     "end": 10.3,
+     "text": "film"
+    },
+    {
+     "start": 10.38,
+     "end": 10.46,
+     "text": "in"
+    },
+    {
+     "start": 10.540000000000001,
+     "end": 10.620000000000001,
+     "text": "the"
+    },
+    {
+     "start": 10.74,
+     "end": 10.86,
+     "text": "middle"
+    },
+    {
+     "start": 10.94,
+     "end": 11.02,
+     "text": "of"
+    },
+    {
+     "start": 11.1,
+     "end": 11.18,
+     "text": "her"
+    },
+    {
+     "start": 11.26,
+     "end": 11.58,
+     "text": "origin"
+    },
+    {
+     "start": 11.66,
+     "end": 12.407,
+     "text": "story,"
+    },
+    {
+     "start": 12.513,
+     "end": 12.620000000000001,
+     "text": "training"
+    },
+    {
+     "start": 12.700000000000001,
+     "end": 12.78,
+     "text": "at"
+    },
+    {
+     "start": 12.86,
+     "end": 14.033,
+     "text": "Kamar-Taj."
+    },
+    {
+     "start": 14.087,
+     "end": 14.22,
+     "text": "That's"
+    },
+    {
+     "start": 14.3,
+     "end": 14.38,
+     "text": "the"
+    },
+    {
+     "start": 14.74,
+     "end": 15.207,
+     "text": "movie."
+    },
+    {
+     "start": 15.313,
+     "end": 15.42,
+     "text": "But"
+    },
+    {
+     "start": 15.5,
+     "end": 15.700000000000001,
+     "text": "here's"
+    },
+    {
+     "start": 15.74,
+     "end": 15.819999999999999,
+     "text": "the"
+    },
+    {
+     "start": 15.9,
+     "end": 16.660000000000004,
+     "text": "twist."
+    },
+    {
+     "start": 16.700000000000003,
+     "end": 16.78,
+     "text": "The"
+    },
+    {
+     "start": 16.900000000000002,
+     "end": 17.26,
+     "text": "betrayal"
+    },
+    {
+     "start": 17.340000000000003,
+     "end": 17.500000000000004,
+     "text": "that"
+    },
+    {
+     "start": 17.62,
+     "end": 17.740000000000002,
+     "text": "sets"
+    },
+    {
+     "start": 17.860000000000003,
+     "end": 17.98,
+     "text": "it"
+    },
+    {
+     "start": 18.060000000000002,
+     "end": 18.220000000000002,
+     "text": "all"
+    },
+    {
+     "start": 18.3,
+     "end": 18.62,
+     "text": "up"
+    },
+    {
+     "start": 18.700000000000003,
+     "end": 19.020000000000003,
+     "text": "only"
+    },
+    {
+     "start": 19.1,
+     "end": 19.180000000000003,
+     "text": "came"
+    },
+    {
+     "start": 19.26,
+     "end": 19.340000000000003,
+     "text": "in"
+    },
+    {
+     "start": 19.380000000000003,
+     "end": 19.42,
+     "text": "the"
+    },
+    {
+     "start": 19.580000000000002,
+     "end": 20.500000000000004,
+     "text": "reshoots."
+    },
+    {
+     "start": 20.540000000000003,
+     "end": 20.700000000000003,
+     "text": "So"
+    },
+    {
+     "start": 20.78,
+     "end": 20.860000000000003,
+     "text": "did"
+    },
+    {
+     "start": 20.94,
+     "end": 21.020000000000003,
+     "text": "a"
+    },
+    {
+     "start": 21.1,
+     "end": 21.180000000000003,
+     "text": "lot"
+    },
+    {
+     "start": 21.26,
+     "end": 21.340000000000003,
+     "text": "of"
+    },
+    {
+     "start": 21.46,
+     "end": 21.580000000000002,
+     "text": "other"
+    },
+    {
+     "start": 21.98,
+     "end": 22.38,
+     "text": "things."
+    }
+   ]
+  },
+  {
+   "start": 227.06000000000012,
+   "duration": 15.219999999999999,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/aa9a9e644004.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "In"
+    },
+    {
+     "start": 0.2,
+     "end": 0.72,
+     "text": "November"
+    },
+    {
+     "start": 0.773,
+     "end": 1,
+     "text": "twenty"
+    },
+    {
+     "start": 1.04,
+     "end": 1.88,
+     "text": "twenty-one,"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "The"
+    },
+    {
+     "start": 2.04,
+     "end": 2.44,
+     "text": "Hollywood"
+    },
+    {
+     "start": 2.48,
+     "end": 3,
+     "text": "Reporter"
+    },
+    {
+     "start": 3.04,
+     "end": 3.56,
+     "text": "reported"
+    },
+    {
+     "start": 3.6,
+     "end": 3.72,
+     "text": "at"
+    },
+    {
+     "start": 3.76,
+     "end": 4.053,
+     "text": "least"
+    },
+    {
+     "start": 4.08,
+     "end": 4.4,
+     "text": "six"
+    },
+    {
+     "start": 4.48,
+     "end": 4.76,
+     "text": "weeks"
+    },
+    {
+     "start": 4.8,
+     "end": 4.92,
+     "text": "of"
+    },
+    {
+     "start": 4.96,
+     "end": 5.227,
+     "text": "extra"
+    },
+    {
+     "start": 5.24,
+     "end": 5.72,
+     "text": "shooting"
+    },
+    {
+     "start": 5.76,
+     "end": 5.867,
+     "text": "in"
+    },
+    {
+     "start": 5.893,
+     "end": 6.08,
+     "text": "Los"
+    },
+    {
+     "start": 6.16,
+     "end": 7.04,
+     "text": "Angeles,"
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "six"
+    },
+    {
+     "start": 7.44,
+     "end": 7.72,
+     "text": "days"
+    },
+    {
+     "start": 7.76,
+     "end": 7.787,
+     "text": "a"
+    },
+    {
+     "start": 7.813,
+     "end": 8.76,
+     "text": "week."
+    },
+    {
+     "start": 8.8,
+     "end": 9.24,
+     "text": "Waldron"
+    },
+    {
+     "start": 9.28,
+     "end": 9.68,
+     "text": "says"
+    },
+    {
+     "start": 9.76,
+     "end": 9.893,
+     "text": "much"
+    },
+    {
+     "start": 9.947,
+     "end": 10.053,
+     "text": "of"
+    },
+    {
+     "start": 10.107,
+     "end": 10.28,
+     "text": "that"
+    },
+    {
+     "start": 10.32,
+     "end": 10.46,
+     "text": "was"
+    },
+    {
+     "start": 10.48,
+     "end": 10.693,
+     "text": "just"
+    },
+    {
+     "start": 10.72,
+     "end": 11.12,
+     "text": "finishing"
+    },
+    {
+     "start": 11.173,
+     "end": 11.227,
+     "text": "the"
+    },
+    {
+     "start": 11.28,
+     "end": 11.96,
+     "text": "movie,"
+    },
+    {
+     "start": 12,
+     "end": 12.06,
+     "text": "and"
+    },
+    {
+     "start": 12.08,
+     "end": 12.24,
+     "text": "that"
+    },
+    {
+     "start": 12.32,
+     "end": 12.72,
+     "text": "Marvel's"
+    },
+    {
+     "start": 12.8,
+     "end": 13.04,
+     "text": "late"
+    },
+    {
+     "start": 13.12,
+     "end": 13.36,
+     "text": "work"
+    },
+    {
+     "start": 13.44,
+     "end": 13.66,
+     "text": "is"
+    },
+    {
+     "start": 13.68,
+     "end": 14.04,
+     "text": "always"
+    },
+    {
+     "start": 14.08,
+     "end": 15.04,
+     "text": "additive."
+    }
+   ]
+  },
+  {
+   "start": 242.28000000000011,
+   "duration": 44.74,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/59889388962b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "But"
+    },
+    {
+     "start": 0.32,
+     "end": 0.8,
+     "text": "additive"
+    },
+    {
+     "start": 0.82,
+     "end": 0.86,
+     "text": "is"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "the"
+    },
+    {
+     "start": 1.04,
+     "end": 1.92,
+     "text": "point."
+    },
+    {
+     "start": 2,
+     "end": 2.32,
+     "text": "Raimi"
+    },
+    {
+     "start": 2.4,
+     "end": 2.72,
+     "text": "says"
+    },
+    {
+     "start": 2.8,
+     "end": 3.02,
+     "text": "his"
+    },
+    {
+     "start": 3.04,
+     "end": 3.32,
+     "text": "first"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "cut"
+    },
+    {
+     "start": 3.68,
+     "end": 3.8,
+     "text": "ran"
+    },
+    {
+     "start": 3.84,
+     "end": 4.187,
+     "text": "about"
+    },
+    {
+     "start": 4.213,
+     "end": 4.32,
+     "text": "two"
+    },
+    {
+     "start": 4.4,
+     "end": 4.64,
+     "text": "hours"
+    },
+    {
+     "start": 4.693,
+     "end": 4.827,
+     "text": "and"
+    },
+    {
+     "start": 4.853,
+     "end": 5.093,
+     "text": "forty"
+    },
+    {
+     "start": 5.12,
+     "end": 6.12,
+     "text": "minutes."
+    },
+    {
+     "start": 6.16,
+     "end": 6.2,
+     "text": "The"
+    },
+    {
+     "start": 6.24,
+     "end": 6.613,
+     "text": "release"
+    },
+    {
+     "start": 6.64,
+     "end": 7.04,
+     "text": "runs"
+    },
+    {
+     "start": 7.08,
+     "end": 7.227,
+     "text": "two"
+    },
+    {
+     "start": 7.28,
+     "end": 7.56,
+     "text": "hours"
+    },
+    {
+     "start": 7.6,
+     "end": 8.693,
+     "text": "six."
+    },
+    {
+     "start": 8.747,
+     "end": 8.8,
+     "text": "A"
+    },
+    {
+     "start": 8.84,
+     "end": 9.4,
+     "text": "whole"
+    },
+    {
+     "start": 9.48,
+     "end": 9.64,
+     "text": "extra"
+    },
+    {
+     "start": 9.68,
+     "end": 10.42,
+     "text": "universe,"
+    },
+    {
+     "start": 10.44,
+     "end": 10.52,
+     "text": "with"
+    },
+    {
+     "start": 10.56,
+     "end": 10.68,
+     "text": "an"
+    },
+    {
+     "start": 10.72,
+     "end": 11.04,
+     "text": "action"
+    },
+    {
+     "start": 11.12,
+     "end": 11.28,
+     "text": "scene"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "for"
+    },
+    {
+     "start": 11.52,
+     "end": 11.867,
+     "text": "Rachel"
+    },
+    {
+     "start": 11.92,
+     "end": 12.693,
+     "text": "McAdams,"
+    },
+    {
+     "start": 12.747,
+     "end": 12.92,
+     "text": "was"
+    },
+    {
+     "start": 12.96,
+     "end": 13.36,
+     "text": "shot"
+    },
+    {
+     "start": 13.44,
+     "end": 13.547,
+     "text": "and"
+    },
+    {
+     "start": 13.573,
+     "end": 13.8,
+     "text": "then"
+    },
+    {
+     "start": 13.84,
+     "end": 14.693,
+     "text": "cut."
+    },
+    {
+     "start": 14.747,
+     "end": 14.8,
+     "text": "A"
+    },
+    {
+     "start": 14.84,
+     "end": 15.32,
+     "text": "finished"
+    },
+    {
+     "start": 15.36,
+     "end": 15.68,
+     "text": "Rintrah"
+    },
+    {
+     "start": 15.76,
+     "end": 16.2,
+     "text": "sequence"
+    },
+    {
+     "start": 16.24,
+     "end": 16.38,
+     "text": "was"
+    },
+    {
+     "start": 16.4,
+     "end": 17.58,
+     "text": "removed."
+    },
+    {
+     "start": 17.64,
+     "end": 17.7,
+     "text": "The"
+    },
+    {
+     "start": 17.76,
+     "end": 18.24,
+     "text": "giant"
+    },
+    {
+     "start": 18.28,
+     "end": 18.68,
+     "text": "one-eyed"
+    },
+    {
+     "start": 18.72,
+     "end": 19.2,
+     "text": "monster"
+    },
+    {
+     "start": 19.28,
+     "end": 19.42,
+     "text": "is"
+    },
+    {
+     "start": 19.44,
+     "end": 19.72,
+     "text": "called"
+    },
+    {
+     "start": 19.76,
+     "end": 20.84,
+     "text": "Gargantos,"
+    },
+    {
+     "start": 20.88,
+     "end": 21.52,
+     "text": "reportedly"
+    },
+    {
+     "start": 21.56,
+     "end": 21.88,
+     "text": "because"
+    },
+    {
+     "start": 21.9,
+     "end": 22.24,
+     "text": "Marvel"
+    },
+    {
+     "start": 22.267,
+     "end": 22.56,
+     "text": "didn't"
+    },
+    {
+     "start": 22.6,
+     "end": 22.76,
+     "text": "hold"
+    },
+    {
+     "start": 22.8,
+     "end": 22.88,
+     "text": "the"
+    },
+    {
+     "start": 23.04,
+     "end": 23.2,
+     "text": "rights"
+    },
+    {
+     "start": 23.24,
+     "end": 23.28,
+     "text": "to"
+    },
+    {
+     "start": 23.4,
+     "end": 23.52,
+     "text": "its"
+    },
+    {
+     "start": 23.68,
+     "end": 23.84,
+     "text": "comic"
+    },
+    {
+     "start": 23.92,
+     "end": 24.267,
+     "text": "name,"
+    },
+    {
+     "start": 24.293,
+     "end": 25.813,
+     "text": "Shuma-Gorath."
+    },
+    {
+     "start": 25.867,
+     "end": 25.92,
+     "text": "The"
+    },
+    {
+     "start": 26.12,
+     "end": 26.32,
+     "text": "music"
+    },
+    {
+     "start": 26.44,
+     "end": 26.56,
+     "text": "fight"
+    },
+    {
+     "start": 26.64,
+     "end": 26.72,
+     "text": "was"
+    },
+    {
+     "start": 26.88,
+     "end": 26.92,
+     "text": "a"
+    },
+    {
+     "start": 26.96,
+     "end": 27.44,
+     "text": "storyboard"
+    },
+    {
+     "start": 27.52,
+     "end": 27.84,
+     "text": "artist's"
+    },
+    {
+     "start": 27.92,
+     "end": 28.76,
+     "text": "idea."
+    },
+    {
+     "start": 28.8,
+     "end": 29.04,
+     "text": "Danny"
+    },
+    {
+     "start": 29.12,
+     "end": 29.52,
+     "text": "Elfman"
+    },
+    {
+     "start": 29.6,
+     "end": 29.76,
+     "text": "wrote"
+    },
+    {
+     "start": 29.8,
+     "end": 29.84,
+     "text": "at"
+    },
+    {
+     "start": 29.92,
+     "end": 30.24,
+     "text": "least"
+    },
+    {
+     "start": 30.36,
+     "end": 30.48,
+     "text": "three"
+    },
+    {
+     "start": 30.68,
+     "end": 30.88,
+     "text": "versions"
+    },
+    {
+     "start": 30.96,
+     "end": 31.04,
+     "text": "of"
+    },
+    {
+     "start": 31.28,
+     "end": 31.56,
+     "text": "it,"
+    },
+    {
+     "start": 31.6,
+     "end": 31.76,
+     "text": "and"
+    },
+    {
+     "start": 31.92,
+     "end": 32.08,
+     "text": "Kevin"
+    },
+    {
+     "start": 32.12,
+     "end": 32.56,
+     "text": "Fye-ghee's"
+    },
+    {
+     "start": 32.64,
+     "end": 32.88,
+     "text": "late"
+    },
+    {
+     "start": 32.96,
+     "end": 33.28,
+     "text": "note"
+    },
+    {
+     "start": 33.36,
+     "end": 33.44,
+     "text": "cut"
+    },
+    {
+     "start": 33.52,
+     "end": 33.6,
+     "text": "it"
+    },
+    {
+     "start": 33.72,
+     "end": 33.84,
+     "text": "down"
+    },
+    {
+     "start": 33.92,
+     "end": 34.08,
+     "text": "to"
+    },
+    {
+     "start": 34.12,
+     "end": 34.4,
+     "text": "Bach"
+    },
+    {
+     "start": 34.48,
+     "end": 34.8,
+     "text": "against"
+    },
+    {
+     "start": 34.84,
+     "end": 35.64,
+     "text": "Beethoven,"
+    },
+    {
+     "start": 35.68,
+     "end": 35.92,
+     "text": "just"
+    },
+    {
+     "start": 36.04,
+     "end": 36.16,
+     "text": "before"
+    },
+    {
+     "start": 36.24,
+     "end": 36.32,
+     "text": "the"
+    },
+    {
+     "start": 36.48,
+     "end": 36.64,
+     "text": "final"
+    },
+    {
+     "start": 36.76,
+     "end": 36.88,
+     "text": "sound"
+    },
+    {
+     "start": 36.96,
+     "end": 37.867,
+     "text": "mix."
+    },
+    {
+     "start": 37.893,
+     "end": 37.92,
+     "text": "And"
+    },
+    {
+     "start": 38,
+     "end": 38.08,
+     "text": "the"
+    },
+    {
+     "start": 38.36,
+     "end": 38.64,
+     "text": "writing"
+    },
+    {
+     "start": 38.8,
+     "end": 38.96,
+     "text": "never"
+    },
+    {
+     "start": 39.04,
+     "end": 39.88,
+     "text": "stopped."
+    },
+    {
+     "start": 39.92,
+     "end": 40.32,
+     "text": "Waldron"
+    },
+    {
+     "start": 40.44,
+     "end": 40.56,
+     "text": "says"
+    },
+    {
+     "start": 40.64,
+     "end": 40.72,
+     "text": "they"
+    },
+    {
+     "start": 40.8,
+     "end": 40.88,
+     "text": "were"
+    },
+    {
+     "start": 41.04,
+     "end": 41.28,
+     "text": "still"
+    },
+    {
+     "start": 41.48,
+     "end": 41.68,
+     "text": "changing"
+    },
+    {
+     "start": 41.84,
+     "end": 42.08,
+     "text": "dialogue"
+    },
+    {
+     "start": 42.16,
+     "end": 42.32,
+     "text": "about"
+    },
+    {
+     "start": 42.48,
+     "end": 42.56,
+     "text": "a"
+    },
+    {
+     "start": 42.64,
+     "end": 42.72,
+     "text": "month"
+    },
+    {
+     "start": 42.76,
+     "end": 42.8,
+     "text": "and"
+    },
+    {
+     "start": 42.96,
+     "end": 43.067,
+     "text": "a"
+    },
+    {
+     "start": 43.173,
+     "end": 43.28,
+     "text": "half"
+    },
+    {
+     "start": 43.44,
+     "end": 43.6,
+     "text": "before"
+    },
+    {
+     "start": 44.08,
+     "end": 44.56,
+     "text": "release."
+    }
+   ]
+  },
+  {
+   "start": 287.0200000000001,
+   "duration": 11.6,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/80ecdf72e605.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.24,
+     "end": 0.72,
+     "text": "no,"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "there"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "is"
+    },
+    {
+     "start": 1.32,
+     "end": 1.44,
+     "text": "no"
+    },
+    {
+     "start": 1.56,
+     "end": 1.68,
+     "text": "cut"
+    },
+    {
+     "start": 1.76,
+     "end": 2,
+     "text": "footage"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "of"
+    },
+    {
+     "start": 2.28,
+     "end": 2.4,
+     "text": "Tom"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "Cruise"
+    },
+    {
+     "start": 2.8,
+     "end": 2.96,
+     "text": "as"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "Iron"
+    },
+    {
+     "start": 3.28,
+     "end": 4.04,
+     "text": "Man."
+    },
+    {
+     "start": 4.08,
+     "end": 4.48,
+     "text": "Waldron"
+    },
+    {
+     "start": 4.64,
+     "end": 4.8,
+     "text": "says"
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "Cruise"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "was"
+    },
+    {
+     "start": 5.52,
+     "end": 5.76,
+     "text": "only"
+    },
+    {
+     "start": 5.84,
+     "end": 6,
+     "text": "ever"
+    },
+    {
+     "start": 6.04,
+     "end": 6.08,
+     "text": "a"
+    },
+    {
+     "start": 6.16,
+     "end": 7.307,
+     "text": "suggestion."
+    },
+    {
+     "start": 7.333,
+     "end": 7.36,
+     "text": "But"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "one"
+    },
+    {
+     "start": 7.56,
+     "end": 7.6,
+     "text": "of"
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "the"
+    },
+    {
+     "start": 7.84,
+     "end": 8.16,
+     "text": "most"
+    },
+    {
+     "start": 8.24,
+     "end": 8.56,
+     "text": "famous"
+    },
+    {
+     "start": 8.68,
+     "end": 8.8,
+     "text": "scenes"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "in"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "the"
+    },
+    {
+     "start": 9.28,
+     "end": 9.44,
+     "text": "film"
+    },
+    {
+     "start": 9.52,
+     "end": 9.6,
+     "text": "was"
+    },
+    {
+     "start": 9.68,
+     "end": 9.84,
+     "text": "shot"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "in"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "that"
+    },
+    {
+     "start": 10.24,
+     "end": 10.48,
+     "text": "extra"
+    },
+    {
+     "start": 10.56,
+     "end": 11.2,
+     "text": "time."
+    }
+   ]
+  },
+  {
+   "start": 298.6200000000001,
+   "duration": 19.3,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/f42dba007b30.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 1.6,
+     "text": "Illuminati."
+    },
+    {
+     "start": 1.8,
+     "end": 2,
+     "text": "Almost"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "the"
+    },
+    {
+     "start": 2.24,
+     "end": 2.48,
+     "text": "whole"
+    },
+    {
+     "start": 2.56,
+     "end": 3.04,
+     "text": "sequence"
+    },
+    {
+     "start": 3.16,
+     "end": 3.28,
+     "text": "was"
+    },
+    {
+     "start": 3.36,
+     "end": 3.52,
+     "text": "filmed"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "in"
+    },
+    {
+     "start": 3.72,
+     "end": 3.76,
+     "text": "the"
+    },
+    {
+     "start": 3.84,
+     "end": 4.24,
+     "text": "additional"
+    },
+    {
+     "start": 4.32,
+     "end": 5.16,
+     "text": "shooting,"
+    },
+    {
+     "start": 5.2,
+     "end": 5.52,
+     "text": "mostly"
+    },
+    {
+     "start": 5.64,
+     "end": 5.76,
+     "text": "because"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "of"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "cast"
+    },
+    {
+     "start": 6.32,
+     "end": 7.48,
+     "text": "availability."
+    },
+    {
+     "start": 7.52,
+     "end": 7.84,
+     "text": "Patrick"
+    },
+    {
+     "start": 7.92,
+     "end": 8.24,
+     "text": "Stewart"
+    },
+    {
+     "start": 8.32,
+     "end": 8.64,
+     "text": "says"
+    },
+    {
+     "start": 8.68,
+     "end": 8.72,
+     "text": "he"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "was"
+    },
+    {
+     "start": 9.04,
+     "end": 9.8,
+     "text": "alone."
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "The"
+    },
+    {
+     "start": 10,
+     "end": 10.4,
+     "text": "actors"
+    },
+    {
+     "start": 10.48,
+     "end": 10.8,
+     "text": "filmed"
+    },
+    {
+     "start": 10.88,
+     "end": 11.84,
+     "text": "separately."
+    },
+    {
+     "start": 11.92,
+     "end": 12,
+     "text": "John"
+    },
+    {
+     "start": 12.04,
+     "end": 12.56,
+     "text": "Krasinski"
+    },
+    {
+     "start": 12.64,
+     "end": 12.8,
+     "text": "got"
+    },
+    {
+     "start": 12.88,
+     "end": 13.04,
+     "text": "Reed"
+    },
+    {
+     "start": 13.12,
+     "end": 13.6,
+     "text": "Richards"
+    },
+    {
+     "start": 13.76,
+     "end": 13.92,
+     "text": "because"
+    },
+    {
+     "start": 14,
+     "end": 14.24,
+     "text": "fans"
+    },
+    {
+     "start": 14.32,
+     "end": 14.48,
+     "text": "had"
+    },
+    {
+     "start": 14.6,
+     "end": 14.72,
+     "text": "cast"
+    },
+    {
+     "start": 14.8,
+     "end": 14.96,
+     "text": "him"
+    },
+    {
+     "start": 15.04,
+     "end": 16,
+     "text": "online."
+    },
+    {
+     "start": 16.08,
+     "end": 16.16,
+     "text": "And"
+    },
+    {
+     "start": 16.24,
+     "end": 16.32,
+     "text": "this"
+    },
+    {
+     "start": 16.4,
+     "end": 16.48,
+     "text": "is"
+    },
+    {
+     "start": 16.56,
+     "end": 16.64,
+     "text": "where"
+    },
+    {
+     "start": 16.72,
+     "end": 16.8,
+     "text": "we"
+    },
+    {
+     "start": 16.88,
+     "end": 16.96,
+     "text": "get"
+    },
+    {
+     "start": 17.04,
+     "end": 17.12,
+     "text": "the"
+    },
+    {
+     "start": 17.24,
+     "end": 17.36,
+     "text": "word"
+    },
+    {
+     "start": 17.44,
+     "end": 17.52,
+     "text": "for"
+    },
+    {
+     "start": 17.6,
+     "end": 17.68,
+     "text": "the"
+    },
+    {
+     "start": 17.76,
+     "end": 18,
+     "text": "whole"
+    },
+    {
+     "start": 18.08,
+     "end": 18.24,
+     "text": "road"
+    },
+    {
+     "start": 18.4,
+     "end": 19.12,
+     "text": "ahead."
+    }
+   ]
+  },
+  {
+   "start": 317.92000000000013,
+   "duration": 6.200000000000273
+  },
+  {
+   "start": 324.1200000000004,
+   "duration": 2.3400000000000003,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/a70c166b8807.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "Raimi"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "lets"
+    },
+    {
+     "start": 1.04,
+     "end": 1.36,
+     "text": "Wanda"
+    },
+    {
+     "start": 1.44,
+     "end": 2.16,
+     "text": "in."
+    }
+   ]
+  },
+  {
+   "start": 326.4600000000004,
+   "duration": 4.700000000000728
+  },
+  {
+   "start": 331.1600000000011,
+   "duration": 11.68,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/4b32d13cda00.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "For"
+    },
+    {
+     "start": 0.24,
+     "end": 0.76,
+     "text": "me,"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "this"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "is"
+    },
+    {
+     "start": 1.12,
+     "end": 1.36,
+     "text": "the"
+    },
+    {
+     "start": 1.48,
+     "end": 1.6,
+     "text": "best"
+    },
+    {
+     "start": 1.72,
+     "end": 1.84,
+     "text": "scene"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "in"
+    },
+    {
+     "start": 2.04,
+     "end": 2.08,
+     "text": "the"
+    },
+    {
+     "start": 2.16,
+     "end": 3,
+     "text": "film."
+    },
+    {
+     "start": 3.04,
+     "end": 3.36,
+     "text": "Raimi"
+    },
+    {
+     "start": 3.48,
+     "end": 3.6,
+     "text": "says"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "he"
+    },
+    {
+     "start": 3.88,
+     "end": 4,
+     "text": "was"
+    },
+    {
+     "start": 4.08,
+     "end": 4.32,
+     "text": "very"
+    },
+    {
+     "start": 4.4,
+     "end": 4.8,
+     "text": "careful"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "not"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "to"
+    },
+    {
+     "start": 5.24,
+     "end": 5.36,
+     "text": "show"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "too"
+    },
+    {
+     "start": 5.68,
+     "end": 6.28,
+     "text": "much,"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "to"
+    },
+    {
+     "start": 6.48,
+     "end": 6.72,
+     "text": "stay"
+    },
+    {
+     "start": 6.8,
+     "end": 8.2,
+     "text": "PG-thirteen."
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "So"
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "the"
+    },
+    {
+     "start": 8.56,
+     "end": 8.8,
+     "text": "worst"
+    },
+    {
+     "start": 8.84,
+     "end": 9.36,
+     "text": "happens"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "just"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "off"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "the"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "edge"
+    },
+    {
+     "start": 10.2,
+     "end": 10.24,
+     "text": "of"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "the"
+    },
+    {
+     "start": 10.48,
+     "end": 11.28,
+     "text": "frame."
+    }
+   ]
+  },
+  {
+   "start": 342.8400000000011,
+   "duration": 20.02,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/45cca77892d8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "third"
+    },
+    {
+     "start": 0.8,
+     "end": 1.04,
+     "text": "act"
+    },
+    {
+     "start": 1.16,
+     "end": 1.28,
+     "text": "got"
+    },
+    {
+     "start": 1.36,
+     "end": 2.36,
+     "text": "stuck."
+    },
+    {
+     "start": 2.4,
+     "end": 2.44,
+     "text": "The"
+    },
+    {
+     "start": 2.48,
+     "end": 2.92,
+     "text": "writers'"
+    },
+    {
+     "start": 2.96,
+     "end": 3.4,
+     "text": "lightbulb"
+    },
+    {
+     "start": 3.44,
+     "end": 3.84,
+     "text": "moment"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "was"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "the"
+    },
+    {
+     "start": 4.36,
+     "end": 4.48,
+     "text": "body"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "of"
+    },
+    {
+     "start": 4.72,
+     "end": 5.12,
+     "text": "Defender"
+    },
+    {
+     "start": 5.2,
+     "end": 5.92,
+     "text": "Strange,"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "from"
+    },
+    {
+     "start": 6.12,
+     "end": 6.16,
+     "text": "the"
+    },
+    {
+     "start": 6.24,
+     "end": 7.08,
+     "text": "opening."
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "It"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "could"
+    },
+    {
+     "start": 7.44,
+     "end": 7.6,
+     "text": "come"
+    },
+    {
+     "start": 7.68,
+     "end": 8.507,
+     "text": "back."
+    },
+    {
+     "start": 8.533,
+     "end": 8.8,
+     "text": "Raimi"
+    },
+    {
+     "start": 8.88,
+     "end": 9.12,
+     "text": "added"
+    },
+    {
+     "start": 9.2,
+     "end": 9.28,
+     "text": "the"
+    },
+    {
+     "start": 9.36,
+     "end": 9.76,
+     "text": "souls"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "that"
+    },
+    {
+     "start": 10,
+     "end": 10.32,
+     "text": "attack"
+    },
+    {
+     "start": 10.4,
+     "end": 10.907,
+     "text": "it."
+    },
+    {
+     "start": 10.933,
+     "end": 11.44,
+     "text": "Cumberbatch"
+    },
+    {
+     "start": 11.52,
+     "end": 11.92,
+     "text": "spent"
+    },
+    {
+     "start": 12.08,
+     "end": 12.24,
+     "text": "six"
+    },
+    {
+     "start": 12.32,
+     "end": 12.64,
+     "text": "hours"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "or"
+    },
+    {
+     "start": 12.88,
+     "end": 13.12,
+     "text": "more"
+    },
+    {
+     "start": 13.2,
+     "end": 13.28,
+     "text": "in"
+    },
+    {
+     "start": 13.44,
+     "end": 14.187,
+     "text": "makeup."
+    },
+    {
+     "start": 14.213,
+     "end": 14.24,
+     "text": "The"
+    },
+    {
+     "start": 14.32,
+     "end": 14.56,
+     "text": "most"
+    },
+    {
+     "start": 14.64,
+     "end": 14.96,
+     "text": "Raimi"
+    },
+    {
+     "start": 15.04,
+     "end": 15.28,
+     "text": "moment"
+    },
+    {
+     "start": 15.36,
+     "end": 15.44,
+     "text": "in"
+    },
+    {
+     "start": 15.52,
+     "end": 15.6,
+     "text": "the"
+    },
+    {
+     "start": 15.88,
+     "end": 16.213,
+     "text": "film,"
+    },
+    {
+     "start": 16.267,
+     "end": 16.32,
+     "text": "a"
+    },
+    {
+     "start": 16.44,
+     "end": 16.56,
+     "text": "dead"
+    },
+    {
+     "start": 16.68,
+     "end": 16.8,
+     "text": "man"
+    },
+    {
+     "start": 16.88,
+     "end": 17.28,
+     "text": "rising"
+    },
+    {
+     "start": 17.36,
+     "end": 17.44,
+     "text": "from"
+    },
+    {
+     "start": 17.52,
+     "end": 17.68,
+     "text": "his"
+    },
+    {
+     "start": 17.76,
+     "end": 18.28,
+     "text": "grave,"
+    },
+    {
+     "start": 18.32,
+     "end": 18.4,
+     "text": "was"
+    },
+    {
+     "start": 18.56,
+     "end": 18.64,
+     "text": "a"
+    },
+    {
+     "start": 18.72,
+     "end": 18.8,
+     "text": "late"
+    },
+    {
+     "start": 18.88,
+     "end": 19.12,
+     "text": "fix"
+    },
+    {
+     "start": 19.2,
+     "end": 19.84,
+     "text": "too."
+    }
+   ]
+  },
+  {
+   "start": 362.8600000000011,
+   "duration": 8.18,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/6c78b0a82894.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.213,
+     "end": 0.48,
+     "text": "Bruce"
+    },
+    {
+     "start": 0.52,
+     "end": 1.24,
+     "text": "Campbell,"
+    },
+    {
+     "start": 1.28,
+     "end": 1.787,
+     "text": "Raimi's"
+    },
+    {
+     "start": 1.84,
+     "end": 2.04,
+     "text": "old"
+    },
+    {
+     "start": 2.08,
+     "end": 2.76,
+     "text": "star,"
+    },
+    {
+     "start": 2.8,
+     "end": 3,
+     "text": "gets"
+    },
+    {
+     "start": 3.04,
+     "end": 3.36,
+     "text": "the"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "last"
+    },
+    {
+     "start": 3.68,
+     "end": 3.92,
+     "text": "frame"
+    },
+    {
+     "start": 3.96,
+     "end": 4.04,
+     "text": "of"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "the"
+    },
+    {
+     "start": 4.2,
+     "end": 5.08,
+     "text": "movie."
+    },
+    {
+     "start": 5.12,
+     "end": 5.52,
+     "text": "Waldron"
+    },
+    {
+     "start": 5.6,
+     "end": 5.893,
+     "text": "says"
+    },
+    {
+     "start": 5.92,
+     "end": 6.16,
+     "text": "that"
+    },
+    {
+     "start": 6.2,
+     "end": 6.48,
+     "text": "joke"
+    },
+    {
+     "start": 6.507,
+     "end": 6.68,
+     "text": "was"
+    },
+    {
+     "start": 6.7,
+     "end": 6.84,
+     "text": "made"
+    },
+    {
+     "start": 6.88,
+     "end": 7,
+     "text": "up"
+    },
+    {
+     "start": 7.04,
+     "end": 7.173,
+     "text": "on"
+    },
+    {
+     "start": 7.227,
+     "end": 7.28,
+     "text": "the"
+    },
+    {
+     "start": 7.36,
+     "end": 8,
+     "text": "day."
+    }
+   ]
+  },
+  {
+   "start": 371.0400000000011,
+   "duration": 3.6,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/fe5aa254440b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.2,
+     "end": 0.32,
+     "text": "you'd"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "trust"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "the"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "kid"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "with"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.36,
+     "end": 2.04,
+     "text": "power,"
+    },
+    {
+     "start": 2.08,
+     "end": 3.2,
+     "text": "subscribe."
+    }
+   ]
+  },
+  {
+   "start": 374.6400000000011,
+   "duration": 13.94,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/8c350a375415.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "So,"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "my"
+    },
+    {
+     "start": 1,
+     "end": 1.76,
+     "text": "take."
+    },
+    {
+     "start": 1.8,
+     "end": 2.04,
+     "text": "Six"
+    },
+    {
+     "start": 2.08,
+     "end": 2.14,
+     "text": "and"
+    },
+    {
+     "start": 2.16,
+     "end": 2.2,
+     "text": "a"
+    },
+    {
+     "start": 2.24,
+     "end": 2.48,
+     "text": "half"
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "out"
+    },
+    {
+     "start": 2.747,
+     "end": 2.8,
+     "text": "of"
+    },
+    {
+     "start": 2.88,
+     "end": 3.68,
+     "text": "ten."
+    },
+    {
+     "start": 3.72,
+     "end": 3.88,
+     "text": "There's"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "a"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "good"
+    },
+    {
+     "start": 4.32,
+     "end": 4.6,
+     "text": "movie"
+    },
+    {
+     "start": 4.64,
+     "end": 4.76,
+     "text": "in"
+    },
+    {
+     "start": 4.8,
+     "end": 5.28,
+     "text": "here,"
+    },
+    {
+     "start": 5.307,
+     "end": 5.6,
+     "text": "with"
+    },
+    {
+     "start": 5.64,
+     "end": 5.68,
+     "text": "a"
+    },
+    {
+     "start": 5.72,
+     "end": 5.947,
+     "text": "good"
+    },
+    {
+     "start": 5.973,
+     "end": 6.187,
+     "text": "script"
+    },
+    {
+     "start": 6.213,
+     "end": 6.28,
+     "text": "in"
+    },
+    {
+     "start": 6.32,
+     "end": 6.92,
+     "text": "it."
+    },
+    {
+     "start": 6.96,
+     "end": 7.24,
+     "text": "It's"
+    },
+    {
+     "start": 7.28,
+     "end": 7.56,
+     "text": "just"
+    },
+    {
+     "start": 7.6,
+     "end": 7.84,
+     "text": "too"
+    },
+    {
+     "start": 7.92,
+     "end": 8.587,
+     "text": "con-voluted"
+    },
+    {
+     "start": 8.613,
+     "end": 8.827,
+     "text": "by"
+    },
+    {
+     "start": 8.853,
+     "end": 9.36,
+     "text": "rewrites"
+    },
+    {
+     "start": 9.44,
+     "end": 9.56,
+     "text": "and"
+    },
+    {
+     "start": 9.6,
+     "end": 10.693,
+     "text": "reshoots."
+    },
+    {
+     "start": 10.72,
+     "end": 10.78,
+     "text": "And"
+    },
+    {
+     "start": 10.8,
+     "end": 10.96,
+     "text": "the"
+    },
+    {
+     "start": 10.987,
+     "end": 11.52,
+     "text": "Illuminati"
+    },
+    {
+     "start": 11.56,
+     "end": 12.08,
+     "text": "scene"
+    },
+    {
+     "start": 12.1,
+     "end": 12.14,
+     "text": "is"
+    },
+    {
+     "start": 12.16,
+     "end": 12.4,
+     "text": "still"
+    },
+    {
+     "start": 12.48,
+     "end": 12.8,
+     "text": "the"
+    },
+    {
+     "start": 12.84,
+     "end": 13.04,
+     "text": "best"
+    },
+    {
+     "start": 13.12,
+     "end": 13.76,
+     "text": "part."
+    }
+   ]
+  },
+  {
+   "start": 388.5800000000011,
+   "duration": 23.599999999999998,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/5729f4a589c3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "It"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "opened"
+    },
+    {
+     "start": 0.6,
+     "end": 0.72,
+     "text": "to"
+    },
+    {
+     "start": 0.84,
+     "end": 0.96,
+     "text": "four"
+    },
+    {
+     "start": 1,
+     "end": 1.28,
+     "text": "hundred"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "and"
+    },
+    {
+     "start": 1.48,
+     "end": 1.76,
+     "text": "fifty"
+    },
+    {
+     "start": 1.92,
+     "end": 2.24,
+     "text": "million"
+    },
+    {
+     "start": 2.32,
+     "end": 2.64,
+     "text": "dollars"
+    },
+    {
+     "start": 2.72,
+     "end": 3.707,
+     "text": "worldwide."
+    },
+    {
+     "start": 3.733,
+     "end": 3.76,
+     "text": "Then"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "it"
+    },
+    {
+     "start": 4,
+     "end": 4.32,
+     "text": "dropped"
+    },
+    {
+     "start": 4.4,
+     "end": 5.2,
+     "text": "sixty-seven"
+    },
+    {
+     "start": 5.4,
+     "end": 5.6,
+     "text": "percent"
+    },
+    {
+     "start": 5.68,
+     "end": 5.72,
+     "text": "in"
+    },
+    {
+     "start": 5.76,
+     "end": 5.92,
+     "text": "its"
+    },
+    {
+     "start": 6.08,
+     "end": 6.24,
+     "text": "second"
+    },
+    {
+     "start": 6.36,
+     "end": 6.64,
+     "text": "weekend"
+    },
+    {
+     "start": 6.68,
+     "end": 6.72,
+     "text": "in"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "the"
+    },
+    {
+     "start": 6.96,
+     "end": 7.72,
+     "text": "US."
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "It"
+    },
+    {
+     "start": 7.92,
+     "end": 8.16,
+     "text": "finished"
+    },
+    {
+     "start": 8.24,
+     "end": 8.4,
+     "text": "at"
+    },
+    {
+     "start": 8.52,
+     "end": 8.64,
+     "text": "nine"
+    },
+    {
+     "start": 8.68,
+     "end": 8.96,
+     "text": "hundred"
+    },
+    {
+     "start": 9,
+     "end": 9.04,
+     "text": "and"
+    },
+    {
+     "start": 9.12,
+     "end": 9.68,
+     "text": "fifty-six"
+    },
+    {
+     "start": 9.76,
+     "end": 10.267,
+     "text": "million,"
+    },
+    {
+     "start": 10.293,
+     "end": 10.32,
+     "text": "with"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "a"
+    },
+    {
+     "start": 10.72,
+     "end": 10.8,
+     "text": "B"
+    },
+    {
+     "start": 10.96,
+     "end": 11.12,
+     "text": "plus"
+    },
+    {
+     "start": 11.16,
+     "end": 12.24,
+     "text": "CinemaScore."
+    },
+    {
+     "start": 12.32,
+     "end": 12.64,
+     "text": "Critics"
+    },
+    {
+     "start": 12.72,
+     "end": 12.88,
+     "text": "split"
+    },
+    {
+     "start": 12.96,
+     "end": 13.04,
+     "text": "the"
+    },
+    {
+     "start": 13.12,
+     "end": 13.36,
+     "text": "same"
+    },
+    {
+     "start": 13.68,
+     "end": 14.053,
+     "text": "way."
+    },
+    {
+     "start": 14.107,
+     "end": 14.16,
+     "text": "Kim"
+    },
+    {
+     "start": 14.24,
+     "end": 14.56,
+     "text": "Newman"
+    },
+    {
+     "start": 14.64,
+     "end": 14.8,
+     "text": "called"
+    },
+    {
+     "start": 14.88,
+     "end": 15.12,
+     "text": "it"
+    },
+    {
+     "start": 15.2,
+     "end": 15.44,
+     "text": "so"
+    },
+    {
+     "start": 15.52,
+     "end": 16.16,
+     "text": "insanely"
+    },
+    {
+     "start": 16.24,
+     "end": 17.24,
+     "text": "inventive."
+    },
+    {
+     "start": 17.28,
+     "end": 17.6,
+     "text": "TheWrap's"
+    },
+    {
+     "start": 17.68,
+     "end": 18,
+     "text": "review"
+    },
+    {
+     "start": 18.08,
+     "end": 18.48,
+     "text": "said"
+    },
+    {
+     "start": 18.52,
+     "end": 18.72,
+     "text": "there's"
+    },
+    {
+     "start": 18.8,
+     "end": 19.04,
+     "text": "no"
+    },
+    {
+     "start": 19.12,
+     "end": 19.44,
+     "text": "breathing"
+    },
+    {
+     "start": 19.52,
+     "end": 19.68,
+     "text": "room"
+    },
+    {
+     "start": 19.76,
+     "end": 20.36,
+     "text": "left."
+    },
+    {
+     "start": 20.4,
+     "end": 20.48,
+     "text": "And"
+    },
+    {
+     "start": 20.56,
+     "end": 21.04,
+     "text": "Variety"
+    },
+    {
+     "start": 21.16,
+     "end": 21.28,
+     "text": "called"
+    },
+    {
+     "start": 21.4,
+     "end": 21.52,
+     "text": "it"
+    },
+    {
+     "start": 21.56,
+     "end": 21.6,
+     "text": "an"
+    },
+    {
+     "start": 21.68,
+     "end": 22.32,
+     "text": "engaging"
+    },
+    {
+     "start": 22.4,
+     "end": 23.2,
+     "text": "mess."
+    }
+   ]
+  },
+  {
+   "start": 412.18000000000114,
+   "duration": 9.299999999999999,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/d030df594088.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Now,"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "the"
+    },
+    {
+     "start": 0.8,
+     "end": 1.76,
+     "text": "road."
+    },
+    {
+     "start": 1.88,
+     "end": 2,
+     "text": "This"
+    },
+    {
+     "start": 2.12,
+     "end": 2.24,
+     "text": "film"
+    },
+    {
+     "start": 2.32,
+     "end": 2.56,
+     "text": "gives"
+    },
+    {
+     "start": 2.6,
+     "end": 3.12,
+     "text": "Doomsday"
+    },
+    {
+     "start": 3.24,
+     "end": 3.36,
+     "text": "its"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "key"
+    },
+    {
+     "start": 3.68,
+     "end": 4.32,
+     "text": "word:"
+    },
+    {
+     "start": 4.4,
+     "end": 5.627,
+     "text": "incursion."
+    },
+    {
+     "start": 5.653,
+     "end": 5.68,
+     "text": "In"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "the"
+    },
+    {
+     "start": 5.92,
+     "end": 6,
+     "text": "end"
+    },
+    {
+     "start": 6.08,
+     "end": 6.68,
+     "text": "credits,"
+    },
+    {
+     "start": 6.72,
+     "end": 6.96,
+     "text": "Clea"
+    },
+    {
+     "start": 7.04,
+     "end": 7.28,
+     "text": "tells"
+    },
+    {
+     "start": 7.36,
+     "end": 7.76,
+     "text": "Strange"
+    },
+    {
+     "start": 7.88,
+     "end": 8,
+     "text": "he"
+    },
+    {
+     "start": 8.08,
+     "end": 8.4,
+     "text": "caused"
+    },
+    {
+     "start": 8.48,
+     "end": 9.12,
+     "text": "one."
+    }
+   ]
+  },
+  {
+   "start": 421.48000000000116,
+   "duration": 4
+  },
+  {
+   "start": 425.48000000000116,
+   "duration": 20.419999999999998,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/e68fbbdd2eaa.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Marvel's"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "own"
+    },
+    {
+     "start": 0.96,
+     "end": 1.36,
+     "text": "Doomsday"
+    },
+    {
+     "start": 1.44,
+     "end": 2.08,
+     "text": "presentation"
+    },
+    {
+     "start": 2.16,
+     "end": 2.44,
+     "text": "talks"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "about"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "a"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "chain"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "of"
+    },
+    {
+     "start": 3.4,
+     "end": 4.52,
+     "text": "incursions."
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "Michael"
+    },
+    {
+     "start": 4.88,
+     "end": 5.4,
+     "text": "Waldron,"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "who"
+    },
+    {
+     "start": 5.6,
+     "end": 5.76,
+     "text": "wrote"
+    },
+    {
+     "start": 5.84,
+     "end": 6,
+     "text": "this"
+    },
+    {
+     "start": 6.24,
+     "end": 6.52,
+     "text": "film,"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "has"
+    },
+    {
+     "start": 6.8,
+     "end": 6.933,
+     "text": "a"
+    },
+    {
+     "start": 7.067,
+     "end": 7.2,
+     "text": "writing"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "credit"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "on"
+    },
+    {
+     "start": 7.72,
+     "end": 8.68,
+     "text": "Doomsday."
+    },
+    {
+     "start": 8.72,
+     "end": 8.88,
+     "text": "And"
+    },
+    {
+     "start": 8.96,
+     "end": 9.88,
+     "text": "Strange?"
+    },
+    {
+     "start": 9.92,
+     "end": 10.08,
+     "text": "In"
+    },
+    {
+     "start": 10.28,
+     "end": 10.48,
+     "text": "January"
+    },
+    {
+     "start": 10.56,
+     "end": 10.8,
+     "text": "twenty"
+    },
+    {
+     "start": 10.96,
+     "end": 11.627,
+     "text": "twenty-five,"
+    },
+    {
+     "start": 11.653,
+     "end": 12.16,
+     "text": "Cumberbatch"
+    },
+    {
+     "start": 12.28,
+     "end": 12.4,
+     "text": "said"
+    },
+    {
+     "start": 12.52,
+     "end": 12.64,
+     "text": "he"
+    },
+    {
+     "start": 12.72,
+     "end": 12.96,
+     "text": "wasn't"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "in"
+    },
+    {
+     "start": 13.44,
+     "end": 13.8,
+     "text": "it."
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "Then"
+    },
+    {
+     "start": 14,
+     "end": 14.08,
+     "text": "he"
+    },
+    {
+     "start": 14.16,
+     "end": 14.32,
+     "text": "said"
+    },
+    {
+     "start": 14.4,
+     "end": 14.48,
+     "text": "he"
+    },
+    {
+     "start": 14.56,
+     "end": 14.64,
+     "text": "got"
+    },
+    {
+     "start": 14.72,
+     "end": 14.8,
+     "text": "that"
+    },
+    {
+     "start": 14.88,
+     "end": 15.413,
+     "text": "wrong,"
+    },
+    {
+     "start": 15.467,
+     "end": 15.52,
+     "text": "and"
+    },
+    {
+     "start": 15.6,
+     "end": 15.68,
+     "text": "he"
+    },
+    {
+     "start": 15.76,
+     "end": 16.56,
+     "text": "is."
+    },
+    {
+     "start": 16.6,
+     "end": 16.64,
+     "text": "As"
+    },
+    {
+     "start": 16.72,
+     "end": 16.88,
+     "text": "of"
+    },
+    {
+     "start": 17.08,
+     "end": 17.32,
+     "text": "now,"
+    },
+    {
+     "start": 17.36,
+     "end": 17.76,
+     "text": "Marvel's"
+    },
+    {
+     "start": 18,
+     "end": 18.24,
+     "text": "official"
+    },
+    {
+     "start": 18.32,
+     "end": 18.56,
+     "text": "cast"
+    },
+    {
+     "start": 18.76,
+     "end": 18.96,
+     "text": "list"
+    },
+    {
+     "start": 19.08,
+     "end": 19.28,
+     "text": "doesn't"
+    },
+    {
+     "start": 19.36,
+     "end": 19.52,
+     "text": "name"
+    },
+    {
+     "start": 19.88,
+     "end": 20.24,
+     "text": "him."
+    }
+   ]
+  },
+  {
+   "start": 445.90000000000117,
+   "duration": 15.62,
+   "voice": "series/doctor-strange-multiverse-of-madness/voice/tight/dfb4aabdbd64.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Next"
+    },
+    {
+     "start": 0.28,
+     "end": 0.36,
+     "text": "on"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.6,
+     "end": 1.16,
+     "text": "road,"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "a"
+    },
+    {
+     "start": 1.36,
+     "end": 1.68,
+     "text": "double"
+    },
+    {
+     "start": 1.72,
+     "end": 2.44,
+     "text": "bill."
+    },
+    {
+     "start": 2.48,
+     "end": 3,
+     "text": "Thor:"
+    },
+    {
+     "start": 3.04,
+     "end": 3.16,
+     "text": "Love"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "and"
+    },
+    {
+     "start": 3.36,
+     "end": 4.04,
+     "text": "Thunder,"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "and"
+    },
+    {
+     "start": 4.267,
+     "end": 4.48,
+     "text": "Black"
+    },
+    {
+     "start": 4.56,
+     "end": 5.08,
+     "text": "Panther:"
+    },
+    {
+     "start": 5.12,
+     "end": 5.6,
+     "text": "Wakanda"
+    },
+    {
+     "start": 5.68,
+     "end": 6.6,
+     "text": "Forever."
+    },
+    {
+     "start": 6.64,
+     "end": 6.76,
+     "text": "Tell"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "me"
+    },
+    {
+     "start": 7.093,
+     "end": 7.28,
+     "text": "which"
+    },
+    {
+     "start": 7.32,
+     "end": 7.6,
+     "text": "version"
+    },
+    {
+     "start": 7.64,
+     "end": 7.707,
+     "text": "of"
+    },
+    {
+     "start": 7.733,
+     "end": 7.947,
+     "text": "this"
+    },
+    {
+     "start": 7.973,
+     "end": 8.24,
+     "text": "film"
+    },
+    {
+     "start": 8.28,
+     "end": 8.507,
+     "text": "you'd"
+    },
+    {
+     "start": 8.56,
+     "end": 8.656,
+     "text": "want"
+    },
+    {
+     "start": 8.672,
+     "end": 8.72,
+     "text": "to"
+    },
+    {
+     "start": 8.8,
+     "end": 9.467,
+     "text": "see:"
+    },
+    {
+     "start": 9.493,
+     "end": 9.64,
+     "text": "this"
+    },
+    {
+     "start": 9.68,
+     "end": 10.267,
+     "text": "one,"
+    },
+    {
+     "start": 10.293,
+     "end": 10.36,
+     "text": "or"
+    },
+    {
+     "start": 10.4,
+     "end": 10.56,
+     "text": "the"
+    },
+    {
+     "start": 10.6,
+     "end": 10.693,
+     "text": "two"
+    },
+    {
+     "start": 10.72,
+     "end": 11.04,
+     "text": "hour"
+    },
+    {
+     "start": 11.08,
+     "end": 11.28,
+     "text": "forty"
+    },
+    {
+     "start": 11.36,
+     "end": 12.12,
+     "text": "cut."
+    },
+    {
+     "start": 12.16,
+     "end": 12.4,
+     "text": "Like"
+    },
+    {
+     "start": 12.48,
+     "end": 12.84,
+     "text": "it,"
+    },
+    {
+     "start": 12.88,
+     "end": 13.16,
+     "text": "share"
+    },
+    {
+     "start": 13.2,
+     "end": 13.413,
+     "text": "it,"
+    },
+    {
+     "start": 13.44,
+     "end": 14.34,
+     "text": "subscribe,"
+    },
+    {
+     "start": 14.36,
+     "end": 14.44,
+     "text": "and"
+    },
+    {
+     "start": 14.48,
+     "end": 14.68,
+     "text": "I'll"
+    },
+    {
+     "start": 14.72,
+     "end": 14.8,
+     "text": "see"
+    },
+    {
+     "start": 14.82,
+     "end": 14.88,
+     "text": "you"
+    },
+    {
+     "start": 14.96,
+     "end": 15.44,
+     "text": "there."
+    }
+   ]
+  },
+  {
+   "start": 461.5200000000012,
+   "duration": 22
+  }
+ ],
+ "total": 483.5200000000012
+}

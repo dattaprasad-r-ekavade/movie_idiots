@@ -1,6 +1,7 @@
-// Road to Doomsday episode. Every film shot plays on a cinema screen inside an animated auditorium
-// (curtains, seats, projector beam, changing camera framing), never full-frame. Credited stills fill the
-// frame with a slow push; the TV-head mascot steps in front of the seats to talk some lines.
+// Road to Doomsday episode. With `screen: 'theatre'` (default, episodes up to Eternals) every film shot plays on a
+// cinema screen inside an animated auditorium (curtains, seats, projector beam, changing camera framing). With
+// `screen: 'full'` film clips and b-roll fill the frame; the theatre stays for the cold open, "My take" and the host.
+// Credited stills fill the frame with a slow push; the TV-head mascot steps in front of the seats to talk some lines.
 // Nothing on screen dates the video: no countdowns, release dates or episode numbers.
 // Frame-driven only (no CSS animation).
 import React from 'react';
@@ -124,6 +125,20 @@ function ScreenVideo({src, muted}: {src: string; muted?: boolean}) {
   return <OffthreadVideo src={src} muted={muted} style={{width: SCREEN.w, height: SCREEN.h, objectFit: 'cover'}} />;
 }
 
+/** A film shot across the whole frame with a slow push (alternating zoom in / out so cuts do not feel repeated). */
+function FullVideo({src, muted, index = 0}: {src: string; muted?: boolean; index?: number}) {
+  const frame = useCurrentFrame();
+  const {durationInFrames} = useVideoConfig();
+  const p = interpolate(frame, [0, durationInFrames], [0, 1], clamp);
+  const s = index % 2 ? 1.06 - p * 0.04 : 1.02 + p * 0.04;
+  return (
+    <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
+      <OffthreadVideo src={src} muted={muted} style={{width: 1920, height: 1080, objectFit: 'cover', transform: `scale(${s})`}} />
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, transparent 65%, #00000066 100%)'}} />
+    </AbsoluteFill>
+  );
+}
+
 function Still({slug, file, caption}: {slug: string; file: string; caption?: string}) {
   const frame = useCurrentFrame();
   const {durationInFrames} = useVideoConfig();
@@ -226,7 +241,7 @@ function CardView({card, e, duration, words}: {card: Card; e: Episode; duration:
         <AbsoluteFill style={center}>
           <Backdrop />
           <Title size={40} color={C.gold}>A Movie Idiots revisit</Title>
-          <Title size={190} color={C.ink} delay={6}>{e.film}</Title>
+          <Title size={e.film.length > 40 ? 120 : 190} color={C.ink} delay={6}>{e.film}</Title>
           <Title size={60} color={C.steel} delay={12}>{e.year}</Title>
           <div style={{marginTop: 20, opacity: 0.85}}><Pop src={asset('logo')} width={520} delay={18} /></div>
         </AbsoluteFill>
@@ -354,7 +369,7 @@ function CardView({card, e, duration, words}: {card: Card; e: Episode; duration:
         <AbsoluteFill style={center}>
           <Backdrop />
           <Title size={50} color={C.gold}>Next on the road</Title>
-          <Title size={120} color={C.ink} delay={8}>{e.next}</Title>
+          <Title size={e.next.length > 20 ? 100 : 120} color={C.ink} delay={8}>{e.next}</Title>
           <div style={{marginTop: 30, opacity: interpolate(frame, [duration - 20, duration], [1, 0], clamp)}}><Pop src={asset('logo')} width={600} delay={20} /></div>
         </AbsoluteFill>
       );
@@ -367,8 +382,9 @@ function Fade({children}: {children: React.ReactNode}) {
   return <AbsoluteFill style={{opacity: useIn(0, 6)}}>{children}</AbsoluteFill>;
 }
 
-function ShotView({e, shot, index, duration, words}: {e: Episode; shot: Shot; index: number; duration: number; words?: Words}) {
+function ShotView({e, shot, index, duration, words, full}: {e: Episode; shot: Shot; index: number; duration: number; words?: Words; full?: boolean}) {
   if ('footage' in shot || 'evidence' in shot) return null; // drawn by Narrated, which knows the footage that is running
+  if ('broll' in shot && full) return <FullVideo src={clipSrc(e.slug, shot.broll)} muted index={index} />;
   if ('broll' in shot) return <Theatre framing={FRAMINGS[index % 3]}><ScreenVideo src={clipSrc(e.slug, shot.broll)} muted /></Theatre>;
   if ('image' in shot) return <Still slug={e.slug} file={shot.image} caption={shot.caption} />;
   if ('mascot' in shot) {
@@ -381,7 +397,7 @@ function ShotView({e, shot, index, duration, words}: {e: Episode; shot: Shot; in
   return <CardView card={shot} e={e} duration={duration} words={words} />;
 }
 
-function Narrated({e, shots, frames, beatIndex, words}: {e: Episode; shots: Shot[]; frames: number; beatIndex: number; words?: Words}) {
+function Narrated({e, shots, frames, beatIndex, words, full}: {e: Episode; shots: Shot[]; frames: number; beatIndex: number; words?: Words; full?: boolean}) {
   const starts = shotStarts(shots, frames, words);
   // Evidence look: the clip behind each shot, and how long it has already been running, so a card never restarts the footage.
   const media = e.assets ?? e.slug;
@@ -411,7 +427,8 @@ function Narrated({e, shots, frames, beatIndex, words}: {e: Episode; shots: Shot
         }
         return (
           <Sequence key={i} from={from} durationInFrames={Math.max(1, length)}>
-            <Fade><ShotView e={e} shot={shot} index={beatIndex + i} duration={length} words={local} /></Fade>
+            {/* Full-frame film cuts hard: a fade from black flickers at every cut. Cards, stills and the theatre keep it. */}
+            {full && 'broll' in shot ? <ShotView e={e} shot={shot} index={beatIndex + i} duration={length} words={local} full /> : <Fade><ShotView e={e} shot={shot} index={beatIndex + i} duration={length} words={local} full={full} /></Fade>}
           </Sequence>
         );
       })}
@@ -419,17 +436,23 @@ function Narrated({e, shots, frames, beatIndex, words}: {e: Episode; shots: Shot
   );
 }
 
-/** Film clip with its own audio, on the theatre screen, dialogue subtitle under it. */
-function FilmClip({e, id, frames, index}: {e: Episode; id: string; frames: number; index: number}) {
+/** Film clip with its own audio, on the theatre screen (or full frame), dialogue subtitle under it. */
+function FilmClip({e, id, frames, index, full}: {e: Episode; id: string; frames: number; index: number; full?: boolean}) {
   const pad = f(0.25);
   const c = e.clips[id];
   return (
     <AbsoluteFill style={{background: C.bg}}>
-      <Theatre framing={index % 2 ? 'close' : 'wide'}>
+      {full ? (
         <Sequence from={pad} durationInFrames={frames - pad * 2}>
-          <ScreenVideo src={clipSrc(e.slug, id)} />
+          <FullVideo src={clipSrc(e.slug, id)} index={index} />
         </Sequence>
-      </Theatre>
+      ) : (
+        <Theatre framing={index % 2 ? 'close' : 'wide'}>
+          <Sequence from={pad} durationInFrames={frames - pad * 2}>
+            <ScreenVideo src={clipSrc(e.slug, id)} />
+          </Sequence>
+        </Theatre>
+      )}
       {c.line && (
         <div style={{position: 'absolute', bottom: 70, width: '100%', display: 'flex', justifyContent: 'center'}}>
           <div style={{maxWidth: 1500, padding: '12px 34px', borderRadius: 16, background: '#000000bb', fontFamily: F.body, fontWeight: 500, fontStyle: 'italic', fontSize: 46, color: '#fff', textAlign: 'center'}}>“{c.line}”</div>
@@ -490,8 +513,21 @@ function Music({e, timing}: {e: Episode; timing: Timing}) {
   );
 }
 
+/** Which beats show film full-frame: all of them in a `screen: 'full'` episode, except the cold open (before the
+ * title card) and the "My take" chapter, which keep the theatre. */
+function fullBeats(e: Episode): boolean[] {
+  if (e.screen !== 'full') return e.beats.map(() => false);
+  const title = e.beats.findIndex((b) => 'shots' in b && b.shots.some((s) => 'card' in s && s.card === 'title'));
+  let chapter = '';
+  return e.beats.map((b, i) => {
+    if (b.chapter) chapter = b.chapter;
+    return i > title && !/my take/i.test(chapter);
+  });
+}
+
 export function EpisodeVideo({slug, timing}: EpisodeProps) {
   const e = EPISODES.find((x) => x.slug === slug)!;
+  const full = fullBeats(e);
   return (
     <AbsoluteFill style={{background: C.bg}}>
       {e.beats.map((beat, i) => {
@@ -501,7 +537,7 @@ export function EpisodeVideo({slug, timing}: EpisodeProps) {
         const words = 'say' in beat ? b.words : undefined;
         return (
           <Sequence key={i} from={from} durationInFrames={frames}>
-            {'clip' in beat ? <FilmClip e={e} id={beat.clip} frames={frames} index={i} /> : <Narrated e={e} shots={beat.shots} frames={frames} beatIndex={i} words={words} />}
+            {'clip' in beat ? <FilmClip e={e} id={beat.clip} frames={frames} index={i} full={full[i]} /> : <Narrated e={e} shots={beat.shots} frames={frames} beatIndex={i} words={words} full={full[i]} />}
             {'say' in beat && b.voice && <Audio src={staticFile(b.voice)} />}
             {words && <Captions words={words} fix={e.captionText} />}
             {e.legacyBug && <Bug chapter={beat.chapter} />}

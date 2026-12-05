@@ -1,0 +1,6019 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 6.5
+  },
+  {
+   "start": 6.5,
+   "duration": 9.86,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/ee862ac9cd28.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Two"
+    },
+    {
+     "start": 0.32,
+     "end": 0.72,
+     "text": "goats"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "that"
+    },
+    {
+     "start": 1.04,
+     "end": 1.68,
+     "text": "scream."
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "And"
+    },
+    {
+     "start": 2.28,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "man"
+    },
+    {
+     "start": 2.64,
+     "end": 2.88,
+     "text": "playing"
+    },
+    {
+     "start": 2.96,
+     "end": 3.28,
+     "text": "Thor"
+    },
+    {
+     "start": 3.36,
+     "end": 3.68,
+     "text": "later"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "said"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "the"
+    },
+    {
+     "start": 4.16,
+     "end": 4.4,
+     "text": "jokes"
+    },
+    {
+     "start": 4.48,
+     "end": 4.72,
+     "text": "went"
+    },
+    {
+     "start": 4.84,
+     "end": 4.96,
+     "text": "too"
+    },
+    {
+     "start": 5.12,
+     "end": 5.68,
+     "text": "far."
+    },
+    {
+     "start": 5.92,
+     "end": 6.16,
+     "text": "Chris"
+    },
+    {
+     "start": 6.2,
+     "end": 6.72,
+     "text": "Hemsworth's"
+    },
+    {
+     "start": 6.8,
+     "end": 7.44,
+     "text": "words:"
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "I"
+    },
+    {
+     "start": 7.84,
+     "end": 8.08,
+     "text": "became"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "a"
+    },
+    {
+     "start": 8.36,
+     "end": 8.72,
+     "text": "parody"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "of"
+    },
+    {
+     "start": 9,
+     "end": 9.68,
+     "text": "myself."
+    }
+   ]
+  },
+  {
+   "start": 16.36,
+   "duration": 6.399999999999999
+  },
+  {
+   "start": 22.759999999999998,
+   "duration": 12.56,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/648359f12970.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Two"
+    },
+    {
+     "start": 0.24,
+     "end": 0.8,
+     "text": "sequels"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "to"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "two"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "of"
+    },
+    {
+     "start": 1.64,
+     "end": 2,
+     "text": "Marvel's"
+    },
+    {
+     "start": 2.08,
+     "end": 2.48,
+     "text": "biggest"
+    },
+    {
+     "start": 2.92,
+     "end": 3.4,
+     "text": "hits."
+    },
+    {
+     "start": 3.44,
+     "end": 3.76,
+     "text": "Both"
+    },
+    {
+     "start": 3.84,
+     "end": 4.24,
+     "text": "opened"
+    },
+    {
+     "start": 4.68,
+     "end": 5.16,
+     "text": "huge."
+    },
+    {
+     "start": 5.2,
+     "end": 5.52,
+     "text": "So"
+    },
+    {
+     "start": 5.6,
+     "end": 5.76,
+     "text": "was"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "Marvel"
+    },
+    {
+     "start": 6.16,
+     "end": 6.4,
+     "text": "running"
+    },
+    {
+     "start": 6.44,
+     "end": 6.48,
+     "text": "out"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "of"
+    },
+    {
+     "start": 6.8,
+     "end": 7.8,
+     "text": "steam?"
+    },
+    {
+     "start": 7.84,
+     "end": 8.08,
+     "text": "This"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "is"
+    },
+    {
+     "start": 8.6,
+     "end": 8.84,
+     "text": "Thor:"
+    },
+    {
+     "start": 8.88,
+     "end": 9.04,
+     "text": "Love"
+    },
+    {
+     "start": 9.12,
+     "end": 9.2,
+     "text": "and"
+    },
+    {
+     "start": 9.52,
+     "end": 9.893,
+     "text": "Thunder,"
+    },
+    {
+     "start": 9.947,
+     "end": 10,
+     "text": "and"
+    },
+    {
+     "start": 10.08,
+     "end": 10.32,
+     "text": "Black"
+    },
+    {
+     "start": 10.44,
+     "end": 10.827,
+     "text": "Panther:"
+    },
+    {
+     "start": 10.853,
+     "end": 11.28,
+     "text": "Wakanda"
+    },
+    {
+     "start": 11.36,
+     "end": 12.16,
+     "text": "Forever."
+    }
+   ]
+  },
+  {
+   "start": 35.32,
+   "duration": 23.78,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/e5e556bb8f2f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "Ragnarok"
+    },
+    {
+     "start": 0.72,
+     "end": 1.2,
+     "text": "worked"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "because"
+    },
+    {
+     "start": 1.6,
+     "end": 1.92,
+     "text": "Taika"
+    },
+    {
+     "start": 2.08,
+     "end": 2.56,
+     "text": "Waititi"
+    },
+    {
+     "start": 2.68,
+     "end": 2.8,
+     "text": "let"
+    },
+    {
+     "start": 2.84,
+     "end": 3.36,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 3.44,
+     "end": 3.68,
+     "text": "make"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "fun"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "of"
+    },
+    {
+     "start": 4.16,
+     "end": 5,
+     "text": "Thor."
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "For"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "the"
+    },
+    {
+     "start": 5.4,
+     "end": 6,
+     "text": "sequel,"
+    },
+    {
+     "start": 6.08,
+     "end": 6.4,
+     "text": "Waititi"
+    },
+    {
+     "start": 6.48,
+     "end": 6.64,
+     "text": "said"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "he"
+    },
+    {
+     "start": 6.88,
+     "end": 7.12,
+     "text": "wanted"
+    },
+    {
+     "start": 7.16,
+     "end": 7.2,
+     "text": "to"
+    },
+    {
+     "start": 7.28,
+     "end": 7.44,
+     "text": "make"
+    },
+    {
+     "start": 7.52,
+     "end": 7.84,
+     "text": "Thor"
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "more"
+    },
+    {
+     "start": 8.6,
+     "end": 9.08,
+     "text": "Chris."
+    },
+    {
+     "start": 9.12,
+     "end": 9.6,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 9.72,
+     "end": 9.84,
+     "text": "said"
+    },
+    {
+     "start": 9.88,
+     "end": 9.92,
+     "text": "there"
+    },
+    {
+     "start": 10,
+     "end": 10.08,
+     "text": "was"
+    },
+    {
+     "start": 10.24,
+     "end": 10.293,
+     "text": "a"
+    },
+    {
+     "start": 10.347,
+     "end": 10.4,
+     "text": "lot"
+    },
+    {
+     "start": 10.48,
+     "end": 10.56,
+     "text": "of"
+    },
+    {
+     "start": 10.64,
+     "end": 11.88,
+     "text": "improvisation."
+    },
+    {
+     "start": 11.92,
+     "end": 12.16,
+     "text": "Tessa"
+    },
+    {
+     "start": 12.24,
+     "end": 12.64,
+     "text": "Thompson"
+    },
+    {
+     "start": 12.8,
+     "end": 12.96,
+     "text": "said"
+    },
+    {
+     "start": 13.04,
+     "end": 13.2,
+     "text": "many"
+    },
+    {
+     "start": 13.24,
+     "end": 13.28,
+     "text": "of"
+    },
+    {
+     "start": 13.36,
+     "end": 13.44,
+     "text": "her"
+    },
+    {
+     "start": 13.52,
+     "end": 13.76,
+     "text": "scenes"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "with"
+    },
+    {
+     "start": 13.96,
+     "end": 14.32,
+     "text": "Natalie"
+    },
+    {
+     "start": 14.44,
+     "end": 14.8,
+     "text": "Portman"
+    },
+    {
+     "start": 14.88,
+     "end": 15.04,
+     "text": "didn't"
+    },
+    {
+     "start": 15.12,
+     "end": 15.44,
+     "text": "actually"
+    },
+    {
+     "start": 15.64,
+     "end": 15.84,
+     "text": "exist"
+    },
+    {
+     "start": 15.92,
+     "end": 16,
+     "text": "on"
+    },
+    {
+     "start": 16.04,
+     "end": 16.08,
+     "text": "the"
+    },
+    {
+     "start": 16.16,
+     "end": 16.92,
+     "text": "page."
+    },
+    {
+     "start": 16.96,
+     "end": 17.04,
+     "text": "And"
+    },
+    {
+     "start": 17.12,
+     "end": 17.6,
+     "text": "Waititi"
+    },
+    {
+     "start": 17.68,
+     "end": 17.92,
+     "text": "said"
+    },
+    {
+     "start": 18,
+     "end": 18.08,
+     "text": "the"
+    },
+    {
+     "start": 18.2,
+     "end": 18.32,
+     "text": "mix"
+    },
+    {
+     "start": 18.4,
+     "end": 18.48,
+     "text": "of"
+    },
+    {
+     "start": 18.56,
+     "end": 18.88,
+     "text": "comedy"
+    },
+    {
+     "start": 18.96,
+     "end": 19.04,
+     "text": "and"
+    },
+    {
+     "start": 19.08,
+     "end": 19.52,
+     "text": "drama"
+    },
+    {
+     "start": 19.6,
+     "end": 19.84,
+     "text": "kept"
+    },
+    {
+     "start": 20.04,
+     "end": 20.24,
+     "text": "changing"
+    },
+    {
+     "start": 20.28,
+     "end": 20.32,
+     "text": "in"
+    },
+    {
+     "start": 20.4,
+     "end": 20.48,
+     "text": "the"
+    },
+    {
+     "start": 20.76,
+     "end": 21.12,
+     "text": "edit,"
+    },
+    {
+     "start": 21.2,
+     "end": 21.28,
+     "text": "based"
+    },
+    {
+     "start": 21.32,
+     "end": 21.36,
+     "text": "on"
+    },
+    {
+     "start": 21.44,
+     "end": 21.6,
+     "text": "what"
+    },
+    {
+     "start": 21.72,
+     "end": 21.84,
+     "text": "test"
+    },
+    {
+     "start": 21.92,
+     "end": 22.4,
+     "text": "audiences"
+    },
+    {
+     "start": 22.6,
+     "end": 22.96,
+     "text": "responded"
+    },
+    {
+     "start": 23.28,
+     "end": 23.6,
+     "text": "to."
+    }
+   ]
+  },
+  {
+   "start": 59.1,
+   "duration": 20.58,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/9c31cdb01c6d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.56,
+     "text": "goats"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "came"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "from"
+    },
+    {
+     "start": 1.08,
+     "end": 1.12,
+     "text": "the"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "visual"
+    },
+    {
+     "start": 1.52,
+     "end": 1.84,
+     "text": "effects"
+    },
+    {
+     "start": 1.92,
+     "end": 2.72,
+     "text": "team."
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "They"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "found"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "a"
+    },
+    {
+     "start": 3.24,
+     "end": 3.6,
+     "text": "viral"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "video"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "of"
+    },
+    {
+     "start": 4.24,
+     "end": 4.72,
+     "text": "screaming"
+    },
+    {
+     "start": 4.8,
+     "end": 5.56,
+     "text": "goats,"
+    },
+    {
+     "start": 5.6,
+     "end": 6.08,
+     "text": "Waititi"
+    },
+    {
+     "start": 6.16,
+     "end": 6.32,
+     "text": "saw"
+    },
+    {
+     "start": 6.4,
+     "end": 6.84,
+     "text": "it,"
+    },
+    {
+     "start": 6.88,
+     "end": 7.2,
+     "text": "and"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "in"
+    },
+    {
+     "start": 7.4,
+     "end": 7.44,
+     "text": "the"
+    },
+    {
+     "start": 7.56,
+     "end": 7.68,
+     "text": "words"
+    },
+    {
+     "start": 7.72,
+     "end": 7.76,
+     "text": "of"
+    },
+    {
+     "start": 7.84,
+     "end": 7.88,
+     "text": "the"
+    },
+    {
+     "start": 7.92,
+     "end": 8.24,
+     "text": "effects"
+    },
+    {
+     "start": 8.32,
+     "end": 9.24,
+     "text": "supervisor,"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "the"
+    },
+    {
+     "start": 9.4,
+     "end": 9.6,
+     "text": "goats"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "are"
+    },
+    {
+     "start": 9.84,
+     "end": 10.4,
+     "text": "screaming"
+    },
+    {
+     "start": 10.48,
+     "end": 10.64,
+     "text": "all"
+    },
+    {
+     "start": 10.68,
+     "end": 10.72,
+     "text": "the"
+    },
+    {
+     "start": 10.8,
+     "end": 10.96,
+     "text": "way"
+    },
+    {
+     "start": 11.04,
+     "end": 11.2,
+     "text": "through"
+    },
+    {
+     "start": 11.24,
+     "end": 11.28,
+     "text": "the"
+    },
+    {
+     "start": 11.36,
+     "end": 12.293,
+     "text": "movie."
+    },
+    {
+     "start": 12.347,
+     "end": 12.4,
+     "text": "The"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "sound"
+    },
+    {
+     "start": 12.64,
+     "end": 13.04,
+     "text": "designer"
+    },
+    {
+     "start": 13.12,
+     "end": 13.36,
+     "text": "says"
+    },
+    {
+     "start": 13.44,
+     "end": 13.6,
+     "text": "the"
+    },
+    {
+     "start": 13.72,
+     "end": 13.84,
+     "text": "main"
+    },
+    {
+     "start": 14,
+     "end": 14.32,
+     "text": "scream"
+    },
+    {
+     "start": 14.4,
+     "end": 14.56,
+     "text": "came"
+    },
+    {
+     "start": 14.64,
+     "end": 14.72,
+     "text": "from"
+    },
+    {
+     "start": 14.8,
+     "end": 14.88,
+     "text": "a"
+    },
+    {
+     "start": 14.96,
+     "end": 15.52,
+     "text": "Skywalker"
+    },
+    {
+     "start": 15.6,
+     "end": 15.76,
+     "text": "Sound"
+    },
+    {
+     "start": 15.84,
+     "end": 16.32,
+     "text": "employee"
+    },
+    {
+     "start": 16.4,
+     "end": 16.64,
+     "text": "called"
+    },
+    {
+     "start": 17.12,
+     "end": 17.64,
+     "text": "Richard."
+    },
+    {
+     "start": 17.68,
+     "end": 17.84,
+     "text": "Then"
+    },
+    {
+     "start": 17.92,
+     "end": 18.08,
+     "text": "there's"
+    },
+    {
+     "start": 18.16,
+     "end": 18.24,
+     "text": "the"
+    },
+    {
+     "start": 18.32,
+     "end": 18.64,
+     "text": "axe"
+    },
+    {
+     "start": 18.72,
+     "end": 18.8,
+     "text": "that"
+    },
+    {
+     "start": 18.92,
+     "end": 19.04,
+     "text": "gets"
+    },
+    {
+     "start": 19.12,
+     "end": 19.36,
+     "text": "jealous"
+    },
+    {
+     "start": 19.44,
+     "end": 19.52,
+     "text": "of"
+    },
+    {
+     "start": 19.56,
+     "end": 19.6,
+     "text": "the"
+    },
+    {
+     "start": 19.68,
+     "end": 20.4,
+     "text": "hammer."
+    }
+   ]
+  },
+  {
+   "start": 79.68,
+   "duration": 4.199999999999818
+  },
+  {
+   "start": 83.87999999999982,
+   "duration": 20.5,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/4048a3ddf003.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.12,
+     "text": "And"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.32,
+     "end": 0.72,
+     "text": "jokes"
+    },
+    {
+     "start": 0.76,
+     "end": 1.04,
+     "text": "kept"
+    },
+    {
+     "start": 1.12,
+     "end": 2.36,
+     "text": "multiplying."
+    },
+    {
+     "start": 2.4,
+     "end": 2.84,
+     "text": "Waititi"
+    },
+    {
+     "start": 2.88,
+     "end": 3.52,
+     "text": "says"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "the"
+    },
+    {
+     "start": 3.72,
+     "end": 4.16,
+     "text": "rumoured"
+    },
+    {
+     "start": 4.24,
+     "end": 4.44,
+     "text": "four"
+    },
+    {
+     "start": 4.48,
+     "end": 4.76,
+     "text": "hour"
+    },
+    {
+     "start": 4.8,
+     "end": 5.12,
+     "text": "cut"
+    },
+    {
+     "start": 5.173,
+     "end": 5.34,
+     "text": "was"
+    },
+    {
+     "start": 5.36,
+     "end": 5.8,
+     "text": "mostly"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "a"
+    },
+    {
+     "start": 6,
+     "end": 6.293,
+     "text": "loose"
+    },
+    {
+     "start": 6.32,
+     "end": 7.16,
+     "text": "assembly,"
+    },
+    {
+     "start": 7.2,
+     "end": 7.4,
+     "text": "with"
+    },
+    {
+     "start": 7.44,
+     "end": 7.6,
+     "text": "ten"
+    },
+    {
+     "start": 7.64,
+     "end": 7.76,
+     "text": "or"
+    },
+    {
+     "start": 7.8,
+     "end": 8.16,
+     "text": "fifteen"
+    },
+    {
+     "start": 8.187,
+     "end": 8.48,
+     "text": "minutes"
+    },
+    {
+     "start": 8.56,
+     "end": 8.76,
+     "text": "of"
+    },
+    {
+     "start": 8.8,
+     "end": 9.08,
+     "text": "just"
+    },
+    {
+     "start": 9.12,
+     "end": 9.44,
+     "text": "telling"
+    },
+    {
+     "start": 9.52,
+     "end": 10.68,
+     "text": "jokes."
+    },
+    {
+     "start": 10.72,
+     "end": 11.04,
+     "text": "Russell"
+    },
+    {
+     "start": 11.093,
+     "end": 11.44,
+     "text": "Crowe"
+    },
+    {
+     "start": 11.48,
+     "end": 11.8,
+     "text": "filmed"
+    },
+    {
+     "start": 11.84,
+     "end": 12.2,
+     "text": "every"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "Zeus"
+    },
+    {
+     "start": 12.48,
+     "end": 12.84,
+     "text": "scene"
+    },
+    {
+     "start": 12.88,
+     "end": 13.8,
+     "text": "twice,"
+    },
+    {
+     "start": 13.84,
+     "end": 14.12,
+     "text": "once"
+    },
+    {
+     "start": 14.16,
+     "end": 14.24,
+     "text": "with"
+    },
+    {
+     "start": 14.28,
+     "end": 14.32,
+     "text": "a"
+    },
+    {
+     "start": 14.4,
+     "end": 14.64,
+     "text": "Greek"
+    },
+    {
+     "start": 14.72,
+     "end": 15.2,
+     "text": "accent"
+    },
+    {
+     "start": 15.28,
+     "end": 15.4,
+     "text": "and"
+    },
+    {
+     "start": 15.44,
+     "end": 15.64,
+     "text": "once"
+    },
+    {
+     "start": 15.68,
+     "end": 15.787,
+     "text": "in"
+    },
+    {
+     "start": 15.813,
+     "end": 16.76,
+     "text": "English."
+    },
+    {
+     "start": 16.8,
+     "end": 17.04,
+     "text": "Crowe"
+    },
+    {
+     "start": 17.08,
+     "end": 17.413,
+     "text": "says"
+    },
+    {
+     "start": 17.44,
+     "end": 17.52,
+     "text": "the"
+    },
+    {
+     "start": 17.56,
+     "end": 17.84,
+     "text": "Greek"
+    },
+    {
+     "start": 17.92,
+     "end": 18.08,
+     "text": "one"
+    },
+    {
+     "start": 18.12,
+     "end": 18.24,
+     "text": "won"
+    },
+    {
+     "start": 18.32,
+     "end": 18.52,
+     "text": "the"
+    },
+    {
+     "start": 18.56,
+     "end": 18.74,
+     "text": "test"
+    },
+    {
+     "start": 18.76,
+     "end": 19.2,
+     "text": "screenings"
+    },
+    {
+     "start": 19.28,
+     "end": 20.32,
+     "text": "easily."
+    }
+   ]
+  },
+  {
+   "start": 104.37999999999982,
+   "duration": 15.360000000000001,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/73413d476edf.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "For"
+    },
+    {
+     "start": 0.24,
+     "end": 0.64,
+     "text": "me,"
+    },
+    {
+     "start": 0.72,
+     "end": 1.04,
+     "text": "Taika"
+    },
+    {
+     "start": 1.12,
+     "end": 1.36,
+     "text": "went"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "too"
+    },
+    {
+     "start": 1.76,
+     "end": 2.16,
+     "text": "Taika"
+    },
+    {
+     "start": 2.24,
+     "end": 2.84,
+     "text": "here."
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "It"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "turned"
+    },
+    {
+     "start": 3.28,
+     "end": 3.44,
+     "text": "into"
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "an"
+    },
+    {
+     "start": 3.76,
+     "end": 4.56,
+     "text": "unbearable"
+    },
+    {
+     "start": 4.64,
+     "end": 4.96,
+     "text": "cringe"
+    },
+    {
+     "start": 5.04,
+     "end": 5.813,
+     "text": "comedy."
+    },
+    {
+     "start": 5.867,
+     "end": 5.92,
+     "text": "And"
+    },
+    {
+     "start": 6,
+     "end": 6.04,
+     "text": "a"
+    },
+    {
+     "start": 6.08,
+     "end": 6.24,
+     "text": "lot"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "of"
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "fans"
+    },
+    {
+     "start": 6.8,
+     "end": 6.96,
+     "text": "felt"
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "the"
+    },
+    {
+     "start": 7.24,
+     "end": 7.36,
+     "text": "same"
+    },
+    {
+     "start": 7.44,
+     "end": 8.12,
+     "text": "way."
+    },
+    {
+     "start": 8.16,
+     "end": 8.64,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "said"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "it"
+    },
+    {
+     "start": 9.2,
+     "end": 9.36,
+     "text": "just"
+    },
+    {
+     "start": 9.44,
+     "end": 9.84,
+     "text": "became"
+    },
+    {
+     "start": 10,
+     "end": 10.16,
+     "text": "too"
+    },
+    {
+     "start": 10.2,
+     "end": 10.92,
+     "text": "silly."
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "In"
+    },
+    {
+     "start": 11.12,
+     "end": 11.36,
+     "text": "twenty"
+    },
+    {
+     "start": 11.52,
+     "end": 12.213,
+     "text": "twenty-six,"
+    },
+    {
+     "start": 12.267,
+     "end": 12.32,
+     "text": "he"
+    },
+    {
+     "start": 12.48,
+     "end": 12.64,
+     "text": "said"
+    },
+    {
+     "start": 12.76,
+     "end": 12.88,
+     "text": "they"
+    },
+    {
+     "start": 12.96,
+     "end": 13.12,
+     "text": "pushed"
+    },
+    {
+     "start": 13.2,
+     "end": 13.28,
+     "text": "the"
+    },
+    {
+     "start": 13.32,
+     "end": 13.6,
+     "text": "joke"
+    },
+    {
+     "start": 13.68,
+     "end": 13.72,
+     "text": "a"
+    },
+    {
+     "start": 13.76,
+     "end": 14.08,
+     "text": "little"
+    },
+    {
+     "start": 14.2,
+     "end": 14.32,
+     "text": "too"
+    },
+    {
+     "start": 14.4,
+     "end": 14.96,
+     "text": "far."
+    }
+   ]
+  },
+  {
+   "start": 119.73999999999982,
+   "duration": 10.26,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/54920956fa34.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.32,
+     "end": 1.2,
+     "text": "villain?"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "Really"
+    },
+    {
+     "start": 1.84,
+     "end": 2.72,
+     "text": "interesting."
+    },
+    {
+     "start": 2.76,
+     "end": 3.04,
+     "text": "Gorr's"
+    },
+    {
+     "start": 3.12,
+     "end": 3.52,
+     "text": "story"
+    },
+    {
+     "start": 3.6,
+     "end": 3.92,
+     "text": "opens"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "the"
+    },
+    {
+     "start": 4.48,
+     "end": 4.933,
+     "text": "film:"
+    },
+    {
+     "start": 4.987,
+     "end": 5.04,
+     "text": "a"
+    },
+    {
+     "start": 5.24,
+     "end": 5.44,
+     "text": "father"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "in"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "a"
+    },
+    {
+     "start": 5.88,
+     "end": 6.44,
+     "text": "desert,"
+    },
+    {
+     "start": 6.48,
+     "end": 6.8,
+     "text": "praying"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "for"
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "his"
+    },
+    {
+     "start": 7.2,
+     "end": 7.96,
+     "text": "daughter,"
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "to"
+    },
+    {
+     "start": 8.24,
+     "end": 8.28,
+     "text": "a"
+    },
+    {
+     "start": 8.32,
+     "end": 8.72,
+     "text": "god"
+    },
+    {
+     "start": 8.84,
+     "end": 8.96,
+     "text": "who"
+    },
+    {
+     "start": 9.12,
+     "end": 9.28,
+     "text": "laughs"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "at"
+    },
+    {
+     "start": 9.76,
+     "end": 10.08,
+     "text": "him."
+    }
+   ]
+  },
+  {
+   "start": 129.99999999999983,
+   "duration": 3.3999999999999773
+  },
+  {
+   "start": 133.3999999999998,
+   "duration": 29.3,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/36600ea32394.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Christian"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "Bale"
+    },
+    {
+     "start": 0.84,
+     "end": 1.12,
+     "text": "says"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "he"
+    },
+    {
+     "start": 1.307,
+     "end": 1.44,
+     "text": "and"
+    },
+    {
+     "start": 1.48,
+     "end": 1.92,
+     "text": "Waititi"
+    },
+    {
+     "start": 1.96,
+     "end": 2.32,
+     "text": "shot"
+    },
+    {
+     "start": 2.36,
+     "end": 2.72,
+     "text": "darker"
+    },
+    {
+     "start": 2.8,
+     "end": 3.32,
+     "text": "versions"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "that"
+    },
+    {
+     "start": 3.64,
+     "end": 4.08,
+     "text": "probably"
+    },
+    {
+     "start": 4.12,
+     "end": 4.44,
+     "text": "wouldn't"
+    },
+    {
+     "start": 4.48,
+     "end": 4.6,
+     "text": "end"
+    },
+    {
+     "start": 4.64,
+     "end": 4.76,
+     "text": "up"
+    },
+    {
+     "start": 4.8,
+     "end": 4.907,
+     "text": "in"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "the"
+    },
+    {
+     "start": 5.2,
+     "end": 5.973,
+     "text": "film."
+    },
+    {
+     "start": 6.027,
+     "end": 6.08,
+     "text": "A"
+    },
+    {
+     "start": 6.12,
+     "end": 6.72,
+     "text": "scream"
+    },
+    {
+     "start": 6.8,
+     "end": 7.307,
+     "text": "inspired"
+    },
+    {
+     "start": 7.333,
+     "end": 7.413,
+     "text": "by"
+    },
+    {
+     "start": 7.44,
+     "end": 7.64,
+     "text": "the"
+    },
+    {
+     "start": 7.68,
+     "end": 8.16,
+     "text": "musician"
+    },
+    {
+     "start": 8.24,
+     "end": 8.64,
+     "text": "Afex"
+    },
+    {
+     "start": 8.72,
+     "end": 9.28,
+     "text": "Twin"
+    },
+    {
+     "start": 9.36,
+     "end": 9.44,
+     "text": "was"
+    },
+    {
+     "start": 9.52,
+     "end": 10.32,
+     "text": "reportedly"
+    },
+    {
+     "start": 10.44,
+     "end": 10.56,
+     "text": "too"
+    },
+    {
+     "start": 10.72,
+     "end": 11.12,
+     "text": "extreme"
+    },
+    {
+     "start": 11.2,
+     "end": 11.28,
+     "text": "for"
+    },
+    {
+     "start": 11.36,
+     "end": 12.76,
+     "text": "PG-thirteen."
+    },
+    {
+     "start": 12.8,
+     "end": 12.88,
+     "text": "He"
+    },
+    {
+     "start": 12.96,
+     "end": 13.2,
+     "text": "also"
+    },
+    {
+     "start": 13.28,
+     "end": 13.6,
+     "text": "filmed"
+    },
+    {
+     "start": 13.76,
+     "end": 13.92,
+     "text": "scenes"
+    },
+    {
+     "start": 14.04,
+     "end": 14.16,
+     "text": "with"
+    },
+    {
+     "start": 14.28,
+     "end": 14.4,
+     "text": "Peter"
+    },
+    {
+     "start": 14.48,
+     "end": 14.96,
+     "text": "Dinklage"
+    },
+    {
+     "start": 15.04,
+     "end": 15.2,
+     "text": "and"
+    },
+    {
+     "start": 15.32,
+     "end": 15.44,
+     "text": "Jeff"
+    },
+    {
+     "start": 15.52,
+     "end": 16.48,
+     "text": "Goldblum."
+    },
+    {
+     "start": 16.68,
+     "end": 16.88,
+     "text": "Neither"
+    },
+    {
+     "start": 16.96,
+     "end": 17.12,
+     "text": "made"
+    },
+    {
+     "start": 17.16,
+     "end": 17.2,
+     "text": "the"
+    },
+    {
+     "start": 17.28,
+     "end": 17.6,
+     "text": "final"
+    },
+    {
+     "start": 18.08,
+     "end": 18.6,
+     "text": "film."
+    },
+    {
+     "start": 18.64,
+     "end": 18.88,
+     "text": "Lena"
+    },
+    {
+     "start": 18.96,
+     "end": 19.28,
+     "text": "Headey"
+    },
+    {
+     "start": 19.44,
+     "end": 19.6,
+     "text": "says"
+    },
+    {
+     "start": 19.68,
+     "end": 19.84,
+     "text": "she"
+    },
+    {
+     "start": 20,
+     "end": 20.16,
+     "text": "played"
+    },
+    {
+     "start": 20.24,
+     "end": 20.32,
+     "text": "one"
+    },
+    {
+     "start": 20.36,
+     "end": 20.4,
+     "text": "of"
+    },
+    {
+     "start": 20.56,
+     "end": 20.587,
+     "text": "a"
+    },
+    {
+     "start": 20.613,
+     "end": 20.88,
+     "text": "coven"
+    },
+    {
+     "start": 21,
+     "end": 21.12,
+     "text": "of"
+    },
+    {
+     "start": 21.24,
+     "end": 21.36,
+     "text": "three"
+    },
+    {
+     "start": 21.44,
+     "end": 22.28,
+     "text": "witches,"
+    },
+    {
+     "start": 22.32,
+     "end": 22.64,
+     "text": "also"
+    },
+    {
+     "start": 23.08,
+     "end": 23.56,
+     "text": "cut."
+    },
+    {
+     "start": 23.6,
+     "end": 24,
+     "text": "Natalie"
+    },
+    {
+     "start": 24.12,
+     "end": 24.4,
+     "text": "Portman"
+    },
+    {
+     "start": 24.48,
+     "end": 24.8,
+     "text": "said"
+    },
+    {
+     "start": 24.96,
+     "end": 25.12,
+     "text": "whole"
+    },
+    {
+     "start": 25.52,
+     "end": 25.96,
+     "text": "sequences,"
+    },
+    {
+     "start": 26,
+     "end": 26.773,
+     "text": "planets,"
+    },
+    {
+     "start": 26.987,
+     "end": 27.2,
+     "text": "characters"
+    },
+    {
+     "start": 27.28,
+     "end": 27.52,
+     "text": "and"
+    },
+    {
+     "start": 27.6,
+     "end": 28,
+     "text": "worlds"
+    },
+    {
+     "start": 28.08,
+     "end": 28.16,
+     "text": "were"
+    },
+    {
+     "start": 28.64,
+     "end": 29.12,
+     "text": "lost."
+    }
+   ]
+  },
+  {
+   "start": 162.69999999999982,
+   "duration": 6
+  },
+  {
+   "start": 168.69999999999982,
+   "duration": 18.66,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/79be0e3e470f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "In"
+    },
+    {
+     "start": 0.16,
+     "end": 0.32,
+     "text": "the"
+    },
+    {
+     "start": 0.4,
+     "end": 0.96,
+     "text": "comics,"
+    },
+    {
+     "start": 1.04,
+     "end": 1.36,
+     "text": "Jason"
+    },
+    {
+     "start": 1.44,
+     "end": 1.84,
+     "text": "Aaron"
+    },
+    {
+     "start": 1.92,
+     "end": 2.04,
+     "text": "and"
+    },
+    {
+     "start": 2.08,
+     "end": 2.44,
+     "text": "Esad"
+    },
+    {
+     "start": 2.48,
+     "end": 2.96,
+     "text": "Ribić"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "give"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "Gorr"
+    },
+    {
+     "start": 3.68,
+     "end": 4.08,
+     "text": "eleven"
+    },
+    {
+     "start": 4.16,
+     "end": 5,
+     "text": "issues."
+    },
+    {
+     "start": 5.04,
+     "end": 5.36,
+     "text": "Jane's"
+    },
+    {
+     "start": 5.44,
+     "end": 5.68,
+     "text": "Mighty"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "Thor"
+    },
+    {
+     "start": 6.08,
+     "end": 6.4,
+     "text": "run"
+    },
+    {
+     "start": 6.64,
+     "end": 6.688,
+     "text": "is"
+    },
+    {
+     "start": 6.704,
+     "end": 7.12,
+     "text": "dozens"
+    },
+    {
+     "start": 7.16,
+     "end": 8.04,
+     "text": "more."
+    },
+    {
+     "start": 8.08,
+     "end": 8.52,
+     "text": "Natalie"
+    },
+    {
+     "start": 8.56,
+     "end": 8.92,
+     "text": "Portman"
+    },
+    {
+     "start": 8.96,
+     "end": 9.216,
+     "text": "trained"
+    },
+    {
+     "start": 9.232,
+     "end": 9.32,
+     "text": "for"
+    },
+    {
+     "start": 9.36,
+     "end": 9.707,
+     "text": "about"
+    },
+    {
+     "start": 9.733,
+     "end": 9.92,
+     "text": "ten"
+    },
+    {
+     "start": 10,
+     "end": 10.32,
+     "text": "months"
+    },
+    {
+     "start": 10.36,
+     "end": 10.453,
+     "text": "to"
+    },
+    {
+     "start": 10.48,
+     "end": 10.6,
+     "text": "play"
+    },
+    {
+     "start": 10.64,
+     "end": 10.72,
+     "text": "the"
+    },
+    {
+     "start": 10.76,
+     "end": 11.04,
+     "text": "Mighty"
+    },
+    {
+     "start": 11.12,
+     "end": 11.88,
+     "text": "Thor."
+    },
+    {
+     "start": 11.92,
+     "end": 12.04,
+     "text": "And"
+    },
+    {
+     "start": 12.08,
+     "end": 12.32,
+     "text": "this"
+    },
+    {
+     "start": 12.36,
+     "end": 12.56,
+     "text": "film"
+    },
+    {
+     "start": 12.613,
+     "end": 12.92,
+     "text": "puts"
+    },
+    {
+     "start": 12.96,
+     "end": 13.16,
+     "text": "both"
+    },
+    {
+     "start": 13.2,
+     "end": 13.64,
+     "text": "stories"
+    },
+    {
+     "start": 13.68,
+     "end": 14.08,
+     "text": "into"
+    },
+    {
+     "start": 14.12,
+     "end": 14.24,
+     "text": "one"
+    },
+    {
+     "start": 14.32,
+     "end": 14.6,
+     "text": "hour"
+    },
+    {
+     "start": 14.64,
+     "end": 14.747,
+     "text": "and"
+    },
+    {
+     "start": 14.773,
+     "end": 15.36,
+     "text": "fifty-nine"
+    },
+    {
+     "start": 15.4,
+     "end": 16.133,
+     "text": "minutes,"
+    },
+    {
+     "start": 16.16,
+     "end": 16.48,
+     "text": "the"
+    },
+    {
+     "start": 16.52,
+     "end": 16.88,
+     "text": "shortest"
+    },
+    {
+     "start": 16.96,
+     "end": 17.2,
+     "text": "film"
+    },
+    {
+     "start": 17.28,
+     "end": 17.387,
+     "text": "of"
+    },
+    {
+     "start": 17.413,
+     "end": 17.68,
+     "text": "Phase"
+    },
+    {
+     "start": 17.72,
+     "end": 18.48,
+     "text": "Four."
+    }
+   ]
+  },
+  {
+   "start": 187.35999999999981,
+   "duration": 22.919999999999998,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/2170811f270f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "That's"
+    },
+    {
+     "start": 0.44,
+     "end": 0.56,
+     "text": "my"
+    },
+    {
+     "start": 0.76,
+     "end": 0.96,
+     "text": "problem"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "with"
+    },
+    {
+     "start": 1.44,
+     "end": 1.813,
+     "text": "it."
+    },
+    {
+     "start": 1.867,
+     "end": 1.92,
+     "text": "It"
+    },
+    {
+     "start": 2.04,
+     "end": 2.32,
+     "text": "mixes"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "the"
+    },
+    {
+     "start": 2.52,
+     "end": 2.88,
+     "text": "Mighty"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "Thor"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "and"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "the"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "God"
+    },
+    {
+     "start": 3.76,
+     "end": 4,
+     "text": "Butcher"
+    },
+    {
+     "start": 4.08,
+     "end": 4.48,
+     "text": "stories"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "in"
+    },
+    {
+     "start": 4.72,
+     "end": 4.773,
+     "text": "a"
+    },
+    {
+     "start": 4.827,
+     "end": 4.88,
+     "text": "way"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "that"
+    },
+    {
+     "start": 5.16,
+     "end": 5.44,
+     "text": "feels"
+    },
+    {
+     "start": 5.52,
+     "end": 6.68,
+     "text": "reductive."
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "With"
+    },
+    {
+     "start": 6.96,
+     "end": 7.067,
+     "text": "a"
+    },
+    {
+     "start": 7.173,
+     "end": 7.28,
+     "text": "different"
+    },
+    {
+     "start": 7.6,
+     "end": 7.96,
+     "text": "director,"
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "or"
+    },
+    {
+     "start": 8.16,
+     "end": 8.2,
+     "text": "a"
+    },
+    {
+     "start": 8.24,
+     "end": 8.56,
+     "text": "different"
+    },
+    {
+     "start": 8.64,
+     "end": 9.36,
+     "text": "story,"
+    },
+    {
+     "start": 9.44,
+     "end": 9.6,
+     "text": "Gorr"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "would"
+    },
+    {
+     "start": 9.8,
+     "end": 9.84,
+     "text": "have"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "had"
+    },
+    {
+     "start": 10.16,
+     "end": 10.2,
+     "text": "a"
+    },
+    {
+     "start": 10.24,
+     "end": 10.48,
+     "text": "better"
+    },
+    {
+     "start": 10.68,
+     "end": 10.88,
+     "text": "presence"
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "on"
+    },
+    {
+     "start": 11.12,
+     "end": 12.027,
+     "text": "screen."
+    },
+    {
+     "start": 12.053,
+     "end": 12.08,
+     "text": "To"
+    },
+    {
+     "start": 12.16,
+     "end": 12.24,
+     "text": "be"
+    },
+    {
+     "start": 12.32,
+     "end": 12.827,
+     "text": "fair,"
+    },
+    {
+     "start": 12.853,
+     "end": 13.12,
+     "text": "Bale"
+    },
+    {
+     "start": 13.24,
+     "end": 13.36,
+     "text": "says"
+    },
+    {
+     "start": 13.4,
+     "end": 13.44,
+     "text": "he"
+    },
+    {
+     "start": 13.52,
+     "end": 13.6,
+     "text": "was"
+    },
+    {
+     "start": 13.72,
+     "end": 14.24,
+     "text": "surprised"
+    },
+    {
+     "start": 14.32,
+     "end": 14.4,
+     "text": "by"
+    },
+    {
+     "start": 14.48,
+     "end": 14.72,
+     "text": "how"
+    },
+    {
+     "start": 14.88,
+     "end": 15.04,
+     "text": "moving"
+    },
+    {
+     "start": 15.12,
+     "end": 15.2,
+     "text": "the"
+    },
+    {
+     "start": 15.32,
+     "end": 15.44,
+     "text": "film"
+    },
+    {
+     "start": 15.52,
+     "end": 16.133,
+     "text": "is."
+    },
+    {
+     "start": 16.187,
+     "end": 16.24,
+     "text": "And"
+    },
+    {
+     "start": 16.36,
+     "end": 16.72,
+     "text": "Waititi"
+    },
+    {
+     "start": 16.92,
+     "end": 17.12,
+     "text": "says"
+    },
+    {
+     "start": 17.16,
+     "end": 17.36,
+     "text": "Gorr"
+    },
+    {
+     "start": 17.44,
+     "end": 17.84,
+     "text": "tested"
+    },
+    {
+     "start": 17.92,
+     "end": 18.16,
+     "text": "higher"
+    },
+    {
+     "start": 18.24,
+     "end": 18.48,
+     "text": "than"
+    },
+    {
+     "start": 18.56,
+     "end": 18.8,
+     "text": "any"
+    },
+    {
+     "start": 18.96,
+     "end": 19.12,
+     "text": "Marvel"
+    },
+    {
+     "start": 19.16,
+     "end": 19.44,
+     "text": "villain"
+    },
+    {
+     "start": 19.6,
+     "end": 19.76,
+     "text": "before"
+    },
+    {
+     "start": 20.16,
+     "end": 20.6,
+     "text": "him."
+    },
+    {
+     "start": 20.64,
+     "end": 20.96,
+     "text": "Marvel"
+    },
+    {
+     "start": 21.04,
+     "end": 21.28,
+     "text": "never"
+    },
+    {
+     "start": 21.48,
+     "end": 21.68,
+     "text": "published"
+    },
+    {
+     "start": 21.8,
+     "end": 21.92,
+     "text": "those"
+    },
+    {
+     "start": 22.220000000000002,
+     "end": 22.74,
+     "text": "numbers."
+    }
+   ]
+  },
+  {
+   "start": 210.2799999999998,
+   "duration": 15.52,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/526e9d0bae53.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.72,
+     "text": "So,"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "Love"
+    },
+    {
+     "start": 0.987,
+     "end": 1.08,
+     "text": "and"
+    },
+    {
+     "start": 1.12,
+     "end": 2,
+     "text": "Thunder."
+    },
+    {
+     "start": 2.04,
+     "end": 2.2,
+     "text": "Five"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "and"
+    },
+    {
+     "start": 2.347,
+     "end": 2.373,
+     "text": "a"
+    },
+    {
+     "start": 2.4,
+     "end": 2.72,
+     "text": "half"
+    },
+    {
+     "start": 2.8,
+     "end": 2.92,
+     "text": "out"
+    },
+    {
+     "start": 2.96,
+     "end": 3.067,
+     "text": "of"
+    },
+    {
+     "start": 3.12,
+     "end": 4,
+     "text": "ten."
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "It"
+    },
+    {
+     "start": 4.24,
+     "end": 4.52,
+     "text": "opened"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "to"
+    },
+    {
+     "start": 4.773,
+     "end": 4.92,
+     "text": "three"
+    },
+    {
+     "start": 4.96,
+     "end": 5.2,
+     "text": "hundred"
+    },
+    {
+     "start": 5.227,
+     "end": 5.36,
+     "text": "and"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "three"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "million"
+    },
+    {
+     "start": 6,
+     "end": 6.4,
+     "text": "dollars"
+    },
+    {
+     "start": 6.48,
+     "end": 7.28,
+     "text": "worldwide,"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "then"
+    },
+    {
+     "start": 7.6,
+     "end": 7.92,
+     "text": "dropped"
+    },
+    {
+     "start": 7.96,
+     "end": 8.64,
+     "text": "sixty-eight"
+    },
+    {
+     "start": 8.72,
+     "end": 9.16,
+     "text": "percent"
+    },
+    {
+     "start": 9.2,
+     "end": 9.307,
+     "text": "in"
+    },
+    {
+     "start": 9.333,
+     "end": 9.493,
+     "text": "its"
+    },
+    {
+     "start": 9.52,
+     "end": 9.8,
+     "text": "second"
+    },
+    {
+     "start": 9.84,
+     "end": 10.2,
+     "text": "weekend"
+    },
+    {
+     "start": 10.24,
+     "end": 10.293,
+     "text": "in"
+    },
+    {
+     "start": 10.32,
+     "end": 10.56,
+     "text": "the"
+    },
+    {
+     "start": 10.64,
+     "end": 11.36,
+     "text": "US."
+    },
+    {
+     "start": 11.387,
+     "end": 11.48,
+     "text": "And"
+    },
+    {
+     "start": 11.52,
+     "end": 11.76,
+     "text": "the"
+    },
+    {
+     "start": 11.84,
+     "end": 12.12,
+     "text": "Hercules"
+    },
+    {
+     "start": 12.16,
+     "end": 12.28,
+     "text": "it"
+    },
+    {
+     "start": 12.32,
+     "end": 12.48,
+     "text": "set"
+    },
+    {
+     "start": 12.56,
+     "end": 12.68,
+     "text": "up"
+    },
+    {
+     "start": 12.72,
+     "end": 12.92,
+     "text": "after"
+    },
+    {
+     "start": 12.96,
+     "end": 13.093,
+     "text": "the"
+    },
+    {
+     "start": 13.107,
+     "end": 13.707,
+     "text": "credits"
+    },
+    {
+     "start": 13.733,
+     "end": 14.027,
+     "text": "has"
+    },
+    {
+     "start": 14.053,
+     "end": 14.28,
+     "text": "never"
+    },
+    {
+     "start": 14.32,
+     "end": 14.48,
+     "text": "come"
+    },
+    {
+     "start": 14.52,
+     "end": 15.12,
+     "text": "back."
+    }
+   ]
+  },
+  {
+   "start": 225.7999999999998,
+   "duration": 19.06,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/e722fb83da8b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Wakanda"
+    },
+    {
+     "start": 0.56,
+     "end": 1.08,
+     "text": "Forever"
+    },
+    {
+     "start": 1.12,
+     "end": 1.26,
+     "text": "was"
+    },
+    {
+     "start": 1.28,
+     "end": 1.68,
+     "text": "supposed"
+    },
+    {
+     "start": 1.72,
+     "end": 1.813,
+     "text": "to"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "be"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "a"
+    },
+    {
+     "start": 2.12,
+     "end": 2.6,
+     "text": "different"
+    },
+    {
+     "start": 2.64,
+     "end": 3.28,
+     "text": "film."
+    },
+    {
+     "start": 3.36,
+     "end": 3.64,
+     "text": "Ryan"
+    },
+    {
+     "start": 3.68,
+     "end": 4.16,
+     "text": "Coogler"
+    },
+    {
+     "start": 4.24,
+     "end": 4.427,
+     "text": "and"
+    },
+    {
+     "start": 4.453,
+     "end": 4.56,
+     "text": "Joe"
+    },
+    {
+     "start": 4.64,
+     "end": 4.96,
+     "text": "Robert"
+    },
+    {
+     "start": 5.04,
+     "end": 5.36,
+     "text": "Cole"
+    },
+    {
+     "start": 5.44,
+     "end": 5.573,
+     "text": "had"
+    },
+    {
+     "start": 5.627,
+     "end": 5.68,
+     "text": "a"
+    },
+    {
+     "start": 5.72,
+     "end": 6.12,
+     "text": "draft"
+    },
+    {
+     "start": 6.16,
+     "end": 6.4,
+     "text": "with"
+    },
+    {
+     "start": 6.48,
+     "end": 6.84,
+     "text": "T'Challa"
+    },
+    {
+     "start": 6.88,
+     "end": 7,
+     "text": "at"
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "the"
+    },
+    {
+     "start": 7.16,
+     "end": 8.12,
+     "text": "centre."
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "He"
+    },
+    {
+     "start": 8.28,
+     "end": 8.48,
+     "text": "came"
+    },
+    {
+     "start": 8.52,
+     "end": 8.72,
+     "text": "back"
+    },
+    {
+     "start": 8.74,
+     "end": 8.88,
+     "text": "from"
+    },
+    {
+     "start": 8.96,
+     "end": 9.08,
+     "text": "the"
+    },
+    {
+     "start": 9.1,
+     "end": 9.36,
+     "text": "Blip"
+    },
+    {
+     "start": 9.44,
+     "end": 9.573,
+     "text": "to"
+    },
+    {
+     "start": 9.6,
+     "end": 9.84,
+     "text": "find"
+    },
+    {
+     "start": 9.92,
+     "end": 9.947,
+     "text": "a"
+    },
+    {
+     "start": 9.973,
+     "end": 10.2,
+     "text": "five"
+    },
+    {
+     "start": 10.24,
+     "end": 10.4,
+     "text": "year"
+    },
+    {
+     "start": 10.453,
+     "end": 10.6,
+     "text": "old"
+    },
+    {
+     "start": 10.64,
+     "end": 10.96,
+     "text": "son"
+    },
+    {
+     "start": 11,
+     "end": 11.12,
+     "text": "who"
+    },
+    {
+     "start": 11.147,
+     "end": 11.387,
+     "text": "didn't"
+    },
+    {
+     "start": 11.413,
+     "end": 11.52,
+     "text": "know"
+    },
+    {
+     "start": 11.6,
+     "end": 12.347,
+     "text": "him."
+    },
+    {
+     "start": 12.373,
+     "end": 12.773,
+     "text": "Then,"
+    },
+    {
+     "start": 12.827,
+     "end": 12.92,
+     "text": "in"
+    },
+    {
+     "start": 12.96,
+     "end": 13.28,
+     "text": "August"
+    },
+    {
+     "start": 13.307,
+     "end": 13.547,
+     "text": "twenty"
+    },
+    {
+     "start": 13.6,
+     "end": 14.28,
+     "text": "twenty,"
+    },
+    {
+     "start": 14.32,
+     "end": 14.64,
+     "text": "Chadwick"
+    },
+    {
+     "start": 14.72,
+     "end": 15.12,
+     "text": "Boseman"
+    },
+    {
+     "start": 15.2,
+     "end": 16.027,
+     "text": "died."
+    },
+    {
+     "start": 16.053,
+     "end": 16.4,
+     "text": "Coogler"
+    },
+    {
+     "start": 16.44,
+     "end": 16.7,
+     "text": "says"
+    },
+    {
+     "start": 16.72,
+     "end": 16.88,
+     "text": "he"
+    },
+    {
+     "start": 16.92,
+     "end": 17.08,
+     "text": "thought"
+    },
+    {
+     "start": 17.12,
+     "end": 17.44,
+     "text": "about"
+    },
+    {
+     "start": 17.48,
+     "end": 17.84,
+     "text": "leaving"
+    },
+    {
+     "start": 17.867,
+     "end": 18.88,
+     "text": "filmmaking."
+    }
+   ]
+  },
+  {
+   "start": 244.85999999999981,
+   "duration": 18.02,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/23b50c58898f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Marvel's"
+    },
+    {
+     "start": 0.68,
+     "end": 0.8,
+     "text": "own"
+    },
+    {
+     "start": 0.88,
+     "end": 1.2,
+     "text": "notes"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "say"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "the"
+    },
+    {
+     "start": 1.96,
+     "end": 2.08,
+     "text": "team"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "took"
+    },
+    {
+     "start": 2.48,
+     "end": 2.52,
+     "text": "a"
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "big"
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "step"
+    },
+    {
+     "start": 3.12,
+     "end": 3.92,
+     "text": "back."
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "Cole"
+    },
+    {
+     "start": 4.16,
+     "end": 4.56,
+     "text": "says"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "the"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "new"
+    },
+    {
+     "start": 5.04,
+     "end": 5.36,
+     "text": "story"
+    },
+    {
+     "start": 5.44,
+     "end": 5.76,
+     "text": "started"
+    },
+    {
+     "start": 5.84,
+     "end": 6,
+     "text": "with"
+    },
+    {
+     "start": 6.08,
+     "end": 6.827,
+     "text": "Shuri."
+    },
+    {
+     "start": 6.853,
+     "end": 7.12,
+     "text": "Grief"
+    },
+    {
+     "start": 7.2,
+     "end": 7.813,
+     "text": "became,"
+    },
+    {
+     "start": 7.867,
+     "end": 7.92,
+     "text": "in"
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "their"
+    },
+    {
+     "start": 8.16,
+     "end": 8.773,
+     "text": "words,"
+    },
+    {
+     "start": 8.827,
+     "end": 8.88,
+     "text": "the"
+    },
+    {
+     "start": 8.96,
+     "end": 9.36,
+     "text": "driving"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "force"
+    },
+    {
+     "start": 9.72,
+     "end": 9.76,
+     "text": "of"
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "the"
+    },
+    {
+     "start": 9.96,
+     "end": 10.84,
+     "text": "narrative."
+    },
+    {
+     "start": 10.88,
+     "end": 11.12,
+     "text": "Then"
+    },
+    {
+     "start": 11.2,
+     "end": 11.44,
+     "text": "filming"
+    },
+    {
+     "start": 11.52,
+     "end": 11.76,
+     "text": "hit"
+    },
+    {
+     "start": 11.88,
+     "end": 12,
+     "text": "more"
+    },
+    {
+     "start": 12.04,
+     "end": 12.68,
+     "text": "trouble."
+    },
+    {
+     "start": 12.72,
+     "end": 13.12,
+     "text": "Letitia"
+    },
+    {
+     "start": 13.16,
+     "end": 13.44,
+     "text": "Wright"
+    },
+    {
+     "start": 13.56,
+     "end": 13.68,
+     "text": "was"
+    },
+    {
+     "start": 13.72,
+     "end": 13.92,
+     "text": "hurt"
+    },
+    {
+     "start": 13.96,
+     "end": 14,
+     "text": "in"
+    },
+    {
+     "start": 14.08,
+     "end": 14.16,
+     "text": "a"
+    },
+    {
+     "start": 14.24,
+     "end": 14.48,
+     "text": "stunt"
+    },
+    {
+     "start": 14.56,
+     "end": 14.64,
+     "text": "in"
+    },
+    {
+     "start": 15,
+     "end": 15.4,
+     "text": "Boston,"
+    },
+    {
+     "start": 15.44,
+     "end": 15.52,
+     "text": "and"
+    },
+    {
+     "start": 15.6,
+     "end": 16,
+     "text": "production"
+    },
+    {
+     "start": 16.08,
+     "end": 16.32,
+     "text": "shut"
+    },
+    {
+     "start": 16.4,
+     "end": 16.64,
+     "text": "down"
+    },
+    {
+     "start": 16.72,
+     "end": 16.96,
+     "text": "until"
+    },
+    {
+     "start": 17.04,
+     "end": 17.12,
+     "text": "the"
+    },
+    {
+     "start": 17.2,
+     "end": 17.28,
+     "text": "new"
+    },
+    {
+     "start": 17.36,
+     "end": 17.84,
+     "text": "year."
+    }
+   ]
+  },
+  {
+   "start": 262.8799999999998,
+   "duration": 5.859999999999999,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/a7e1bb14231f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Even"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.48,
+     "end": 0.8,
+     "text": "logo"
+    },
+    {
+     "start": 0.88,
+     "end": 1.8,
+     "text": "changed."
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "No"
+    },
+    {
+     "start": 2.16,
+     "end": 2.92,
+     "text": "fanfare."
+    },
+    {
+     "start": 2.96,
+     "end": 3.2,
+     "text": "Just"
+    },
+    {
+     "start": 3.24,
+     "end": 4,
+     "text": "Chadwick,"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "and"
+    },
+    {
+     "start": 4.24,
+     "end": 4.64,
+     "text": "almost"
+    },
+    {
+     "start": 4.72,
+     "end": 5.68,
+     "text": "silence."
+    }
+   ]
+  },
+  {
+   "start": 268.73999999999984,
+   "duration": 11.92,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/7984c5644bcd.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Respect"
+    },
+    {
+     "start": 0.52,
+     "end": 0.56,
+     "text": "to"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "the"
+    },
+    {
+     "start": 0.92,
+     "end": 1.12,
+     "text": "makers"
+    },
+    {
+     "start": 1.16,
+     "end": 1.2,
+     "text": "for"
+    },
+    {
+     "start": 1.28,
+     "end": 2,
+     "text": "this."
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "They"
+    },
+    {
+     "start": 2.32,
+     "end": 2.56,
+     "text": "honoured"
+    },
+    {
+     "start": 2.64,
+     "end": 3.12,
+     "text": "Chadwick's"
+    },
+    {
+     "start": 3.28,
+     "end": 3.44,
+     "text": "death"
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "and"
+    },
+    {
+     "start": 3.8,
+     "end": 3.92,
+     "text": "worked"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "it"
+    },
+    {
+     "start": 4.2,
+     "end": 4.32,
+     "text": "into"
+    },
+    {
+     "start": 4.36,
+     "end": 4.4,
+     "text": "the"
+    },
+    {
+     "start": 4.48,
+     "end": 4.8,
+     "text": "story"
+    },
+    {
+     "start": 4.88,
+     "end": 5.56,
+     "text": "well,"
+    },
+    {
+     "start": 5.6,
+     "end": 5.84,
+     "text": "even"
+    },
+    {
+     "start": 5.92,
+     "end": 6,
+     "text": "though"
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "they"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "had"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "to"
+    },
+    {
+     "start": 6.68,
+     "end": 6.88,
+     "text": "rewrite"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "a"
+    },
+    {
+     "start": 7.12,
+     "end": 7.88,
+     "text": "lot."
+    },
+    {
+     "start": 7.92,
+     "end": 7.96,
+     "text": "It"
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "was"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "a"
+    },
+    {
+     "start": 8.4,
+     "end": 8.48,
+     "text": "bold"
+    },
+    {
+     "start": 8.56,
+     "end": 8.96,
+     "text": "direction"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "to"
+    },
+    {
+     "start": 9.36,
+     "end": 9.627,
+     "text": "take,"
+    },
+    {
+     "start": 9.653,
+     "end": 9.68,
+     "text": "and"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "the"
+    },
+    {
+     "start": 9.92,
+     "end": 10.24,
+     "text": "story"
+    },
+    {
+     "start": 10.32,
+     "end": 10.56,
+     "text": "still"
+    },
+    {
+     "start": 11.04,
+     "end": 11.52,
+     "text": "works."
+    }
+   ]
+  },
+  {
+   "start": 280.65999999999985,
+   "duration": 20.02,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/bb94534c7cd7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "there's"
+    },
+    {
+     "start": 0.72,
+     "end": 1.52,
+     "text": "Namor."
+    },
+    {
+     "start": 1.56,
+     "end": 1.6,
+     "text": "In"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "the"
+    },
+    {
+     "start": 1.88,
+     "end": 2.32,
+     "text": "comics,"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "he"
+    },
+    {
+     "start": 2.56,
+     "end": 2.8,
+     "text": "rules"
+    },
+    {
+     "start": 2.88,
+     "end": 4.08,
+     "text": "Atlantis."
+    },
+    {
+     "start": 4.28,
+     "end": 4.507,
+     "text": "Here,"
+    },
+    {
+     "start": 4.533,
+     "end": 4.72,
+     "text": "he's"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "the"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "king"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "of"
+    },
+    {
+     "start": 5.28,
+     "end": 6.16,
+     "text": "Talokan,"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "built"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "from"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "the"
+    },
+    {
+     "start": 6.68,
+     "end": 7.2,
+     "text": "Yucatán"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "and"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "the"
+    },
+    {
+     "start": 7.64,
+     "end": 7.92,
+     "text": "Maya"
+    },
+    {
+     "start": 8.04,
+     "end": 8.64,
+     "text": "post-classic"
+    },
+    {
+     "start": 9.08,
+     "end": 9.56,
+     "text": "period."
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "It"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "took"
+    },
+    {
+     "start": 10.08,
+     "end": 10.32,
+     "text": "almost"
+    },
+    {
+     "start": 10.44,
+     "end": 10.56,
+     "text": "two"
+    },
+    {
+     "start": 10.64,
+     "end": 10.96,
+     "text": "years"
+    },
+    {
+     "start": 11,
+     "end": 11.04,
+     "text": "to"
+    },
+    {
+     "start": 11.12,
+     "end": 12.08,
+     "text": "develop."
+    },
+    {
+     "start": 12.16,
+     "end": 12.24,
+     "text": "His"
+    },
+    {
+     "start": 12.32,
+     "end": 12.64,
+     "text": "ankle"
+    },
+    {
+     "start": 12.68,
+     "end": 12.96,
+     "text": "wings"
+    },
+    {
+     "start": 13,
+     "end": 13.2,
+     "text": "meant"
+    },
+    {
+     "start": 13.28,
+     "end": 13.36,
+     "text": "a"
+    },
+    {
+     "start": 13.44,
+     "end": 13.52,
+     "text": "new"
+    },
+    {
+     "start": 13.6,
+     "end": 13.76,
+     "text": "way"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "to"
+    },
+    {
+     "start": 14.28,
+     "end": 14.68,
+     "text": "fly:"
+    },
+    {
+     "start": 14.72,
+     "end": 14.8,
+     "text": "the"
+    },
+    {
+     "start": 15,
+     "end": 15.2,
+     "text": "effects"
+    },
+    {
+     "start": 15.32,
+     "end": 15.44,
+     "text": "team"
+    },
+    {
+     "start": 15.52,
+     "end": 15.92,
+     "text": "studied"
+    },
+    {
+     "start": 16,
+     "end": 16.16,
+     "text": "ice"
+    },
+    {
+     "start": 16.2,
+     "end": 16.56,
+     "text": "hockey"
+    },
+    {
+     "start": 16.64,
+     "end": 16.72,
+     "text": "and"
+    },
+    {
+     "start": 16.8,
+     "end": 17.72,
+     "text": "football."
+    },
+    {
+     "start": 17.76,
+     "end": 17.84,
+     "text": "For"
+    },
+    {
+     "start": 17.92,
+     "end": 18.4,
+     "text": "me,"
+    },
+    {
+     "start": 18.48,
+     "end": 18.64,
+     "text": "Namor"
+    },
+    {
+     "start": 18.72,
+     "end": 18.96,
+     "text": "was"
+    },
+    {
+     "start": 19.04,
+     "end": 19.84,
+     "text": "decent."
+    }
+   ]
+  },
+  {
+   "start": 300.67999999999984,
+   "duration": 3.3000000000000003,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/36168855558a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "And"
+    },
+    {
+     "start": 0.28,
+     "end": 0.56,
+     "text": "Shuri"
+    },
+    {
+     "start": 0.6,
+     "end": 0.96,
+     "text": "becomes"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "the"
+    },
+    {
+     "start": 1.147,
+     "end": 1.44,
+     "text": "Black"
+    },
+    {
+     "start": 1.48,
+     "end": 1.84,
+     "text": "Panther"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "through"
+    },
+    {
+     "start": 2.24,
+     "end": 3.12,
+     "text": "anger."
+    }
+   ]
+  },
+  {
+   "start": 303.97999999999985,
+   "duration": 6.2999999999999545
+  },
+  {
+   "start": 310.2799999999998,
+   "duration": 5.699999999999999,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/745bcdf1727d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Wright"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "calls"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "this"
+    },
+    {
+     "start": 0.92,
+     "end": 1.36,
+     "text": "Shuri"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "a"
+    },
+    {
+     "start": 1.56,
+     "end": 2.24,
+     "text": "broken-hearted"
+    },
+    {
+     "start": 2.32,
+     "end": 3.16,
+     "text": "woman."
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "Even"
+    },
+    {
+     "start": 3.52,
+     "end": 4.04,
+     "text": "Killmonger"
+    },
+    {
+     "start": 4.08,
+     "end": 4.32,
+     "text": "shows"
+    },
+    {
+     "start": 4.36,
+     "end": 4.48,
+     "text": "up"
+    },
+    {
+     "start": 4.52,
+     "end": 4.64,
+     "text": "to"
+    },
+    {
+     "start": 4.68,
+     "end": 4.84,
+     "text": "push"
+    },
+    {
+     "start": 4.88,
+     "end": 5.52,
+     "text": "her."
+    }
+   ]
+  },
+  {
+   "start": 315.9799999999998,
+   "duration": 6
+  },
+  {
+   "start": 321.9799999999998,
+   "duration": 8.26,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/88b2d7a9eae2.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Shuri"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "was"
+    },
+    {
+     "start": 0.8,
+     "end": 1.28,
+     "text": "good,"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "but"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "she"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "felt"
+    },
+    {
+     "start": 2.04,
+     "end": 2.16,
+     "text": "more"
+    },
+    {
+     "start": 2.32,
+     "end": 3.013,
+     "text": "angry,"
+    },
+    {
+     "start": 3.067,
+     "end": 3.12,
+     "text": "and"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "she"
+    },
+    {
+     "start": 3.4,
+     "end": 3.52,
+     "text": "needed"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "a"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "little"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "more"
+    },
+    {
+     "start": 4.36,
+     "end": 4.56,
+     "text": "character"
+    },
+    {
+     "start": 4.72,
+     "end": 5.64,
+     "text": "story."
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "The"
+    },
+    {
+     "start": 5.88,
+     "end": 6.08,
+     "text": "film's"
+    },
+    {
+     "start": 6.16,
+     "end": 6.56,
+     "text": "answer"
+    },
+    {
+     "start": 6.64,
+     "end": 6.88,
+     "text": "comes"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "from"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "her"
+    },
+    {
+     "start": 7.64,
+     "end": 8.08,
+     "text": "mother."
+    }
+   ]
+  },
+  {
+   "start": 330.2399999999998,
+   "duration": 6.099999999998545
+  },
+  {
+   "start": 336.3399999999983,
+   "duration": 22.259999999999998,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/e7eb9b098106.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.52,
+     "end": 0.64,
+     "text": "film"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "goes"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "to"
+    },
+    {
+     "start": 1.28,
+     "end": 2.36,
+     "text": "MIT."
+    },
+    {
+     "start": 2.4,
+     "end": 2.72,
+     "text": "Riri"
+    },
+    {
+     "start": 3,
+     "end": 3.52,
+     "text": "Williams,"
+    },
+    {
+     "start": 3.64,
+     "end": 4.52,
+     "text": "nineteen,"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "built"
+    },
+    {
+     "start": 4.8,
+     "end": 4.84,
+     "text": "a"
+    },
+    {
+     "start": 4.88,
+     "end": 5.28,
+     "text": "machine"
+    },
+    {
+     "start": 5.4,
+     "end": 5.52,
+     "text": "that"
+    },
+    {
+     "start": 5.64,
+     "end": 5.84,
+     "text": "finds"
+    },
+    {
+     "start": 5.92,
+     "end": 7.04,
+     "text": "vibranium."
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "Her"
+    },
+    {
+     "start": 7.32,
+     "end": 7.44,
+     "text": "first"
+    },
+    {
+     "start": 7.52,
+     "end": 7.76,
+     "text": "suit"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "was"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "a"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "real"
+    },
+    {
+     "start": 8.4,
+     "end": 9.24,
+     "text": "costume,"
+    },
+    {
+     "start": 9.28,
+     "end": 9.68,
+     "text": "fifty-two"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "and"
+    },
+    {
+     "start": 9.88,
+     "end": 9.92,
+     "text": "a"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "half"
+    },
+    {
+     "start": 10.28,
+     "end": 11.24,
+     "text": "pounds."
+    },
+    {
+     "start": 11.28,
+     "end": 11.36,
+     "text": "The"
+    },
+    {
+     "start": 11.44,
+     "end": 11.76,
+     "text": "editor"
+    },
+    {
+     "start": 11.84,
+     "end": 12.08,
+     "text": "says"
+    },
+    {
+     "start": 12.16,
+     "end": 12.32,
+     "text": "the"
+    },
+    {
+     "start": 12.44,
+     "end": 12.56,
+     "text": "first"
+    },
+    {
+     "start": 12.64,
+     "end": 12.88,
+     "text": "cut"
+    },
+    {
+     "start": 12.96,
+     "end": 13.2,
+     "text": "ran"
+    },
+    {
+     "start": 13.28,
+     "end": 13.44,
+     "text": "four"
+    },
+    {
+     "start": 13.48,
+     "end": 13.52,
+     "text": "and"
+    },
+    {
+     "start": 13.56,
+     "end": 13.6,
+     "text": "a"
+    },
+    {
+     "start": 13.68,
+     "end": 13.92,
+     "text": "half"
+    },
+    {
+     "start": 14.08,
+     "end": 14.76,
+     "text": "hours,"
+    },
+    {
+     "start": 14.8,
+     "end": 14.88,
+     "text": "and"
+    },
+    {
+     "start": 14.92,
+     "end": 14.96,
+     "text": "a"
+    },
+    {
+     "start": 15.04,
+     "end": 15.2,
+     "text": "lot"
+    },
+    {
+     "start": 15.24,
+     "end": 15.28,
+     "text": "of"
+    },
+    {
+     "start": 15.36,
+     "end": 15.52,
+     "text": "what"
+    },
+    {
+     "start": 15.64,
+     "end": 15.76,
+     "text": "came"
+    },
+    {
+     "start": 15.84,
+     "end": 16.08,
+     "text": "out"
+    },
+    {
+     "start": 16.16,
+     "end": 16.24,
+     "text": "was"
+    },
+    {
+     "start": 16.32,
+     "end": 16.64,
+     "text": "Shuri"
+    },
+    {
+     "start": 16.72,
+     "end": 16.88,
+     "text": "and"
+    },
+    {
+     "start": 16.92,
+     "end": 17.2,
+     "text": "Riri"
+    },
+    {
+     "start": 17.28,
+     "end": 18.12,
+     "text": "together."
+    },
+    {
+     "start": 18.16,
+     "end": 18.24,
+     "text": "A"
+    },
+    {
+     "start": 18.32,
+     "end": 18.56,
+     "text": "scene"
+    },
+    {
+     "start": 18.64,
+     "end": 18.72,
+     "text": "where"
+    },
+    {
+     "start": 18.84,
+     "end": 19.2,
+     "text": "Okoye"
+    },
+    {
+     "start": 19.28,
+     "end": 19.52,
+     "text": "goes"
+    },
+    {
+     "start": 19.6,
+     "end": 19.92,
+     "text": "rogue"
+    },
+    {
+     "start": 20,
+     "end": 20.08,
+     "text": "to"
+    },
+    {
+     "start": 20.2,
+     "end": 20.48,
+     "text": "rescue"
+    },
+    {
+     "start": 20.56,
+     "end": 20.88,
+     "text": "Shuri"
+    },
+    {
+     "start": 20.96,
+     "end": 21.12,
+     "text": "was"
+    },
+    {
+     "start": 21.24,
+     "end": 21.36,
+     "text": "cut"
+    },
+    {
+     "start": 21.44,
+     "end": 22.08,
+     "text": "too."
+    }
+   ]
+  },
+  {
+   "start": 358.5999999999983,
+   "duration": 5.800000000001091
+  },
+  {
+   "start": 364.3999999999994,
+   "duration": 7.14,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/ea474492b348.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "But"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.64,
+     "end": 0.68,
+     "text": "son"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "from"
+    },
+    {
+     "start": 1,
+     "end": 1.12,
+     "text": "the"
+    },
+    {
+     "start": 1.16,
+     "end": 1.34,
+     "text": "first"
+    },
+    {
+     "start": 1.36,
+     "end": 1.68,
+     "text": "draft"
+    },
+    {
+     "start": 1.76,
+     "end": 1.82,
+     "text": "is"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "still"
+    },
+    {
+     "start": 2.16,
+     "end": 2.88,
+     "text": "here."
+    },
+    {
+     "start": 2.907,
+     "end": 2.96,
+     "text": "In"
+    },
+    {
+     "start": 3.04,
+     "end": 3.08,
+     "text": "the"
+    },
+    {
+     "start": 3.12,
+     "end": 3.62,
+     "text": "mid-credits"
+    },
+    {
+     "start": 3.64,
+     "end": 4.32,
+     "text": "scene,"
+    },
+    {
+     "start": 4.4,
+     "end": 4.8,
+     "text": "Nakia"
+    },
+    {
+     "start": 4.88,
+     "end": 5.52,
+     "text": "introduces"
+    },
+    {
+     "start": 5.6,
+     "end": 6.22,
+     "text": "T'Challa's"
+    },
+    {
+     "start": 6.24,
+     "end": 6.96,
+     "text": "son."
+    }
+   ]
+  },
+  {
+   "start": 371.5399999999994,
+   "duration": 3.75
+  },
+  {
+   "start": 375.2899999999994,
+   "duration": 12.34,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/38675e6c9ecd.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.8,
+     "text": "Well."
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "For"
+    },
+    {
+     "start": 1.04,
+     "end": 1.44,
+     "text": "me,"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "the"
+    },
+    {
+     "start": 1.76,
+     "end": 2.16,
+     "text": "Ironheart"
+    },
+    {
+     "start": 2.24,
+     "end": 2.64,
+     "text": "segment"
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "was"
+    },
+    {
+     "start": 2.92,
+     "end": 3.04,
+     "text": "the"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "most"
+    },
+    {
+     "start": 3.44,
+     "end": 3.76,
+     "text": "annoying"
+    },
+    {
+     "start": 3.84,
+     "end": 4.44,
+     "text": "one,"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "and"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "the"
+    },
+    {
+     "start": 4.8,
+     "end": 5.04,
+     "text": "armour"
+    },
+    {
+     "start": 5.12,
+     "end": 5.36,
+     "text": "was"
+    },
+    {
+     "start": 5.44,
+     "end": 5.76,
+     "text": "badly"
+    },
+    {
+     "start": 5.88,
+     "end": 6.8,
+     "text": "designed."
+    },
+    {
+     "start": 6.88,
+     "end": 7.36,
+     "text": "Ironheart"
+    },
+    {
+     "start": 7.44,
+     "end": 7.76,
+     "text": "drags"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "the"
+    },
+    {
+     "start": 8,
+     "end": 8.24,
+     "text": "story"
+    },
+    {
+     "start": 8.32,
+     "end": 9.08,
+     "text": "down."
+    },
+    {
+     "start": 9.12,
+     "end": 9.44,
+     "text": "Vanity"
+    },
+    {
+     "start": 9.52,
+     "end": 9.76,
+     "text": "Fair"
+    },
+    {
+     "start": 9.88,
+     "end": 10,
+     "text": "called"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "her"
+    },
+    {
+     "start": 10.32,
+     "end": 10.48,
+     "text": "part"
+    },
+    {
+     "start": 10.56,
+     "end": 10.88,
+     "text": "mostly"
+    },
+    {
+     "start": 11.04,
+     "end": 11.12,
+     "text": "a"
+    },
+    {
+     "start": 11.2,
+     "end": 12.16,
+     "text": "digression."
+    }
+   ]
+  },
+  {
+   "start": 387.62999999999937,
+   "duration": 22.58,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/8c2b5899121f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.72,
+     "text": "So,"
+    },
+    {
+     "start": 0.76,
+     "end": 1.2,
+     "text": "Wakanda"
+    },
+    {
+     "start": 1.24,
+     "end": 2.16,
+     "text": "Forever."
+    },
+    {
+     "start": 2.2,
+     "end": 2.32,
+     "text": "My"
+    },
+    {
+     "start": 2.4,
+     "end": 2.8,
+     "text": "score"
+    },
+    {
+     "start": 2.88,
+     "end": 3.02,
+     "text": "is"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "seven"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "point"
+    },
+    {
+     "start": 3.64,
+     "end": 4,
+     "text": "five"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "out"
+    },
+    {
+     "start": 4.213,
+     "end": 4.32,
+     "text": "of"
+    },
+    {
+     "start": 4.36,
+     "end": 5.12,
+     "text": "ten."
+    },
+    {
+     "start": 5.16,
+     "end": 5.2,
+     "text": "A"
+    },
+    {
+     "start": 5.28,
+     "end": 5.44,
+     "text": "good"
+    },
+    {
+     "start": 5.52,
+     "end": 6.32,
+     "text": "movie."
+    },
+    {
+     "start": 6.36,
+     "end": 6.48,
+     "text": "It"
+    },
+    {
+     "start": 6.56,
+     "end": 6.8,
+     "text": "opened"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "to"
+    },
+    {
+     "start": 7.04,
+     "end": 7.2,
+     "text": "three"
+    },
+    {
+     "start": 7.28,
+     "end": 7.493,
+     "text": "hundred"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "and"
+    },
+    {
+     "start": 7.72,
+     "end": 8.24,
+     "text": "thirty-one"
+    },
+    {
+     "start": 8.32,
+     "end": 8.72,
+     "text": "million"
+    },
+    {
+     "start": 8.8,
+     "end": 9.56,
+     "text": "worldwide,"
+    },
+    {
+     "start": 9.6,
+     "end": 9.72,
+     "text": "and"
+    },
+    {
+     "start": 9.76,
+     "end": 10.12,
+     "text": "finished"
+    },
+    {
+     "start": 10.16,
+     "end": 10.36,
+     "text": "at"
+    },
+    {
+     "start": 10.4,
+     "end": 10.52,
+     "text": "eight"
+    },
+    {
+     "start": 10.56,
+     "end": 10.8,
+     "text": "hundred"
+    },
+    {
+     "start": 10.853,
+     "end": 10.98,
+     "text": "and"
+    },
+    {
+     "start": 11,
+     "end": 12.2,
+     "text": "fifty-nine."
+    },
+    {
+     "start": 12.24,
+     "end": 12.56,
+     "text": "Angela"
+    },
+    {
+     "start": 12.64,
+     "end": 13.08,
+     "text": "Bassett"
+    },
+    {
+     "start": 13.12,
+     "end": 13.227,
+     "text": "and"
+    },
+    {
+     "start": 13.253,
+     "end": 13.76,
+     "text": "Rihanna's"
+    },
+    {
+     "start": 13.84,
+     "end": 14.08,
+     "text": "song"
+    },
+    {
+     "start": 14.12,
+     "end": 14.36,
+     "text": "Lift"
+    },
+    {
+     "start": 14.4,
+     "end": 14.48,
+     "text": "Me"
+    },
+    {
+     "start": 14.56,
+     "end": 14.96,
+     "text": "Up"
+    },
+    {
+     "start": 15.04,
+     "end": 15.24,
+     "text": "were"
+    },
+    {
+     "start": 15.28,
+     "end": 15.52,
+     "text": "both"
+    },
+    {
+     "start": 15.56,
+     "end": 16,
+     "text": "nominated"
+    },
+    {
+     "start": 16.08,
+     "end": 16.2,
+     "text": "for"
+    },
+    {
+     "start": 16.24,
+     "end": 17.093,
+     "text": "Oscars,"
+    },
+    {
+     "start": 17.12,
+     "end": 17.24,
+     "text": "and"
+    },
+    {
+     "start": 17.28,
+     "end": 17.52,
+     "text": "Ruth"
+    },
+    {
+     "start": 17.6,
+     "end": 17.72,
+     "text": "E."
+    },
+    {
+     "start": 17.76,
+     "end": 18.16,
+     "text": "Carter"
+    },
+    {
+     "start": 18.24,
+     "end": 18.4,
+     "text": "won"
+    },
+    {
+     "start": 18.48,
+     "end": 18.56,
+     "text": "for"
+    },
+    {
+     "start": 18.6,
+     "end": 18.88,
+     "text": "the"
+    },
+    {
+     "start": 18.92,
+     "end": 19.616,
+     "text": "costumes,"
+    },
+    {
+     "start": 19.664,
+     "end": 19.84,
+     "text": "the"
+    },
+    {
+     "start": 19.88,
+     "end": 20.12,
+     "text": "first"
+    },
+    {
+     "start": 20.16,
+     "end": 20.44,
+     "text": "Black"
+    },
+    {
+     "start": 20.48,
+     "end": 20.8,
+     "text": "woman"
+    },
+    {
+     "start": 20.88,
+     "end": 21.08,
+     "text": "with"
+    },
+    {
+     "start": 21.12,
+     "end": 21.36,
+     "text": "two"
+    },
+    {
+     "start": 21.44,
+     "end": 22.4,
+     "text": "Oscars."
+    }
+   ]
+  },
+  {
+   "start": 410.20999999999935,
+   "duration": 25.86,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/549513aaa98f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "So,"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "was"
+    },
+    {
+     "start": 0.96,
+     "end": 1.28,
+     "text": "Marvel"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "running"
+    },
+    {
+     "start": 1.64,
+     "end": 1.68,
+     "text": "out"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "of"
+    },
+    {
+     "start": 1.92,
+     "end": 2.8,
+     "text": "steam?"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "Two"
+    },
+    {
+     "start": 3.08,
+     "end": 3.2,
+     "text": "years"
+    },
+    {
+     "start": 3.28,
+     "end": 3.8,
+     "text": "later,"
+    },
+    {
+     "start": 3.84,
+     "end": 4.24,
+     "text": "Disney's"
+    },
+    {
+     "start": 4.32,
+     "end": 4.64,
+     "text": "boss"
+    },
+    {
+     "start": 4.76,
+     "end": 4.88,
+     "text": "Bob"
+    },
+    {
+     "start": 4.96,
+     "end": 5.36,
+     "text": "Eye-ger"
+    },
+    {
+     "start": 5.6,
+     "end": 5.84,
+     "text": "said"
+    },
+    {
+     "start": 5.92,
+     "end": 6.32,
+     "text": "volume"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "can"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "be"
+    },
+    {
+     "start": 6.72,
+     "end": 7.36,
+     "text": "detrimental"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "to"
+    },
+    {
+     "start": 7.6,
+     "end": 8.587,
+     "text": "quality."
+    },
+    {
+     "start": 8.693,
+     "end": 8.8,
+     "text": "Kevin"
+    },
+    {
+     "start": 8.88,
+     "end": 9.28,
+     "text": "Fye-ghee"
+    },
+    {
+     "start": 9.36,
+     "end": 9.52,
+     "text": "said"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "there"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "was"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "an"
+    },
+    {
+     "start": 10.08,
+     "end": 10.8,
+     "text": "overabundance"
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "of"
+    },
+    {
+     "start": 11.4,
+     "end": 11.88,
+     "text": "product."
+    },
+    {
+     "start": 11.92,
+     "end": 12,
+     "text": "He"
+    },
+    {
+     "start": 12.12,
+     "end": 12.48,
+     "text": "counted"
+    },
+    {
+     "start": 12.56,
+     "end": 12.8,
+     "text": "four"
+    },
+    {
+     "start": 12.96,
+     "end": 13.12,
+     "text": "Marvel"
+    },
+    {
+     "start": 13.2,
+     "end": 13.44,
+     "text": "films"
+    },
+    {
+     "start": 13.52,
+     "end": 13.6,
+     "text": "in"
+    },
+    {
+     "start": 13.72,
+     "end": 13.84,
+     "text": "twenty"
+    },
+    {
+     "start": 13.92,
+     "end": 14.76,
+     "text": "twenty-one,"
+    },
+    {
+     "start": 14.8,
+     "end": 15.04,
+     "text": "three"
+    },
+    {
+     "start": 15.12,
+     "end": 15.2,
+     "text": "in"
+    },
+    {
+     "start": 15.32,
+     "end": 15.44,
+     "text": "twenty"
+    },
+    {
+     "start": 15.52,
+     "end": 16.32,
+     "text": "twenty-two,"
+    },
+    {
+     "start": 16.4,
+     "end": 16.48,
+     "text": "and"
+    },
+    {
+     "start": 16.64,
+     "end": 16.8,
+     "text": "three"
+    },
+    {
+     "start": 16.88,
+     "end": 16.96,
+     "text": "in"
+    },
+    {
+     "start": 17.04,
+     "end": 17.28,
+     "text": "twenty"
+    },
+    {
+     "start": 17.4,
+     "end": 18.28,
+     "text": "twenty-three."
+    },
+    {
+     "start": 18.32,
+     "end": 18.4,
+     "text": "In"
+    },
+    {
+     "start": 18.48,
+     "end": 18.64,
+     "text": "twenty"
+    },
+    {
+     "start": 18.72,
+     "end": 19.467,
+     "text": "twenty-four,"
+    },
+    {
+     "start": 19.573,
+     "end": 19.68,
+     "text": "Marvel"
+    },
+    {
+     "start": 19.76,
+     "end": 20.24,
+     "text": "released"
+    },
+    {
+     "start": 20.4,
+     "end": 21.093,
+     "text": "one."
+    },
+    {
+     "start": 21.147,
+     "end": 21.2,
+     "text": "And"
+    },
+    {
+     "start": 21.32,
+     "end": 21.44,
+     "text": "these"
+    },
+    {
+     "start": 21.52,
+     "end": 21.6,
+     "text": "two"
+    },
+    {
+     "start": 21.68,
+     "end": 22,
+     "text": "films"
+    },
+    {
+     "start": 22.08,
+     "end": 22.32,
+     "text": "still"
+    },
+    {
+     "start": 22.4,
+     "end": 22.56,
+     "text": "made"
+    },
+    {
+     "start": 22.64,
+     "end": 22.72,
+     "text": "more"
+    },
+    {
+     "start": 22.84,
+     "end": 22.96,
+     "text": "than"
+    },
+    {
+     "start": 23.04,
+     "end": 23.28,
+     "text": "seven"
+    },
+    {
+     "start": 23.32,
+     "end": 23.52,
+     "text": "hundred"
+    },
+    {
+     "start": 23.64,
+     "end": 23.76,
+     "text": "and"
+    },
+    {
+     "start": 23.8,
+     "end": 24.08,
+     "text": "fifty"
+    },
+    {
+     "start": 24.16,
+     "end": 24.48,
+     "text": "million"
+    },
+    {
+     "start": 24.56,
+     "end": 24.88,
+     "text": "dollars"
+    },
+    {
+     "start": 24.96,
+     "end": 25.68,
+     "text": "each."
+    }
+   ]
+  },
+  {
+   "start": 436.06999999999937,
+   "duration": 3.84,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/3c51058cd714.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "If"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "you"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "think"
+    },
+    {
+     "start": 0.56,
+     "end": 0.64,
+     "text": "the"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "goats"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "should"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "have"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "stayed"
+    },
+    {
+     "start": 1.68,
+     "end": 2.36,
+     "text": "quiet,"
+    },
+    {
+     "start": 2.4,
+     "end": 3.44,
+     "text": "subscribe."
+    }
+   ]
+  },
+  {
+   "start": 439.90999999999934,
+   "duration": 15.06,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/97252f909f24.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Now,"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "the"
+    },
+    {
+     "start": 0.92,
+     "end": 1.76,
+     "text": "road."
+    },
+    {
+     "start": 1.88,
+     "end": 2,
+     "text": "Both"
+    },
+    {
+     "start": 2.08,
+     "end": 2.4,
+     "text": "films"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "walk"
+    },
+    {
+     "start": 2.88,
+     "end": 3.2,
+     "text": "straight"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "into"
+    },
+    {
+     "start": 3.48,
+     "end": 4.44,
+     "text": "Doomsday."
+    },
+    {
+     "start": 4.48,
+     "end": 4.8,
+     "text": "Marvel"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "has"
+    },
+    {
+     "start": 5.24,
+     "end": 5.52,
+     "text": "confirmed"
+    },
+    {
+     "start": 5.64,
+     "end": 5.76,
+     "text": "Chris"
+    },
+    {
+     "start": 5.84,
+     "end": 6.32,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 6.4,
+     "end": 6.56,
+     "text": "as"
+    },
+    {
+     "start": 6.64,
+     "end": 7.44,
+     "text": "Thor."
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "And"
+    },
+    {
+     "start": 7.8,
+     "end": 8,
+     "text": "Love"
+    },
+    {
+     "start": 8.12,
+     "end": 8.24,
+     "text": "comes"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "with"
+    },
+    {
+     "start": 8.68,
+     "end": 9,
+     "text": "him."
+    },
+    {
+     "start": 9.04,
+     "end": 9.44,
+     "text": "Hemsworth"
+    },
+    {
+     "start": 9.52,
+     "end": 9.84,
+     "text": "says"
+    },
+    {
+     "start": 10.04,
+     "end": 10.4,
+     "text": "protecting"
+    },
+    {
+     "start": 10.52,
+     "end": 10.64,
+     "text": "her"
+    },
+    {
+     "start": 10.68,
+     "end": 10.88,
+     "text": "gives"
+    },
+    {
+     "start": 10.96,
+     "end": 11.2,
+     "text": "Thor"
+    },
+    {
+     "start": 11.36,
+     "end": 11.4,
+     "text": "a"
+    },
+    {
+     "start": 11.44,
+     "end": 11.68,
+     "text": "new"
+    },
+    {
+     "start": 11.76,
+     "end": 12.773,
+     "text": "urgency."
+    },
+    {
+     "start": 12.827,
+     "end": 12.88,
+     "text": "It"
+    },
+    {
+     "start": 12.92,
+     "end": 13.12,
+     "text": "goes"
+    },
+    {
+     "start": 13.2,
+     "end": 13.36,
+     "text": "back"
+    },
+    {
+     "start": 13.4,
+     "end": 13.44,
+     "text": "to"
+    },
+    {
+     "start": 13.52,
+     "end": 13.84,
+     "text": "Gorr's"
+    },
+    {
+     "start": 14,
+     "end": 14.16,
+     "text": "last"
+    },
+    {
+     "start": 14.24,
+     "end": 14.88,
+     "text": "wish."
+    }
+   ]
+  },
+  {
+   "start": 454.96999999999935,
+   "duration": 4.899999999999636
+  },
+  {
+   "start": 459.869999999999,
+   "duration": 15.62,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/7ed36fc59d69.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Letitia"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "Wright"
+    },
+    {
+     "start": 0.88,
+     "end": 1.28,
+     "text": "returns"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "as"
+    },
+    {
+     "start": 1.6,
+     "end": 2.08,
+     "text": "Shuri,"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "the"
+    },
+    {
+     "start": 2.36,
+     "end": 2.48,
+     "text": "Black"
+    },
+    {
+     "start": 2.56,
+     "end": 3.28,
+     "text": "Panther."
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "Tenoch"
+    },
+    {
+     "start": 3.68,
+     "end": 4.08,
+     "text": "Huerta"
+    },
+    {
+     "start": 4.28,
+     "end": 4.48,
+     "text": "returns"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "as"
+    },
+    {
+     "start": 4.84,
+     "end": 5.413,
+     "text": "Namor,"
+    },
+    {
+     "start": 5.467,
+     "end": 5.52,
+     "text": "and"
+    },
+    {
+     "start": 5.56,
+     "end": 5.76,
+     "text": "he's"
+    },
+    {
+     "start": 5.84,
+     "end": 6.24,
+     "text": "already"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "in"
+    },
+    {
+     "start": 6.44,
+     "end": 6.8,
+     "text": "Doomsday"
+    },
+    {
+     "start": 6.92,
+     "end": 7.627,
+     "text": "footage."
+    },
+    {
+     "start": 7.653,
+     "end": 7.68,
+     "text": "The"
+    },
+    {
+     "start": 7.8,
+     "end": 8.08,
+     "text": "Russos"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "say"
+    },
+    {
+     "start": 8.44,
+     "end": 8.96,
+     "text": "Talokan"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "and"
+    },
+    {
+     "start": 9.2,
+     "end": 9.68,
+     "text": "Wakanda"
+    },
+    {
+     "start": 9.76,
+     "end": 10.24,
+     "text": "interact"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "on"
+    },
+    {
+     "start": 10.48,
+     "end": 11.16,
+     "text": "screen."
+    },
+    {
+     "start": 11.2,
+     "end": 11.52,
+     "text": "And"
+    },
+    {
+     "start": 11.6,
+     "end": 12.52,
+     "text": "Ironheart?"
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "As"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "of"
+    },
+    {
+     "start": 12.88,
+     "end": 13.227,
+     "text": "now,"
+    },
+    {
+     "start": 13.253,
+     "end": 13.52,
+     "text": "she's"
+    },
+    {
+     "start": 13.6,
+     "end": 13.68,
+     "text": "not"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "on"
+    },
+    {
+     "start": 13.88,
+     "end": 13.92,
+     "text": "the"
+    },
+    {
+     "start": 14,
+     "end": 14.4,
+     "text": "official"
+    },
+    {
+     "start": 14.52,
+     "end": 14.64,
+     "text": "cast"
+    },
+    {
+     "start": 14.72,
+     "end": 15.44,
+     "text": "list."
+    }
+   ]
+  },
+  {
+   "start": 475.489999999999,
+   "duration": 13.299999999999999,
+   "voice": "series/love-and-thunder-wakanda-forever/voice/tight/d55697cd9bd5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Next"
+    },
+    {
+     "start": 0.28,
+     "end": 0.36,
+     "text": "on"
+    },
+    {
+     "start": 0.4,
+     "end": 0.52,
+     "text": "the"
+    },
+    {
+     "start": 0.56,
+     "end": 1.16,
+     "text": "road,"
+    },
+    {
+     "start": 1.2,
+     "end": 1.52,
+     "text": "another"
+    },
+    {
+     "start": 1.56,
+     "end": 1.76,
+     "text": "double"
+    },
+    {
+     "start": 1.8,
+     "end": 2.44,
+     "text": "bill:"
+    },
+    {
+     "start": 2.48,
+     "end": 2.96,
+     "text": "Ant-Man"
+    },
+    {
+     "start": 3.04,
+     "end": 3.16,
+     "text": "and"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "the"
+    },
+    {
+     "start": 3.52,
+     "end": 3.776,
+     "text": "Wasp:"
+    },
+    {
+     "start": 3.792,
+     "end": 4.8,
+     "text": "Quantumania,"
+    },
+    {
+     "start": 4.88,
+     "end": 5.16,
+     "text": "and"
+    },
+    {
+     "start": 5.2,
+     "end": 5.36,
+     "text": "The"
+    },
+    {
+     "start": 5.44,
+     "end": 6.267,
+     "text": "Marvels."
+    },
+    {
+     "start": 6.293,
+     "end": 6.4,
+     "text": "Tell"
+    },
+    {
+     "start": 6.48,
+     "end": 7.013,
+     "text": "me:"
+    },
+    {
+     "start": 7.04,
+     "end": 7.2,
+     "text": "which"
+    },
+    {
+     "start": 7.24,
+     "end": 7.32,
+     "text": "of"
+    },
+    {
+     "start": 7.36,
+     "end": 7.58,
+     "text": "these"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "two"
+    },
+    {
+     "start": 7.76,
+     "end": 7.88,
+     "text": "ran"
+    },
+    {
+     "start": 7.92,
+     "end": 8.053,
+     "text": "out"
+    },
+    {
+     "start": 8.107,
+     "end": 8.187,
+     "text": "of"
+    },
+    {
+     "start": 8.213,
+     "end": 8.736,
+     "text": "steam,"
+    },
+    {
+     "start": 8.752,
+     "end": 8.88,
+     "text": "for"
+    },
+    {
+     "start": 8.92,
+     "end": 9.64,
+     "text": "you?"
+    },
+    {
+     "start": 9.68,
+     "end": 9.92,
+     "text": "Like"
+    },
+    {
+     "start": 10.12,
+     "end": 10.373,
+     "text": "it,"
+    },
+    {
+     "start": 10.4,
+     "end": 10.64,
+     "text": "share"
+    },
+    {
+     "start": 10.8,
+     "end": 11.013,
+     "text": "it,"
+    },
+    {
+     "start": 11.04,
+     "end": 11.94,
+     "text": "subscribe,"
+    },
+    {
+     "start": 11.96,
+     "end": 12.04,
+     "text": "and"
+    },
+    {
+     "start": 12.08,
+     "end": 12.267,
+     "text": "I'll"
+    },
+    {
+     "start": 12.293,
+     "end": 12.36,
+     "text": "see"
+    },
+    {
+     "start": 12.4,
+     "end": 12.48,
+     "text": "you"
+    },
+    {
+     "start": 12.56,
+     "end": 13.12,
+     "text": "there."
+    }
+   ]
+  },
+  {
+   "start": 488.789999999999,
+   "duration": 22
+  }
+ ],
+ "total": 510.789999999999
+}

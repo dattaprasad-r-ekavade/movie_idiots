@@ -1,0 +1,5614 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 4.800000000000182
+  },
+  {
+   "start": 4.800000000000182,
+   "duration": 17.94,
+   "voice": "series/quantumania-the-marvels/voice/tight/4c1ce124f719.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "February"
+    },
+    {
+     "start": 0.667,
+     "end": 0.96,
+     "text": "twenty"
+    },
+    {
+     "start": 0.987,
+     "end": 1.6,
+     "text": "twenty-three."
+    },
+    {
+     "start": 2.08,
+     "end": 2.72,
+     "text": "Quantumania"
+    },
+    {
+     "start": 2.8,
+     "end": 3.2,
+     "text": "opens"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "bigger"
+    },
+    {
+     "start": 3.68,
+     "end": 3.88,
+     "text": "than"
+    },
+    {
+     "start": 4,
+     "end": 4.24,
+     "text": "any"
+    },
+    {
+     "start": 4.32,
+     "end": 4.72,
+     "text": "Ant-Man"
+    },
+    {
+     "start": 4.8,
+     "end": 5,
+     "text": "film"
+    },
+    {
+     "start": 5.04,
+     "end": 5.32,
+     "text": "before"
+    },
+    {
+     "start": 5.36,
+     "end": 5.88,
+     "text": "it."
+    },
+    {
+     "start": 6.16,
+     "end": 6.28,
+     "text": "Then"
+    },
+    {
+     "start": 6.32,
+     "end": 6.427,
+     "text": "it"
+    },
+    {
+     "start": 6.48,
+     "end": 6.72,
+     "text": "falls"
+    },
+    {
+     "start": 6.88,
+     "end": 7.28,
+     "text": "almost"
+    },
+    {
+     "start": 7.36,
+     "end": 7.787,
+     "text": "seventy"
+    },
+    {
+     "start": 7.84,
+     "end": 8.24,
+     "text": "percent"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "in"
+    },
+    {
+     "start": 8.48,
+     "end": 8.6,
+     "text": "its"
+    },
+    {
+     "start": 8.64,
+     "end": 8.88,
+     "text": "second"
+    },
+    {
+     "start": 8.96,
+     "end": 9.76,
+     "text": "weekend:"
+    },
+    {
+     "start": 9.8,
+     "end": 9.84,
+     "text": "a"
+    },
+    {
+     "start": 10,
+     "end": 10.32,
+     "text": "Marvel"
+    },
+    {
+     "start": 10.4,
+     "end": 11.2,
+     "text": "record."
+    },
+    {
+     "start": 11.52,
+     "end": 11.68,
+     "text": "Nine"
+    },
+    {
+     "start": 11.76,
+     "end": 11.973,
+     "text": "months"
+    },
+    {
+     "start": 12,
+     "end": 12.48,
+     "text": "later,"
+    },
+    {
+     "start": 12.64,
+     "end": 12.84,
+     "text": "The"
+    },
+    {
+     "start": 12.88,
+     "end": 13.2,
+     "text": "Marvels"
+    },
+    {
+     "start": 13.28,
+     "end": 13.68,
+     "text": "opens"
+    },
+    {
+     "start": 13.76,
+     "end": 14,
+     "text": "lower"
+    },
+    {
+     "start": 14.08,
+     "end": 14.16,
+     "text": "than"
+    },
+    {
+     "start": 14.48,
+     "end": 14.68,
+     "text": "any"
+    },
+    {
+     "start": 14.72,
+     "end": 15.04,
+     "text": "Marvel"
+    },
+    {
+     "start": 15.12,
+     "end": 15.28,
+     "text": "film"
+    },
+    {
+     "start": 15.52,
+     "end": 15.96,
+     "text": "ever,"
+    },
+    {
+     "start": 16.16,
+     "end": 16.24,
+     "text": "and"
+    },
+    {
+     "start": 16.32,
+     "end": 16.64,
+     "text": "breaks"
+    },
+    {
+     "start": 16.72,
+     "end": 16.96,
+     "text": "that"
+    },
+    {
+     "start": 17,
+     "end": 17.28,
+     "text": "record"
+    },
+    {
+     "start": 17.44,
+     "end": 17.76,
+     "text": "too."
+    }
+   ]
+  },
+  {
+   "start": 22.740000000000183,
+   "duration": 11.299999999999999,
+   "voice": "series/quantumania-the-marvels/voice/tight/868ea4f18ba6.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Two"
+    },
+    {
+     "start": 0.24,
+     "end": 1.04,
+     "text": "films,"
+    },
+    {
+     "start": 1.16,
+     "end": 1.28,
+     "text": "one"
+    },
+    {
+     "start": 1.36,
+     "end": 1.84,
+     "text": "year,"
+    },
+    {
+     "start": 1.96,
+     "end": 2.08,
+     "text": "and"
+    },
+    {
+     "start": 2.2,
+     "end": 2.32,
+     "text": "two"
+    },
+    {
+     "start": 2.6,
+     "end": 2.88,
+     "text": "records"
+    },
+    {
+     "start": 2.96,
+     "end": 3.36,
+     "text": "nobody"
+    },
+    {
+     "start": 3.44,
+     "end": 4.533,
+     "text": "wanted."
+    },
+    {
+     "start": 4.667,
+     "end": 4.8,
+     "text": "Welcome"
+    },
+    {
+     "start": 4.88,
+     "end": 5.04,
+     "text": "to"
+    },
+    {
+     "start": 5.2,
+     "end": 5.6,
+     "text": "Marvel's"
+    },
+    {
+     "start": 5.64,
+     "end": 5.92,
+     "text": "slop"
+    },
+    {
+     "start": 6,
+     "end": 6.84,
+     "text": "era."
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "This"
+    },
+    {
+     "start": 7.04,
+     "end": 7.2,
+     "text": "is"
+    },
+    {
+     "start": 7.28,
+     "end": 7.6,
+     "text": "Ant-Man"
+    },
+    {
+     "start": 7.64,
+     "end": 7.68,
+     "text": "and"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "the"
+    },
+    {
+     "start": 7.92,
+     "end": 8.32,
+     "text": "Wasp:"
+    },
+    {
+     "start": 8.48,
+     "end": 9.48,
+     "text": "Quantumania,"
+    },
+    {
+     "start": 9.52,
+     "end": 9.92,
+     "text": "and"
+    },
+    {
+     "start": 10,
+     "end": 10.08,
+     "text": "The"
+    },
+    {
+     "start": 10.28,
+     "end": 11.12,
+     "text": "Marvels."
+    }
+   ]
+  },
+  {
+   "start": 34.040000000000184,
+   "duration": 10.32,
+   "voice": "series/quantumania-the-marvels/voice/tight/c24381f3d80b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "First,"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "the"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "film"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "that"
+    },
+    {
+     "start": 1.36,
+     "end": 1.44,
+     "text": "had"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "to"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "launch"
+    },
+    {
+     "start": 2,
+     "end": 2.08,
+     "text": "the"
+    },
+    {
+     "start": 2.16,
+     "end": 2.4,
+     "text": "next"
+    },
+    {
+     "start": 2.48,
+     "end": 3.48,
+     "text": "Thanos."
+    },
+    {
+     "start": 3.52,
+     "end": 4.133,
+     "text": "Then,"
+    },
+    {
+     "start": 4.187,
+     "end": 4.24,
+     "text": "the"
+    },
+    {
+     "start": 4.36,
+     "end": 4.48,
+     "text": "film"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "that"
+    },
+    {
+     "start": 4.76,
+     "end": 4.88,
+     "text": "came"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "with"
+    },
+    {
+     "start": 5.12,
+     "end": 5.973,
+     "text": "homework."
+    },
+    {
+     "start": 6.027,
+     "end": 6.08,
+     "text": "And"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "at"
+    },
+    {
+     "start": 6.28,
+     "end": 6.32,
+     "text": "the"
+    },
+    {
+     "start": 6.4,
+     "end": 7,
+     "text": "end,"
+    },
+    {
+     "start": 7.04,
+     "end": 7.28,
+     "text": "what's"
+    },
+    {
+     "start": 7.4,
+     "end": 7.52,
+     "text": "left"
+    },
+    {
+     "start": 7.64,
+     "end": 7.76,
+     "text": "of"
+    },
+    {
+     "start": 7.96,
+     "end": 8.16,
+     "text": "both"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "on"
+    },
+    {
+     "start": 8.36,
+     "end": 8.4,
+     "text": "the"
+    },
+    {
+     "start": 8.48,
+     "end": 8.72,
+     "text": "road"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "to"
+    },
+    {
+     "start": 8.92,
+     "end": 9.92,
+     "text": "Doomsday."
+    }
+   ]
+  },
+  {
+   "start": 44.360000000000184,
+   "duration": 19.54,
+   "voice": "series/quantumania-the-marvels/voice/tight/b5f7e25fd733.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.88,
+     "text": "Quantumania"
+    },
+    {
+     "start": 0.96,
+     "end": 1.28,
+     "text": "had"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "one"
+    },
+    {
+     "start": 1.68,
+     "end": 2.44,
+     "text": "job."
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "Director"
+    },
+    {
+     "start": 2.92,
+     "end": 3.2,
+     "text": "Peyton"
+    },
+    {
+     "start": 3.28,
+     "end": 3.52,
+     "text": "Reed"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "said"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "it"
+    },
+    {
+     "start": 4.08,
+     "end": 4.933,
+     "text": "plainly:"
+    },
+    {
+     "start": 4.987,
+     "end": 5.12,
+     "text": "there's"
+    },
+    {
+     "start": 5.28,
+     "end": 5.413,
+     "text": "a"
+    },
+    {
+     "start": 5.547,
+     "end": 5.68,
+     "text": "reason"
+    },
+    {
+     "start": 5.733,
+     "end": 5.84,
+     "text": "we're"
+    },
+    {
+     "start": 5.88,
+     "end": 6.08,
+     "text": "kicking"
+    },
+    {
+     "start": 6.16,
+     "end": 6.32,
+     "text": "off"
+    },
+    {
+     "start": 6.44,
+     "end": 6.56,
+     "text": "Phase"
+    },
+    {
+     "start": 6.64,
+     "end": 7.24,
+     "text": "Five,"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "and"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "it"
+    },
+    {
+     "start": 7.64,
+     "end": 7.76,
+     "text": "is"
+    },
+    {
+     "start": 7.84,
+     "end": 8.68,
+     "text": "Kang."
+    },
+    {
+     "start": 8.72,
+     "end": 9.12,
+     "text": "Writer"
+    },
+    {
+     "start": 9.24,
+     "end": 9.36,
+     "text": "Jeff"
+    },
+    {
+     "start": 9.44,
+     "end": 9.92,
+     "text": "Loveness"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "wanted"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "us"
+    },
+    {
+     "start": 10.44,
+     "end": 10.48,
+     "text": "to"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "get"
+    },
+    {
+     "start": 10.72,
+     "end": 10.8,
+     "text": "to"
+    },
+    {
+     "start": 10.92,
+     "end": 11.04,
+     "text": "know"
+    },
+    {
+     "start": 11.08,
+     "end": 11.28,
+     "text": "Kang"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "the"
+    },
+    {
+     "start": 11.56,
+     "end": 12,
+     "text": "Conqueror"
+    },
+    {
+     "start": 12.2,
+     "end": 12.4,
+     "text": "before"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "all"
+    },
+    {
+     "start": 12.64,
+     "end": 12.8,
+     "text": "that"
+    },
+    {
+     "start": 12.96,
+     "end": 13.6,
+     "text": "apocalyptic"
+    },
+    {
+     "start": 13.68,
+     "end": 14.16,
+     "text": "Avengers"
+    },
+    {
+     "start": 14.24,
+     "end": 14.92,
+     "text": "stuff."
+    },
+    {
+     "start": 14.96,
+     "end": 15.44,
+     "text": "Variety"
+    },
+    {
+     "start": 15.6,
+     "end": 15.76,
+     "text": "later"
+    },
+    {
+     "start": 15.88,
+     "end": 16,
+     "text": "called"
+    },
+    {
+     "start": 16.08,
+     "end": 16.4,
+     "text": "Kang"
+    },
+    {
+     "start": 16.48,
+     "end": 16.56,
+     "text": "the"
+    },
+    {
+     "start": 16.72,
+     "end": 17.36,
+     "text": "MCU's"
+    },
+    {
+     "start": 17.56,
+     "end": 17.76,
+     "text": "next"
+    },
+    {
+     "start": 17.84,
+     "end": 18.64,
+     "text": "Thanos-sized"
+    },
+    {
+     "start": 18.68,
+     "end": 19.36,
+     "text": "villain."
+    }
+   ]
+  },
+  {
+   "start": 63.90000000000018,
+   "duration": 22.58,
+   "voice": "series/quantumania-the-marvels/voice/tight/62be2cb5268b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Reed's"
+    },
+    {
+     "start": 0.72,
+     "end": 1.04,
+     "text": "references"
+    },
+    {
+     "start": 1.12,
+     "end": 1.2,
+     "text": "for"
+    },
+    {
+     "start": 1.24,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.36,
+     "end": 1.68,
+     "text": "Quantum"
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "Realm"
+    },
+    {
+     "start": 2.16,
+     "end": 2.32,
+     "text": "went"
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "from"
+    },
+    {
+     "start": 2.64,
+     "end": 3.12,
+     "text": "electron"
+    },
+    {
+     "start": 3.2,
+     "end": 3.76,
+     "text": "microscope"
+    },
+    {
+     "start": 3.88,
+     "end": 4.56,
+     "text": "photography"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "to"
+    },
+    {
+     "start": 4.8,
+     "end": 5.04,
+     "text": "Heavy"
+    },
+    {
+     "start": 5.36,
+     "end": 5.72,
+     "text": "Metal,"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "Flash"
+    },
+    {
+     "start": 6.08,
+     "end": 6.48,
+     "text": "Gordon"
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "and"
+    },
+    {
+     "start": 6.8,
+     "end": 7.973,
+     "text": "Barbarella."
+    },
+    {
+     "start": 8.027,
+     "end": 8.08,
+     "text": "Much"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "of"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "it"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "was"
+    },
+    {
+     "start": 8.68,
+     "end": 8.8,
+     "text": "shot"
+    },
+    {
+     "start": 8.88,
+     "end": 8.96,
+     "text": "on"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "a"
+    },
+    {
+     "start": 9.32,
+     "end": 9.52,
+     "text": "virtual"
+    },
+    {
+     "start": 9.76,
+     "end": 10,
+     "text": "production"
+    },
+    {
+     "start": 10.08,
+     "end": 10.76,
+     "text": "stage,"
+    },
+    {
+     "start": 10.8,
+     "end": 10.96,
+     "text": "and"
+    },
+    {
+     "start": 11.04,
+     "end": 11.12,
+     "text": "one"
+    },
+    {
+     "start": 11.2,
+     "end": 11.52,
+     "text": "effects"
+    },
+    {
+     "start": 11.68,
+     "end": 11.84,
+     "text": "company"
+    },
+    {
+     "start": 11.92,
+     "end": 12.4,
+     "text": "alone"
+    },
+    {
+     "start": 12.52,
+     "end": 12.64,
+     "text": "did"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "more"
+    },
+    {
+     "start": 12.84,
+     "end": 12.88,
+     "text": "than"
+    },
+    {
+     "start": 13.12,
+     "end": 13.147,
+     "text": "a"
+    },
+    {
+     "start": 13.173,
+     "end": 13.44,
+     "text": "hundred"
+    },
+    {
+     "start": 13.52,
+     "end": 13.6,
+     "text": "and"
+    },
+    {
+     "start": 13.68,
+     "end": 14.32,
+     "text": "twenty-five"
+    },
+    {
+     "start": 14.4,
+     "end": 14.72,
+     "text": "shots"
+    },
+    {
+     "start": 14.76,
+     "end": 14.8,
+     "text": "for"
+    },
+    {
+     "start": 14.88,
+     "end": 14.96,
+     "text": "the"
+    },
+    {
+     "start": 15.04,
+     "end": 15.28,
+     "text": "final"
+    },
+    {
+     "start": 15.36,
+     "end": 16.2,
+     "text": "battle."
+    },
+    {
+     "start": 16.24,
+     "end": 16.4,
+     "text": "Bill"
+    },
+    {
+     "start": 16.48,
+     "end": 16.8,
+     "text": "Murray"
+    },
+    {
+     "start": 16.92,
+     "end": 17.08,
+     "text": "turns"
+    },
+    {
+     "start": 17.12,
+     "end": 17.28,
+     "text": "up"
+    },
+    {
+     "start": 17.36,
+     "end": 18.12,
+     "text": "too."
+    },
+    {
+     "start": 18.16,
+     "end": 18.4,
+     "text": "Reed"
+    },
+    {
+     "start": 18.48,
+     "end": 18.72,
+     "text": "says"
+    },
+    {
+     "start": 18.8,
+     "end": 18.96,
+     "text": "his"
+    },
+    {
+     "start": 19.2,
+     "end": 19.44,
+     "text": "character"
+    },
+    {
+     "start": 19.52,
+     "end": 20.08,
+     "text": "represented"
+    },
+    {
+     "start": 20.16,
+     "end": 20.56,
+     "text": "Janet's"
+    },
+    {
+     "start": 20.64,
+     "end": 20.96,
+     "text": "past"
+    },
+    {
+     "start": 21.04,
+     "end": 21.12,
+     "text": "in"
+    },
+    {
+     "start": 21.16,
+     "end": 21.2,
+     "text": "the"
+    },
+    {
+     "start": 21.28,
+     "end": 21.6,
+     "text": "Quantum"
+    },
+    {
+     "start": 21.68,
+     "end": 22.4,
+     "text": "Realm."
+    }
+   ]
+  },
+  {
+   "start": 86.48000000000019,
+   "duration": 5.4299999999993815
+  },
+  {
+   "start": 91.90999999999957,
+   "duration": 16.799999999999997,
+   "voice": "series/quantumania-the-marvels/voice/tight/c8bebc6be8a4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Jonathan"
+    },
+    {
+     "start": 0.48,
+     "end": 0.88,
+     "text": "Majors"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "called"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "role"
+    },
+    {
+     "start": 1.72,
+     "end": 1.84,
+     "text": "an"
+    },
+    {
+     "start": 1.92,
+     "end": 2.4,
+     "text": "actor's"
+    },
+    {
+     "start": 2.76,
+     "end": 3.16,
+     "text": "dream,"
+    },
+    {
+     "start": 3.2,
+     "end": 3.52,
+     "text": "or"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "an"
+    },
+    {
+     "start": 3.76,
+     "end": 4.16,
+     "text": "actor's"
+    },
+    {
+     "start": 4.32,
+     "end": 5.24,
+     "text": "nightmare."
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "He"
+    },
+    {
+     "start": 5.44,
+     "end": 5.84,
+     "text": "studied"
+    },
+    {
+     "start": 5.96,
+     "end": 6.68,
+     "text": "conquerors,"
+    },
+    {
+     "start": 6.72,
+     "end": 7.12,
+     "text": "kings"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "and"
+    },
+    {
+     "start": 7.36,
+     "end": 8.52,
+     "text": "dictators."
+    },
+    {
+     "start": 8.56,
+     "end": 8.8,
+     "text": "Even"
+    },
+    {
+     "start": 8.92,
+     "end": 9.2,
+     "text": "critics"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "who"
+    },
+    {
+     "start": 9.44,
+     "end": 9.84,
+     "text": "disliked"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "the"
+    },
+    {
+     "start": 10.24,
+     "end": 10.48,
+     "text": "film"
+    },
+    {
+     "start": 10.6,
+     "end": 10.72,
+     "text": "liked"
+    },
+    {
+     "start": 10.8,
+     "end": 11.56,
+     "text": "him."
+    },
+    {
+     "start": 11.6,
+     "end": 12.08,
+     "text": "Variety's"
+    },
+    {
+     "start": 12.2,
+     "end": 12.6,
+     "text": "critic,"
+    },
+    {
+     "start": 12.64,
+     "end": 12.88,
+     "text": "Owen"
+    },
+    {
+     "start": 12.92,
+     "end": 13.4,
+     "text": "Gleiberman,"
+    },
+    {
+     "start": 13.44,
+     "end": 14.12,
+     "text": "wrote:"
+    },
+    {
+     "start": 14.16,
+     "end": 14.32,
+     "text": "you"
+    },
+    {
+     "start": 14.48,
+     "end": 14.64,
+     "text": "hang"
+    },
+    {
+     "start": 14.68,
+     "end": 14.72,
+     "text": "on"
+    },
+    {
+     "start": 14.8,
+     "end": 15.04,
+     "text": "his"
+    },
+    {
+     "start": 15.12,
+     "end": 15.44,
+     "text": "every"
+    },
+    {
+     "start": 15.52,
+     "end": 16.4,
+     "text": "word."
+    }
+   ]
+  },
+  {
+   "start": 108.70999999999957,
+   "duration": 14.82,
+   "voice": "series/quantumania-the-marvels/voice/tight/f7f2d65d5d61.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "For"
+    },
+    {
+     "start": 0.24,
+     "end": 0.8,
+     "text": "me,"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "this"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "is"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "what"
+    },
+    {
+     "start": 1.44,
+     "end": 1.76,
+     "text": "missing"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "the"
+    },
+    {
+     "start": 2,
+     "end": 2.24,
+     "text": "mark"
+    },
+    {
+     "start": 2.32,
+     "end": 2.56,
+     "text": "feels"
+    },
+    {
+     "start": 2.64,
+     "end": 3.413,
+     "text": "like."
+    },
+    {
+     "start": 3.467,
+     "end": 3.52,
+     "text": "My"
+    },
+    {
+     "start": 3.6,
+     "end": 3.84,
+     "text": "score"
+    },
+    {
+     "start": 3.92,
+     "end": 4.16,
+     "text": "is"
+    },
+    {
+     "start": 4.28,
+     "end": 4.4,
+     "text": "four"
+    },
+    {
+     "start": 4.52,
+     "end": 4.64,
+     "text": "point"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "five"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "out"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "of"
+    },
+    {
+     "start": 5.28,
+     "end": 5.92,
+     "text": "ten,"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "the"
+    },
+    {
+     "start": 6.28,
+     "end": 6.48,
+     "text": "lowest"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "on"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "this"
+    },
+    {
+     "start": 6.88,
+     "end": 7.12,
+     "text": "whole"
+    },
+    {
+     "start": 7.2,
+     "end": 7.973,
+     "text": "road."
+    },
+    {
+     "start": 8.027,
+     "end": 8.08,
+     "text": "The"
+    },
+    {
+     "start": 8.16,
+     "end": 8.56,
+     "text": "Ant-Man"
+    },
+    {
+     "start": 8.64,
+     "end": 9.413,
+     "text": "formula,"
+    },
+    {
+     "start": 9.467,
+     "end": 9.52,
+     "text": "a"
+    },
+    {
+     "start": 9.6,
+     "end": 10.04,
+     "text": "small,"
+    },
+    {
+     "start": 10.08,
+     "end": 10.4,
+     "text": "funny"
+    },
+    {
+     "start": 10.6,
+     "end": 10.8,
+     "text": "family"
+    },
+    {
+     "start": 10.84,
+     "end": 11.48,
+     "text": "heist,"
+    },
+    {
+     "start": 11.52,
+     "end": 11.76,
+     "text": "runs"
+    },
+    {
+     "start": 11.8,
+     "end": 11.84,
+     "text": "out"
+    },
+    {
+     "start": 11.92,
+     "end": 12.08,
+     "text": "of"
+    },
+    {
+     "start": 12.16,
+     "end": 12.4,
+     "text": "steam"
+    },
+    {
+     "start": 12.48,
+     "end": 12.64,
+     "text": "the"
+    },
+    {
+     "start": 12.72,
+     "end": 12.96,
+     "text": "moment"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "it"
+    },
+    {
+     "start": 13.2,
+     "end": 13.28,
+     "text": "has"
+    },
+    {
+     "start": 13.36,
+     "end": 13.44,
+     "text": "to"
+    },
+    {
+     "start": 13.56,
+     "end": 13.68,
+     "text": "launch"
+    },
+    {
+     "start": 13.84,
+     "end": 13.867,
+     "text": "a"
+    },
+    {
+     "start": 13.893,
+     "end": 14.64,
+     "text": "saga."
+    }
+   ]
+  },
+  {
+   "start": 123.52999999999957,
+   "duration": 4.28000000000003
+  },
+  {
+   "start": 127.8099999999996,
+   "duration": 27.62,
+   "voice": "series/quantumania-the-marvels/voice/tight/7e75d9329ec6.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "there's"
+    },
+    {
+     "start": 0.72,
+     "end": 1.76,
+     "text": "MODOK."
+    },
+    {
+     "start": 1.84,
+     "end": 2.16,
+     "text": "Darren"
+    },
+    {
+     "start": 2.24,
+     "end": 2.8,
+     "text": "Cross,"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "the"
+    },
+    {
+     "start": 3,
+     "end": 3.2,
+     "text": "villain"
+    },
+    {
+     "start": 3.24,
+     "end": 3.28,
+     "text": "of"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "the"
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "first"
+    },
+    {
+     "start": 3.84,
+     "end": 4.36,
+     "text": "film,"
+    },
+    {
+     "start": 4.4,
+     "end": 4.64,
+     "text": "comes"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "back"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "as"
+    },
+    {
+     "start": 5.28,
+     "end": 5.32,
+     "text": "a"
+    },
+    {
+     "start": 5.36,
+     "end": 5.68,
+     "text": "giant"
+    },
+    {
+     "start": 5.76,
+     "end": 6.16,
+     "text": "floating"
+    },
+    {
+     "start": 6.24,
+     "end": 7.08,
+     "text": "head."
+    },
+    {
+     "start": 7.12,
+     "end": 7.44,
+     "text": "Writer"
+    },
+    {
+     "start": 7.56,
+     "end": 7.68,
+     "text": "Jeff"
+    },
+    {
+     "start": 7.72,
+     "end": 8.08,
+     "text": "Loveness"
+    },
+    {
+     "start": 8.16,
+     "end": 8.4,
+     "text": "says"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "the"
+    },
+    {
+     "start": 8.68,
+     "end": 8.96,
+     "text": "MODOK"
+    },
+    {
+     "start": 9.04,
+     "end": 9.28,
+     "text": "idea"
+    },
+    {
+     "start": 9.36,
+     "end": 9.52,
+     "text": "was"
+    },
+    {
+     "start": 9.56,
+     "end": 9.84,
+     "text": "Peyton"
+    },
+    {
+     "start": 9.92,
+     "end": 10.76,
+     "text": "Reed's."
+    },
+    {
+     "start": 10.8,
+     "end": 11.04,
+     "text": "Reed"
+    },
+    {
+     "start": 11.24,
+     "end": 11.44,
+     "text": "said"
+    },
+    {
+     "start": 11.56,
+     "end": 11.84,
+     "text": "MODOK"
+    },
+    {
+     "start": 11.96,
+     "end": 12.08,
+     "text": "was"
+    },
+    {
+     "start": 12.16,
+     "end": 12.48,
+     "text": "always"
+    },
+    {
+     "start": 12.56,
+     "end": 12.72,
+     "text": "this"
+    },
+    {
+     "start": 12.8,
+     "end": 13.36,
+     "text": "insane"
+    },
+    {
+     "start": 13.84,
+     "end": 14.36,
+     "text": "character."
+    },
+    {
+     "start": 14.4,
+     "end": 14.64,
+     "text": "Corey"
+    },
+    {
+     "start": 14.72,
+     "end": 14.96,
+     "text": "Stoll"
+    },
+    {
+     "start": 15.04,
+     "end": 15.12,
+     "text": "did"
+    },
+    {
+     "start": 15.2,
+     "end": 15.28,
+     "text": "his"
+    },
+    {
+     "start": 15.36,
+     "end": 15.6,
+     "text": "face"
+    },
+    {
+     "start": 15.8,
+     "end": 16,
+     "text": "capture"
+    },
+    {
+     "start": 16.08,
+     "end": 16.68,
+     "text": "separately,"
+    },
+    {
+     "start": 16.72,
+     "end": 16.96,
+     "text": "away"
+    },
+    {
+     "start": 17.04,
+     "end": 17.12,
+     "text": "from"
+    },
+    {
+     "start": 17.16,
+     "end": 17.2,
+     "text": "the"
+    },
+    {
+     "start": 17.32,
+     "end": 17.44,
+     "text": "rest"
+    },
+    {
+     "start": 17.48,
+     "end": 17.52,
+     "text": "of"
+    },
+    {
+     "start": 17.56,
+     "end": 17.6,
+     "text": "the"
+    },
+    {
+     "start": 17.68,
+     "end": 18.6,
+     "text": "cast."
+    },
+    {
+     "start": 18.64,
+     "end": 19.04,
+     "text": "Critics"
+    },
+    {
+     "start": 19.12,
+     "end": 20,
+     "text": "split."
+    },
+    {
+     "start": 20.08,
+     "end": 20.24,
+     "text": "One"
+    },
+    {
+     "start": 20.36,
+     "end": 20.48,
+     "text": "called"
+    },
+    {
+     "start": 20.6,
+     "end": 20.88,
+     "text": "MODOK"
+    },
+    {
+     "start": 21.04,
+     "end": 21.227,
+     "text": "a"
+    },
+    {
+     "start": 21.413,
+     "end": 21.6,
+     "text": "complete"
+    },
+    {
+     "start": 21.68,
+     "end": 21.92,
+     "text": "waste"
+    },
+    {
+     "start": 22,
+     "end": 22.08,
+     "text": "of"
+    },
+    {
+     "start": 22.24,
+     "end": 22.293,
+     "text": "a"
+    },
+    {
+     "start": 22.347,
+     "end": 22.64,
+     "text": "notable"
+    },
+    {
+     "start": 22.72,
+     "end": 23.04,
+     "text": "Marvel"
+    },
+    {
+     "start": 23.08,
+     "end": 23.92,
+     "text": "villain."
+    },
+    {
+     "start": 23.96,
+     "end": 24.24,
+     "text": "Wired"
+    },
+    {
+     "start": 24.32,
+     "end": 24.72,
+     "text": "said"
+    },
+    {
+     "start": 24.84,
+     "end": 24.96,
+     "text": "some"
+    },
+    {
+     "start": 25.04,
+     "end": 25.12,
+     "text": "find"
+    },
+    {
+     "start": 25.2,
+     "end": 25.44,
+     "text": "him"
+    },
+    {
+     "start": 25.52,
+     "end": 25.68,
+     "text": "so"
+    },
+    {
+     "start": 25.76,
+     "end": 26.16,
+     "text": "ugly"
+    },
+    {
+     "start": 26.2,
+     "end": 26.4,
+     "text": "he's"
+    },
+    {
+     "start": 26.48,
+     "end": 27.44,
+     "text": "lovable."
+    }
+   ]
+  },
+  {
+   "start": 155.4299999999996,
+   "duration": 6.400000000000091
+  },
+  {
+   "start": 161.8299999999997,
+   "duration": 3.7,
+   "voice": "series/quantumania-the-marvels/voice/tight/d190fc8be4b3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "For"
+    },
+    {
+     "start": 0.24,
+     "end": 0.8,
+     "text": "me,"
+    },
+    {
+     "start": 0.88,
+     "end": 1.2,
+     "text": "MODOK"
+    },
+    {
+     "start": 1.28,
+     "end": 1.52,
+     "text": "was"
+    },
+    {
+     "start": 1.68,
+     "end": 1.84,
+     "text": "just"
+    },
+    {
+     "start": 1.92,
+     "end": 2.08,
+     "text": "too"
+    },
+    {
+     "start": 2.16,
+     "end": 3.52,
+     "text": "ridiculous."
+    }
+   ]
+  },
+  {
+   "start": 165.5299999999997,
+   "duration": 13.320658,
+   "voice": "series/quantumania-the-marvels/voice/tight/deffec97c3ae.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Cassie"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "Lang"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "is"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "now"
+    },
+    {
+     "start": 1.12,
+     "end": 1.36,
+     "text": "played"
+    },
+    {
+     "start": 1.48,
+     "end": 1.6,
+     "text": "by"
+    },
+    {
+     "start": 1.64,
+     "end": 2.08,
+     "text": "Kathryn"
+    },
+    {
+     "start": 2.38,
+     "end": 2.94,
+     "text": "Newton."
+    },
+    {
+     "start": 2.98,
+     "end": 3.3,
+     "text": "Newton"
+    },
+    {
+     "start": 3.46,
+     "end": 3.6199999999999997,
+     "text": "says"
+    },
+    {
+     "start": 3.6999999999999997,
+     "end": 4.0200000000000005,
+     "text": "Cassie"
+    },
+    {
+     "start": 4.1000000000000005,
+     "end": 4.180000000000001,
+     "text": "is"
+    },
+    {
+     "start": 4.34,
+     "end": 4.42,
+     "text": "a"
+    },
+    {
+     "start": 4.5,
+     "end": 4.58,
+     "text": "little"
+    },
+    {
+     "start": 4.7,
+     "end": 4.82,
+     "text": "bit"
+    },
+    {
+     "start": 4.9,
+     "end": 6.0600000000000005,
+     "text": "impatient."
+    },
+    {
+     "start": 6.1000000000000005,
+     "end": 6.180000000000001,
+     "text": "For"
+    },
+    {
+     "start": 6.260000000000001,
+     "end": 6.78,
+     "text": "me,"
+    },
+    {
+     "start": 6.82,
+     "end": 7.140000000000001,
+     "text": "Cassie"
+    },
+    {
+     "start": 7.220000000000001,
+     "end": 7.46,
+     "text": "turned"
+    },
+    {
+     "start": 7.58,
+     "end": 8.633,
+     "text": "annoying."
+    },
+    {
+     "start": 8.687,
+     "end": 8.74,
+     "text": "To"
+    },
+    {
+     "start": 8.819999999999999,
+     "end": 8.899999999999999,
+     "text": "be"
+    },
+    {
+     "start": 8.979999999999999,
+     "end": 9.5,
+     "text": "fair,"
+    },
+    {
+     "start": 9.54,
+     "end": 9.94,
+     "text": "AP's"
+    },
+    {
+     "start": 10.059999999999999,
+     "end": 10.34,
+     "text": "critic"
+    },
+    {
+     "start": 10.42,
+     "end": 10.58,
+     "text": "called"
+    },
+    {
+     "start": 10.66,
+     "end": 10.74,
+     "text": "her"
+    },
+    {
+     "start": 10.819999999999999,
+     "end": 10.899999999999999,
+     "text": "an"
+    },
+    {
+     "start": 11.02,
+     "end": 11.62,
+     "text": "enjoyable"
+    },
+    {
+     "start": 11.819999999999999,
+     "end": 12.02,
+     "text": "presence"
+    },
+    {
+     "start": 12.1,
+     "end": 12.26,
+     "text": "on"
+    },
+    {
+     "start": 12.34,
+     "end": 13.140658,
+     "text": "screen."
+    }
+   ]
+  },
+  {
+   "start": 178.8506579999997,
+   "duration": 17.759999999999998,
+   "voice": "series/quantumania-the-marvels/voice/tight/a14866e2c1f4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "It"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "still"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "opened"
+    },
+    {
+     "start": 0.84,
+     "end": 0.88,
+     "text": "at"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "about"
+    },
+    {
+     "start": 1.24,
+     "end": 1.28,
+     "text": "a"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "hundred"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "and"
+    },
+    {
+     "start": 1.88,
+     "end": 2,
+     "text": "six"
+    },
+    {
+     "start": 2.16,
+     "end": 2.48,
+     "text": "million"
+    },
+    {
+     "start": 2.56,
+     "end": 3.28,
+     "text": "dollars,"
+    },
+    {
+     "start": 3.4,
+     "end": 3.52,
+     "text": "the"
+    },
+    {
+     "start": 3.68,
+     "end": 3.84,
+     "text": "best"
+    },
+    {
+     "start": 3.92,
+     "end": 4.32,
+     "text": "Ant-Man"
+    },
+    {
+     "start": 4.76,
+     "end": 5.24,
+     "text": "opening."
+    },
+    {
+     "start": 5.28,
+     "end": 5.68,
+     "text": "Then"
+    },
+    {
+     "start": 5.76,
+     "end": 6.24,
+     "text": "audiences"
+    },
+    {
+     "start": 6.28,
+     "end": 6.4,
+     "text": "gave"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "it"
+    },
+    {
+     "start": 6.8,
+     "end": 6.907,
+     "text": "a"
+    },
+    {
+     "start": 7.013,
+     "end": 7.12,
+     "text": "B"
+    },
+    {
+     "start": 7.16,
+     "end": 8.293,
+     "text": "CinemaScore."
+    },
+    {
+     "start": 8.347,
+     "end": 8.4,
+     "text": "The"
+    },
+    {
+     "start": 8.56,
+     "end": 8.72,
+     "text": "second"
+    },
+    {
+     "start": 8.84,
+     "end": 9.2,
+     "text": "weekend"
+    },
+    {
+     "start": 9.32,
+     "end": 9.44,
+     "text": "fell"
+    },
+    {
+     "start": 9.52,
+     "end": 10.16,
+     "text": "sixty-nine"
+    },
+    {
+     "start": 10.24,
+     "end": 10.48,
+     "text": "point"
+    },
+    {
+     "start": 10.56,
+     "end": 10.8,
+     "text": "seven"
+    },
+    {
+     "start": 10.88,
+     "end": 11.813,
+     "text": "percent."
+    },
+    {
+     "start": 11.867,
+     "end": 11.92,
+     "text": "It"
+    },
+    {
+     "start": 12.08,
+     "end": 12.24,
+     "text": "finished"
+    },
+    {
+     "start": 12.36,
+     "end": 12.48,
+     "text": "at"
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "four"
+    },
+    {
+     "start": 12.72,
+     "end": 12.96,
+     "text": "hundred"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "and"
+    },
+    {
+     "start": 13.2,
+     "end": 13.84,
+     "text": "seventy-six"
+    },
+    {
+     "start": 13.92,
+     "end": 14.16,
+     "text": "million"
+    },
+    {
+     "start": 14.24,
+     "end": 15.093,
+     "text": "worldwide,"
+    },
+    {
+     "start": 15.147,
+     "end": 15.2,
+     "text": "the"
+    },
+    {
+     "start": 15.28,
+     "end": 15.68,
+     "text": "lowest"
+    },
+    {
+     "start": 15.72,
+     "end": 15.76,
+     "text": "of"
+    },
+    {
+     "start": 15.84,
+     "end": 15.92,
+     "text": "the"
+    },
+    {
+     "start": 16.04,
+     "end": 16.16,
+     "text": "three"
+    },
+    {
+     "start": 16.24,
+     "end": 16.56,
+     "text": "Ant-Man"
+    },
+    {
+     "start": 16.64,
+     "end": 17.36,
+     "text": "films."
+    }
+   ]
+  },
+  {
+   "start": 196.6106579999997,
+   "duration": 22.74,
+   "voice": "series/quantumania-the-marvels/voice/tight/7f85fc9bfbd8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "plan"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "fell"
+    },
+    {
+     "start": 1.08,
+     "end": 1.44,
+     "text": "apart"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "off"
+    },
+    {
+     "start": 1.76,
+     "end": 2.68,
+     "text": "screen."
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "In"
+    },
+    {
+     "start": 3,
+     "end": 3.2,
+     "text": "December"
+    },
+    {
+     "start": 3.28,
+     "end": 3.52,
+     "text": "twenty"
+    },
+    {
+     "start": 3.64,
+     "end": 4.36,
+     "text": "twenty-three,"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "a"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "New"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "York"
+    },
+    {
+     "start": 5.12,
+     "end": 5.28,
+     "text": "jury"
+    },
+    {
+     "start": 5.36,
+     "end": 5.92,
+     "text": "convicted"
+    },
+    {
+     "start": 6.12,
+     "end": 6.32,
+     "text": "Jonathan"
+    },
+    {
+     "start": 6.4,
+     "end": 6.88,
+     "text": "Majors"
+    },
+    {
+     "start": 6.92,
+     "end": 6.96,
+     "text": "of"
+    },
+    {
+     "start": 7.12,
+     "end": 7.16,
+     "text": "a"
+    },
+    {
+     "start": 7.2,
+     "end": 7.76,
+     "text": "misdemeanor"
+    },
+    {
+     "start": 7.84,
+     "end": 8.24,
+     "text": "assault"
+    },
+    {
+     "start": 8.56,
+     "end": 8.88,
+     "text": "charge"
+    },
+    {
+     "start": 8.92,
+     "end": 8.96,
+     "text": "and"
+    },
+    {
+     "start": 9.04,
+     "end": 9.08,
+     "text": "a"
+    },
+    {
+     "start": 9.12,
+     "end": 9.6,
+     "text": "harassment"
+    },
+    {
+     "start": 9.68,
+     "end": 10.92,
+     "text": "violation."
+    },
+    {
+     "start": 10.96,
+     "end": 11.28,
+     "text": "Marvel"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "and"
+    },
+    {
+     "start": 11.64,
+     "end": 11.84,
+     "text": "Disney"
+    },
+    {
+     "start": 11.92,
+     "end": 12.16,
+     "text": "dropped"
+    },
+    {
+     "start": 12.24,
+     "end": 12.48,
+     "text": "him"
+    },
+    {
+     "start": 12.56,
+     "end": 12.88,
+     "text": "hours"
+    },
+    {
+     "start": 12.96,
+     "end": 13.12,
+     "text": "after"
+    },
+    {
+     "start": 13.2,
+     "end": 13.28,
+     "text": "the"
+    },
+    {
+     "start": 13.36,
+     "end": 14.293,
+     "text": "verdict."
+    },
+    {
+     "start": 14.347,
+     "end": 14.4,
+     "text": "In"
+    },
+    {
+     "start": 14.52,
+     "end": 14.64,
+     "text": "July"
+    },
+    {
+     "start": 14.72,
+     "end": 14.96,
+     "text": "twenty"
+    },
+    {
+     "start": 15.04,
+     "end": 15.973,
+     "text": "twenty-four,"
+    },
+    {
+     "start": 16.107,
+     "end": 16.24,
+     "text": "Marvel"
+    },
+    {
+     "start": 16.4,
+     "end": 16.8,
+     "text": "retitled"
+    },
+    {
+     "start": 16.88,
+     "end": 16.96,
+     "text": "the"
+    },
+    {
+     "start": 17.04,
+     "end": 17.2,
+     "text": "next"
+    },
+    {
+     "start": 17.28,
+     "end": 17.68,
+     "text": "Avengers"
+    },
+    {
+     "start": 17.76,
+     "end": 18.16,
+     "text": "film"
+    },
+    {
+     "start": 18.24,
+     "end": 18.8,
+     "text": "Avengers:"
+    },
+    {
+     "start": 18.84,
+     "end": 19.72,
+     "text": "Doomsday,"
+    },
+    {
+     "start": 19.76,
+     "end": 19.92,
+     "text": "and"
+    },
+    {
+     "start": 20.08,
+     "end": 20.24,
+     "text": "cast"
+    },
+    {
+     "start": 20.4,
+     "end": 20.56,
+     "text": "Robert"
+    },
+    {
+     "start": 20.64,
+     "end": 20.88,
+     "text": "Downey"
+    },
+    {
+     "start": 21.08,
+     "end": 21.28,
+     "text": "Junior"
+    },
+    {
+     "start": 21.36,
+     "end": 21.44,
+     "text": "as"
+    },
+    {
+     "start": 21.52,
+     "end": 21.76,
+     "text": "Doctor"
+    },
+    {
+     "start": 21.84,
+     "end": 22.56,
+     "text": "Doom."
+    }
+   ]
+  },
+  {
+   "start": 219.3506579999997,
+   "duration": 6
+  },
+  {
+   "start": 225.3506579999997,
+   "duration": 10.9,
+   "voice": "series/quantumania-the-marvels/voice/tight/277d4bc0c856.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Kevin"
+    },
+    {
+     "start": 0.36,
+     "end": 0.64,
+     "text": "Fye-ghee"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "now"
+    },
+    {
+     "start": 1,
+     "end": 1.6,
+     "text": "says"
+    },
+    {
+     "start": 1.68,
+     "end": 2.32,
+     "text": "Quantumania"
+    },
+    {
+     "start": 2.36,
+     "end": 2.62,
+     "text": "was"
+    },
+    {
+     "start": 2.64,
+     "end": 2.84,
+     "text": "not"
+    },
+    {
+     "start": 2.88,
+     "end": 3.32,
+     "text": "received"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "the"
+    },
+    {
+     "start": 3.48,
+     "end": 3.68,
+     "text": "way"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "we"
+    },
+    {
+     "start": 3.947,
+     "end": 4.04,
+     "text": "would"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "have"
+    },
+    {
+     "start": 4.28,
+     "end": 5.067,
+     "text": "liked."
+    },
+    {
+     "start": 5.093,
+     "end": 5.2,
+     "text": "He"
+    },
+    {
+     "start": 5.24,
+     "end": 5.893,
+     "text": "says"
+    },
+    {
+     "start": 5.92,
+     "end": 6.2,
+     "text": "Doom"
+    },
+    {
+     "start": 6.24,
+     "end": 6.46,
+     "text": "was"
+    },
+    {
+     "start": 6.48,
+     "end": 6.88,
+     "text": "already"
+    },
+    {
+     "start": 6.96,
+     "end": 7.8,
+     "text": "planned:"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "a"
+    },
+    {
+     "start": 7.96,
+     "end": 8.267,
+     "text": "set-up"
+    },
+    {
+     "start": 8.293,
+     "end": 8.4,
+     "text": "for"
+    },
+    {
+     "start": 8.48,
+     "end": 9,
+     "text": "Doom,"
+    },
+    {
+     "start": 9.04,
+     "end": 9.44,
+     "text": "midway"
+    },
+    {
+     "start": 9.467,
+     "end": 9.6,
+     "text": "through"
+    },
+    {
+     "start": 9.64,
+     "end": 9.8,
+     "text": "that"
+    },
+    {
+     "start": 9.84,
+     "end": 10.72,
+     "text": "movie."
+    }
+   ]
+  },
+  {
+   "start": 236.2506579999997,
+   "duration": 5.04,
+   "voice": "series/quantumania-the-marvels/voice/tight/6566d0edde75.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.213,
+     "end": 0.32,
+     "text": "you'd"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "rather"
+    },
+    {
+     "start": 0.76,
+     "end": 0.88,
+     "text": "watch"
+    },
+    {
+     "start": 1.04,
+     "end": 1.44,
+     "text": "MODOK"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "for"
+    },
+    {
+     "start": 1.68,
+     "end": 1.84,
+     "text": "two"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "hours"
+    },
+    {
+     "start": 2.24,
+     "end": 2.4,
+     "text": "than"
+    },
+    {
+     "start": 2.52,
+     "end": 2.64,
+     "text": "see"
+    },
+    {
+     "start": 2.72,
+     "end": 2.88,
+     "text": "this"
+    },
+    {
+     "start": 2.96,
+     "end": 3.56,
+     "text": "again,"
+    },
+    {
+     "start": 3.6,
+     "end": 4.64,
+     "text": "subscribe."
+    }
+   ]
+  },
+  {
+   "start": 241.2906579999997,
+   "duration": 21.94,
+   "voice": "series/quantumania-the-marvels/voice/tight/6861d68347a8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Nine"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "months"
+    },
+    {
+     "start": 0.64,
+     "end": 1.12,
+     "text": "later"
+    },
+    {
+     "start": 1.24,
+     "end": 1.36,
+     "text": "came"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "The"
+    },
+    {
+     "start": 1.84,
+     "end": 2.76,
+     "text": "Marvels."
+    },
+    {
+     "start": 2.8,
+     "end": 2.96,
+     "text": "Nia"
+    },
+    {
+     "start": 3.04,
+     "end": 3.52,
+     "text": "DaCosta"
+    },
+    {
+     "start": 3.6,
+     "end": 3.84,
+     "text": "became"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "the"
+    },
+    {
+     "start": 4.16,
+     "end": 4.48,
+     "text": "first"
+    },
+    {
+     "start": 4.6,
+     "end": 4.72,
+     "text": "Black"
+    },
+    {
+     "start": 4.8,
+     "end": 5.04,
+     "text": "woman"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "to"
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "direct"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "a"
+    },
+    {
+     "start": 5.84,
+     "end": 6,
+     "text": "Marvel"
+    },
+    {
+     "start": 6.08,
+     "end": 6.48,
+     "text": "Studios"
+    },
+    {
+     "start": 6.56,
+     "end": 7.16,
+     "text": "film,"
+    },
+    {
+     "start": 7.2,
+     "end": 7.44,
+     "text": "and"
+    },
+    {
+     "start": 7.52,
+     "end": 8,
+     "text": "Marvel's"
+    },
+    {
+     "start": 8.12,
+     "end": 8.4,
+     "text": "youngest"
+    },
+    {
+     "start": 8.48,
+     "end": 8.96,
+     "text": "director"
+    },
+    {
+     "start": 9.04,
+     "end": 9.8,
+     "text": "ever."
+    },
+    {
+     "start": 9.84,
+     "end": 9.92,
+     "text": "The"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "release"
+    },
+    {
+     "start": 10.32,
+     "end": 10.56,
+     "text": "date"
+    },
+    {
+     "start": 10.68,
+     "end": 10.8,
+     "text": "moved"
+    },
+    {
+     "start": 10.88,
+     "end": 11.12,
+     "text": "back"
+    },
+    {
+     "start": 11.2,
+     "end": 12.04,
+     "text": "twice."
+    },
+    {
+     "start": 12.08,
+     "end": 12.16,
+     "text": "There"
+    },
+    {
+     "start": 12.28,
+     "end": 12.4,
+     "text": "were"
+    },
+    {
+     "start": 12.48,
+     "end": 12.72,
+     "text": "four"
+    },
+    {
+     "start": 12.84,
+     "end": 12.96,
+     "text": "weeks"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "of"
+    },
+    {
+     "start": 13.2,
+     "end": 14.133,
+     "text": "reshoots."
+    },
+    {
+     "start": 14.187,
+     "end": 14.64,
+     "text": "DaCosta"
+    },
+    {
+     "start": 14.76,
+     "end": 14.88,
+     "text": "left"
+    },
+    {
+     "start": 14.96,
+     "end": 15.2,
+     "text": "during"
+    },
+    {
+     "start": 15.32,
+     "end": 15.92,
+     "text": "post-production"
+    },
+    {
+     "start": 16,
+     "end": 16.08,
+     "text": "to"
+    },
+    {
+     "start": 16.16,
+     "end": 16.24,
+     "text": "make"
+    },
+    {
+     "start": 16.32,
+     "end": 16.4,
+     "text": "her"
+    },
+    {
+     "start": 16.48,
+     "end": 16.72,
+     "text": "next"
+    },
+    {
+     "start": 16.92,
+     "end": 17.147,
+     "text": "film,"
+    },
+    {
+     "start": 17.173,
+     "end": 17.88,
+     "text": "Hedda."
+    },
+    {
+     "start": 17.92,
+     "end": 18.08,
+     "text": "She"
+    },
+    {
+     "start": 18.16,
+     "end": 18.56,
+     "text": "says"
+    },
+    {
+     "start": 18.76,
+     "end": 18.96,
+     "text": "Marvel"
+    },
+    {
+     "start": 19,
+     "end": 19.2,
+     "text": "knew"
+    },
+    {
+     "start": 19.28,
+     "end": 19.36,
+     "text": "the"
+    },
+    {
+     "start": 19.44,
+     "end": 19.92,
+     "text": "entire"
+    },
+    {
+     "start": 20.04,
+     "end": 20.16,
+     "text": "time"
+    },
+    {
+     "start": 20.24,
+     "end": 20.32,
+     "text": "that"
+    },
+    {
+     "start": 20.4,
+     "end": 20.48,
+     "text": "she"
+    },
+    {
+     "start": 20.56,
+     "end": 20.64,
+     "text": "had"
+    },
+    {
+     "start": 20.68,
+     "end": 20.72,
+     "text": "an"
+    },
+    {
+     "start": 20.8,
+     "end": 21.76,
+     "text": "obligation."
+    }
+   ]
+  },
+  {
+   "start": 263.2306579999997,
+   "duration": 8.34,
+   "voice": "series/quantumania-the-marvels/voice/tight/bc4ddb3a3843.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "It's"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.56,
+     "end": 0.96,
+     "text": "shortest"
+    },
+    {
+     "start": 1.12,
+     "end": 1.6,
+     "text": "MCU"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "film"
+    },
+    {
+     "start": 2.08,
+     "end": 2.68,
+     "text": "ever,"
+    },
+    {
+     "start": 2.72,
+     "end": 2.88,
+     "text": "one"
+    },
+    {
+     "start": 3,
+     "end": 3.12,
+     "text": "hour"
+    },
+    {
+     "start": 3.28,
+     "end": 3.84,
+     "text": "forty-five"
+    },
+    {
+     "start": 3.92,
+     "end": 4.773,
+     "text": "minutes."
+    },
+    {
+     "start": 4.827,
+     "end": 4.88,
+     "text": "And"
+    },
+    {
+     "start": 5,
+     "end": 5.12,
+     "text": "because"
+    },
+    {
+     "start": 5.16,
+     "end": 5.2,
+     "text": "of"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "the"
+    },
+    {
+     "start": 5.52,
+     "end": 5.72,
+     "text": "actors'"
+    },
+    {
+     "start": 5.76,
+     "end": 6.293,
+     "text": "strike,"
+    },
+    {
+     "start": 6.347,
+     "end": 6.4,
+     "text": "the"
+    },
+    {
+     "start": 6.6,
+     "end": 6.8,
+     "text": "cast"
+    },
+    {
+     "start": 6.88,
+     "end": 7.04,
+     "text": "couldn't"
+    },
+    {
+     "start": 7.12,
+     "end": 7.44,
+     "text": "promote"
+    },
+    {
+     "start": 7.52,
+     "end": 8.16,
+     "text": "it."
+    }
+   ]
+  },
+  {
+   "start": 271.5706579999997,
+   "duration": 20.66,
+   "voice": "series/quantumania-the-marvels/voice/tight/c3843a001d3d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.2,
+     "end": 0.32,
+     "text": "it"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "came"
+    },
+    {
+     "start": 0.6,
+     "end": 0.72,
+     "text": "with"
+    },
+    {
+     "start": 0.8,
+     "end": 1.84,
+     "text": "homework:"
+    },
+    {
+     "start": 1.88,
+     "end": 2.2,
+     "text": "Captain"
+    },
+    {
+     "start": 2.24,
+     "end": 3,
+     "text": "Marvel,"
+    },
+    {
+     "start": 3.04,
+     "end": 4.04,
+     "text": "WandaVision,"
+    },
+    {
+     "start": 4.08,
+     "end": 4.32,
+     "text": "Ms."
+    },
+    {
+     "start": 4.36,
+     "end": 5.08,
+     "text": "Marvel,"
+    },
+    {
+     "start": 5.12,
+     "end": 5.32,
+     "text": "and"
+    },
+    {
+     "start": 5.36,
+     "end": 5.68,
+     "text": "Secret"
+    },
+    {
+     "start": 5.76,
+     "end": 6.68,
+     "text": "Invasion,"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "which"
+    },
+    {
+     "start": 6.96,
+     "end": 7.28,
+     "text": "ended"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "four"
+    },
+    {
+     "start": 7.6,
+     "end": 7.92,
+     "text": "months"
+    },
+    {
+     "start": 8,
+     "end": 8.36,
+     "text": "earlier"
+    },
+    {
+     "start": 8.4,
+     "end": 8.533,
+     "text": "with"
+    },
+    {
+     "start": 8.587,
+     "end": 8.76,
+     "text": "the"
+    },
+    {
+     "start": 8.8,
+     "end": 9.2,
+     "text": "Skrulls"
+    },
+    {
+     "start": 9.227,
+     "end": 9.48,
+     "text": "hiding"
+    },
+    {
+     "start": 9.52,
+     "end": 9.64,
+     "text": "on"
+    },
+    {
+     "start": 9.68,
+     "end": 10.507,
+     "text": "Earth."
+    },
+    {
+     "start": 10.533,
+     "end": 10.72,
+     "text": "The"
+    },
+    {
+     "start": 10.8,
+     "end": 11.12,
+     "text": "Marvels"
+    },
+    {
+     "start": 11.2,
+     "end": 11.56,
+     "text": "opens"
+    },
+    {
+     "start": 11.6,
+     "end": 11.733,
+     "text": "on"
+    },
+    {
+     "start": 11.787,
+     "end": 11.84,
+     "text": "a"
+    },
+    {
+     "start": 11.893,
+     "end": 12.32,
+     "text": "thriving"
+    },
+    {
+     "start": 12.4,
+     "end": 12.827,
+     "text": "Skrull"
+    },
+    {
+     "start": 12.853,
+     "end": 13.28,
+     "text": "colony"
+    },
+    {
+     "start": 13.36,
+     "end": 13.493,
+     "text": "on"
+    },
+    {
+     "start": 13.547,
+     "end": 13.92,
+     "text": "another"
+    },
+    {
+     "start": 14,
+     "end": 14.693,
+     "text": "planet,"
+    },
+    {
+     "start": 14.747,
+     "end": 15.707,
+     "text": "Tarnax."
+    },
+    {
+     "start": 15.733,
+     "end": 16.34,
+     "text": "GameSpot's"
+    },
+    {
+     "start": 16.36,
+     "end": 16.68,
+     "text": "critic"
+    },
+    {
+     "start": 16.72,
+     "end": 17.173,
+     "text": "noted"
+    },
+    {
+     "start": 17.227,
+     "end": 17.44,
+     "text": "that"
+    },
+    {
+     "start": 17.52,
+     "end": 17.8,
+     "text": "Secret"
+    },
+    {
+     "start": 17.84,
+     "end": 18.44,
+     "text": "Invasion"
+    },
+    {
+     "start": 18.48,
+     "end": 18.7,
+     "text": "is"
+    },
+    {
+     "start": 18.72,
+     "end": 19,
+     "text": "never"
+    },
+    {
+     "start": 19.04,
+     "end": 19.32,
+     "text": "even"
+    },
+    {
+     "start": 19.36,
+     "end": 19.72,
+     "text": "hinted"
+    },
+    {
+     "start": 19.76,
+     "end": 20.48,
+     "text": "at."
+    }
+   ]
+  },
+  {
+   "start": 292.2306579999997,
+   "duration": 16.18,
+   "voice": "series/quantumania-the-marvels/voice/tight/e4a4d1642950.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "For"
+    },
+    {
+     "start": 0.36,
+     "end": 0.8,
+     "text": "me,"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "The"
+    },
+    {
+     "start": 1.04,
+     "end": 1.52,
+     "text": "Marvels"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "is"
+    },
+    {
+     "start": 1.8,
+     "end": 1.92,
+     "text": "a"
+    },
+    {
+     "start": 1.96,
+     "end": 2.16,
+     "text": "bore"
+    },
+    {
+     "start": 2.24,
+     "end": 3.12,
+     "text": "fest."
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "My"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "score"
+    },
+    {
+     "start": 3.68,
+     "end": 3.84,
+     "text": "is"
+    },
+    {
+     "start": 3.96,
+     "end": 4.08,
+     "text": "six"
+    },
+    {
+     "start": 4.16,
+     "end": 4.4,
+     "text": "point"
+    },
+    {
+     "start": 4.48,
+     "end": 4.72,
+     "text": "five"
+    },
+    {
+     "start": 4.8,
+     "end": 4.96,
+     "text": "out"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "of"
+    },
+    {
+     "start": 5.2,
+     "end": 5.92,
+     "text": "ten."
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "The"
+    },
+    {
+     "start": 6.24,
+     "end": 6.64,
+     "text": "confusion"
+    },
+    {
+     "start": 6.72,
+     "end": 7.04,
+     "text": "between"
+    },
+    {
+     "start": 7.24,
+     "end": 7.44,
+     "text": "Captain"
+    },
+    {
+     "start": 7.68,
+     "end": 7.92,
+     "text": "Marvel"
+    },
+    {
+     "start": 7.96,
+     "end": 8,
+     "text": "and"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "the"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "Secret"
+    },
+    {
+     "start": 8.56,
+     "end": 9.04,
+     "text": "Invasion"
+    },
+    {
+     "start": 9.12,
+     "end": 9.68,
+     "text": "Skrulls"
+    },
+    {
+     "start": 9.8,
+     "end": 9.92,
+     "text": "is"
+    },
+    {
+     "start": 10,
+     "end": 10.24,
+     "text": "right"
+    },
+    {
+     "start": 10.32,
+     "end": 10.4,
+     "text": "there"
+    },
+    {
+     "start": 10.48,
+     "end": 10.56,
+     "text": "on"
+    },
+    {
+     "start": 10.64,
+     "end": 11.48,
+     "text": "screen."
+    },
+    {
+     "start": 11.52,
+     "end": 11.76,
+     "text": "Only"
+    },
+    {
+     "start": 11.84,
+     "end": 12.04,
+     "text": "Ms."
+    },
+    {
+     "start": 12.08,
+     "end": 12.4,
+     "text": "Marvel"
+    },
+    {
+     "start": 12.44,
+     "end": 12.72,
+     "text": "feels"
+    },
+    {
+     "start": 12.84,
+     "end": 13.627,
+     "text": "bearable."
+    },
+    {
+     "start": 13.653,
+     "end": 13.68,
+     "text": "The"
+    },
+    {
+     "start": 13.76,
+     "end": 14,
+     "text": "rest"
+    },
+    {
+     "start": 14.08,
+     "end": 14.24,
+     "text": "is"
+    },
+    {
+     "start": 14.32,
+     "end": 14.64,
+     "text": "just"
+    },
+    {
+     "start": 14.72,
+     "end": 14.8,
+     "text": "too"
+    },
+    {
+     "start": 14.88,
+     "end": 15.04,
+     "text": "much"
+    },
+    {
+     "start": 15.12,
+     "end": 15.2,
+     "text": "to"
+    },
+    {
+     "start": 15.6,
+     "end": 16,
+     "text": "handle."
+    }
+   ]
+  },
+  {
+   "start": 308.4106579999997,
+   "duration": 6.300000000000182
+  },
+  {
+   "start": 314.7106579999999,
+   "duration": 9.299999999999999,
+   "voice": "series/quantumania-the-marvels/voice/tight/585e939c6a20.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Iman"
+    },
+    {
+     "start": 0.36,
+     "end": 0.88,
+     "text": "Vellani"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "is"
+    },
+    {
+     "start": 1.12,
+     "end": 1.2,
+     "text": "the"
+    },
+    {
+     "start": 1.4,
+     "end": 1.6,
+     "text": "reason"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "to"
+    },
+    {
+     "start": 2.2,
+     "end": 2.68,
+     "text": "watch."
+    },
+    {
+     "start": 2.72,
+     "end": 2.88,
+     "text": "Brie"
+    },
+    {
+     "start": 2.96,
+     "end": 3.36,
+     "text": "Larson"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "said"
+    },
+    {
+     "start": 3.56,
+     "end": 3.6,
+     "text": "it"
+    },
+    {
+     "start": 3.68,
+     "end": 4.52,
+     "text": "herself:"
+    },
+    {
+     "start": 4.56,
+     "end": 5.04,
+     "text": "Iman"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "is"
+    },
+    {
+     "start": 5.28,
+     "end": 5.44,
+     "text": "the"
+    },
+    {
+     "start": 5.52,
+     "end": 6.52,
+     "text": "future."
+    },
+    {
+     "start": 6.56,
+     "end": 6.88,
+     "text": "AP"
+    },
+    {
+     "start": 7,
+     "end": 7.12,
+     "text": "called"
+    },
+    {
+     "start": 7.2,
+     "end": 7.36,
+     "text": "her"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "the"
+    },
+    {
+     "start": 7.6,
+     "end": 7.84,
+     "text": "real"
+    },
+    {
+     "start": 7.92,
+     "end": 8.32,
+     "text": "standout"
+    },
+    {
+     "start": 8.4,
+     "end": 9.12,
+     "text": "star."
+    }
+   ]
+  },
+  {
+   "start": 324.0106579999999,
+   "duration": 5.400000000000091
+  },
+  {
+   "start": 329.410658,
+   "duration": 11.299999999999999,
+   "voice": "series/quantumania-the-marvels/voice/tight/fa8f45390a0f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "film"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "does"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "try"
+    },
+    {
+     "start": 1.2,
+     "end": 1.6,
+     "text": "strange"
+    },
+    {
+     "start": 1.68,
+     "end": 2.587,
+     "text": "things."
+    },
+    {
+     "start": 2.613,
+     "end": 2.64,
+     "text": "A"
+    },
+    {
+     "start": 2.72,
+     "end": 3.12,
+     "text": "planet"
+    },
+    {
+     "start": 3.24,
+     "end": 3.36,
+     "text": "where"
+    },
+    {
+     "start": 3.44,
+     "end": 3.84,
+     "text": "everyone"
+    },
+    {
+     "start": 3.92,
+     "end": 4.693,
+     "text": "sings,"
+    },
+    {
+     "start": 4.747,
+     "end": 4.96,
+     "text": "planned"
+    },
+    {
+     "start": 5,
+     "end": 5.04,
+     "text": "in"
+    },
+    {
+     "start": 5.16,
+     "end": 5.28,
+     "text": "the"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "very"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "early"
+    },
+    {
+     "start": 6.04,
+     "end": 6.16,
+     "text": "days"
+    },
+    {
+     "start": 6.2,
+     "end": 6.24,
+     "text": "of"
+    },
+    {
+     "start": 6.32,
+     "end": 7.493,
+     "text": "development."
+    },
+    {
+     "start": 7.547,
+     "end": 7.6,
+     "text": "And"
+    },
+    {
+     "start": 7.68,
+     "end": 8.08,
+     "text": "Goose's"
+    },
+    {
+     "start": 8.16,
+     "end": 8.48,
+     "text": "alien"
+    },
+    {
+     "start": 8.56,
+     "end": 8.96,
+     "text": "kittens"
+    },
+    {
+     "start": 9.04,
+     "end": 9.36,
+     "text": "swallowing"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "a"
+    },
+    {
+     "start": 9.68,
+     "end": 9.84,
+     "text": "space"
+    },
+    {
+     "start": 9.92,
+     "end": 10.32,
+     "text": "station"
+    },
+    {
+     "start": 10.72,
+     "end": 11.12,
+     "text": "crew."
+    }
+   ]
+  },
+  {
+   "start": 340.710658,
+   "duration": 20.32,
+   "voice": "series/quantumania-the-marvels/voice/tight/521a1ccff265.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Then"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "the"
+    },
+    {
+     "start": 0.4,
+     "end": 1.44,
+     "text": "numbers."
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "A"
+    },
+    {
+     "start": 1.68,
+     "end": 2.32,
+     "text": "forty-six"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "million"
+    },
+    {
+     "start": 2.92,
+     "end": 3.2,
+     "text": "dollar"
+    },
+    {
+     "start": 3.28,
+     "end": 3.96,
+     "text": "opening,"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "the"
+    },
+    {
+     "start": 4.24,
+     "end": 4.64,
+     "text": "lowest"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "in"
+    },
+    {
+     "start": 4.96,
+     "end": 5.36,
+     "text": "MCU"
+    },
+    {
+     "start": 5.44,
+     "end": 6.44,
+     "text": "history."
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "The"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "second"
+    },
+    {
+     "start": 7,
+     "end": 7.36,
+     "text": "weekend"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "fell"
+    },
+    {
+     "start": 7.76,
+     "end": 8.4,
+     "text": "seventy-eight"
+    },
+    {
+     "start": 8.84,
+     "end": 9.32,
+     "text": "percent,"
+    },
+    {
+     "start": 9.36,
+     "end": 9.6,
+     "text": "worse"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "than"
+    },
+    {
+     "start": 9.84,
+     "end": 10.56,
+     "text": "Quantumania's"
+    },
+    {
+     "start": 10.64,
+     "end": 10.96,
+     "text": "record"
+    },
+    {
+     "start": 11.04,
+     "end": 11.2,
+     "text": "from"
+    },
+    {
+     "start": 11.28,
+     "end": 12.36,
+     "text": "February."
+    },
+    {
+     "start": 12.4,
+     "end": 13.253,
+     "text": "Worldwide,"
+    },
+    {
+     "start": 13.307,
+     "end": 13.36,
+     "text": "two"
+    },
+    {
+     "start": 13.44,
+     "end": 13.68,
+     "text": "hundred"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "and"
+    },
+    {
+     "start": 13.92,
+     "end": 14.16,
+     "text": "six"
+    },
+    {
+     "start": 14.24,
+     "end": 14.56,
+     "text": "million"
+    },
+    {
+     "start": 14.64,
+     "end": 15.24,
+     "text": "dollars,"
+    },
+    {
+     "start": 15.28,
+     "end": 15.36,
+     "text": "on"
+    },
+    {
+     "start": 15.44,
+     "end": 15.547,
+     "text": "a"
+    },
+    {
+     "start": 15.653,
+     "end": 15.76,
+     "text": "budget"
+    },
+    {
+     "start": 15.84,
+     "end": 16.24,
+     "text": "reported"
+    },
+    {
+     "start": 16.32,
+     "end": 16.64,
+     "text": "between"
+    },
+    {
+     "start": 16.72,
+     "end": 16.8,
+     "text": "two"
+    },
+    {
+     "start": 16.88,
+     "end": 17.04,
+     "text": "hundred"
+    },
+    {
+     "start": 17.12,
+     "end": 17.2,
+     "text": "and"
+    },
+    {
+     "start": 17.28,
+     "end": 17.76,
+     "text": "twenty"
+    },
+    {
+     "start": 17.84,
+     "end": 17.92,
+     "text": "and"
+    },
+    {
+     "start": 18,
+     "end": 18.08,
+     "text": "two"
+    },
+    {
+     "start": 18.12,
+     "end": 18.32,
+     "text": "hundred"
+    },
+    {
+     "start": 18.4,
+     "end": 18.48,
+     "text": "and"
+    },
+    {
+     "start": 18.56,
+     "end": 18.92,
+     "text": "seventy"
+    },
+    {
+     "start": 18.96,
+     "end": 19.92,
+     "text": "million."
+    }
+   ]
+  },
+  {
+   "start": 361.030658,
+   "duration": 21.14,
+   "voice": "series/quantumania-the-marvels/voice/tight/0ac56b392801.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.24,
+     "end": 0.72,
+     "text": "then"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "there"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "was"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "the"
+    },
+    {
+     "start": 1.4,
+     "end": 2.52,
+     "text": "backlash."
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "The"
+    },
+    {
+     "start": 2.72,
+     "end": 2.96,
+     "text": "first"
+    },
+    {
+     "start": 3.04,
+     "end": 3.36,
+     "text": "teaser"
+    },
+    {
+     "start": 3.44,
+     "end": 4,
+     "text": "reportedly"
+    },
+    {
+     "start": 4.08,
+     "end": 4.24,
+     "text": "drew"
+    },
+    {
+     "start": 4.32,
+     "end": 4.64,
+     "text": "about"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "as"
+    },
+    {
+     "start": 5,
+     "end": 5.12,
+     "text": "many"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "thumbs"
+    },
+    {
+     "start": 5.52,
+     "end": 5.84,
+     "text": "down"
+    },
+    {
+     "start": 5.92,
+     "end": 6,
+     "text": "as"
+    },
+    {
+     "start": 6.08,
+     "end": 6.32,
+     "text": "thumbs"
+    },
+    {
+     "start": 6.4,
+     "end": 7.147,
+     "text": "up,"
+    },
+    {
+     "start": 7.253,
+     "end": 7.36,
+     "text": "around"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "four"
+    },
+    {
+     "start": 7.6,
+     "end": 7.84,
+     "text": "hundred"
+    },
+    {
+     "start": 7.92,
+     "end": 8,
+     "text": "and"
+    },
+    {
+     "start": 8.04,
+     "end": 8.32,
+     "text": "thirty"
+    },
+    {
+     "start": 8.4,
+     "end": 8.8,
+     "text": "thousand"
+    },
+    {
+     "start": 8.88,
+     "end": 9.72,
+     "text": "each."
+    },
+    {
+     "start": 9.76,
+     "end": 10.08,
+     "text": "Forbes"
+    },
+    {
+     "start": 10.16,
+     "end": 10.48,
+     "text": "quoted"
+    },
+    {
+     "start": 10.56,
+     "end": 10.72,
+     "text": "one"
+    },
+    {
+     "start": 10.8,
+     "end": 11.12,
+     "text": "online"
+    },
+    {
+     "start": 11.2,
+     "end": 11.52,
+     "text": "critic's"
+    },
+    {
+     "start": 11.72,
+     "end": 11.92,
+     "text": "nickname"
+    },
+    {
+     "start": 12,
+     "end": 12.08,
+     "text": "for"
+    },
+    {
+     "start": 12.16,
+     "end": 12.853,
+     "text": "it."
+    },
+    {
+     "start": 12.907,
+     "end": 12.96,
+     "text": "On"
+    },
+    {
+     "start": 13.04,
+     "end": 13.893,
+     "text": "IMDb,"
+    },
+    {
+     "start": 13.947,
+     "end": 14,
+     "text": "the"
+    },
+    {
+     "start": 14.12,
+     "end": 14.24,
+     "text": "film"
+    },
+    {
+     "start": 14.32,
+     "end": 14.56,
+     "text": "sits"
+    },
+    {
+     "start": 14.68,
+     "end": 14.8,
+     "text": "at"
+    },
+    {
+     "start": 14.88,
+     "end": 15.04,
+     "text": "five"
+    },
+    {
+     "start": 15.12,
+     "end": 15.44,
+     "text": "point"
+    },
+    {
+     "start": 15.52,
+     "end": 15.68,
+     "text": "four"
+    },
+    {
+     "start": 15.76,
+     "end": 15.84,
+     "text": "out"
+    },
+    {
+     "start": 15.92,
+     "end": 16.08,
+     "text": "of"
+    },
+    {
+     "start": 16.4,
+     "end": 16.76,
+     "text": "ten,"
+    },
+    {
+     "start": 16.8,
+     "end": 16.88,
+     "text": "and"
+    },
+    {
+     "start": 16.92,
+     "end": 17.44,
+     "text": "Dexerto"
+    },
+    {
+     "start": 17.68,
+     "end": 17.92,
+     "text": "reported"
+    },
+    {
+     "start": 18.04,
+     "end": 18.16,
+     "text": "that"
+    },
+    {
+     "start": 18.32,
+     "end": 18.48,
+     "text": "twenty"
+    },
+    {
+     "start": 18.56,
+     "end": 18.88,
+     "text": "percent"
+    },
+    {
+     "start": 18.92,
+     "end": 18.96,
+     "text": "of"
+    },
+    {
+     "start": 19.08,
+     "end": 19.2,
+     "text": "its"
+    },
+    {
+     "start": 19.4,
+     "end": 19.6,
+     "text": "ratings"
+    },
+    {
+     "start": 19.68,
+     "end": 19.84,
+     "text": "were"
+    },
+    {
+     "start": 19.92,
+     "end": 20.16,
+     "text": "one"
+    },
+    {
+     "start": 20.24,
+     "end": 20.96,
+     "text": "star."
+    }
+   ]
+  },
+  {
+   "start": 382.170658,
+   "duration": 24,
+   "voice": "series/quantumania-the-marvels/voice/tight/0414422be674.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "But"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "people"
+    },
+    {
+     "start": 0.68,
+     "end": 0.8,
+     "text": "who"
+    },
+    {
+     "start": 0.84,
+     "end": 1.04,
+     "text": "bought"
+    },
+    {
+     "start": 1.08,
+     "end": 1.12,
+     "text": "a"
+    },
+    {
+     "start": 1.36,
+     "end": 1.6,
+     "text": "ticket"
+    },
+    {
+     "start": 1.64,
+     "end": 1.76,
+     "text": "gave"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "it"
+    },
+    {
+     "start": 2.04,
+     "end": 2.16,
+     "text": "an"
+    },
+    {
+     "start": 2.24,
+     "end": 2.8,
+     "text": "eighty-five"
+    },
+    {
+     "start": 3,
+     "end": 3.2,
+     "text": "percent"
+    },
+    {
+     "start": 3.28,
+     "end": 3.6,
+     "text": "audience"
+    },
+    {
+     "start": 3.68,
+     "end": 3.92,
+     "text": "score"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "on"
+    },
+    {
+     "start": 4.12,
+     "end": 4.32,
+     "text": "Rotten"
+    },
+    {
+     "start": 4.4,
+     "end": 4.88,
+     "text": "Tomatoes"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "at"
+    },
+    {
+     "start": 5.12,
+     "end": 5.8,
+     "text": "opening,"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "and"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "the"
+    },
+    {
+     "start": 6.16,
+     "end": 6.48,
+     "text": "same"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "B"
+    },
+    {
+     "start": 6.72,
+     "end": 7.36,
+     "text": "CinemaScore"
+    },
+    {
+     "start": 7.44,
+     "end": 7.6,
+     "text": "as"
+    },
+    {
+     "start": 7.72,
+     "end": 8.96,
+     "text": "Quantumania."
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "Box"
+    },
+    {
+     "start": 9.2,
+     "end": 9.44,
+     "text": "office"
+    },
+    {
+     "start": 9.52,
+     "end": 10,
+     "text": "analyst"
+    },
+    {
+     "start": 10.16,
+     "end": 10.32,
+     "text": "David"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "A."
+    },
+    {
+     "start": 10.56,
+     "end": 10.96,
+     "text": "Gross"
+    },
+    {
+     "start": 11.04,
+     "end": 11.12,
+     "text": "said"
+    },
+    {
+     "start": 11.2,
+     "end": 11.28,
+     "text": "the"
+    },
+    {
+     "start": 11.36,
+     "end": 11.68,
+     "text": "strike"
+    },
+    {
+     "start": 11.76,
+     "end": 12.453,
+     "text": "hurt,"
+    },
+    {
+     "start": 12.507,
+     "end": 12.56,
+     "text": "but"
+    },
+    {
+     "start": 12.64,
+     "end": 12.88,
+     "text": "that's"
+    },
+    {
+     "start": 13,
+     "end": 13.12,
+     "text": "not"
+    },
+    {
+     "start": 13.2,
+     "end": 13.36,
+     "text": "what's"
+    },
+    {
+     "start": 13.44,
+     "end": 13.76,
+     "text": "driving"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "these"
+    },
+    {
+     "start": 14,
+     "end": 14.987,
+     "text": "numbers."
+    },
+    {
+     "start": 15.093,
+     "end": 15.2,
+     "text": "Before"
+    },
+    {
+     "start": 15.28,
+     "end": 15.813,
+     "text": "release,"
+    },
+    {
+     "start": 15.867,
+     "end": 16.24,
+     "text": "DaCosta"
+    },
+    {
+     "start": 16.32,
+     "end": 17,
+     "text": "said:"
+    },
+    {
+     "start": 17.04,
+     "end": 17.12,
+     "text": "I'm"
+    },
+    {
+     "start": 17.2,
+     "end": 17.36,
+     "text": "just"
+    },
+    {
+     "start": 17.44,
+     "end": 17.68,
+     "text": "girding"
+    },
+    {
+     "start": 17.76,
+     "end": 18.16,
+     "text": "myself"
+    },
+    {
+     "start": 18.24,
+     "end": 18.32,
+     "text": "for"
+    },
+    {
+     "start": 18.6,
+     "end": 18.933,
+     "text": "it."
+    },
+    {
+     "start": 18.987,
+     "end": 19.04,
+     "text": "And"
+    },
+    {
+     "start": 19.12,
+     "end": 19.36,
+     "text": "Iman"
+    },
+    {
+     "start": 19.4,
+     "end": 20.04,
+     "text": "Vellani,"
+    },
+    {
+     "start": 20.08,
+     "end": 20.24,
+     "text": "asked"
+    },
+    {
+     "start": 20.32,
+     "end": 20.48,
+     "text": "about"
+    },
+    {
+     "start": 20.56,
+     "end": 20.64,
+     "text": "the"
+    },
+    {
+     "start": 20.72,
+     "end": 20.96,
+     "text": "opening"
+    },
+    {
+     "start": 21.04,
+     "end": 21.48,
+     "text": "weekend,"
+    },
+    {
+     "start": 21.52,
+     "end": 22.2,
+     "text": "said:"
+    },
+    {
+     "start": 22.24,
+     "end": 22.4,
+     "text": "that's"
+    },
+    {
+     "start": 22.48,
+     "end": 22.56,
+     "text": "for"
+    },
+    {
+     "start": 22.68,
+     "end": 22.8,
+     "text": "Bob"
+    },
+    {
+     "start": 22.88,
+     "end": 23.6,
+     "text": "Eye-ger."
+    }
+   ]
+  },
+  {
+   "start": 406.170658,
+   "duration": 21.2,
+   "voice": "series/quantumania-the-marvels/voice/tight/647450513a1a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "So"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "what"
+    },
+    {
+     "start": 0.48,
+     "end": 0.76,
+     "text": "happened"
+    },
+    {
+     "start": 0.8,
+     "end": 0.92,
+     "text": "in"
+    },
+    {
+     "start": 0.96,
+     "end": 1.227,
+     "text": "twenty"
+    },
+    {
+     "start": 1.28,
+     "end": 2.4,
+     "text": "twenty-three?"
+    },
+    {
+     "start": 2.44,
+     "end": 2.86,
+     "text": "Disney's"
+    },
+    {
+     "start": 2.88,
+     "end": 3.28,
+     "text": "boss"
+    },
+    {
+     "start": 3.32,
+     "end": 3.52,
+     "text": "Bob"
+    },
+    {
+     "start": 3.6,
+     "end": 4.08,
+     "text": "Eye-ger"
+    },
+    {
+     "start": 4.16,
+     "end": 4.56,
+     "text": "said"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "all"
+    },
+    {
+     "start": 4.92,
+     "end": 5.12,
+     "text": "that"
+    },
+    {
+     "start": 5.16,
+     "end": 5.44,
+     "text": "Marvel"
+    },
+    {
+     "start": 5.52,
+     "end": 6.16,
+     "text": "content"
+    },
+    {
+     "start": 6.32,
+     "end": 6.72,
+     "text": "diluted"
+    },
+    {
+     "start": 6.76,
+     "end": 7.2,
+     "text": "focus"
+    },
+    {
+     "start": 7.227,
+     "end": 7.32,
+     "text": "and"
+    },
+    {
+     "start": 7.36,
+     "end": 8.36,
+     "text": "attention."
+    },
+    {
+     "start": 8.4,
+     "end": 8.507,
+     "text": "In"
+    },
+    {
+     "start": 8.533,
+     "end": 8.773,
+     "text": "twenty"
+    },
+    {
+     "start": 8.8,
+     "end": 9.44,
+     "text": "twenty-four"
+    },
+    {
+     "start": 9.52,
+     "end": 9.68,
+     "text": "he"
+    },
+    {
+     "start": 9.72,
+     "end": 10.267,
+     "text": "said:"
+    },
+    {
+     "start": 10.293,
+     "end": 10.44,
+     "text": "it's"
+    },
+    {
+     "start": 10.48,
+     "end": 10.72,
+     "text": "not"
+    },
+    {
+     "start": 10.8,
+     "end": 11.2,
+     "text": "audience"
+    },
+    {
+     "start": 11.28,
+     "end": 11.96,
+     "text": "fatigue,"
+    },
+    {
+     "start": 12,
+     "end": 12.2,
+     "text": "and"
+    },
+    {
+     "start": 12.24,
+     "end": 12.6,
+     "text": "we've"
+    },
+    {
+     "start": 12.64,
+     "end": 13,
+     "text": "reduced"
+    },
+    {
+     "start": 13.04,
+     "end": 13.787,
+     "text": "output,"
+    },
+    {
+     "start": 13.813,
+     "end": 14.48,
+     "text": "particularly"
+    },
+    {
+     "start": 14.56,
+     "end": 14.68,
+     "text": "at"
+    },
+    {
+     "start": 14.72,
+     "end": 15.52,
+     "text": "Marvel."
+    },
+    {
+     "start": 15.547,
+     "end": 15.64,
+     "text": "And"
+    },
+    {
+     "start": 15.68,
+     "end": 15.78,
+     "text": "in"
+    },
+    {
+     "start": 15.8,
+     "end": 16.04,
+     "text": "twenty"
+    },
+    {
+     "start": 16.08,
+     "end": 17.067,
+     "text": "twenty-five,"
+    },
+    {
+     "start": 17.093,
+     "end": 17.36,
+     "text": "Kevin"
+    },
+    {
+     "start": 17.44,
+     "end": 17.84,
+     "text": "Fye-ghee"
+    },
+    {
+     "start": 17.88,
+     "end": 18.44,
+     "text": "admitted"
+    },
+    {
+     "start": 18.48,
+     "end": 18.747,
+     "text": "that"
+    },
+    {
+     "start": 18.773,
+     "end": 19.4,
+     "text": "quantity"
+    },
+    {
+     "start": 19.44,
+     "end": 19.86,
+     "text": "trumped"
+    },
+    {
+     "start": 19.88,
+     "end": 20.8,
+     "text": "quality."
+    }
+   ]
+  },
+  {
+   "start": 427.370658,
+   "duration": 25.3,
+   "voice": "series/quantumania-the-marvels/voice/tight/b54e1f233526.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "Now,"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "the"
+    },
+    {
+     "start": 1.24,
+     "end": 1.72,
+     "text": "road."
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "Marvel"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "has"
+    },
+    {
+     "start": 2.52,
+     "end": 2.8,
+     "text": "confirmed"
+    },
+    {
+     "start": 2.88,
+     "end": 3.12,
+     "text": "Paul"
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "Rudd"
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "as"
+    },
+    {
+     "start": 3.76,
+     "end": 4.24,
+     "text": "Ant-Man"
+    },
+    {
+     "start": 4.32,
+     "end": 4.48,
+     "text": "in"
+    },
+    {
+     "start": 4.52,
+     "end": 5.413,
+     "text": "Doomsday,"
+    },
+    {
+     "start": 5.467,
+     "end": 5.52,
+     "text": "and"
+    },
+    {
+     "start": 5.56,
+     "end": 5.92,
+     "text": "Kathryn"
+    },
+    {
+     "start": 6,
+     "end": 6.32,
+     "text": "Newton"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "is"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "on"
+    },
+    {
+     "start": 6.68,
+     "end": 6.72,
+     "text": "the"
+    },
+    {
+     "start": 6.88,
+     "end": 7.04,
+     "text": "cast"
+    },
+    {
+     "start": 7.16,
+     "end": 7.28,
+     "text": "list"
+    },
+    {
+     "start": 7.72,
+     "end": 8.2,
+     "text": "too."
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "Robert"
+    },
+    {
+     "start": 8.6,
+     "end": 8.8,
+     "text": "Downey"
+    },
+    {
+     "start": 8.88,
+     "end": 9.28,
+     "text": "Junior"
+    },
+    {
+     "start": 9.4,
+     "end": 9.52,
+     "text": "is"
+    },
+    {
+     "start": 9.68,
+     "end": 9.84,
+     "text": "Doctor"
+    },
+    {
+     "start": 9.92,
+     "end": 10.427,
+     "text": "Doom,"
+    },
+    {
+     "start": 10.453,
+     "end": 10.48,
+     "text": "in"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "the"
+    },
+    {
+     "start": 10.72,
+     "end": 10.96,
+     "text": "film"
+    },
+    {
+     "start": 11.04,
+     "end": 11.12,
+     "text": "that"
+    },
+    {
+     "start": 11.2,
+     "end": 11.36,
+     "text": "was"
+    },
+    {
+     "start": 11.44,
+     "end": 11.68,
+     "text": "once"
+    },
+    {
+     "start": 11.76,
+     "end": 11.84,
+     "text": "The"
+    },
+    {
+     "start": 11.88,
+     "end": 12.08,
+     "text": "Kang"
+    },
+    {
+     "start": 12.2,
+     "end": 13.307,
+     "text": "Dynasty."
+    },
+    {
+     "start": 13.333,
+     "end": 13.68,
+     "text": "Kelsey"
+    },
+    {
+     "start": 13.8,
+     "end": 14.36,
+     "text": "Grammer,"
+    },
+    {
+     "start": 14.4,
+     "end": 14.72,
+     "text": "Beast"
+    },
+    {
+     "start": 14.8,
+     "end": 14.88,
+     "text": "from"
+    },
+    {
+     "start": 14.92,
+     "end": 14.96,
+     "text": "The"
+    },
+    {
+     "start": 15.04,
+     "end": 15.44,
+     "text": "Marvels'"
+    },
+    {
+     "start": 15.52,
+     "end": 15.68,
+     "text": "end"
+    },
+    {
+     "start": 15.76,
+     "end": 16.28,
+     "text": "scene,"
+    },
+    {
+     "start": 16.32,
+     "end": 16.4,
+     "text": "is"
+    },
+    {
+     "start": 16.48,
+     "end": 16.56,
+     "text": "on"
+    },
+    {
+     "start": 16.64,
+     "end": 17.12,
+     "text": "Disney's"
+    },
+    {
+     "start": 17.16,
+     "end": 17.6,
+     "text": "Doomsday"
+    },
+    {
+     "start": 18.08,
+     "end": 18.6,
+     "text": "page."
+    },
+    {
+     "start": 18.64,
+     "end": 18.96,
+     "text": "Captain"
+    },
+    {
+     "start": 19.28,
+     "end": 19.64,
+     "text": "Marvel,"
+    },
+    {
+     "start": 19.68,
+     "end": 19.88,
+     "text": "Ms."
+    },
+    {
+     "start": 19.92,
+     "end": 20.4,
+     "text": "Marvel"
+    },
+    {
+     "start": 20.48,
+     "end": 20.64,
+     "text": "and"
+    },
+    {
+     "start": 20.72,
+     "end": 20.96,
+     "text": "Monica"
+    },
+    {
+     "start": 21.04,
+     "end": 21.96,
+     "text": "Rambeau?"
+    },
+    {
+     "start": 22,
+     "end": 22.08,
+     "text": "As"
+    },
+    {
+     "start": 22.16,
+     "end": 22.24,
+     "text": "of"
+    },
+    {
+     "start": 22.32,
+     "end": 22.747,
+     "text": "now,"
+    },
+    {
+     "start": 22.773,
+     "end": 22.96,
+     "text": "they're"
+    },
+    {
+     "start": 23.04,
+     "end": 23.2,
+     "text": "not"
+    },
+    {
+     "start": 23.28,
+     "end": 23.36,
+     "text": "on"
+    },
+    {
+     "start": 23.4,
+     "end": 23.44,
+     "text": "the"
+    },
+    {
+     "start": 23.52,
+     "end": 23.84,
+     "text": "official"
+    },
+    {
+     "start": 23.92,
+     "end": 24.16,
+     "text": "cast"
+    },
+    {
+     "start": 24.24,
+     "end": 25.12,
+     "text": "list."
+    }
+   ]
+  },
+  {
+   "start": 452.670658,
+   "duration": 10.98,
+   "voice": "series/quantumania-the-marvels/voice/tight/bdc1871a5cec.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Next"
+    },
+    {
+     "start": 0.28,
+     "end": 0.36,
+     "text": "on"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.64,
+     "end": 1.36,
+     "text": "road:"
+    },
+    {
+     "start": 1.44,
+     "end": 1.8,
+     "text": "Guardians"
+    },
+    {
+     "start": 1.84,
+     "end": 1.893,
+     "text": "of"
+    },
+    {
+     "start": 1.92,
+     "end": 2.107,
+     "text": "the"
+    },
+    {
+     "start": 2.16,
+     "end": 2.56,
+     "text": "Galaxy"
+    },
+    {
+     "start": 2.64,
+     "end": 2.96,
+     "text": "Volume"
+    },
+    {
+     "start": 3.12,
+     "end": 3.92,
+     "text": "Three."
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "Tell"
+    },
+    {
+     "start": 4.2,
+     "end": 4.72,
+     "text": "me,"
+    },
+    {
+     "start": 4.8,
+     "end": 4.92,
+     "text": "which"
+    },
+    {
+     "start": 4.96,
+     "end": 5.04,
+     "text": "of"
+    },
+    {
+     "start": 5.12,
+     "end": 5.36,
+     "text": "these"
+    },
+    {
+     "start": 5.44,
+     "end": 5.56,
+     "text": "two"
+    },
+    {
+     "start": 5.6,
+     "end": 5.88,
+     "text": "belongs"
+    },
+    {
+     "start": 5.92,
+     "end": 5.973,
+     "text": "in"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "the"
+    },
+    {
+     "start": 6.16,
+     "end": 6.44,
+     "text": "slawp"
+    },
+    {
+     "start": 6.48,
+     "end": 7.36,
+     "text": "era?"
+    },
+    {
+     "start": 7.44,
+     "end": 7.64,
+     "text": "Like"
+    },
+    {
+     "start": 7.68,
+     "end": 8.16,
+     "text": "it,"
+    },
+    {
+     "start": 8.2,
+     "end": 8.4,
+     "text": "share"
+    },
+    {
+     "start": 8.48,
+     "end": 8.853,
+     "text": "it,"
+    },
+    {
+     "start": 8.907,
+     "end": 9.72,
+     "text": "subscribe,"
+    },
+    {
+     "start": 9.76,
+     "end": 9.82,
+     "text": "and"
+    },
+    {
+     "start": 9.84,
+     "end": 10.04,
+     "text": "I'll"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "see"
+    },
+    {
+     "start": 10.18,
+     "end": 10.24,
+     "text": "you"
+    },
+    {
+     "start": 10.32,
+     "end": 10.8,
+     "text": "there."
+    }
+   ]
+  },
+  {
+   "start": 463.650658,
+   "duration": 22
+  }
+ ],
+ "total": 485.650658
+}

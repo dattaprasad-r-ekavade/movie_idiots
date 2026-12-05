@@ -1,0 +1,119 @@
+[
+  {
+    "file": "portrait-james-gunn.jpg",
+    "label": "James Gunn (portrait)",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Gunn_by_Gage_Skidmore_3.jpg",
+    "credit": "Gage Skidmore",
+    "rights": "CC BY-SA 3.0 (Wikimedia Commons); attribution in the description",
+    "width": 1664,
+    "height": 2136
+  },
+  {
+    "file": "portrait-chris-pratt.jpg",
+    "label": "Chris Pratt (portrait)",
+    "source": "https://commons.wikimedia.org/wiki/File:Chris_Pratt_by_Gage_Skidmore.jpg",
+    "credit": "Gage Skidmore",
+    "rights": "CC BY-SA 3.0 (Wikimedia Commons); attribution in the description",
+    "width": 1920,
+    "height": 2238
+  },
+  {
+    "file": "portrait-zoe-saldana.jpg",
+    "label": "Zoe Saldaña (portrait)",
+    "source": "https://commons.wikimedia.org/wiki/File:Zoe_Saldana_(28046630643)_(cropped).jpg",
+    "credit": "Gage Skidmore",
+    "rights": "CC BY-SA 2.0 (Wikimedia Commons); attribution in the description",
+    "width": 1920,
+    "height": 2852
+  },
+  {
+    "file": "portrait-dave-bautista.jpg",
+    "label": "Dave Bautista (portrait)",
+    "source": "https://commons.wikimedia.org/wiki/File:Dave_Bautista_by_Gage_Skidmore_2.jpg",
+    "credit": "Gage Skidmore",
+    "rights": "CC BY-SA 3.0 (Wikimedia Commons); attribution in the description",
+    "width": 1920,
+    "height": 2345
+  },
+  {
+    "file": "portrait-karen-gillan.jpg",
+    "label": "Karen Gillan (portrait)",
+    "source": "https://commons.wikimedia.org/wiki/File:Karen_Gillan_(53197567618).jpg",
+    "credit": "Pedro Heshike for Galaxy Con",
+    "rights": "CC BY 2.0 (Wikimedia Commons); attribution in the description",
+    "width": 1247,
+    "height": 1664
+  },
+  {
+    "file": "portrait-bradley-cooper.jpg",
+    "label": "Bradley Cooper (portrait)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bradley_Cooper_2023_(cropped).jpg",
+    "credit": "Raph_PH",
+    "rights": "CC BY 2.0 (Wikimedia Commons); attribution in the description",
+    "width": 1573,
+    "height": 1880
+  },
+  {
+    "file": "portrait-vin-diesel.jpg",
+    "label": "Vin Diesel (portrait)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vin_Diesel_by_Gage_Skidmore_2.jpg",
+    "credit": "Gage Skidmore",
+    "rights": "CC BY-SA 3.0 (Wikimedia Commons); attribution in the description",
+    "width": 1920,
+    "height": 2166
+  },
+  {
+    "file": "doom-teaser-poster.jpg",
+    "label": "Avengers: Doomsday (2026) official teaser poster: Doctor Doom in front of green stained glass, hand on his mask (textless date version)",
+    "source": "https://www.themoviedb.org/movie/1003596-avengers-doomsday/images/posters (file https://image.tmdb.org/t/p/original/jzPwsojjFStf5lR5Nm07w2hH56G.jpg); matches the teaser poster on https://en.wikipedia.org/wiki/Avengers:_Doomsday (file reused from public/series/avengers/images/doom-teaser-poster.jpg)",
+    "credit": "Marvel Studios / Walt Disney Studios Motion Pictures (via TMDB)",
+    "rights": "Copyrighted (Marvel Studios / Disney); used as commentary under fair dealing for criticism/review",
+    "width": 2000,
+    "height": 3000
+  },
+  {
+    "file": "gotg2-cast-sdcc-2016.jpg",
+    "label": "Rooker, Pratt, Saldaña, Gillan, Klementieff, Bautista, Debicki and Russell promoting Guardians of the Galaxy Vol. 2 at San Diego Comic-Con 2016",
+    "source": "https://commons.wikimedia.org/wiki/File:Guardians_of_the_Galaxy_Vol._2_by_Gage_Skidmore.jpg",
+    "credit": "Gage Skidmore / Wikimedia Commons (CC BY-SA 2.0)",
+    "rights": "CC BY-SA 2.0 (Wikimedia Commons); attribution in the description",
+    "width": 3840,
+    "height": 2560
+  },
+  {
+    "file": "still-baby-rocket.jpg",
+    "label": "Guardians of the Galaxy Vol. 3 (2023): baby Rocket in his cage",
+    "source": "https://www.motionpictures.org/2023/05/new-batch-of-guardians-of-the-galaxy-vol-3-images-videos-tease-rockets-heartbreaking-past/",
+    "credit": "Marvel Studios (via Motion Picture Association)",
+    "rights": "Copyrighted (Marvel Studios / Walt Disney Studios Motion Pictures); used under fair dealing for criticism and review, credited in the description",
+    "width": 4096,
+    "height": 1716
+  },
+  {
+    "file": "still-lylla.jpg",
+    "label": "Guardians of the Galaxy Vol. 3 (2023): Lylla in her cage",
+    "source": "https://www.motionpictures.org/2023/05/new-batch-of-guardians-of-the-galaxy-vol-3-images-videos-tease-rockets-heartbreaking-past/",
+    "credit": "Marvel Studios (via Motion Picture Association)",
+    "rights": "Copyrighted (Marvel Studios / Walt Disney Studios Motion Pictures); used under fair dealing for criticism and review, credited in the description",
+    "width": 1400,
+    "height": 587
+  },
+  {
+    "file": "still-quill-crying.jpg",
+    "label": "Guardians of the Galaxy Vol. 3 (2023): Peter Quill (Chris Pratt) crying",
+    "source": "https://comicbook.com/movies/news/guardians-of-the-galaxy-3-star-lord-emotional-scene-chris-pratt/",
+    "credit": "Marvel Studios (trailer frame, via ComicBook.com)",
+    "rights": "Copyrighted (Marvel Studios / Walt Disney Studios Motion Pictures); used under fair dealing for criticism and review, credited in the description",
+    "width": 1100,
+    "height": 546
+  },
+  {
+    "file": "poster-theatrical.jpg",
+    "label": "Guardians of the Galaxy Vol. 3 (2023): theatrical poster",
+    "source": "https://www.themoviedb.org/movie/447365-guardians-of-the-galaxy-vol-3/images/posters",
+    "credit": "Marvel Studios / Walt Disney Studios Motion Pictures (via TMDB)",
+    "rights": "Copyrighted (Marvel Studios / Walt Disney Studios); used as commentary under fair dealing for criticism/review",
+    "width": 2000,
+    "height": 3000
+  }
+]

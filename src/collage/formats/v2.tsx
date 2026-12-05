@@ -325,9 +325,10 @@ function Hook2({plan, pal, c, from, settle = false}: BeatProps & {plan: FunFacts
   const {hook} = plan;
   const at = settle ? -30 : -20;
   const out = settle ? undefined : L(c.end(hook.lines[hook.lines.length - 1]));
-  // Cuts swap the print on spoken words, so the first seconds are not one held picture. The loop beat keeps the first still.
-  const cuts = settle ? [] : hook.cuts ?? [];
-  const cutAt = cuts.map((cut) => L(c.word(cut.line ?? hook.lines[0], cut.word)));
+  // Cuts swap the print on spoken words, so the first seconds are not one held picture. The loop beat keeps the first still unless it has its own cuts.
+  const cuts = (settle ? plan.loop.cuts : hook.cuts) ?? [];
+  const cutLine = settle ? plan.loop.lines[0] : hook.lines[0];
+  const cutAt = cuts.map((cut) => L(c.word(cut.line ?? cutLine, cut.word)));
   return (
     <AbsoluteFill>
       {!settle && <Kicker2 text={plan.kicker ?? 'Did you know?'} pal={pal} at={0} exit={36} />}

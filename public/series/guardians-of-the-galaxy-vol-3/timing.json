@@ -1,0 +1,6021 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 5.399999999999977
+  },
+  {
+   "start": 5.399999999999977,
+   "duration": 14.34,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/f6257c2b7c50.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "A"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "raccoon"
+    },
+    {
+     "start": 0.56,
+     "end": 0.64,
+     "text": "in"
+    },
+    {
+     "start": 0.68,
+     "end": 0.72,
+     "text": "a"
+    },
+    {
+     "start": 0.8,
+     "end": 1.2,
+     "text": "cage"
+    },
+    {
+     "start": 1.28,
+     "end": 1.68,
+     "text": "scratches"
+    },
+    {
+     "start": 1.72,
+     "end": 1.76,
+     "text": "a"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "number"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "on"
+    },
+    {
+     "start": 2.28,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.4,
+     "end": 3.2,
+     "text": "wall:"
+    },
+    {
+     "start": 3.28,
+     "end": 3.44,
+     "text": "eight"
+    },
+    {
+     "start": 3.6,
+     "end": 3.84,
+     "text": "nine"
+    },
+    {
+     "start": 4.08,
+     "end": 4.32,
+     "text": "P"
+    },
+    {
+     "start": 4.4,
+     "end": 5.24,
+     "text": "thirteen."
+    },
+    {
+     "start": 5.52,
+     "end": 5.76,
+     "text": "This"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "is"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "a"
+    },
+    {
+     "start": 6.24,
+     "end": 6.4,
+     "text": "Marvel"
+    },
+    {
+     "start": 6.48,
+     "end": 7,
+     "text": "movie."
+    },
+    {
+     "start": 7.2,
+     "end": 7.36,
+     "text": "It"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "has"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "the"
+    },
+    {
+     "start": 7.76,
+     "end": 8.32,
+     "text": "MCU's"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "first"
+    },
+    {
+     "start": 8.72,
+     "end": 9.6,
+     "text": "F-word,"
+    },
+    {
+     "start": 9.68,
+     "end": 9.72,
+     "text": "a"
+    },
+    {
+     "start": 9.76,
+     "end": 10.08,
+     "text": "villain"
+    },
+    {
+     "start": 10.16,
+     "end": 10.24,
+     "text": "who"
+    },
+    {
+     "start": 10.36,
+     "end": 10.88,
+     "text": "experiments"
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "on"
+    },
+    {
+     "start": 11.12,
+     "end": 11.36,
+     "text": "baby"
+    },
+    {
+     "start": 11.44,
+     "end": 12.24,
+     "text": "animals,"
+    },
+    {
+     "start": 12.32,
+     "end": 12.56,
+     "text": "and"
+    },
+    {
+     "start": 12.64,
+     "end": 12.72,
+     "text": "it"
+    },
+    {
+     "start": 12.8,
+     "end": 12.96,
+     "text": "won"
+    },
+    {
+     "start": 13,
+     "end": 13.04,
+     "text": "an"
+    },
+    {
+     "start": 13.2,
+     "end": 13.36,
+     "text": "award"
+    },
+    {
+     "start": 13.44,
+     "end": 13.52,
+     "text": "from"
+    },
+    {
+     "start": 13.6,
+     "end": 14.16,
+     "text": "PETA."
+    }
+   ]
+  },
+  {
+   "start": 19.739999999999977,
+   "duration": 13.379999999999999,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/74d845ccf7e3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "My"
+    },
+    {
+     "start": 0.24,
+     "end": 0.56,
+     "text": "score"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "is"
+    },
+    {
+     "start": 0.96,
+     "end": 1.2,
+     "text": "nine"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "out"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "of"
+    },
+    {
+     "start": 1.68,
+     "end": 2.32,
+     "text": "ten."
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "For"
+    },
+    {
+     "start": 2.56,
+     "end": 3.093,
+     "text": "me,"
+    },
+    {
+     "start": 3.147,
+     "end": 3.2,
+     "text": "this"
+    },
+    {
+     "start": 3.24,
+     "end": 3.28,
+     "text": "is"
+    },
+    {
+     "start": 3.52,
+     "end": 3.547,
+     "text": "a"
+    },
+    {
+     "start": 3.573,
+     "end": 4.08,
+     "text": "bittersweet"
+    },
+    {
+     "start": 4.16,
+     "end": 4.4,
+     "text": "ending"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "to"
+    },
+    {
+     "start": 4.6,
+     "end": 4.64,
+     "text": "the"
+    },
+    {
+     "start": 4.72,
+     "end": 5.68,
+     "text": "trilogy,"
+    },
+    {
+     "start": 5.84,
+     "end": 6,
+     "text": "perhaps"
+    },
+    {
+     "start": 6.12,
+     "end": 6.24,
+     "text": "the"
+    },
+    {
+     "start": 6.32,
+     "end": 6.8,
+     "text": "darkest"
+    },
+    {
+     "start": 6.96,
+     "end": 7.28,
+     "text": "MCU"
+    },
+    {
+     "start": 7.36,
+     "end": 8.027,
+     "text": "movie,"
+    },
+    {
+     "start": 8.053,
+     "end": 8.08,
+     "text": "and"
+    },
+    {
+     "start": 8.16,
+     "end": 8.32,
+     "text": "it"
+    },
+    {
+     "start": 8.36,
+     "end": 8.56,
+     "text": "feels"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "like"
+    },
+    {
+     "start": 8.96,
+     "end": 9.067,
+     "text": "a"
+    },
+    {
+     "start": 9.173,
+     "end": 9.28,
+     "text": "true"
+    },
+    {
+     "start": 9.36,
+     "end": 10.28,
+     "text": "ending."
+    },
+    {
+     "start": 10.32,
+     "end": 10.56,
+     "text": "This"
+    },
+    {
+     "start": 10.64,
+     "end": 10.8,
+     "text": "is"
+    },
+    {
+     "start": 10.88,
+     "end": 11.2,
+     "text": "Guardians"
+    },
+    {
+     "start": 11.28,
+     "end": 11.36,
+     "text": "of"
+    },
+    {
+     "start": 11.4,
+     "end": 11.44,
+     "text": "the"
+    },
+    {
+     "start": 11.52,
+     "end": 12.08,
+     "text": "Galaxy"
+    },
+    {
+     "start": 12.28,
+     "end": 12.48,
+     "text": "Volume"
+    },
+    {
+     "start": 12.56,
+     "end": 13.2,
+     "text": "Three."
+    }
+   ]
+  },
+  {
+   "start": 33.119999999999976,
+   "duration": 11.84,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/744bc3f3bcb5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "First,"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "the"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "director"
+    },
+    {
+     "start": 1.32,
+     "end": 1.36,
+     "text": "who"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "got"
+    },
+    {
+     "start": 1.76,
+     "end": 2.16,
+     "text": "fired"
+    },
+    {
+     "start": 2.24,
+     "end": 2.4,
+     "text": "and"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "came"
+    },
+    {
+     "start": 2.72,
+     "end": 2.88,
+     "text": "back"
+    },
+    {
+     "start": 3,
+     "end": 3.12,
+     "text": "for"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "one"
+    },
+    {
+     "start": 3.84,
+     "end": 4.4,
+     "text": "character."
+    },
+    {
+     "start": 4.64,
+     "end": 4.907,
+     "text": "Then,"
+    },
+    {
+     "start": 4.933,
+     "end": 4.96,
+     "text": "the"
+    },
+    {
+     "start": 5.04,
+     "end": 5.44,
+     "text": "raccoon"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "who"
+    },
+    {
+     "start": 5.68,
+     "end": 5.76,
+     "text": "was"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "the"
+    },
+    {
+     "start": 6.08,
+     "end": 6.24,
+     "text": "plan"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "all"
+    },
+    {
+     "start": 6.48,
+     "end": 7.32,
+     "text": "along."
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "And"
+    },
+    {
+     "start": 7.48,
+     "end": 7.52,
+     "text": "at"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "the"
+    },
+    {
+     "start": 7.76,
+     "end": 8.293,
+     "text": "end,"
+    },
+    {
+     "start": 8.347,
+     "end": 8.4,
+     "text": "a"
+    },
+    {
+     "start": 8.52,
+     "end": 8.88,
+     "text": "goodbye"
+    },
+    {
+     "start": 8.96,
+     "end": 9.12,
+     "text": "that"
+    },
+    {
+     "start": 9.28,
+     "end": 9.44,
+     "text": "Marvel"
+    },
+    {
+     "start": 9.52,
+     "end": 9.68,
+     "text": "has"
+    },
+    {
+     "start": 9.76,
+     "end": 10.52,
+     "text": "kept,"
+    },
+    {
+     "start": 10.56,
+     "end": 10.72,
+     "text": "so"
+    },
+    {
+     "start": 11.08,
+     "end": 11.44,
+     "text": "far."
+    }
+   ]
+  },
+  {
+   "start": 44.95999999999998,
+   "duration": 24.1,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/6d3c5056d312.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "July"
+    },
+    {
+     "start": 0.48,
+     "end": 0.76,
+     "text": "twenty"
+    },
+    {
+     "start": 0.8,
+     "end": 1.84,
+     "text": "eighteen."
+    },
+    {
+     "start": 1.88,
+     "end": 2.24,
+     "text": "Disney"
+    },
+    {
+     "start": 2.32,
+     "end": 2.72,
+     "text": "fired"
+    },
+    {
+     "start": 2.76,
+     "end": 3.12,
+     "text": "James"
+    },
+    {
+     "start": 3.2,
+     "end": 3.52,
+     "text": "Gunn"
+    },
+    {
+     "start": 3.6,
+     "end": 3.92,
+     "text": "after"
+    },
+    {
+     "start": 4,
+     "end": 4.48,
+     "text": "old,"
+    },
+    {
+     "start": 4.52,
+     "end": 5.093,
+     "text": "offensive"
+    },
+    {
+     "start": 5.12,
+     "end": 5.44,
+     "text": "tweets"
+    },
+    {
+     "start": 5.52,
+     "end": 6.8,
+     "text": "resurfaced."
+    },
+    {
+     "start": 6.84,
+     "end": 7.2,
+     "text": "Disney"
+    },
+    {
+     "start": 7.24,
+     "end": 7.44,
+     "text": "said"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "they"
+    },
+    {
+     "start": 7.627,
+     "end": 7.813,
+     "text": "were"
+    },
+    {
+     "start": 7.867,
+     "end": 8.6,
+     "text": "inconsistent"
+    },
+    {
+     "start": 8.64,
+     "end": 8.773,
+     "text": "with"
+    },
+    {
+     "start": 8.8,
+     "end": 8.92,
+     "text": "its"
+    },
+    {
+     "start": 8.96,
+     "end": 10.08,
+     "text": "values."
+    },
+    {
+     "start": 10.16,
+     "end": 10.48,
+     "text": "Gunn"
+    },
+    {
+     "start": 10.52,
+     "end": 11.627,
+     "text": "apologized:"
+    },
+    {
+     "start": 11.653,
+     "end": 11.72,
+     "text": "I"
+    },
+    {
+     "start": 11.76,
+     "end": 12.08,
+     "text": "take"
+    },
+    {
+     "start": 12.12,
+     "end": 12.36,
+     "text": "full"
+    },
+    {
+     "start": 12.4,
+     "end": 13.72,
+     "text": "responsibility."
+    },
+    {
+     "start": 13.76,
+     "end": 13.88,
+     "text": "Then"
+    },
+    {
+     "start": 13.92,
+     "end": 14,
+     "text": "the"
+    },
+    {
+     "start": 14.04,
+     "end": 14.4,
+     "text": "whole"
+    },
+    {
+     "start": 14.48,
+     "end": 14.72,
+     "text": "cast"
+    },
+    {
+     "start": 14.8,
+     "end": 15.04,
+     "text": "signed"
+    },
+    {
+     "start": 15.12,
+     "end": 15.24,
+     "text": "an"
+    },
+    {
+     "start": 15.28,
+     "end": 15.56,
+     "text": "open"
+    },
+    {
+     "start": 15.6,
+     "end": 16.16,
+     "text": "letter"
+    },
+    {
+     "start": 16.187,
+     "end": 16.36,
+     "text": "asking"
+    },
+    {
+     "start": 16.4,
+     "end": 16.52,
+     "text": "for"
+    },
+    {
+     "start": 16.56,
+     "end": 16.68,
+     "text": "him"
+    },
+    {
+     "start": 16.72,
+     "end": 17.38,
+     "text": "back:"
+    },
+    {
+     "start": 17.4,
+     "end": 17.6,
+     "text": "Chris"
+    },
+    {
+     "start": 17.68,
+     "end": 18.2,
+     "text": "Pratt,"
+    },
+    {
+     "start": 18.24,
+     "end": 18.48,
+     "text": "Zoe"
+    },
+    {
+     "start": 18.52,
+     "end": 19.24,
+     "text": "Saldana,"
+    },
+    {
+     "start": 19.28,
+     "end": 19.44,
+     "text": "Dave"
+    },
+    {
+     "start": 19.52,
+     "end": 20.453,
+     "text": "Bautista,"
+    },
+    {
+     "start": 20.48,
+     "end": 20.8,
+     "text": "Karen"
+    },
+    {
+     "start": 20.827,
+     "end": 21.32,
+     "text": "Gillan,"
+    },
+    {
+     "start": 21.36,
+     "end": 21.72,
+     "text": "Bradley"
+    },
+    {
+     "start": 21.76,
+     "end": 22.293,
+     "text": "Cooper,"
+    },
+    {
+     "start": 22.32,
+     "end": 22.48,
+     "text": "Vin"
+    },
+    {
+     "start": 22.56,
+     "end": 22.96,
+     "text": "Diesel"
+    },
+    {
+     "start": 23.04,
+     "end": 23.227,
+     "text": "and"
+    },
+    {
+     "start": 23.253,
+     "end": 23.92,
+     "text": "more."
+    }
+   ]
+  },
+  {
+   "start": 69.05999999999997,
+   "duration": 30.18,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/5b472ad2f8f7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "In"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "March"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "twenty"
+    },
+    {
+     "start": 0.88,
+     "end": 1.76,
+     "text": "nineteen,"
+    },
+    {
+     "start": 1.96,
+     "end": 2.16,
+     "text": "Disney"
+    },
+    {
+     "start": 2.24,
+     "end": 2.96,
+     "text": "reinstated"
+    },
+    {
+     "start": 3.08,
+     "end": 3.68,
+     "text": "him."
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "He"
+    },
+    {
+     "start": 3.92,
+     "end": 4.24,
+     "text": "says"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "he"
+    },
+    {
+     "start": 4.48,
+     "end": 4.64,
+     "text": "didn't"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "think"
+    },
+    {
+     "start": 5,
+     "end": 5.04,
+     "text": "he"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "was"
+    },
+    {
+     "start": 5.28,
+     "end": 5.52,
+     "text": "coming"
+    },
+    {
+     "start": 5.6,
+     "end": 6.347,
+     "text": "back."
+    },
+    {
+     "start": 6.373,
+     "end": 6.4,
+     "text": "He"
+    },
+    {
+     "start": 6.48,
+     "end": 6.96,
+     "text": "returned"
+    },
+    {
+     "start": 7.04,
+     "end": 7.28,
+     "text": "because"
+    },
+    {
+     "start": 7.4,
+     "end": 7.52,
+     "text": "his"
+    },
+    {
+     "start": 7.72,
+     "end": 7.92,
+     "text": "cast"
+    },
+    {
+     "start": 8,
+     "end": 8.48,
+     "text": "supported"
+    },
+    {
+     "start": 8.72,
+     "end": 9.013,
+     "text": "him,"
+    },
+    {
+     "start": 9.067,
+     "end": 9.12,
+     "text": "and"
+    },
+    {
+     "start": 9.24,
+     "end": 9.36,
+     "text": "because"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "he"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "had"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "to"
+    },
+    {
+     "start": 10,
+     "end": 10.16,
+     "text": "finish"
+    },
+    {
+     "start": 10.32,
+     "end": 10.56,
+     "text": "Rocket's"
+    },
+    {
+     "start": 10.64,
+     "end": 11.56,
+     "text": "story."
+    },
+    {
+     "start": 11.6,
+     "end": 11.68,
+     "text": "In"
+    },
+    {
+     "start": 11.72,
+     "end": 11.76,
+     "text": "the"
+    },
+    {
+     "start": 11.84,
+     "end": 12.2,
+     "text": "gap,"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "he"
+    },
+    {
+     "start": 12.4,
+     "end": 12.64,
+     "text": "made"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "The"
+    },
+    {
+     "start": 12.88,
+     "end": 13.28,
+     "text": "Suicide"
+    },
+    {
+     "start": 13.36,
+     "end": 13.68,
+     "text": "Squad"
+    },
+    {
+     "start": 13.76,
+     "end": 13.84,
+     "text": "for"
+    },
+    {
+     "start": 13.96,
+     "end": 14.68,
+     "text": "DC,"
+    },
+    {
+     "start": 14.72,
+     "end": 14.88,
+     "text": "and"
+    },
+    {
+     "start": 14.96,
+     "end": 15.28,
+     "text": "then"
+    },
+    {
+     "start": 15.36,
+     "end": 15.44,
+     "text": "the"
+    },
+    {
+     "start": 15.48,
+     "end": 16,
+     "text": "pandemic"
+    },
+    {
+     "start": 16.08,
+     "end": 16.773,
+     "text": "hit."
+    },
+    {
+     "start": 16.827,
+     "end": 17.2,
+     "text": "Cameras"
+    },
+    {
+     "start": 17.28,
+     "end": 17.68,
+     "text": "finally"
+    },
+    {
+     "start": 17.76,
+     "end": 18,
+     "text": "rolled"
+    },
+    {
+     "start": 18.08,
+     "end": 18.16,
+     "text": "in"
+    },
+    {
+     "start": 18.4,
+     "end": 18.64,
+     "text": "November"
+    },
+    {
+     "start": 18.8,
+     "end": 18.96,
+     "text": "twenty"
+    },
+    {
+     "start": 19.12,
+     "end": 19.867,
+     "text": "twenty-one,"
+    },
+    {
+     "start": 19.893,
+     "end": 19.92,
+     "text": "and"
+    },
+    {
+     "start": 20,
+     "end": 20.08,
+     "text": "the"
+    },
+    {
+     "start": 20.2,
+     "end": 20.32,
+     "text": "shoot"
+    },
+    {
+     "start": 20.4,
+     "end": 20.64,
+     "text": "wrapped"
+    },
+    {
+     "start": 20.72,
+     "end": 20.88,
+     "text": "in"
+    },
+    {
+     "start": 21,
+     "end": 21.12,
+     "text": "May"
+    },
+    {
+     "start": 21.2,
+     "end": 21.44,
+     "text": "twenty"
+    },
+    {
+     "start": 21.52,
+     "end": 22.533,
+     "text": "twenty-two."
+    },
+    {
+     "start": 22.587,
+     "end": 22.64,
+     "text": "But"
+    },
+    {
+     "start": 22.84,
+     "end": 23.04,
+     "text": "production"
+    },
+    {
+     "start": 23.12,
+     "end": 23.6,
+     "text": "designer"
+    },
+    {
+     "start": 23.72,
+     "end": 23.84,
+     "text": "Beth"
+    },
+    {
+     "start": 23.92,
+     "end": 24.24,
+     "text": "Mickle"
+    },
+    {
+     "start": 24.32,
+     "end": 24.8,
+     "text": "says"
+    },
+    {
+     "start": 24.84,
+     "end": 25.04,
+     "text": "Gunn"
+    },
+    {
+     "start": 25.12,
+     "end": 25.44,
+     "text": "started"
+    },
+    {
+     "start": 25.52,
+     "end": 26,
+     "text": "sketching"
+    },
+    {
+     "start": 26.12,
+     "end": 26.48,
+     "text": "Knowhere"
+    },
+    {
+     "start": 26.56,
+     "end": 26.64,
+     "text": "back"
+    },
+    {
+     "start": 26.72,
+     "end": 26.8,
+     "text": "in"
+    },
+    {
+     "start": 26.88,
+     "end": 27.2,
+     "text": "twenty"
+    },
+    {
+     "start": 27.28,
+     "end": 28.04,
+     "text": "eighteen,"
+    },
+    {
+     "start": 28.08,
+     "end": 28.16,
+     "text": "and"
+    },
+    {
+     "start": 28.2,
+     "end": 28.24,
+     "text": "the"
+    },
+    {
+     "start": 28.32,
+     "end": 28.72,
+     "text": "script"
+    },
+    {
+     "start": 28.8,
+     "end": 29.12,
+     "text": "barely"
+    },
+    {
+     "start": 29.2,
+     "end": 30,
+     "text": "changed."
+    }
+   ]
+  },
+  {
+   "start": 99.23999999999998,
+   "duration": 4.96,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/740543ab4786.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "So"
+    },
+    {
+     "start": 0.36,
+     "end": 0.48,
+     "text": "this"
+    },
+    {
+     "start": 0.6,
+     "end": 0.72,
+     "text": "film"
+    },
+    {
+     "start": 0.8,
+     "end": 1.04,
+     "text": "was"
+    },
+    {
+     "start": 1.12,
+     "end": 1.36,
+     "text": "never"
+    },
+    {
+     "start": 1.44,
+     "end": 1.68,
+     "text": "really"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "about"
+    },
+    {
+     "start": 2.08,
+     "end": 3.067,
+     "text": "Star-Lord."
+    },
+    {
+     "start": 3.093,
+     "end": 3.12,
+     "text": "It"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "was"
+    },
+    {
+     "start": 3.4,
+     "end": 3.52,
+     "text": "about"
+    },
+    {
+     "start": 3.56,
+     "end": 3.6,
+     "text": "the"
+    },
+    {
+     "start": 3.68,
+     "end": 4.56,
+     "text": "raccoon."
+    }
+   ]
+  },
+  {
+   "start": 104.19999999999997,
+   "duration": 33.06,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/bd5002fbd587.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Gunn"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "calls"
+    },
+    {
+     "start": 0.72,
+     "end": 1.12,
+     "text": "Rocket's"
+    },
+    {
+     "start": 1.4,
+     "end": 1.68,
+     "text": "origin"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "the"
+    },
+    {
+     "start": 2,
+     "end": 2.24,
+     "text": "seed"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "of"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "the"
+    },
+    {
+     "start": 2.72,
+     "end": 3.12,
+     "text": "entire"
+    },
+    {
+     "start": 3.16,
+     "end": 4.213,
+     "text": "trilogy:"
+    },
+    {
+     "start": 4.267,
+     "end": 4.32,
+     "text": "the"
+    },
+    {
+     "start": 4.4,
+     "end": 4.64,
+     "text": "first"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "thing"
+    },
+    {
+     "start": 4.92,
+     "end": 4.96,
+     "text": "he"
+    },
+    {
+     "start": 5.04,
+     "end": 5.2,
+     "text": "came"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "up"
+    },
+    {
+     "start": 5.44,
+     "end": 6.28,
+     "text": "with."
+    },
+    {
+     "start": 6.32,
+     "end": 6.56,
+     "text": "Peter"
+    },
+    {
+     "start": 6.6,
+     "end": 6.88,
+     "text": "Quill's"
+    },
+    {
+     "start": 7.08,
+     "end": 7.28,
+     "text": "story"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "had"
+    },
+    {
+     "start": 7.56,
+     "end": 7.6,
+     "text": "to"
+    },
+    {
+     "start": 7.68,
+     "end": 7.84,
+     "text": "come"
+    },
+    {
+     "start": 7.92,
+     "end": 8.6,
+     "text": "first,"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "so"
+    },
+    {
+     "start": 8.8,
+     "end": 9.2,
+     "text": "Rocket's"
+    },
+    {
+     "start": 9.28,
+     "end": 9.52,
+     "text": "became"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "a"
+    },
+    {
+     "start": 9.8,
+     "end": 9.92,
+     "text": "third"
+    },
+    {
+     "start": 10,
+     "end": 10.24,
+     "text": "movie"
+    },
+    {
+     "start": 10.68,
+     "end": 11.173,
+     "text": "thing."
+    },
+    {
+     "start": 11.227,
+     "end": 11.28,
+     "text": "He"
+    },
+    {
+     "start": 11.36,
+     "end": 11.6,
+     "text": "even"
+    },
+    {
+     "start": 11.68,
+     "end": 11.76,
+     "text": "thought"
+    },
+    {
+     "start": 11.84,
+     "end": 12.08,
+     "text": "about"
+    },
+    {
+     "start": 12.2,
+     "end": 12.32,
+     "text": "doing"
+    },
+    {
+     "start": 12.4,
+     "end": 12.48,
+     "text": "it"
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "as"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "a"
+    },
+    {
+     "start": 12.96,
+     "end": 13.12,
+     "text": "Rocket"
+    },
+    {
+     "start": 13.2,
+     "end": 13.28,
+     "text": "and"
+    },
+    {
+     "start": 13.36,
+     "end": 13.6,
+     "text": "Groot"
+    },
+    {
+     "start": 13.68,
+     "end": 14.68,
+     "text": "film."
+    },
+    {
+     "start": 14.72,
+     "end": 14.96,
+     "text": "Sean"
+    },
+    {
+     "start": 15.04,
+     "end": 15.493,
+     "text": "Gunn,"
+    },
+    {
+     "start": 15.547,
+     "end": 15.6,
+     "text": "who"
+    },
+    {
+     "start": 15.76,
+     "end": 15.92,
+     "text": "plays"
+    },
+    {
+     "start": 16.08,
+     "end": 16.24,
+     "text": "Rocket"
+    },
+    {
+     "start": 16.32,
+     "end": 16.4,
+     "text": "on"
+    },
+    {
+     "start": 16.48,
+     "end": 17.08,
+     "text": "set,"
+    },
+    {
+     "start": 17.12,
+     "end": 17.44,
+     "text": "says"
+    },
+    {
+     "start": 17.52,
+     "end": 17.84,
+     "text": "James"
+    },
+    {
+     "start": 17.88,
+     "end": 18.08,
+     "text": "told"
+    },
+    {
+     "start": 18.16,
+     "end": 18.24,
+     "text": "him"
+    },
+    {
+     "start": 18.32,
+     "end": 18.4,
+     "text": "the"
+    },
+    {
+     "start": 18.48,
+     "end": 18.72,
+     "text": "whole"
+    },
+    {
+     "start": 18.84,
+     "end": 19.36,
+     "text": "backstory"
+    },
+    {
+     "start": 19.44,
+     "end": 19.52,
+     "text": "while"
+    },
+    {
+     "start": 19.6,
+     "end": 19.68,
+     "text": "they"
+    },
+    {
+     "start": 19.76,
+     "end": 19.84,
+     "text": "were"
+    },
+    {
+     "start": 19.88,
+     "end": 20.16,
+     "text": "shooting"
+    },
+    {
+     "start": 20.24,
+     "end": 20.32,
+     "text": "the"
+    },
+    {
+     "start": 20.48,
+     "end": 20.64,
+     "text": "first"
+    },
+    {
+     "start": 21.08,
+     "end": 21.56,
+     "text": "movie."
+    },
+    {
+     "start": 21.6,
+     "end": 22,
+     "text": "That's"
+    },
+    {
+     "start": 22.16,
+     "end": 22.32,
+     "text": "nine"
+    },
+    {
+     "start": 22.44,
+     "end": 22.56,
+     "text": "years"
+    },
+    {
+     "start": 22.64,
+     "end": 22.72,
+     "text": "of"
+    },
+    {
+     "start": 22.8,
+     "end": 23.8,
+     "text": "set-up."
+    },
+    {
+     "start": 23.84,
+     "end": 24.16,
+     "text": "Gunn's"
+    },
+    {
+     "start": 24.24,
+     "end": 24.4,
+     "text": "own"
+    },
+    {
+     "start": 24.48,
+     "end": 24.64,
+     "text": "rule"
+    },
+    {
+     "start": 24.72,
+     "end": 24.8,
+     "text": "for"
+    },
+    {
+     "start": 24.84,
+     "end": 24.88,
+     "text": "the"
+    },
+    {
+     "start": 24.96,
+     "end": 25.88,
+     "text": "finale:"
+    },
+    {
+     "start": 25.92,
+     "end": 26,
+     "text": "we"
+    },
+    {
+     "start": 26.08,
+     "end": 26.24,
+     "text": "need"
+    },
+    {
+     "start": 26.32,
+     "end": 26.4,
+     "text": "to"
+    },
+    {
+     "start": 26.48,
+     "end": 26.56,
+     "text": "go"
+    },
+    {
+     "start": 26.64,
+     "end": 26.88,
+     "text": "back"
+    },
+    {
+     "start": 26.92,
+     "end": 26.96,
+     "text": "to"
+    },
+    {
+     "start": 27.04,
+     "end": 27.12,
+     "text": "the"
+    },
+    {
+     "start": 27.24,
+     "end": 27.6,
+     "text": "beginning"
+    },
+    {
+     "start": 27.68,
+     "end": 27.76,
+     "text": "to"
+    },
+    {
+     "start": 27.84,
+     "end": 27.92,
+     "text": "tell"
+    },
+    {
+     "start": 28,
+     "end": 28.08,
+     "text": "the"
+    },
+    {
+     "start": 28.16,
+     "end": 29,
+     "text": "ending."
+    },
+    {
+     "start": 29.04,
+     "end": 29.28,
+     "text": "Kevin"
+    },
+    {
+     "start": 29.36,
+     "end": 29.76,
+     "text": "Fye-ghee"
+    },
+    {
+     "start": 29.84,
+     "end": 30.08,
+     "text": "said"
+    },
+    {
+     "start": 30.2,
+     "end": 30.32,
+     "text": "it"
+    },
+    {
+     "start": 30.48,
+     "end": 30.72,
+     "text": "always"
+    },
+    {
+     "start": 30.8,
+     "end": 30.96,
+     "text": "was"
+    },
+    {
+     "start": 31.08,
+     "end": 31.36,
+     "text": "designed"
+    },
+    {
+     "start": 31.44,
+     "end": 31.52,
+     "text": "as"
+    },
+    {
+     "start": 31.6,
+     "end": 31.64,
+     "text": "a"
+    },
+    {
+     "start": 31.68,
+     "end": 32.08,
+     "text": "trilogy"
+    },
+    {
+     "start": 32.12,
+     "end": 32.88,
+     "text": "capper."
+    }
+   ]
+  },
+  {
+   "start": 137.26,
+   "duration": 16.66,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/17ab7722c58b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Even"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "the"
+    },
+    {
+     "start": 0.6,
+     "end": 0.88,
+     "text": "warm-up"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "was"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "a"
+    },
+    {
+     "start": 1.36,
+     "end": 2.213,
+     "text": "set-up."
+    },
+    {
+     "start": 2.267,
+     "end": 2.32,
+     "text": "The"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "Holiday"
+    },
+    {
+     "start": 2.8,
+     "end": 3.12,
+     "text": "Special"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "on"
+    },
+    {
+     "start": 3.44,
+     "end": 3.6,
+     "text": "Disney"
+    },
+    {
+     "start": 3.68,
+     "end": 4.213,
+     "text": "Plus,"
+    },
+    {
+     "start": 4.267,
+     "end": 4.32,
+     "text": "in"
+    },
+    {
+     "start": 4.52,
+     "end": 4.72,
+     "text": "November"
+    },
+    {
+     "start": 4.88,
+     "end": 5.04,
+     "text": "twenty"
+    },
+    {
+     "start": 5.2,
+     "end": 6.04,
+     "text": "twenty-two,"
+    },
+    {
+     "start": 6.08,
+     "end": 6.24,
+     "text": "told"
+    },
+    {
+     "start": 6.32,
+     "end": 6.48,
+     "text": "us"
+    },
+    {
+     "start": 6.52,
+     "end": 6.96,
+     "text": "Mantis"
+    },
+    {
+     "start": 7.04,
+     "end": 7.2,
+     "text": "is"
+    },
+    {
+     "start": 7.32,
+     "end": 7.6,
+     "text": "Peter's"
+    },
+    {
+     "start": 7.64,
+     "end": 8.44,
+     "text": "sister,"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "gave"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "the"
+    },
+    {
+     "start": 8.88,
+     "end": 9.12,
+     "text": "team"
+    },
+    {
+     "start": 9.24,
+     "end": 9.88,
+     "text": "Knowhere,"
+    },
+    {
+     "start": 9.92,
+     "end": 10.08,
+     "text": "and"
+    },
+    {
+     "start": 10.16,
+     "end": 10.32,
+     "text": "brought"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "in"
+    },
+    {
+     "start": 10.56,
+     "end": 10.96,
+     "text": "Cosmo"
+    },
+    {
+     "start": 11.04,
+     "end": 11.12,
+     "text": "the"
+    },
+    {
+     "start": 11.2,
+     "end": 11.44,
+     "text": "space"
+    },
+    {
+     "start": 11.52,
+     "end": 12.28,
+     "text": "dog."
+    },
+    {
+     "start": 12.32,
+     "end": 12.56,
+     "text": "Gunn"
+    },
+    {
+     "start": 12.64,
+     "end": 12.8,
+     "text": "called"
+    },
+    {
+     "start": 12.88,
+     "end": 12.96,
+     "text": "it"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "a"
+    },
+    {
+     "start": 13.2,
+     "end": 13.6,
+     "text": "trojan"
+    },
+    {
+     "start": 13.68,
+     "end": 14.36,
+     "text": "horse:"
+    },
+    {
+     "start": 14.4,
+     "end": 14.56,
+     "text": "it"
+    },
+    {
+     "start": 14.68,
+     "end": 14.8,
+     "text": "saved"
+    },
+    {
+     "start": 14.88,
+     "end": 15.04,
+     "text": "him"
+    },
+    {
+     "start": 15.12,
+     "end": 15.36,
+     "text": "time"
+    },
+    {
+     "start": 15.44,
+     "end": 15.52,
+     "text": "in"
+    },
+    {
+     "start": 15.6,
+     "end": 15.68,
+     "text": "this"
+    },
+    {
+     "start": 15.76,
+     "end": 16.48,
+     "text": "film."
+    }
+   ]
+  },
+  {
+   "start": 153.92,
+   "duration": 17.2,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/a34cbf3edd14.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.2,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "film"
+    },
+    {
+     "start": 0.48,
+     "end": 0.76,
+     "text": "tells"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "you"
+    },
+    {
+     "start": 1.04,
+     "end": 1.307,
+     "text": "it's"
+    },
+    {
+     "start": 1.333,
+     "end": 1.74,
+     "text": "different"
+    },
+    {
+     "start": 1.75,
+     "end": 1.893,
+     "text": "from"
+    },
+    {
+     "start": 1.947,
+     "end": 2.107,
+     "text": "the"
+    },
+    {
+     "start": 2.133,
+     "end": 2.28,
+     "text": "first"
+    },
+    {
+     "start": 2.32,
+     "end": 3,
+     "text": "shot:"
+    },
+    {
+     "start": 3.04,
+     "end": 3.36,
+     "text": "Rocket"
+    },
+    {
+     "start": 3.4,
+     "end": 4.12,
+     "text": "alone,"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "and"
+    },
+    {
+     "start": 4.28,
+     "end": 4.4,
+     "text": "an"
+    },
+    {
+     "start": 4.48,
+     "end": 4.96,
+     "text": "acoustic"
+    },
+    {
+     "start": 5,
+     "end": 5.36,
+     "text": "Creep"
+    },
+    {
+     "start": 5.44,
+     "end": 5.56,
+     "text": "by"
+    },
+    {
+     "start": 5.6,
+     "end": 6.76,
+     "text": "Radiohead."
+    },
+    {
+     "start": 6.8,
+     "end": 7.147,
+     "text": "Gunn"
+    },
+    {
+     "start": 7.2,
+     "end": 7.48,
+     "text": "wanted"
+    },
+    {
+     "start": 7.52,
+     "end": 7.64,
+     "text": "that"
+    },
+    {
+     "start": 7.68,
+     "end": 8.04,
+     "text": "opening"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "to"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "say"
+    },
+    {
+     "start": 8.56,
+     "end": 8.8,
+     "text": "this"
+    },
+    {
+     "start": 8.84,
+     "end": 9.28,
+     "text": "movie"
+    },
+    {
+     "start": 9.44,
+     "end": 9.488,
+     "text": "is"
+    },
+    {
+     "start": 9.504,
+     "end": 10.36,
+     "text": "different."
+    },
+    {
+     "start": 10.4,
+     "end": 10.8,
+     "text": "Then"
+    },
+    {
+     "start": 10.88,
+     "end": 11.147,
+     "text": "Adam"
+    },
+    {
+     "start": 11.173,
+     "end": 11.6,
+     "text": "Warlock"
+    },
+    {
+     "start": 11.68,
+     "end": 12.04,
+     "text": "nearly"
+    },
+    {
+     "start": 12.08,
+     "end": 12.44,
+     "text": "kills"
+    },
+    {
+     "start": 12.48,
+     "end": 13.16,
+     "text": "Rocket,"
+    },
+    {
+     "start": 13.2,
+     "end": 13.26,
+     "text": "and"
+    },
+    {
+     "start": 13.28,
+     "end": 13.36,
+     "text": "the"
+    },
+    {
+     "start": 13.44,
+     "end": 13.64,
+     "text": "only"
+    },
+    {
+     "start": 13.68,
+     "end": 13.76,
+     "text": "way"
+    },
+    {
+     "start": 13.84,
+     "end": 14,
+     "text": "to"
+    },
+    {
+     "start": 14.08,
+     "end": 14.24,
+     "text": "save"
+    },
+    {
+     "start": 14.32,
+     "end": 14.56,
+     "text": "him"
+    },
+    {
+     "start": 14.6,
+     "end": 14.7,
+     "text": "is"
+    },
+    {
+     "start": 14.72,
+     "end": 14.8,
+     "text": "to"
+    },
+    {
+     "start": 14.88,
+     "end": 15.12,
+     "text": "go"
+    },
+    {
+     "start": 15.16,
+     "end": 15.36,
+     "text": "back"
+    },
+    {
+     "start": 15.44,
+     "end": 15.52,
+     "text": "to"
+    },
+    {
+     "start": 15.56,
+     "end": 15.72,
+     "text": "where"
+    },
+    {
+     "start": 15.76,
+     "end": 15.84,
+     "text": "he"
+    },
+    {
+     "start": 15.88,
+     "end": 16.053,
+     "text": "was"
+    },
+    {
+     "start": 16.08,
+     "end": 16.8,
+     "text": "made."
+    }
+   ]
+  },
+  {
+   "start": 171.11999999999998,
+   "duration": 10.58,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/97651ff804c1.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.453,
+     "text": "Rocket's"
+    },
+    {
+     "start": 0.48,
+     "end": 1.04,
+     "text": "memories"
+    },
+    {
+     "start": 1.12,
+     "end": 1.24,
+     "text": "are"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "a"
+    },
+    {
+     "start": 1.44,
+     "end": 2.32,
+     "text": "lab."
+    },
+    {
+     "start": 2.4,
+     "end": 2.6,
+     "text": "Lylla"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "the"
+    },
+    {
+     "start": 2.8,
+     "end": 3.56,
+     "text": "otter,"
+    },
+    {
+     "start": 3.6,
+     "end": 3.92,
+     "text": "Teefs"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "the"
+    },
+    {
+     "start": 4.12,
+     "end": 4.92,
+     "text": "walrus,"
+    },
+    {
+     "start": 4.96,
+     "end": 5.28,
+     "text": "Floor"
+    },
+    {
+     "start": 5.32,
+     "end": 5.36,
+     "text": "the"
+    },
+    {
+     "start": 5.44,
+     "end": 6.28,
+     "text": "rabbit:"
+    },
+    {
+     "start": 6.32,
+     "end": 6.56,
+     "text": "test"
+    },
+    {
+     "start": 6.64,
+     "end": 7.08,
+     "text": "subjects"
+    },
+    {
+     "start": 7.12,
+     "end": 7.32,
+     "text": "with"
+    },
+    {
+     "start": 7.36,
+     "end": 7.76,
+     "text": "metal"
+    },
+    {
+     "start": 7.84,
+     "end": 8.4,
+     "text": "limbs,"
+    },
+    {
+     "start": 8.44,
+     "end": 8.507,
+     "text": "in"
+    },
+    {
+     "start": 8.533,
+     "end": 9.08,
+     "text": "cages,"
+    },
+    {
+     "start": 9.1,
+     "end": 9.2,
+     "text": "who"
+    },
+    {
+     "start": 9.28,
+     "end": 9.48,
+     "text": "name"
+    },
+    {
+     "start": 9.52,
+     "end": 9.68,
+     "text": "each"
+    },
+    {
+     "start": 9.72,
+     "end": 10.4,
+     "text": "other."
+    }
+   ]
+  },
+  {
+   "start": 181.7,
+   "duration": 5.400000000000091
+  },
+  {
+   "start": 187.10000000000008,
+   "duration": 17.46,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/3e3abc08c82f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.12,
+     "text": "And"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.32,
+     "end": 0.52,
+     "text": "man"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "who"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "made"
+    },
+    {
+     "start": 1.04,
+     "end": 1.64,
+     "text": "them,"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "the"
+    },
+    {
+     "start": 1.84,
+     "end": 2.08,
+     "text": "High"
+    },
+    {
+     "start": 2.16,
+     "end": 3.32,
+     "text": "Evolutionary,"
+    },
+    {
+     "start": 3.36,
+     "end": 3.68,
+     "text": "played"
+    },
+    {
+     "start": 3.72,
+     "end": 3.92,
+     "text": "by"
+    },
+    {
+     "start": 3.96,
+     "end": 4.48,
+     "text": "Chukwudi"
+    },
+    {
+     "start": 4.56,
+     "end": 5.56,
+     "text": "Ee-woo-jee."
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "He"
+    },
+    {
+     "start": 5.76,
+     "end": 6.04,
+     "text": "wants"
+    },
+    {
+     "start": 6.08,
+     "end": 6.133,
+     "text": "a"
+    },
+    {
+     "start": 6.187,
+     "end": 6.64,
+     "text": "perfect"
+    },
+    {
+     "start": 6.72,
+     "end": 7.333,
+     "text": "world,"
+    },
+    {
+     "start": 7.36,
+     "end": 7.48,
+     "text": "and"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "he"
+    },
+    {
+     "start": 7.627,
+     "end": 7.84,
+     "text": "throws"
+    },
+    {
+     "start": 7.92,
+     "end": 8.24,
+     "text": "away"
+    },
+    {
+     "start": 8.32,
+     "end": 8.72,
+     "text": "anything"
+    },
+    {
+     "start": 8.8,
+     "end": 9.04,
+     "text": "that"
+    },
+    {
+     "start": 9.12,
+     "end": 9.867,
+     "text": "isn't."
+    },
+    {
+     "start": 9.893,
+     "end": 9.92,
+     "text": "The"
+    },
+    {
+     "start": 9.947,
+     "end": 10.4,
+     "text": "production"
+    },
+    {
+     "start": 10.48,
+     "end": 10.84,
+     "text": "notes"
+    },
+    {
+     "start": 10.88,
+     "end": 11.12,
+     "text": "place"
+    },
+    {
+     "start": 11.147,
+     "end": 11.28,
+     "text": "him"
+    },
+    {
+     "start": 11.32,
+     "end": 11.72,
+     "text": "between"
+    },
+    {
+     "start": 11.76,
+     "end": 12.32,
+     "text": "genius"
+    },
+    {
+     "start": 12.4,
+     "end": 12.587,
+     "text": "and"
+    },
+    {
+     "start": 12.613,
+     "end": 13.653,
+     "text": "madness."
+    },
+    {
+     "start": 13.707,
+     "end": 13.84,
+     "text": "Gunn"
+    },
+    {
+     "start": 13.92,
+     "end": 14.16,
+     "text": "says"
+    },
+    {
+     "start": 14.2,
+     "end": 14.32,
+     "text": "you"
+    },
+    {
+     "start": 14.4,
+     "end": 14.92,
+     "text": "understand"
+    },
+    {
+     "start": 14.96,
+     "end": 15.493,
+     "text": "him,"
+    },
+    {
+     "start": 15.52,
+     "end": 15.6,
+     "text": "and"
+    },
+    {
+     "start": 15.64,
+     "end": 15.76,
+     "text": "you"
+    },
+    {
+     "start": 15.84,
+     "end": 16.08,
+     "text": "hate"
+    },
+    {
+     "start": 16.12,
+     "end": 16.38,
+     "text": "his"
+    },
+    {
+     "start": 16.4,
+     "end": 17.28,
+     "text": "guts."
+    }
+   ]
+  },
+  {
+   "start": 204.5600000000001,
+   "duration": 5.600000000000364
+  },
+  {
+   "start": 210.16000000000045,
+   "duration": 18.82,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/219119115997.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Rocket"
+    },
+    {
+     "start": 0.48,
+     "end": 0.72,
+     "text": "here"
+    },
+    {
+     "start": 0.8,
+     "end": 1.04,
+     "text": "is"
+    },
+    {
+     "start": 1.16,
+     "end": 1.28,
+     "text": "three"
+    },
+    {
+     "start": 1.36,
+     "end": 2.4,
+     "text": "performers."
+    },
+    {
+     "start": 2.52,
+     "end": 2.72,
+     "text": "Bradley"
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "Cooper"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "is"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "the"
+    },
+    {
+     "start": 3.44,
+     "end": 4.24,
+     "text": "voice."
+    },
+    {
+     "start": 4.4,
+     "end": 4.56,
+     "text": "Sean"
+    },
+    {
+     "start": 4.64,
+     "end": 4.88,
+     "text": "Gunn"
+    },
+    {
+     "start": 4.96,
+     "end": 5.2,
+     "text": "plays"
+    },
+    {
+     "start": 5.24,
+     "end": 5.28,
+     "text": "him"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "on"
+    },
+    {
+     "start": 5.6,
+     "end": 6.16,
+     "text": "set,"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "and"
+    },
+    {
+     "start": 6.4,
+     "end": 6.8,
+     "text": "voices"
+    },
+    {
+     "start": 6.88,
+     "end": 7.04,
+     "text": "young"
+    },
+    {
+     "start": 7.12,
+     "end": 7.92,
+     "text": "Rocket."
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "And"
+    },
+    {
+     "start": 8.16,
+     "end": 8.32,
+     "text": "Noa"
+    },
+    {
+     "start": 8.4,
+     "end": 8.88,
+     "text": "Raskin"
+    },
+    {
+     "start": 8.96,
+     "end": 9.36,
+     "text": "voices"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "baby"
+    },
+    {
+     "start": 9.88,
+     "end": 10.72,
+     "text": "Rocket."
+    },
+    {
+     "start": 10.8,
+     "end": 11.04,
+     "text": "Gunn"
+    },
+    {
+     "start": 11.2,
+     "end": 11.36,
+     "text": "says"
+    },
+    {
+     "start": 11.44,
+     "end": 11.68,
+     "text": "Cooper"
+    },
+    {
+     "start": 11.76,
+     "end": 11.92,
+     "text": "was"
+    },
+    {
+     "start": 12,
+     "end": 12.72,
+     "text": "incredibly"
+    },
+    {
+     "start": 12.92,
+     "end": 13.28,
+     "text": "invested"
+    },
+    {
+     "start": 13.4,
+     "end": 14.213,
+     "text": "throughout."
+    },
+    {
+     "start": 14.267,
+     "end": 14.32,
+     "text": "It"
+    },
+    {
+     "start": 14.72,
+     "end": 15.173,
+     "text": "shows:"
+    },
+    {
+     "start": 15.227,
+     "end": 15.28,
+     "text": "the"
+    },
+    {
+     "start": 15.4,
+     "end": 15.52,
+     "text": "scenes"
+    },
+    {
+     "start": 15.6,
+     "end": 15.64,
+     "text": "in"
+    },
+    {
+     "start": 15.68,
+     "end": 15.76,
+     "text": "the"
+    },
+    {
+     "start": 15.84,
+     "end": 16.24,
+     "text": "cages"
+    },
+    {
+     "start": 16.32,
+     "end": 16.4,
+     "text": "are"
+    },
+    {
+     "start": 16.52,
+     "end": 16.64,
+     "text": "the"
+    },
+    {
+     "start": 16.76,
+     "end": 16.88,
+     "text": "best"
+    },
+    {
+     "start": 16.96,
+     "end": 17.2,
+     "text": "voice"
+    },
+    {
+     "start": 17.28,
+     "end": 17.44,
+     "text": "work"
+    },
+    {
+     "start": 17.52,
+     "end": 17.56,
+     "text": "in"
+    },
+    {
+     "start": 17.6,
+     "end": 17.68,
+     "text": "the"
+    },
+    {
+     "start": 17.72,
+     "end": 18.64,
+     "text": "trilogy."
+    }
+   ]
+  },
+  {
+   "start": 228.98000000000044,
+   "duration": 5
+  },
+  {
+   "start": 233.98000000000044,
+   "duration": 9.459999999999999,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/1fc9e78f8543.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "And"
+    },
+    {
+     "start": 0.36,
+     "end": 0.52,
+     "text": "that's"
+    },
+    {
+     "start": 0.56,
+     "end": 0.64,
+     "text": "where"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "the"
+    },
+    {
+     "start": 1.04,
+     "end": 1.44,
+     "text": "darkness"
+    },
+    {
+     "start": 1.56,
+     "end": 1.68,
+     "text": "comes"
+    },
+    {
+     "start": 1.76,
+     "end": 2.8,
+     "text": "from."
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "No"
+    },
+    {
+     "start": 3.04,
+     "end": 3.28,
+     "text": "main"
+    },
+    {
+     "start": 3.4,
+     "end": 3.76,
+     "text": "Guardian"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "dies"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "in"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "this"
+    },
+    {
+     "start": 4.48,
+     "end": 5.32,
+     "text": "film."
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "The"
+    },
+    {
+     "start": 5.68,
+     "end": 6.16,
+     "text": "darkness"
+    },
+    {
+     "start": 6.24,
+     "end": 6.32,
+     "text": "is"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "in"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "what"
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "we"
+    },
+    {
+     "start": 6.92,
+     "end": 7.04,
+     "text": "watch"
+    },
+    {
+     "start": 7.08,
+     "end": 7.36,
+     "text": "happen"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "to"
+    },
+    {
+     "start": 7.6,
+     "end": 8,
+     "text": "Rocket"
+    },
+    {
+     "start": 8.04,
+     "end": 8.08,
+     "text": "and"
+    },
+    {
+     "start": 8.16,
+     "end": 8.32,
+     "text": "his"
+    },
+    {
+     "start": 8.4,
+     "end": 9.28,
+     "text": "friends."
+    }
+   ]
+  },
+  {
+   "start": 243.44000000000045,
+   "duration": 19.94,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/00c575ae03c7.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Critics"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "felt"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "it"
+    },
+    {
+     "start": 0.96,
+     "end": 1.64,
+     "text": "too."
+    },
+    {
+     "start": 1.68,
+     "end": 2,
+     "text": "Screen"
+    },
+    {
+     "start": 2.08,
+     "end": 2.32,
+     "text": "Rant"
+    },
+    {
+     "start": 2.44,
+     "end": 2.56,
+     "text": "called"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "it"
+    },
+    {
+     "start": 2.84,
+     "end": 2.96,
+     "text": "the"
+    },
+    {
+     "start": 3.04,
+     "end": 3.64,
+     "text": "weirdest,"
+    },
+    {
+     "start": 3.68,
+     "end": 4.32,
+     "text": "grimmest,"
+    },
+    {
+     "start": 4.48,
+     "end": 4.64,
+     "text": "most"
+    },
+    {
+     "start": 4.76,
+     "end": 5.28,
+     "text": "emotional"
+    },
+    {
+     "start": 5.36,
+     "end": 6.2,
+     "text": "entry."
+    },
+    {
+     "start": 6.24,
+     "end": 6.56,
+     "text": "Slate"
+    },
+    {
+     "start": 6.68,
+     "end": 6.8,
+     "text": "called"
+    },
+    {
+     "start": 6.92,
+     "end": 7.04,
+     "text": "it"
+    },
+    {
+     "start": 7.2,
+     "end": 7.6,
+     "text": "Marvel's"
+    },
+    {
+     "start": 7.72,
+     "end": 8.28,
+     "text": "darkest,"
+    },
+    {
+     "start": 8.32,
+     "end": 8.88,
+     "text": "goriest"
+    },
+    {
+     "start": 8.96,
+     "end": 9.12,
+     "text": "and"
+    },
+    {
+     "start": 9.2,
+     "end": 9.44,
+     "text": "most"
+    },
+    {
+     "start": 9.6,
+     "end": 10.507,
+     "text": "disturbing."
+    },
+    {
+     "start": 10.533,
+     "end": 10.72,
+     "text": "Gunn"
+    },
+    {
+     "start": 10.8,
+     "end": 11.04,
+     "text": "says"
+    },
+    {
+     "start": 11.12,
+     "end": 11.28,
+     "text": "he"
+    },
+    {
+     "start": 11.44,
+     "end": 11.6,
+     "text": "held"
+    },
+    {
+     "start": 11.96,
+     "end": 12.4,
+     "text": "back:"
+    },
+    {
+     "start": 12.48,
+     "end": 12.507,
+     "text": "I"
+    },
+    {
+     "start": 12.533,
+     "end": 12.64,
+     "text": "don't"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "want"
+    },
+    {
+     "start": 12.88,
+     "end": 12.96,
+     "text": "to"
+    },
+    {
+     "start": 13.04,
+     "end": 13.68,
+     "text": "traumatize"
+    },
+    {
+     "start": 14.04,
+     "end": 14.453,
+     "text": "people."
+    },
+    {
+     "start": 14.507,
+     "end": 14.56,
+     "text": "And"
+    },
+    {
+     "start": 14.6,
+     "end": 14.64,
+     "text": "the"
+    },
+    {
+     "start": 14.72,
+     "end": 14.96,
+     "text": "animal"
+    },
+    {
+     "start": 15.04,
+     "end": 15.28,
+     "text": "rights"
+    },
+    {
+     "start": 15.44,
+     "end": 15.6,
+     "text": "group"
+    },
+    {
+     "start": 15.64,
+     "end": 16.08,
+     "text": "PETA"
+    },
+    {
+     "start": 16.12,
+     "end": 16.24,
+     "text": "gave"
+    },
+    {
+     "start": 16.28,
+     "end": 16.32,
+     "text": "him"
+    },
+    {
+     "start": 16.4,
+     "end": 16.48,
+     "text": "an"
+    },
+    {
+     "start": 16.84,
+     "end": 17.227,
+     "text": "award,"
+    },
+    {
+     "start": 17.253,
+     "end": 17.28,
+     "text": "for"
+    },
+    {
+     "start": 17.36,
+     "end": 17.44,
+     "text": "the"
+    },
+    {
+     "start": 17.56,
+     "end": 17.76,
+     "text": "film's"
+    },
+    {
+     "start": 17.96,
+     "end": 18.16,
+     "text": "message"
+    },
+    {
+     "start": 18.24,
+     "end": 18.64,
+     "text": "against"
+    },
+    {
+     "start": 18.72,
+     "end": 18.96,
+     "text": "animal"
+    },
+    {
+     "start": 19.04,
+     "end": 19.76,
+     "text": "testing."
+    }
+   ]
+  },
+  {
+   "start": 263.38000000000045,
+   "duration": 5.28,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/f12af577bf52.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "If"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "an"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "otter"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "with"
+    },
+    {
+     "start": 0.88,
+     "end": 1.12,
+     "text": "metal"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "arms"
+    },
+    {
+     "start": 1.52,
+     "end": 1.76,
+     "text": "broke"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "you"
+    },
+    {
+     "start": 2,
+     "end": 2.6,
+     "text": "too,"
+    },
+    {
+     "start": 2.64,
+     "end": 3.56,
+     "text": "subscribe."
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "You're"
+    },
+    {
+     "start": 3.76,
+     "end": 4,
+     "text": "among"
+    },
+    {
+     "start": 4.44,
+     "end": 4.88,
+     "text": "friends."
+    }
+   ]
+  },
+  {
+   "start": 268.6600000000004,
+   "duration": 21.46,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/8b51efaedafe.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "It's"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "still"
+    },
+    {
+     "start": 0.44,
+     "end": 0.48,
+     "text": "a"
+    },
+    {
+     "start": 0.56,
+     "end": 0.96,
+     "text": "Guardians"
+    },
+    {
+     "start": 1.04,
+     "end": 1.64,
+     "text": "movie,"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "needle"
+    },
+    {
+     "start": 2,
+     "end": 2.24,
+     "text": "drops"
+    },
+    {
+     "start": 2.28,
+     "end": 2.32,
+     "text": "and"
+    },
+    {
+     "start": 2.4,
+     "end": 3.08,
+     "text": "all."
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "The"
+    },
+    {
+     "start": 3.32,
+     "end": 3.68,
+     "text": "soundtrack"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "even"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "got"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "its"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "own"
+    },
+    {
+     "start": 4.48,
+     "end": 5.2,
+     "text": "name:"
+    },
+    {
+     "start": 5.28,
+     "end": 5.6,
+     "text": "Awesome"
+    },
+    {
+     "start": 5.68,
+     "end": 5.92,
+     "text": "Mix"
+    },
+    {
+     "start": 6,
+     "end": 6.4,
+     "text": "Volume"
+    },
+    {
+     "start": 6.48,
+     "end": 7.32,
+     "text": "Three."
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "The"
+    },
+    {
+     "start": 7.56,
+     "end": 7.84,
+     "text": "hallway"
+    },
+    {
+     "start": 7.92,
+     "end": 8.16,
+     "text": "fight"
+    },
+    {
+     "start": 8.24,
+     "end": 8.4,
+     "text": "looks"
+    },
+    {
+     "start": 8.56,
+     "end": 8.72,
+     "text": "like"
+    },
+    {
+     "start": 8.8,
+     "end": 9.04,
+     "text": "one"
+    },
+    {
+     "start": 9.12,
+     "end": 9.68,
+     "text": "unbroken"
+    },
+    {
+     "start": 10.04,
+     "end": 10.44,
+     "text": "take."
+    },
+    {
+     "start": 10.48,
+     "end": 10.56,
+     "text": "It's"
+    },
+    {
+     "start": 10.64,
+     "end": 11.04,
+     "text": "actually"
+    },
+    {
+     "start": 11.12,
+     "end": 11.76,
+     "text": "seventeen"
+    },
+    {
+     "start": 11.96,
+     "end": 12.16,
+     "text": "shots"
+    },
+    {
+     "start": 12.24,
+     "end": 12.48,
+     "text": "stitched"
+    },
+    {
+     "start": 12.56,
+     "end": 13.24,
+     "text": "together,"
+    },
+    {
+     "start": 13.28,
+     "end": 13.92,
+     "text": "choreographed"
+    },
+    {
+     "start": 14,
+     "end": 14.08,
+     "text": "to"
+    },
+    {
+     "start": 14.16,
+     "end": 14.24,
+     "text": "No"
+    },
+    {
+     "start": 14.4,
+     "end": 14.64,
+     "text": "Sleep"
+    },
+    {
+     "start": 14.68,
+     "end": 14.88,
+     "text": "Till"
+    },
+    {
+     "start": 14.92,
+     "end": 15.72,
+     "text": "Brooklyn."
+    },
+    {
+     "start": 15.76,
+     "end": 15.92,
+     "text": "And"
+    },
+    {
+     "start": 16,
+     "end": 16.32,
+     "text": "Gunn"
+    },
+    {
+     "start": 16.4,
+     "end": 16.64,
+     "text": "built"
+    },
+    {
+     "start": 16.72,
+     "end": 16.8,
+     "text": "for"
+    },
+    {
+     "start": 16.88,
+     "end": 17.56,
+     "text": "real:"
+    },
+    {
+     "start": 17.6,
+     "end": 17.68,
+     "text": "the"
+    },
+    {
+     "start": 17.8,
+     "end": 17.92,
+     "text": "new"
+    },
+    {
+     "start": 18.08,
+     "end": 18.28,
+     "text": "ship,"
+    },
+    {
+     "start": 18.32,
+     "end": 18.48,
+     "text": "the"
+    },
+    {
+     "start": 18.52,
+     "end": 19,
+     "text": "Bowie,"
+    },
+    {
+     "start": 19.04,
+     "end": 19.36,
+     "text": "stood"
+    },
+    {
+     "start": 19.44,
+     "end": 19.68,
+     "text": "four"
+    },
+    {
+     "start": 19.76,
+     "end": 20.16,
+     "text": "storeys"
+    },
+    {
+     "start": 20.2,
+     "end": 20.4,
+     "text": "tall"
+    },
+    {
+     "start": 20.48,
+     "end": 20.64,
+     "text": "on"
+    },
+    {
+     "start": 20.72,
+     "end": 21.28,
+     "text": "set."
+    }
+   ]
+  },
+  {
+   "start": 290.1200000000004,
+   "duration": 22.639999999999997,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/f2a81ffd9fce.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Not"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "every"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "part"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "worked"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "for"
+    },
+    {
+     "start": 1.44,
+     "end": 2.4,
+     "text": "critics."
+    },
+    {
+     "start": 2.44,
+     "end": 2.56,
+     "text": "Gunn"
+    },
+    {
+     "start": 2.64,
+     "end": 3.04,
+     "text": "admits"
+    },
+    {
+     "start": 3.16,
+     "end": 3.28,
+     "text": "that"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "fitting"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "in"
+    },
+    {
+     "start": 3.84,
+     "end": 4.08,
+     "text": "Adam"
+    },
+    {
+     "start": 4.2,
+     "end": 4.48,
+     "text": "Warlock"
+    },
+    {
+     "start": 4.56,
+     "end": 4.72,
+     "text": "was"
+    },
+    {
+     "start": 4.84,
+     "end": 4.96,
+     "text": "the"
+    },
+    {
+     "start": 5.08,
+     "end": 5.2,
+     "text": "most"
+    },
+    {
+     "start": 5.28,
+     "end": 5.6,
+     "text": "difficult"
+    },
+    {
+     "start": 5.96,
+     "end": 6.36,
+     "text": "part,"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "and"
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "some"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "critics"
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "felt"
+    },
+    {
+     "start": 7.4,
+     "end": 7.44,
+     "text": "he"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "was"
+    },
+    {
+     "start": 7.76,
+     "end": 8,
+     "text": "only"
+    },
+    {
+     "start": 8.12,
+     "end": 8.24,
+     "text": "there"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "out"
+    },
+    {
+     "start": 8.44,
+     "end": 8.48,
+     "text": "of"
+    },
+    {
+     "start": 8.56,
+     "end": 9.88,
+     "text": "obligation."
+    },
+    {
+     "start": 9.92,
+     "end": 10.08,
+     "text": "This"
+    },
+    {
+     "start": 10.16,
+     "end": 10.56,
+     "text": "Gamora"
+    },
+    {
+     "start": 10.64,
+     "end": 10.88,
+     "text": "has"
+    },
+    {
+     "start": 10.96,
+     "end": 11.12,
+     "text": "no"
+    },
+    {
+     "start": 11.2,
+     "end": 11.44,
+     "text": "memory"
+    },
+    {
+     "start": 11.52,
+     "end": 11.68,
+     "text": "of"
+    },
+    {
+     "start": 12,
+     "end": 12.347,
+     "text": "Peter,"
+    },
+    {
+     "start": 12.373,
+     "end": 12.4,
+     "text": "and"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "at"
+    },
+    {
+     "start": 12.64,
+     "end": 12.72,
+     "text": "the"
+    },
+    {
+     "start": 12.8,
+     "end": 13.04,
+     "text": "end"
+    },
+    {
+     "start": 13.12,
+     "end": 13.2,
+     "text": "she"
+    },
+    {
+     "start": 13.24,
+     "end": 13.44,
+     "text": "goes"
+    },
+    {
+     "start": 13.52,
+     "end": 13.6,
+     "text": "back"
+    },
+    {
+     "start": 13.68,
+     "end": 13.76,
+     "text": "to"
+    },
+    {
+     "start": 13.8,
+     "end": 13.84,
+     "text": "the"
+    },
+    {
+     "start": 13.92,
+     "end": 15,
+     "text": "Ravagers."
+    },
+    {
+     "start": 15.04,
+     "end": 15.28,
+     "text": "Zoe"
+    },
+    {
+     "start": 15.32,
+     "end": 15.84,
+     "text": "Saldana"
+    },
+    {
+     "start": 16,
+     "end": 16.16,
+     "text": "says"
+    },
+    {
+     "start": 16.24,
+     "end": 16.48,
+     "text": "that"
+    },
+    {
+     "start": 16.56,
+     "end": 16.64,
+     "text": "felt"
+    },
+    {
+     "start": 16.72,
+     "end": 16.88,
+     "text": "like"
+    },
+    {
+     "start": 16.96,
+     "end": 17.04,
+     "text": "the"
+    },
+    {
+     "start": 17.16,
+     "end": 17.28,
+     "text": "right"
+    },
+    {
+     "start": 17.36,
+     "end": 17.44,
+     "text": "way"
+    },
+    {
+     "start": 17.52,
+     "end": 17.6,
+     "text": "to"
+    },
+    {
+     "start": 17.68,
+     "end": 17.84,
+     "text": "end"
+    },
+    {
+     "start": 17.96,
+     "end": 18.08,
+     "text": "things"
+    },
+    {
+     "start": 18.16,
+     "end": 18.24,
+     "text": "for"
+    },
+    {
+     "start": 18.52,
+     "end": 18.853,
+     "text": "her."
+    },
+    {
+     "start": 18.907,
+     "end": 18.96,
+     "text": "But"
+    },
+    {
+     "start": 19.04,
+     "end": 19.12,
+     "text": "she"
+    },
+    {
+     "start": 19.44,
+     "end": 19.88,
+     "text": "added:"
+    },
+    {
+     "start": 20,
+     "end": 20.04,
+     "text": "I"
+    },
+    {
+     "start": 20.08,
+     "end": 20.32,
+     "text": "don't"
+    },
+    {
+     "start": 20.4,
+     "end": 20.48,
+     "text": "think"
+    },
+    {
+     "start": 20.56,
+     "end": 20.88,
+     "text": "Gamora"
+    },
+    {
+     "start": 20.96,
+     "end": 21.12,
+     "text": "has"
+    },
+    {
+     "start": 21.2,
+     "end": 21.28,
+     "text": "gone"
+    },
+    {
+     "start": 21.36,
+     "end": 21.44,
+     "text": "for"
+    },
+    {
+     "start": 21.52,
+     "end": 22.24,
+     "text": "good."
+    }
+   ]
+  },
+  {
+   "start": 312.7600000000004,
+   "duration": 38.42,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/33b0b32b5aa3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Remember"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "twenty"
+    },
+    {
+     "start": 0.88,
+     "end": 2.08,
+     "text": "twenty-three."
+    },
+    {
+     "start": 2.24,
+     "end": 2.88,
+     "text": "Quantumania"
+    },
+    {
+     "start": 2.96,
+     "end": 3.2,
+     "text": "fell"
+    },
+    {
+     "start": 3.28,
+     "end": 3.92,
+     "text": "sixty-nine"
+    },
+    {
+     "start": 4.08,
+     "end": 4.48,
+     "text": "percent"
+    },
+    {
+     "start": 4.56,
+     "end": 4.6,
+     "text": "in"
+    },
+    {
+     "start": 4.64,
+     "end": 4.8,
+     "text": "its"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "second"
+    },
+    {
+     "start": 5.2,
+     "end": 6.08,
+     "text": "weekend."
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "The"
+    },
+    {
+     "start": 6.44,
+     "end": 6.72,
+     "text": "Marvels"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "later"
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "fell"
+    },
+    {
+     "start": 7.44,
+     "end": 8.64,
+     "text": "seventy-eight."
+    },
+    {
+     "start": 8.72,
+     "end": 9.2,
+     "text": "Guardians"
+    },
+    {
+     "start": 9.28,
+     "end": 9.52,
+     "text": "Three"
+    },
+    {
+     "start": 9.6,
+     "end": 9.92,
+     "text": "opened"
+    },
+    {
+     "start": 9.96,
+     "end": 10,
+     "text": "to"
+    },
+    {
+     "start": 10.08,
+     "end": 10.12,
+     "text": "a"
+    },
+    {
+     "start": 10.16,
+     "end": 10.48,
+     "text": "hundred"
+    },
+    {
+     "start": 10.56,
+     "end": 10.64,
+     "text": "and"
+    },
+    {
+     "start": 10.72,
+     "end": 11.04,
+     "text": "eighteen"
+    },
+    {
+     "start": 11.12,
+     "end": 11.44,
+     "text": "million"
+    },
+    {
+     "start": 11.52,
+     "end": 11.76,
+     "text": "dollars"
+    },
+    {
+     "start": 11.84,
+     "end": 11.92,
+     "text": "at"
+    },
+    {
+     "start": 12.24,
+     "end": 12.6,
+     "text": "home,"
+    },
+    {
+     "start": 12.64,
+     "end": 12.72,
+     "text": "got"
+    },
+    {
+     "start": 12.8,
+     "end": 12.88,
+     "text": "an"
+    },
+    {
+     "start": 13.04,
+     "end": 13.12,
+     "text": "A"
+    },
+    {
+     "start": 13.2,
+     "end": 14.133,
+     "text": "CinemaScore,"
+    },
+    {
+     "start": 14.187,
+     "end": 14.24,
+     "text": "and"
+    },
+    {
+     "start": 14.32,
+     "end": 14.56,
+     "text": "fell"
+    },
+    {
+     "start": 14.72,
+     "end": 14.88,
+     "text": "only"
+    },
+    {
+     "start": 15,
+     "end": 15.44,
+     "text": "forty-eight"
+    },
+    {
+     "start": 15.88,
+     "end": 16.36,
+     "text": "percent:"
+    },
+    {
+     "start": 16.4,
+     "end": 16.56,
+     "text": "the"
+    },
+    {
+     "start": 16.72,
+     "end": 16.88,
+     "text": "best"
+    },
+    {
+     "start": 16.96,
+     "end": 17.68,
+     "text": "second-weekend"
+    },
+    {
+     "start": 17.8,
+     "end": 17.92,
+     "text": "hold"
+    },
+    {
+     "start": 18.04,
+     "end": 18.16,
+     "text": "of"
+    },
+    {
+     "start": 18.24,
+     "end": 18.4,
+     "text": "any"
+    },
+    {
+     "start": 18.56,
+     "end": 18.96,
+     "text": "MCU"
+    },
+    {
+     "start": 19.04,
+     "end": 19.36,
+     "text": "film"
+    },
+    {
+     "start": 19.48,
+     "end": 19.6,
+     "text": "since"
+    },
+    {
+     "start": 19.68,
+     "end": 20,
+     "text": "theaters"
+    },
+    {
+     "start": 20.08,
+     "end": 21.08,
+     "text": "reopened."
+    },
+    {
+     "start": 21.12,
+     "end": 21.2,
+     "text": "It"
+    },
+    {
+     "start": 21.28,
+     "end": 21.36,
+     "text": "made"
+    },
+    {
+     "start": 21.44,
+     "end": 21.76,
+     "text": "about"
+    },
+    {
+     "start": 21.84,
+     "end": 21.92,
+     "text": "eight"
+    },
+    {
+     "start": 22,
+     "end": 22.24,
+     "text": "hundred"
+    },
+    {
+     "start": 22.32,
+     "end": 22.4,
+     "text": "and"
+    },
+    {
+     "start": 22.52,
+     "end": 23.04,
+     "text": "forty-six"
+    },
+    {
+     "start": 23.12,
+     "end": 23.36,
+     "text": "million"
+    },
+    {
+     "start": 23.44,
+     "end": 23.76,
+     "text": "dollars"
+    },
+    {
+     "start": 23.84,
+     "end": 24.68,
+     "text": "worldwide,"
+    },
+    {
+     "start": 24.72,
+     "end": 25.2,
+     "text": "Marvel's"
+    },
+    {
+     "start": 25.28,
+     "end": 25.52,
+     "text": "biggest"
+    },
+    {
+     "start": 25.6,
+     "end": 25.76,
+     "text": "film"
+    },
+    {
+     "start": 25.84,
+     "end": 25.92,
+     "text": "of"
+    },
+    {
+     "start": 25.96,
+     "end": 26,
+     "text": "the"
+    },
+    {
+     "start": 26.08,
+     "end": 26.6,
+     "text": "year,"
+    },
+    {
+     "start": 26.64,
+     "end": 26.8,
+     "text": "and"
+    },
+    {
+     "start": 26.88,
+     "end": 26.96,
+     "text": "earned"
+    },
+    {
+     "start": 27.04,
+     "end": 27.12,
+     "text": "an"
+    },
+    {
+     "start": 27.2,
+     "end": 27.44,
+     "text": "Oscar"
+    },
+    {
+     "start": 27.52,
+     "end": 28,
+     "text": "nomination"
+    },
+    {
+     "start": 28.08,
+     "end": 28.16,
+     "text": "for"
+    },
+    {
+     "start": 28.32,
+     "end": 28.48,
+     "text": "visual"
+    },
+    {
+     "start": 28.96,
+     "end": 29.48,
+     "text": "effects."
+    },
+    {
+     "start": 29.52,
+     "end": 29.68,
+     "text": "Its"
+    },
+    {
+     "start": 29.76,
+     "end": 30.08,
+     "text": "IMAX"
+    },
+    {
+     "start": 30.16,
+     "end": 30.827,
+     "text": "opening,"
+    },
+    {
+     "start": 30.933,
+     "end": 31.28,
+     "text": "twenty-five"
+    },
+    {
+     "start": 31.36,
+     "end": 31.6,
+     "text": "million"
+    },
+    {
+     "start": 31.68,
+     "end": 32.28,
+     "text": "dollars,"
+    },
+    {
+     "start": 32.32,
+     "end": 32.4,
+     "text": "was"
+    },
+    {
+     "start": 32.52,
+     "end": 32.64,
+     "text": "the"
+    },
+    {
+     "start": 32.72,
+     "end": 32.96,
+     "text": "biggest"
+    },
+    {
+     "start": 33.04,
+     "end": 33.12,
+     "text": "of"
+    },
+    {
+     "start": 33.16,
+     "end": 33.2,
+     "text": "the"
+    },
+    {
+     "start": 33.28,
+     "end": 33.52,
+     "text": "year"
+    },
+    {
+     "start": 33.64,
+     "end": 33.76,
+     "text": "so"
+    },
+    {
+     "start": 33.84,
+     "end": 34.453,
+     "text": "far,"
+    },
+    {
+     "start": 34.507,
+     "end": 34.56,
+     "text": "and"
+    },
+    {
+     "start": 34.64,
+     "end": 35.04,
+     "text": "Disney's"
+    },
+    {
+     "start": 35.2,
+     "end": 35.36,
+     "text": "boss"
+    },
+    {
+     "start": 35.48,
+     "end": 35.6,
+     "text": "Bob"
+    },
+    {
+     "start": 35.68,
+     "end": 36.08,
+     "text": "Eye-ger"
+    },
+    {
+     "start": 36.16,
+     "end": 36.56,
+     "text": "praised"
+    },
+    {
+     "start": 36.64,
+     "end": 36.88,
+     "text": "how"
+    },
+    {
+     "start": 36.96,
+     "end": 37.28,
+     "text": "strongly"
+    },
+    {
+     "start": 37.36,
+     "end": 37.44,
+     "text": "it"
+    },
+    {
+     "start": 37.52,
+     "end": 37.68,
+     "text": "held"
+    },
+    {
+     "start": 37.76,
+     "end": 38.24,
+     "text": "up."
+    }
+   ]
+  },
+  {
+   "start": 351.1800000000004,
+   "duration": 16.479999999999997,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/c1e00eee2b1d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.44,
+     "text": "Critics"
+    },
+    {
+     "start": 0.48,
+     "end": 0.6,
+     "text": "gave"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "it"
+    },
+    {
+     "start": 0.88,
+     "end": 1.387,
+     "text": "eighty-two"
+    },
+    {
+     "start": 1.44,
+     "end": 2.36,
+     "text": "percent."
+    },
+    {
+     "start": 2.4,
+     "end": 2.84,
+     "text": "Audiences"
+    },
+    {
+     "start": 2.88,
+     "end": 3,
+     "text": "gave"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "it"
+    },
+    {
+     "start": 3.24,
+     "end": 4.507,
+     "text": "ninety-four."
+    },
+    {
+     "start": 4.533,
+     "end": 4.64,
+     "text": "The"
+    },
+    {
+     "start": 4.68,
+     "end": 4.987,
+     "text": "critics"
+    },
+    {
+     "start": 5.013,
+     "end": 5.12,
+     "text": "who"
+    },
+    {
+     "start": 5.16,
+     "end": 5.8,
+     "text": "disagreed"
+    },
+    {
+     "start": 5.84,
+     "end": 6.24,
+     "text": "mostly"
+    },
+    {
+     "start": 6.28,
+     "end": 6.44,
+     "text": "said"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "the"
+    },
+    {
+     "start": 6.64,
+     "end": 6.88,
+     "text": "same"
+    },
+    {
+     "start": 6.92,
+     "end": 7.68,
+     "text": "thing:"
+    },
+    {
+     "start": 7.72,
+     "end": 8.16,
+     "text": "Variety"
+    },
+    {
+     "start": 8.2,
+     "end": 8.453,
+     "text": "called"
+    },
+    {
+     "start": 8.507,
+     "end": 8.64,
+     "text": "it"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "a"
+    },
+    {
+     "start": 8.88,
+     "end": 9.632,
+     "text": "jam-packed,"
+    },
+    {
+     "start": 9.648,
+     "end": 10.427,
+     "text": "planet-hopping"
+    },
+    {
+     "start": 10.453,
+     "end": 10.693,
+     "text": "hundred"
+    },
+    {
+     "start": 10.72,
+     "end": 10.907,
+     "text": "and"
+    },
+    {
+     "start": 10.933,
+     "end": 11.227,
+     "text": "fifty"
+    },
+    {
+     "start": 11.28,
+     "end": 12.053,
+     "text": "minutes,"
+    },
+    {
+     "start": 12.08,
+     "end": 12.2,
+     "text": "and"
+    },
+    {
+     "start": 12.24,
+     "end": 12.347,
+     "text": "the"
+    },
+    {
+     "start": 12.373,
+     "end": 12.74,
+     "text": "Houston"
+    },
+    {
+     "start": 12.76,
+     "end": 13.2,
+     "text": "Chronicle"
+    },
+    {
+     "start": 13.24,
+     "end": 13.44,
+     "text": "called"
+    },
+    {
+     "start": 13.52,
+     "end": 13.64,
+     "text": "it"
+    },
+    {
+     "start": 13.68,
+     "end": 14.44,
+     "text": "overstuffed"
+    },
+    {
+     "start": 14.48,
+     "end": 14.54,
+     "text": "and"
+    },
+    {
+     "start": 14.56,
+     "end": 14.72,
+     "text": "a"
+    },
+    {
+     "start": 14.76,
+     "end": 15,
+     "text": "tad"
+    },
+    {
+     "start": 15.04,
+     "end": 15.2,
+     "text": "too"
+    },
+    {
+     "start": 15.28,
+     "end": 16.08,
+     "text": "long."
+    }
+   ]
+  },
+  {
+   "start": 367.6600000000004,
+   "duration": 35.54,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/cf1e6677f1d3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "James"
+    },
+    {
+     "start": 0.4,
+     "end": 0.64,
+     "text": "Gunn"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "put"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "it"
+    },
+    {
+     "start": 1.04,
+     "end": 1.92,
+     "text": "simply:"
+    },
+    {
+     "start": 2,
+     "end": 2.16,
+     "text": "some"
+    },
+    {
+     "start": 2.24,
+     "end": 2.72,
+     "text": "stories"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "have"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "an"
+    },
+    {
+     "start": 3.12,
+     "end": 3.88,
+     "text": "end."
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "It"
+    },
+    {
+     "start": 4.08,
+     "end": 4.32,
+     "text": "doesn't"
+    },
+    {
+     "start": 4.44,
+     "end": 4.56,
+     "text": "mean"
+    },
+    {
+     "start": 4.64,
+     "end": 5.12,
+     "text": "everybody"
+    },
+    {
+     "start": 5.2,
+     "end": 6.2,
+     "text": "dies."
+    },
+    {
+     "start": 6.24,
+     "end": 6.48,
+     "text": "Peter"
+    },
+    {
+     "start": 6.56,
+     "end": 6.8,
+     "text": "goes"
+    },
+    {
+     "start": 6.92,
+     "end": 7.04,
+     "text": "home"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "to"
+    },
+    {
+     "start": 7.28,
+     "end": 7.867,
+     "text": "Earth,"
+    },
+    {
+     "start": 7.893,
+     "end": 7.92,
+     "text": "to"
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "his"
+    },
+    {
+     "start": 8.32,
+     "end": 9.173,
+     "text": "grandfather,"
+    },
+    {
+     "start": 9.227,
+     "end": 9.28,
+     "text": "where"
+    },
+    {
+     "start": 9.32,
+     "end": 9.36,
+     "text": "the"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "last"
+    },
+    {
+     "start": 9.84,
+     "end": 10,
+     "text": "scene"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "has"
+    },
+    {
+     "start": 10.24,
+     "end": 10.4,
+     "text": "him"
+    },
+    {
+     "start": 10.56,
+     "end": 10.72,
+     "text": "eating"
+    },
+    {
+     "start": 10.8,
+     "end": 11.28,
+     "text": "cereal"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "and"
+    },
+    {
+     "start": 11.52,
+     "end": 11.76,
+     "text": "talking"
+    },
+    {
+     "start": 11.84,
+     "end": 12.08,
+     "text": "about"
+    },
+    {
+     "start": 12.16,
+     "end": 12.4,
+     "text": "mowing"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "the"
+    },
+    {
+     "start": 12.6,
+     "end": 13.573,
+     "text": "lawn."
+    },
+    {
+     "start": 13.707,
+     "end": 13.84,
+     "text": "Rocket"
+    },
+    {
+     "start": 13.92,
+     "end": 14.24,
+     "text": "becomes"
+    },
+    {
+     "start": 14.36,
+     "end": 15.08,
+     "text": "captain."
+    },
+    {
+     "start": 15.12,
+     "end": 15.52,
+     "text": "Nebula"
+    },
+    {
+     "start": 15.6,
+     "end": 15.76,
+     "text": "and"
+    },
+    {
+     "start": 15.84,
+     "end": 16.16,
+     "text": "Drax"
+    },
+    {
+     "start": 16.24,
+     "end": 16.4,
+     "text": "stay"
+    },
+    {
+     "start": 16.48,
+     "end": 16.56,
+     "text": "on"
+    },
+    {
+     "start": 16.68,
+     "end": 17.04,
+     "text": "Knowhere"
+    },
+    {
+     "start": 17.08,
+     "end": 17.12,
+     "text": "to"
+    },
+    {
+     "start": 17.2,
+     "end": 17.44,
+     "text": "raise"
+    },
+    {
+     "start": 17.52,
+     "end": 17.6,
+     "text": "the"
+    },
+    {
+     "start": 17.76,
+     "end": 17.92,
+     "text": "children"
+    },
+    {
+     "start": 18,
+     "end": 18.08,
+     "text": "they"
+    },
+    {
+     "start": 18.2,
+     "end": 19.067,
+     "text": "rescued."
+    },
+    {
+     "start": 19.093,
+     "end": 19.52,
+     "text": "Mantis"
+    },
+    {
+     "start": 19.56,
+     "end": 19.84,
+     "text": "leaves"
+    },
+    {
+     "start": 19.92,
+     "end": 20,
+     "text": "to"
+    },
+    {
+     "start": 20.12,
+     "end": 20.24,
+     "text": "find"
+    },
+    {
+     "start": 20.32,
+     "end": 20.4,
+     "text": "her"
+    },
+    {
+     "start": 20.48,
+     "end": 20.64,
+     "text": "own"
+    },
+    {
+     "start": 20.72,
+     "end": 21.56,
+     "text": "path."
+    },
+    {
+     "start": 21.6,
+     "end": 21.84,
+     "text": "Chris"
+    },
+    {
+     "start": 21.88,
+     "end": 22.08,
+     "text": "Pratt"
+    },
+    {
+     "start": 22.16,
+     "end": 22.4,
+     "text": "said"
+    },
+    {
+     "start": 22.48,
+     "end": 22.56,
+     "text": "this"
+    },
+    {
+     "start": 22.6,
+     "end": 22.64,
+     "text": "is"
+    },
+    {
+     "start": 22.72,
+     "end": 22.88,
+     "text": "the"
+    },
+    {
+     "start": 23.04,
+     "end": 23.2,
+     "text": "last"
+    },
+    {
+     "start": 23.28,
+     "end": 23.52,
+     "text": "time"
+    },
+    {
+     "start": 23.6,
+     "end": 23.76,
+     "text": "these"
+    },
+    {
+     "start": 23.84,
+     "end": 24.24,
+     "text": "Guardians"
+    },
+    {
+     "start": 24.32,
+     "end": 24.4,
+     "text": "will"
+    },
+    {
+     "start": 24.44,
+     "end": 24.48,
+     "text": "be"
+    },
+    {
+     "start": 24.56,
+     "end": 24.72,
+     "text": "on"
+    },
+    {
+     "start": 24.8,
+     "end": 25.04,
+     "text": "screen"
+    },
+    {
+     "start": 25.12,
+     "end": 25.973,
+     "text": "together."
+    },
+    {
+     "start": 26.027,
+     "end": 26.08,
+     "text": "Dave"
+    },
+    {
+     "start": 26.16,
+     "end": 26.64,
+     "text": "Bautista"
+    },
+    {
+     "start": 26.72,
+     "end": 26.96,
+     "text": "said"
+    },
+    {
+     "start": 27.04,
+     "end": 27.12,
+     "text": "he"
+    },
+    {
+     "start": 27.2,
+     "end": 27.36,
+     "text": "got"
+    },
+    {
+     "start": 27.44,
+     "end": 27.52,
+     "text": "to"
+    },
+    {
+     "start": 27.6,
+     "end": 27.76,
+     "text": "end"
+    },
+    {
+     "start": 27.88,
+     "end": 28,
+     "text": "the"
+    },
+    {
+     "start": 28.24,
+     "end": 28.48,
+     "text": "perfect"
+    },
+    {
+     "start": 28.76,
+     "end": 29.093,
+     "text": "way,"
+    },
+    {
+     "start": 29.147,
+     "end": 29.2,
+     "text": "and"
+    },
+    {
+     "start": 29.24,
+     "end": 29.28,
+     "text": "that"
+    },
+    {
+     "start": 29.36,
+     "end": 29.44,
+     "text": "he"
+    },
+    {
+     "start": 29.52,
+     "end": 29.76,
+     "text": "doesn't"
+    },
+    {
+     "start": 29.84,
+     "end": 29.92,
+     "text": "know"
+    },
+    {
+     "start": 30,
+     "end": 30.08,
+     "text": "if"
+    },
+    {
+     "start": 30.12,
+     "end": 30.16,
+     "text": "he"
+    },
+    {
+     "start": 30.24,
+     "end": 30.48,
+     "text": "wants"
+    },
+    {
+     "start": 30.56,
+     "end": 30.88,
+     "text": "Drax"
+    },
+    {
+     "start": 30.92,
+     "end": 30.96,
+     "text": "to"
+    },
+    {
+     "start": 31.04,
+     "end": 31.12,
+     "text": "be"
+    },
+    {
+     "start": 31.2,
+     "end": 31.28,
+     "text": "his"
+    },
+    {
+     "start": 31.36,
+     "end": 32.32,
+     "text": "legacy."
+    },
+    {
+     "start": 32.4,
+     "end": 32.48,
+     "text": "Karen"
+    },
+    {
+     "start": 32.56,
+     "end": 32.88,
+     "text": "Gillan"
+    },
+    {
+     "start": 32.96,
+     "end": 33.2,
+     "text": "said"
+    },
+    {
+     "start": 33.28,
+     "end": 33.44,
+     "text": "it"
+    },
+    {
+     "start": 33.48,
+     "end": 33.76,
+     "text": "feels"
+    },
+    {
+     "start": 33.84,
+     "end": 34,
+     "text": "like"
+    },
+    {
+     "start": 34.16,
+     "end": 34.32,
+     "text": "closing"
+    },
+    {
+     "start": 34.4,
+     "end": 34.48,
+     "text": "a"
+    },
+    {
+     "start": 34.92,
+     "end": 35.36,
+     "text": "chapter."
+    }
+   ]
+  },
+  {
+   "start": 403.20000000000044,
+   "duration": 4.100000000000364
+  },
+  {
+   "start": 407.3000000000008,
+   "duration": 6.819999999999999,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/94e4fc6406ae.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.12,
+     "text": "And"
+    },
+    {
+     "start": 0.16,
+     "end": 0.32,
+     "text": "the"
+    },
+    {
+     "start": 0.36,
+     "end": 0.48,
+     "text": "new"
+    },
+    {
+     "start": 0.52,
+     "end": 0.88,
+     "text": "team"
+    },
+    {
+     "start": 0.92,
+     "end": 1.173,
+     "text": "rides"
+    },
+    {
+     "start": 1.2,
+     "end": 1.387,
+     "text": "out"
+    },
+    {
+     "start": 1.413,
+     "end": 1.52,
+     "text": "to"
+    },
+    {
+     "start": 1.6,
+     "end": 1.72,
+     "text": "Come"
+    },
+    {
+     "start": 1.76,
+     "end": 1.88,
+     "text": "and"
+    },
+    {
+     "start": 1.92,
+     "end": 2.12,
+     "text": "Get"
+    },
+    {
+     "start": 2.16,
+     "end": 2.24,
+     "text": "Your"
+    },
+    {
+     "start": 2.32,
+     "end": 3.12,
+     "text": "Love,"
+    },
+    {
+     "start": 3.2,
+     "end": 3.48,
+     "text": "the"
+    },
+    {
+     "start": 3.52,
+     "end": 3.64,
+     "text": "song"
+    },
+    {
+     "start": 3.68,
+     "end": 3.88,
+     "text": "that"
+    },
+    {
+     "start": 3.92,
+     "end": 4.267,
+     "text": "introduced"
+    },
+    {
+     "start": 4.293,
+     "end": 4.76,
+     "text": "Star-Lord"
+    },
+    {
+     "start": 4.8,
+     "end": 4.933,
+     "text": "in"
+    },
+    {
+     "start": 4.987,
+     "end": 5.04,
+     "text": "the"
+    },
+    {
+     "start": 5.08,
+     "end": 5.36,
+     "text": "very"
+    },
+    {
+     "start": 5.44,
+     "end": 5.68,
+     "text": "first"
+    },
+    {
+     "start": 5.76,
+     "end": 6.64,
+     "text": "film."
+    }
+   ]
+  },
+  {
+   "start": 414.1200000000008,
+   "duration": 3.5
+  },
+  {
+   "start": 417.6200000000008,
+   "duration": 5.36,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/93891cbdc26d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.8,
+     "text": "Bittersweet"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "is"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "the"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "right"
+    },
+    {
+     "start": 1.88,
+     "end": 2.28,
+     "text": "word."
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "For"
+    },
+    {
+     "start": 2.48,
+     "end": 2.92,
+     "text": "me,"
+    },
+    {
+     "start": 2.96,
+     "end": 3.12,
+     "text": "it"
+    },
+    {
+     "start": 3.16,
+     "end": 3.36,
+     "text": "feels"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "like"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "a"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "true"
+    },
+    {
+     "start": 4.08,
+     "end": 4.96,
+     "text": "ending."
+    }
+   ]
+  },
+  {
+   "start": 422.9800000000008,
+   "duration": 25.3,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/86618ec874e4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Now,"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "the"
+    },
+    {
+     "start": 0.8,
+     "end": 1.76,
+     "text": "road."
+    },
+    {
+     "start": 1.8,
+     "end": 2.08,
+     "text": "James"
+    },
+    {
+     "start": 2.16,
+     "end": 2.44,
+     "text": "Gunn"
+    },
+    {
+     "start": 2.48,
+     "end": 2.613,
+     "text": "left"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "to"
+    },
+    {
+     "start": 2.76,
+     "end": 3,
+     "text": "run"
+    },
+    {
+     "start": 3.04,
+     "end": 3.44,
+     "text": "Dee-Cee"
+    },
+    {
+     "start": 3.52,
+     "end": 4.16,
+     "text": "Studios,"
+    },
+    {
+     "start": 4.2,
+     "end": 4.293,
+     "text": "and"
+    },
+    {
+     "start": 4.32,
+     "end": 4.46,
+     "text": "his"
+    },
+    {
+     "start": 4.48,
+     "end": 5.04,
+     "text": "Superman"
+    },
+    {
+     "start": 5.12,
+     "end": 5.28,
+     "text": "came"
+    },
+    {
+     "start": 5.36,
+     "end": 5.56,
+     "text": "out"
+    },
+    {
+     "start": 5.6,
+     "end": 5.72,
+     "text": "in"
+    },
+    {
+     "start": 5.76,
+     "end": 6.04,
+     "text": "twenty"
+    },
+    {
+     "start": 6.08,
+     "end": 7.36,
+     "text": "twenty-five."
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "On"
+    },
+    {
+     "start": 7.6,
+     "end": 8,
+     "text": "Disney's"
+    },
+    {
+     "start": 8.08,
+     "end": 8.48,
+     "text": "official"
+    },
+    {
+     "start": 8.56,
+     "end": 9.04,
+     "text": "Avengers"
+    },
+    {
+     "start": 9.12,
+     "end": 9.6,
+     "text": "Doomsday"
+    },
+    {
+     "start": 9.64,
+     "end": 9.88,
+     "text": "cast"
+    },
+    {
+     "start": 9.92,
+     "end": 10.48,
+     "text": "list,"
+    },
+    {
+     "start": 10.52,
+     "end": 10.64,
+     "text": "as"
+    },
+    {
+     "start": 10.68,
+     "end": 10.8,
+     "text": "of"
+    },
+    {
+     "start": 10.88,
+     "end": 11.6,
+     "text": "now:"
+    },
+    {
+     "start": 11.68,
+     "end": 11.76,
+     "text": "no"
+    },
+    {
+     "start": 11.92,
+     "end": 12.68,
+     "text": "Star-Lord,"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "no"
+    },
+    {
+     "start": 12.88,
+     "end": 13.56,
+     "text": "Rocket,"
+    },
+    {
+     "start": 13.6,
+     "end": 13.76,
+     "text": "no"
+    },
+    {
+     "start": 13.84,
+     "end": 14.56,
+     "text": "Groot,"
+    },
+    {
+     "start": 14.64,
+     "end": 15.04,
+     "text": "nobody"
+    },
+    {
+     "start": 15.06,
+     "end": 15.16,
+     "text": "from"
+    },
+    {
+     "start": 15.2,
+     "end": 15.28,
+     "text": "the"
+    },
+    {
+     "start": 15.32,
+     "end": 15.6,
+     "text": "team"
+    },
+    {
+     "start": 15.68,
+     "end": 15.92,
+     "text": "at"
+    },
+    {
+     "start": 16,
+     "end": 16.76,
+     "text": "all."
+    },
+    {
+     "start": 16.8,
+     "end": 17.04,
+     "text": "But"
+    },
+    {
+     "start": 17.12,
+     "end": 17.28,
+     "text": "the"
+    },
+    {
+     "start": 17.307,
+     "end": 17.36,
+     "text": "end"
+    },
+    {
+     "start": 17.44,
+     "end": 17.787,
+     "text": "credits"
+    },
+    {
+     "start": 17.813,
+     "end": 17.92,
+     "text": "made"
+    },
+    {
+     "start": 17.96,
+     "end": 18,
+     "text": "a"
+    },
+    {
+     "start": 18.04,
+     "end": 18.933,
+     "text": "promise:"
+    },
+    {
+     "start": 18.987,
+     "end": 19.04,
+     "text": "The"
+    },
+    {
+     "start": 19.08,
+     "end": 19.68,
+     "text": "Legendary"
+    },
+    {
+     "start": 19.707,
+     "end": 20.32,
+     "text": "Star-Lord"
+    },
+    {
+     "start": 20.36,
+     "end": 20.56,
+     "text": "will"
+    },
+    {
+     "start": 20.6,
+     "end": 21.56,
+     "text": "return."
+    },
+    {
+     "start": 21.6,
+     "end": 21.76,
+     "text": "Chris"
+    },
+    {
+     "start": 21.84,
+     "end": 22.08,
+     "text": "Pratt"
+    },
+    {
+     "start": 22.16,
+     "end": 22.453,
+     "text": "says"
+    },
+    {
+     "start": 22.48,
+     "end": 22.76,
+     "text": "he's"
+    },
+    {
+     "start": 22.8,
+     "end": 23.04,
+     "text": "happy"
+    },
+    {
+     "start": 23.08,
+     "end": 23.24,
+     "text": "to"
+    },
+    {
+     "start": 23.3,
+     "end": 23.413,
+     "text": "do"
+    },
+    {
+     "start": 23.44,
+     "end": 23.88,
+     "text": "anything"
+    },
+    {
+     "start": 23.92,
+     "end": 24.24,
+     "text": "Marvel"
+    },
+    {
+     "start": 24.28,
+     "end": 25.12,
+     "text": "wants."
+    }
+   ]
+  },
+  {
+   "start": 448.2800000000008,
+   "duration": 14.34,
+   "voice": "series/guardians-of-the-galaxy-vol-3/voice/tight/dce8c5c62049.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Next"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "on"
+    },
+    {
+     "start": 0.52,
+     "end": 0.56,
+     "text": "the"
+    },
+    {
+     "start": 0.72,
+     "end": 1.12,
+     "text": "road,"
+    },
+    {
+     "start": 1.2,
+     "end": 1.28,
+     "text": "a"
+    },
+    {
+     "start": 1.52,
+     "end": 2.16,
+     "text": "bonus:"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "the"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "Fox"
+    },
+    {
+     "start": 2.72,
+     "end": 3.12,
+     "text": "X-Men"
+    },
+    {
+     "start": 3.2,
+     "end": 3.84,
+     "text": "primer,"
+    },
+    {
+     "start": 3.96,
+     "end": 4.08,
+     "text": "and"
+    },
+    {
+     "start": 4.16,
+     "end": 4.4,
+     "text": "who's"
+    },
+    {
+     "start": 4.52,
+     "end": 4.64,
+     "text": "coming"
+    },
+    {
+     "start": 4.76,
+     "end": 4.88,
+     "text": "back"
+    },
+    {
+     "start": 4.92,
+     "end": 4.96,
+     "text": "for"
+    },
+    {
+     "start": 5.04,
+     "end": 6,
+     "text": "Doomsday."
+    },
+    {
+     "start": 6.08,
+     "end": 6.16,
+     "text": "Tell"
+    },
+    {
+     "start": 6.24,
+     "end": 6.72,
+     "text": "me:"
+    },
+    {
+     "start": 6.84,
+     "end": 6.96,
+     "text": "is"
+    },
+    {
+     "start": 7.04,
+     "end": 7.2,
+     "text": "this"
+    },
+    {
+     "start": 7.28,
+     "end": 7.44,
+     "text": "the"
+    },
+    {
+     "start": 7.52,
+     "end": 7.92,
+     "text": "darkest"
+    },
+    {
+     "start": 8,
+     "end": 8.4,
+     "text": "MCU"
+    },
+    {
+     "start": 8.48,
+     "end": 9.04,
+     "text": "movie,"
+    },
+    {
+     "start": 9.16,
+     "end": 9.28,
+     "text": "or"
+    },
+    {
+     "start": 9.36,
+     "end": 9.52,
+     "text": "does"
+    },
+    {
+     "start": 9.68,
+     "end": 9.84,
+     "text": "another"
+    },
+    {
+     "start": 9.92,
+     "end": 10,
+     "text": "one"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "beat"
+    },
+    {
+     "start": 10.32,
+     "end": 10.96,
+     "text": "it?"
+    },
+    {
+     "start": 11.04,
+     "end": 11.2,
+     "text": "Like"
+    },
+    {
+     "start": 11.28,
+     "end": 11.68,
+     "text": "it,"
+    },
+    {
+     "start": 11.8,
+     "end": 11.92,
+     "text": "share"
+    },
+    {
+     "start": 12,
+     "end": 12.24,
+     "text": "it,"
+    },
+    {
+     "start": 12.32,
+     "end": 13.2,
+     "text": "subscribe,"
+    },
+    {
+     "start": 13.24,
+     "end": 13.28,
+     "text": "and"
+    },
+    {
+     "start": 13.32,
+     "end": 13.44,
+     "text": "I'll"
+    },
+    {
+     "start": 13.52,
+     "end": 13.6,
+     "text": "see"
+    },
+    {
+     "start": 13.68,
+     "end": 13.76,
+     "text": "you"
+    },
+    {
+     "start": 13.88,
+     "end": 14.16,
+     "text": "there."
+    }
+   ]
+  },
+  {
+   "start": 462.6200000000008,
+   "duration": 22
+  }
+ ],
+ "total": 484.6200000000008
+}

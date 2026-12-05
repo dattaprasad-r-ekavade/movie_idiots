@@ -219,6 +219,16 @@ export async function reschedule(videoId: string, publishAt: Date) {
   return res.data.status;
 }
 
+/** Change only the privacy of an uploaded video (for example, hide a copy whose processing stalled). */
+export async function setPrivacy(videoId: string, privacyStatus: 'private' | 'unlisted' | 'public') {
+  const yt = await api();
+  const cur = await yt.videos.list({part: ['status'], id: [videoId]});
+  const status = cur.data.items?.[0]?.status;
+  if (!status) throw new Error(`No video ${videoId} on this channel`);
+  const res = await yt.videos.update({part: ['status'], requestBody: {id: videoId, status: {...status, privacyStatus, publishAt: undefined}}});
+  return res.data.status;
+}
+
 /**
  * Add or replace one translated title/description on an uploaded video. The snippet is sent back unchanged
  * (videos.update replaces the whole part); localizations need snippet.defaultLanguage, so it must already be set.

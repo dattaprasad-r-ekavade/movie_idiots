@@ -34,6 +34,7 @@ Read each line's `text` out loud as a friend would say it, then check:
 - **Not the last Short again.** Different shape from the last two Shorts, a different ending from the last one, and voice directions written for these lines.
 - **A name everyone knows, in the first second.** The hook line, the headline and the first image all show a famous film, star or character (Gabbar, Nana Patekar, Wasseypur, Coolie). Hooks that open on something unnamed or obscure ("1930s की star", "पहली talking film", "Cannes hit", "Masterpiece") stalled at 30–250 views on this channel. If the subject is obscure, anchor it to a famous one ("Sholay से 40 साल पहले…").
 - **Short.** 28–36 s total. No promise line.
+- **No AI tells.** Run the `humanizer` skill's checks on the `text` and `en` lines, with `docs/channel-voice.md` as the voice sample. Fix fake contrasts ("X नहीं, Y है"), one-line closers that only repeat the point, forced groups of three, lines that sound like quotes or sayings, hype words, and a staged run-up before the fact. Keep every fact, number and name.
 
 Update the `en` line too when the meaning changes.
 

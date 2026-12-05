@@ -1,0 +1,35 @@
+[
+  {
+    "file": "poster-theatrical.jpg",
+    "label": "Thor: Love and Thunder (2022): official payoff poster",
+    "credit": "Marvel Studios / Disney",
+    "sourceUrl": "https://press.disney.co.uk/news/marvel-studios-thor-love-and-thunder-new-trailer-and-poster",
+    "imageUrl": "https://lumiere-a.akamaihd.net/v1/images/01fe70e80a0ac867c9a9470641df6848_2764x4096_86b89bf5.jpeg",
+    "width": 2764,
+    "height": 4096,
+    "rights": "Copyrighted poster, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-04T03:00:00.000Z",
+    "source": "https://press.disney.co.uk/news/marvel-studios-thor-love-and-thunder-new-trailer-and-poster"
+  },
+  {
+    "file": "still-shuri-funeral.jpg",
+    "label": "Black Panther: Wakanda Forever (2022): Shuri in white at the funeral (thumbnail)",
+    "credit": "Marvel Studios (via motionpictures.org)",
+    "sourceUrl": "https://www.motionpictures.org/2022/08/new-black-panther-wakanda-forever-images-synopsis-reveal-villain-namor/",
+    "imageUrl": "https://www.motionpictures.org/wp-content/uploads/2022/08/PRO3280_TRL_comp_ILM_v0005.1042_R.jpg",
+    "width": 1400,
+    "height": 585,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-04T03:00:00.000Z",
+    "source": "https://www.motionpictures.org/2022/08/new-black-panther-wakanda-forever-images-synopsis-reveal-villain-namor/"
+  },
+  {
+    "file": "doom-teaser-poster.jpg",
+    "label": "Avengers: Doomsday (2026) official teaser poster: Doctor Doom in front of green stained glass, hand on his mask (textless date version)",
+    "source": "https://www.themoviedb.org/movie/1003596-avengers-doomsday/images/posters (file https://image.tmdb.org/t/p/original/jzPwsojjFStf5lR5Nm07w2hH56G.jpg); matches the teaser poster on https://en.wikipedia.org/wiki/Avengers:_Doomsday (file copied from public/series/captain-marvel/images/doom-teaser-poster.jpg)",
+    "credit": "Marvel Studios / Walt Disney Studios Motion Pictures (via TMDB)",
+    "rights": "Copyrighted (Marvel Studios / Disney); used as commentary under fair dealing for criticism/review",
+    "width": 2000,
+    "height": 3000
+  }
+]

@@ -57,7 +57,7 @@ export type FunFactsPlan = {
    */
   take?: {lines: string[]; headline: string; accent?: string[]; still?: StillRef; pop?: Pop; react?: React_; cuts?: Cut[]; kicker?: string; after?: 'hook' | 'payoff'};
   /** The last line(s): the hook frame returns so the restart feels continuous. v2: `headline` replaces the hook headline there (endings other than an echo). */
-  loop: {lines: string[]; headline?: string; accent?: string[]};
+  loop: {lines: string[]; headline?: string; accent?: string[]; /** v2: prints that replace the hook still on spoken words; end on the hook still so the restart reads as one shot. */ cuts?: Cut[]};
   /** Mascot cameo on the hook and the payoff. */
   mascot?: boolean;
   /** Show "2/4" on fact beats (v1 only; v2 has no counters). */

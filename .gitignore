@@ -17,3 +17,7 @@ public/series/*/voice/
 
 # Mixed series music beds (90-130 MB each, rebuilt from music-maker/out)
 public/series/*/music.wav
+
+# Python bytecode
+__pycache__/
+*.pyc

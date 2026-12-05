@@ -11,17 +11,6 @@
     "retrievedAt": "2026-11-27T12:40:00.000Z"
   },
   {
-    "file": "shorts/barjatya-monday/stills/ypml-cover.jpg",
-    "label": "Yeh Prem Mol Liya (2026): cover art",
-    "credit": "Rajshri Films (via Bollywood Hungama)",
-    "sourceUrl": "https://www.bollywoodhungama.com/movie/yeh-prem-mol-liya/critic-review/yeh-prem-mol-liya-movie-review/movie-review-yeh-prem-mol-liya-is-heartwarming/",
-    "imageUrl": "https://www.bollywoodhungama.com/wp-content/uploads/2025/10/Yeh-Prem-Mol-Liya-cover.jpg",
-    "width": 1440,
-    "height": 480,
-    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
-    "retrievedAt": "2026-11-29T06:39:53.439Z"
-  },
-  {
     "file": "shorts/barjatya-monday/stills/barjatya.jpg",
     "label": "Sooraj Barjatya",
     "credit": "Bollywood Hungama (CC BY 3.0)",
@@ -53,5 +42,93 @@
     "height": 720,
     "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
     "retrievedAt": "2026-11-29T06:40:21.882Z"
+  },
+  {
+    "file": "shorts/barjatya-monday/stills/poster.jpg",
+    "label": "Yeh Prem Mol Liya (2026): poster",
+    "credit": "Rajshri Films (via Bollywood Hungama)",
+    "sourceUrl": "https://www.bollywoodhungama.com/photos/first-look/yeh-prem-mol-liya/yeh-prem-mol-liya-04/",
+    "imageUrl": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/11/Yeh-Prem-Mol-Liya-04.jpeg",
+    "width": 585,
+    "height": 731,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-01T16:31:57.177Z"
+  },
+  {
+    "file": "shorts/barjatya-monday/stills/drum.jpg",
+    "label": "Yeh Prem Mol Liya (2026): Ayushmann Khurrana",
+    "credit": "Rajshri Films (via TMDB)",
+    "sourceUrl": "https://themoviebrowser.com/movie/1209723/yeh-prem-mol-liya",
+    "imageUrl": "https://image.tmdb.org/t/p/w1280/ixHRFxlPRqCvCJ5gk0aScUAEfrx.jpg",
+    "width": 1280,
+    "height": 720,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-01T16:31:59.410Z"
+  },
+  {
+    "file": "shorts/barjatya-monday/stills/couple.jpg",
+    "label": "Yeh Prem Mol Liya (2026): couple",
+    "credit": "Rajshri Films (via Bollywood Hungama)",
+    "sourceUrl": "https://www.bollywoodhungama.com/photos/first-look/yeh-prem-mol-liya/yeh-prem-mol-liya-12/",
+    "imageUrl": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/11/Yeh-Prem-Mol-Liya.jpeg",
+    "width": 585,
+    "height": 723,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-01T16:32:01.264Z"
+  },
+  {
+    "file": "shorts/barjatya-monday/stills/family.jpg",
+    "label": "Yeh Prem Mol Liya (2026): family",
+    "credit": "Rajshri Films (via Bollywood Hungama)",
+    "sourceUrl": "https://www.bollywoodhungama.com/photos/first-look/yeh-prem-mol-liya/yeh-prem-mol-liya-10/",
+    "imageUrl": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/10/Yeh-Prem-Mol-Liya-3.jpg",
+    "width": 585,
+    "height": 731,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-01T16:32:03.403Z"
+  },
+  {
+    "file": "shorts/barjatya-monday/stills/vivah-poster.jpg",
+    "label": "Vivah (2006): poster",
+    "credit": "Rajshri Productions (via TMDB)",
+    "sourceUrl": "https://film.nu/filmer/vivah/10127243.film",
+    "imageUrl": "https://image.tmdb.org/t/p/original/e5zFYX3hW1TNeFCzRw7ET2DxRPm.jpg",
+    "width": 1000,
+    "height": 1500,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-01T16:32:05.606Z"
+  },
+  {
+    "file": "shorts/barjatya-monday/stills/vivah-still.jpg",
+    "label": "Vivah (2006): still",
+    "credit": "Rajshri Productions (via Indian Express)",
+    "sourceUrl": "https://indianexpress.com/article/entertainment/bollywood/amrita-rao-wedding-proposals-from-us-and-canada-post-vivah-8614220/",
+    "imageUrl": "https://images.indianexpress.com/2023/05/vivah-1200.jpg",
+    "width": 1200,
+    "height": 667,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-01T16:32:08.246Z"
+  },
+  {
+    "file": "shorts/barjatya-monday/stills/hahk.jpg",
+    "label": "Hum Aapke Hain Koun (1994): poster",
+    "credit": "Rajshri Productions (via TMDB)",
+    "sourceUrl": "https://www.themoviedb.org/movie/46387/images/posters",
+    "imageUrl": "https://image.tmdb.org/t/p/original/v5CutZgZgai1if2U2CPssiig7VW.jpg",
+    "width": 1000,
+    "height": 1500,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-01T16:32:10.476Z"
+  },
+  {
+    "file": "shorts/barjatya-monday/stills/salman-sooraj.jpg",
+    "label": "Salman Khan and Sooraj Barjatya",
+    "credit": "Times of India",
+    "sourceUrl": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sooraj-barjatyas-first-impression-of-salman-khan-during-maine-pyaar-kiya-he-wasnt-hero-material/amp_articleshow/123580424.cms",
+    "imageUrl": "https://static.toiimg.com/thumb/msid-123580418%2Cwidth-1280%2Cheight-720%2Cresizemode-4/123580418.jpg",
+    "width": 1280,
+    "height": 720,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-01T16:32:12.517Z"
   }
 ]

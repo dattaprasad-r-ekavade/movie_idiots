@@ -7,7 +7,7 @@
 //   tsx scripts/series.ts sheet SLUG [--every 6]     contact sheets of the render for review
 import {execFileSync, spawnSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {renderMedia, selectComposition} from '@remotion/renderer';
@@ -33,8 +33,13 @@ const probe = (file: string) => Number(execFileSync('ffprobe', ['-v', 'error', '
 
 /** Default narrator: the owner's cloned English voice. */
 const NARRATOR = OWNER_VOICE;
-/** Silence after each narrated beat and around each film clip, in seconds. */
-const BREATH = 0.35;
+/** Silence after each narrated beat (longer before a new chapter) and around each film clip, in seconds. */
+const BREATH = 0.18;
+const CHAPTER_BREATH = 0.4;
+/** Pauses inside a line longer than MAX_PAUSE are cut to KEEP_PAUSE; the tail is cut TAIL after the last word. */
+const MAX_PAUSE = 0.5;
+const KEEP_PAUSE = 0.3;
+const TAIL = 0.15;
 const CLIP_PAD = 0.25;
 
 /** Index (among audio streams) of the English track, or 0 when no track is tagged English. */
@@ -51,13 +56,13 @@ function clips() {
     if (length <= 0 || length > MAX_CLIP_SECONDS) throw new Error(`${id}: ${length.toFixed(2)} s; clips must be 0-${MAX_CLIP_SECONDS} s`);
     const out = assetDir('clips', `${id}.mp4`);
     // Recut when the timecodes change (a sidecar records the range each file was cut from).
-    const stamp = `${c.from}-${c.to}${c.broll ? ' broll' : ''}${c.source ? ` ${c.source}` : ''}`;
+    const stamp = `${c.from}-${c.to}${c.broll ? ' broll' : ''}${c.source ? ` ${c.source}` : ''}${c.crop ? ` crop ${c.crop}` : ''}${c.gamma ? ` gamma ${c.gamma}` : ''}`;
     const sidecar = `${out}.range`;
     if (existsSync(out) && existsSync(sidecar) && readFileSync(sidecar, 'utf8') === stamp) continue;
     const src = c.source ?? e.source;
     // Dual-audio copies (Hindi default + English) must cut with the English track; take the first video stream only.
     const audio = c.broll ? ['-an'] : ['-map', `0:a:${englishAudio(src)}`, '-c:a', 'aac', '-b:a', '192k', '-ac', '2'];
-    execFileSync('ffmpeg', ['-v', 'error', '-ss', c.from, '-i', src, '-t', length.toFixed(3), '-map', '0:v:0', '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', '-pix_fmt', 'yuv420p', ...audio, '-movflags', '+faststart', '-y', out]);
+    execFileSync('ffmpeg', ['-v', 'error', '-ss', c.from, '-i', src, '-t', length.toFixed(3), '-map', '0:v:0', ...(c.crop || c.gamma ? ['-vf', [c.crop && `crop=${c.crop}`, c.gamma && `eq=gamma=${c.gamma}:saturation=1.06`].filter(Boolean).join(',')] : []), '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', '-pix_fmt', 'yuv420p', ...audio, '-movflags', '+faststart', '-y', out]);
     writeFileSync(sidecar, stamp);
     console.log(`${id}.mp4  ${length.toFixed(2)} s${c.broll ? ' (muted b-roll)' : ''}`);
   }
@@ -91,6 +96,37 @@ function reuseVoice(dir: string, text: string, take: string, file: string) {
       return;
     }
   }
+}
+
+type Cue = {start: number; end: number; text: string};
+
+/**
+ * The paid take stays untouched in voice/ (it is the cache). This writes voice/tight/KEY.mp3 with long pauses cut
+ * to KEEP_PAUSE and the trailing silence removed, and returns that file, its shifted cues and its length.
+ */
+function tighten(file: string, words: Cue[]): {file: string; words: Cue[]; duration: number} {
+  const length = probe(file);
+  if (!words?.length) return {file, words, duration: length};
+  const end = Math.min(length, words[words.length - 1].end + TAIL);
+  const gaps = words.slice(1).map((w, i) => [words[i].end, w.start]).filter(([a, b]) => b - a > MAX_PAUSE);
+  const pad = KEEP_PAUSE / 2;
+  const keep: [number, number][] = [];
+  let from = 0;
+  for (const [a, b] of gaps) { keep.push([from, a + pad]); from = b - pad; }
+  keep.push([from, end]);
+  const out = path.join(path.dirname(file), 'tight', path.basename(file));
+  mkdirSync(path.dirname(out), {recursive: true});
+  const stamp = `${out}.range`;
+  const plan = JSON.stringify(keep);
+  if (!existsSync(out) || !existsSync(stamp) || readFileSync(stamp, 'utf8') !== plan) {
+    const parts = keep.map(([a, b], i) => `[0:a]atrim=start=${a.toFixed(3)}:end=${b.toFixed(3)},asetpts=PTS-STARTPTS[p${i}]`);
+    const graph = `${parts.join(';')};${keep.map((_, i) => `[p${i}]`).join('')}concat=n=${keep.length}:v=0:a=1[out]`;
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', file, '-filter_complex', graph, '-map', '[out]', '-c:a', 'libmp3lame', '-b:a', '192k', out]);
+    writeFileSync(stamp, plan);
+  }
+  const duration = probe(out);
+  const shift = (t: number) => t - gaps.filter(([, b]) => t >= b).reduce((n, [a, b]) => n + (b - a - KEEP_PAUSE), 0);
+  return {file: out, words: words.map((w) => ({...w, start: shift(w.start), end: Math.min(shift(w.end), duration)})), duration};
 }
 
 async function voice() {
@@ -130,8 +166,10 @@ async function voice() {
       writeFileSync(cueFile, JSON.stringify({text: b.say, voice: process.env.ELEVENLABS_VOICE_ID, take, words}));
       console.log(`voiced beat ${i}`);
     }
-    const duration = probe(file) + BREATH;
-    timing.beats.push({start: t, duration, voice: path.relative(PUBLIC, file).replace(/\\/g, '/'), words});
+    const tight = tighten(file, words);
+    const next = e.beats[i + 1];
+    const duration = tight.duration + (next?.chapter ? CHAPTER_BREATH : BREATH);
+    timing.beats.push({start: t, duration, voice: path.relative(PUBLIC, tight.file).replace(/\\/g, '/'), words: tight.words});
     t += duration;
   }
   timing.total = t;
@@ -148,7 +186,7 @@ function writeCues(timing: Timing) {
   const hasMascot = (b: (typeof e.beats)[number]) => 'shots' in b && b.shots.some((s) => 'mascot' in s);
   const cues = {total: timing.total, title: at(hasCard('title'))[0], doom: at(hasCard('doom')), mascot: at(hasMascot), chapters};
   writeFileSync(outDir('cues.json'), JSON.stringify(cues, null, 1));
-  writeFileSync(outDir('chapters.txt'), chapters.map((c) => `${mmss(c.t)} ${c.name}`).join('\n') + '\n');
+  writeFileSync(outDir('chapters.txt'), chapters.map((c, i) => `${mmss(i ? c.t : 0)} ${c.name}`).join('\n') + '\n');
 }
 
 async function serve() {
@@ -198,10 +236,16 @@ async function render() {
   // Cues depend only on timing.json, so partial renders (the parts of a long episode) write them too.
   writeCues(timing);
   const output = outDir(beats ? `draft-beats${beats}.mp4` : draft ? 'draft.mp4' : 'episode.mp4');
+  const raw = output.replace(/\.mp4$/, '.raw.mp4');
   let last = -1;
   const started = Date.now();
-  await renderMedia({serveUrl, composition, inputProps, codec: 'h264', audioCodec: 'aac', crf: draft ? 26 : 17, scale: draft ? 0.5 : 1, concurrency: renderConcurrency(), chromiumOptions: chromiumOptions(), frameRange, outputLocation: output, overwrite: true, logLevel: 'error',
+  await renderMedia({serveUrl, composition, inputProps, codec: 'h264', audioCodec: 'aac', crf: draft ? 26 : 17, scale: draft ? 0.5 : 1, concurrency: renderConcurrency(), chromiumOptions: chromiumOptions(), frameRange, outputLocation: raw, overwrite: true, logLevel: 'error',
     onProgress: ({progress}) => { const p = Math.floor(progress * 10); if (p !== last) { last = p; process.stdout.write(`${p * 10}% `); } }});
+  // Remotion writes full-range (yuvj420p, untagged) H.264. Convert to limited-range BT.709 yuv420p, as the Shorts do,
+  // so FilmCraft and YouTube do not have to guess the range (crushed blacks or washed-out greys).
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', raw, '-vf', 'scale=in_range=auto:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-c:v', 'libx264', '-crf', draft ? '24' : '16', '-preset', 'medium',
+    '-color_range', 'tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'copy', '-movflags', '+faststart', output]);
+  rmSync(raw);
   console.log(`\nWrote ${output} (${probe(output).toFixed(1)} s) in ${mmss((Date.now() - started) / 1000)}`);
 }
 
@@ -269,7 +313,10 @@ ${free.map((x) => `- ${x.label}. ${x.credit}, ${x.rights.split(' (')[0]}. ${x.so
 
 Posters and stills: ${[...new Set(owned.map((x) => x.credit))].join('; ')}. ${owned.length} images, used for commentary and review.
 
-FAIR USE
+${e.footageCredit ? `FOOTAGE CREDITS
+${e.footageCredit}
+
+` : ''}FAIR USE
 This video is commentary and criticism. Short film clips (6 seconds or less each), posters and stills are used to discuss and review the film. ${e.film} and all related characters belong to Marvel Studios. Movie Idiots is not affiliated with Marvel, Disney, Paramount or Universal.
 
 MUSIC

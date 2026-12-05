@@ -1,0 +1,44 @@
+[
+  {
+    "file": "art-dead-strange-bluray.jpg",
+    "label": "Doctor Strange in the Multiverse of Madness (2022): official Blu-ray cover art of Dead Strange rising from his grave",
+    "credit": "Marvel Studios / Marvel.com",
+    "sourceUrl": "https://www.marvel.com/articles/movies/dead-strange-cover-art-multiverse-of-madness-blu-ray",
+    "imageUrl": "https://terrigen-cdn-dev.marvel.com/content/prod/1x/multiverse_of_madness_dead_strange.jpg",
+    "width": 2107,
+    "height": 1175,
+    "rights": "Copyrighted publicity artwork, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-03T14:45:00.000Z",
+    "source": "https://www.marvel.com/articles/movies/dead-strange-cover-art-multiverse-of-madness-blu-ray"
+  },
+  {
+    "file": "poster-no-way-home.jpg",
+    "label": "Spider-Man: No Way Home (2021) Hindi theatrical poster",
+    "source": "https://www.themoviedb.org/search/movie?query=spider-man%20no%20way%20home (image https://image.tmdb.org/t/p/original/tJ44EffQBBUMc61xa8QDz0oijQT.jpg)",
+    "credit": "Sony Pictures / Marvel Studios, via TMDB",
+    "rights": "Copyrighted (Sony Pictures / Marvel Studios); used as commentary under fair dealing for criticism/review; credit in the description",
+    "width": 1500,
+    "height": 2250
+  },
+  {
+    "file": "doom-teaser-poster.jpg",
+    "label": "Avengers: Doomsday (2026) official teaser poster: Doctor Doom in front of green stained glass, hand on his mask (textless date version)",
+    "source": "https://www.themoviedb.org/movie/1003596-avengers-doomsday/images/posters (file https://image.tmdb.org/t/p/original/jzPwsojjFStf5lR5Nm07w2hH56G.jpg); matches the teaser poster on https://en.wikipedia.org/wiki/Avengers:_Doomsday (file copied from public/series/captain-marvel/images/doom-teaser-poster.jpg)",
+    "credit": "Marvel Studios / Walt Disney Studios Motion Pictures (via TMDB)",
+    "rights": "Copyrighted (Marvel Studios / Disney); used as commentary under fair dealing for criticism/review",
+    "width": 2000,
+    "height": 3000
+  },
+  {
+    "file": "poster-theatrical.jpg",
+    "label": "Doctor Strange in the Multiverse of Madness (2022): official theatrical poster",
+    "credit": "Marvel Studios (via Deadline)",
+    "sourceUrl": "https://deadline.com/gallery/dr-strange-multiverse-madness-photos/",
+    "imageUrl": "https://deadline.com/wp-content/uploads/2022/04/strange-poster.jpeg",
+    "width": 810,
+    "height": 1200,
+    "rights": "Copyrighted publicity still, used as transformative commentary (fair dealing for criticism/review); credited in the video description (not on screen).",
+    "retrievedAt": "2026-12-03T18:10:00.000Z",
+    "source": "https://deadline.com/gallery/dr-strange-multiverse-madness-photos/"
+  }
+]

@@ -2,8 +2,9 @@
 // Episodes must not date themselves: no countdowns, release dates or episode numbers on screen or in narration.
 
 /** A cut from the source film. Timecodes are HH:MM:SS.mmm in the source; at most 6 s each.
- * `source` overrides the episode's film file (double-bill episodes cut from two films). */
-export type Clip = {from: string; to: string; line?: string; broll?: boolean; source?: string};
+ * `source` overrides the episode's film file (double-bill episodes cut from two films).
+ * `crop` is an ffmpeg crop (w:h:x:y) that removes bars baked into a trailer. `gamma` above 1 lifts a dark shot. */
+export type Clip = {from: string; to: string; line?: string; broll?: boolean; source?: string; crop?: string; gamma?: number};
 
 export type Card =
   | {card: 'title' | 'next'}
@@ -83,10 +84,15 @@ export type Episode = {
   assets?: string;
   /** Episodes uploaded before 11 Nov 2026 showed a top-left "MOVIE IDIOTS" logo and chapter tag; the owner dropped both from Age of Ultron on. */
   legacyBug?: boolean;
+  /** 'full' (from the episode after Eternals): film clips and b-roll fill the frame; the theatre stays only for the
+   * cold open (beats before the title card), the "My take" chapter and the host. Default 'theatre' keeps the old look. */
+  screen?: 'theatre' | 'full';
   /** Caption spelling for words respelled in `say` for the voice (e.g. {Jow: 'Zhao'}); replaced inside each caption word. */
   captionText?: Record<string, string>;
   /** Description credit for the music bed when it is not the default "Sandhya" track (scripts/series.ts MUSIC_CREDIT). */
   musicCredit?: string;
+  /** Description credit for trailer and interview footage (channels and titles). */
+  footageCredit?: string;
   /** Fact sources (URL + what it supports); listed by site name in the YouTube description. */
   sources?: {url: string; note: string}[];
   /** YouTube text for `series package` (see the youtube-seo skill): opening paragraph(s), 3 hashtags, tags. */

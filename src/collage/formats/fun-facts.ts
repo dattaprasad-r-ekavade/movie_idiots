@@ -247,8 +247,9 @@ export function lintPlan(plan: FunFactsPlan, lines: ScriptLine[], ledger: Ledger
       if (!fact.lines.includes(fact.reveal.line)) issues.push({level: 'error', line: fact.lines[0], message: `reveal line "${fact.reveal.line}" is not one of this beat's lines`});
     }
   }
+  for (const cut of plan.loop.cuts ?? []) anchor(cut.line ?? plan.loop.lines[0], cut.word, plan.loop.lines[0], 'cut');
   // Every ledger entry is credited in the description; an unused one credits an image the video never shows.
-  const used = new Set([plan.hook.still?.src, ...(plan.hook.cuts ?? []).map((c) => c.src), plan.payoff.still?.src, ...(plan.payoff.cuts ?? []).map((c) => c.src), plan.take?.still?.src, ...(plan.take?.cuts ?? []).map((c) => c.src), ...plan.facts.flatMap((f) => [f.still?.src, f.versus?.top.src, f.versus?.bottom.src, ...(f.cuts ?? []).map((c) => c.src)])].filter(Boolean));
+  const used = new Set([plan.hook.still?.src, ...(plan.hook.cuts ?? []).map((c) => c.src), plan.payoff.still?.src, ...(plan.payoff.cuts ?? []).map((c) => c.src), plan.take?.still?.src, ...(plan.take?.cuts ?? []).map((c) => c.src), ...(plan.loop.cuts ?? []).map((c) => c.src), ...plan.facts.flatMap((f) => [f.still?.src, f.versus?.top.src, f.versus?.bottom.src, ...(f.cuts ?? []).map((c) => c.src)])].filter(Boolean));
   for (const e of ledger) if (!used.has(e.file)) issues.push({level: 'warn', message: `${e.file} is in stills.json but not used in the plan; remove it so the description does not credit it`});
   check(plan.hook.still, plan.hook.lines[0]);
   for (const cut of plan.hook.cuts ?? []) {

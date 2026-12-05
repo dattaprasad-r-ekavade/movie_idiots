@@ -94,6 +94,10 @@ import * as doomsdayViews from './doomsday-views/script';
 import * as salmanClash from './salman-clash/script';
 import * as maatrubhumiAi from './maatrubhumi-ai/script';
 import * as barjatyaMonday from './barjatya-monday/script';
+import * as dirtyPictureZeenat from './dirty-picture-zeenat/script';
+import * as jailer2Reunion from './jailer2-reunion/script';
+import * as kantaraIffi from './kantara-iffi/script';
+import * as maatrubhumiReview from './maatrubhumi-review/script';
 import * as omFlop from './om-flop/script';
 import * as doomsdayTracking from './doomsday-tracking/script';
 
@@ -214,4 +218,8 @@ export const SHORTS: ShortEntry[] = [
   doomsdayTracking,
   maatrubhumiAi,
   barjatyaMonday,
+  dirtyPictureZeenat,
+  jailer2Reunion,
+  kantaraIffi,
+  maatrubhumiReview,
 ];
