@@ -230,6 +230,17 @@ export async function setPrivacy(videoId: string, privacyStatus: 'private' | 'un
   return res.data.status;
 }
 
+/** Delete an uploaded video for good. Refuses unless it is private and unscheduled, so a live or queued video is safe. */
+export async function deleteVideo(videoId: string) {
+  const yt = await api();
+  const cur = await yt.videos.list({part: ['status', 'snippet'], id: [videoId]});
+  const v = cur.data.items?.[0];
+  if (!v) throw new Error(`No video ${videoId} on this channel`);
+  if (v.status?.privacyStatus !== 'private' || v.status?.publishAt) throw new Error(`${videoId} is ${v.status?.privacyStatus}${v.status?.publishAt ? `, scheduled ${v.status.publishAt}` : ''}; make it private and unscheduled first`);
+  await yt.videos.delete({id: videoId});
+  return v.snippet?.title ?? videoId;
+}
+
 /**
  * Add or replace one translated title/description on an uploaded video. The snippet is sent back unchanged
  * (videos.update replaces the whole part); localizations need snippet.defaultLanguage, so it must already be set.

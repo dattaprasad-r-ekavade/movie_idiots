@@ -18,7 +18,7 @@ Everything is uploaded and scheduled through the YouTube API (`scripts/series.ts
 
 Loose ends:
 
-- The first F4 upload, `OzM3J5-E8D4`, is private and unscheduled. Delete it in Studio if you want; nothing links to it.
+- The first F4 upload, `OzM3J5-E8D4`, was deleted on 9 Dec with `deleteVideo` in `src/youtube.ts` (it deletes only private, unscheduled videos).
 - ElevenLabs (Creator plan) renews on 17 Dec. Cancel it before then if the channel stays closed. The cloned voice stays in the account until the account is deleted.
 - Masters of uploaded episodes are in `D:\Archive\movie-idiots\series\<slug>\episode-filmcraft.mp4`. Raw renders were deleted; rebuild with `npx tsx --env-file=.env scripts/series.ts render <slug>` (needs the owner's film files in `D:\Movies\MCU`). For a thumbnail swap, run `scripts/series.ts thumbnail <slug> --confirm`.
 - `src/youtube.ts` `setPrivacy` now sends `publishAt: null`, so making a scheduled video private also clears its schedule.
