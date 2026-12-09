@@ -5,6 +5,7 @@ import {C, FONT} from '../theme';
 import {Cutout, Enter, Grain, Paper, Place, SPRING, Sfx, Stamp, TornLabel} from '../primitives';
 import {buildTiming} from '../timeline';
 import {POSES, TVHead, useMouth, usePose, type Expression, type PoseName} from './TVHead';
+import {FACES2, type Face2} from './ScreenFace';
 
 const SHEET: {pose: PoseName; expression: Expression}[] = [
   {pose: 'idle', expression: 'neutral'},
@@ -82,6 +83,34 @@ export function MascotDemo() {
       <Sfx at={112} src="flicker.wav" volume={0.4} duration={10} />
       <Sfx at={170} src="stamp.wav" volume={0.8} />
       <Grain />
+    </AbsoluteFill>
+  );
+}
+
+const FACE_LABEL: Record<Face2, string> = {
+  talk: 'talk', masterpiece: 'masterpiece', disbelief: 'disbelief (roll)', facepalm: 'facepalm', cringe: 'cringe',
+  deadInside: 'dead inside', mindBlown: 'mind blown', buffering: 'buffering', laugh: 'laugh', rage: 'rage',
+  crying: 'crying', suspicious: 'suspicious', bored: 'bored', shock: 'shock', judging: 'judging', love: 'love',
+  win: 'win counter', sin: 'sin counter',
+};
+
+/** v2 roast faces: 18 heads, plus a strip at phone size (about 70 px) to judge legibility. */
+export function MascotSheetV2() {
+  return (
+    <AbsoluteFill style={{background: '#14161d'}}>
+      <div style={{position: 'absolute', top: 24, width: '100%', textAlign: 'center', fontFamily: FONT.display, fontSize: 64, color: '#f4efe6'}}>Movie Idiot · roast faces v2</div>
+      {FACES2.map((f, i) => (
+        <div key={f} style={{position: 'absolute', left: 40 + (i % 6) * 310, top: 120 + Math.floor(i / 6) * 330, width: 290, textAlign: 'center'}}>
+          <TVHead width={290} headOnly face2={f} count={f === 'win' ? 7 : 12} mouth={f === 'talk' ? 0.6 : 0} idle={false} />
+          <div style={{fontFamily: FONT.type, fontSize: 28, color: '#cfd6e0', marginTop: -6}}>{FACE_LABEL[f]}</div>
+        </div>
+      ))}
+      <div style={{position: 'absolute', left: 40, top: 1130, fontFamily: FONT.type, fontSize: 24, color: '#8a93a3'}}>phone size (corner reaction):</div>
+      {FACES2.map((f, i) => (
+        <div key={f} style={{position: 'absolute', left: 40 + i * 102, top: 1170}}>
+          <TVHead width={80} headOnly face2={f} count={7} idle={false} />
+        </div>
+      ))}
     </AbsoluteFill>
   );
 }

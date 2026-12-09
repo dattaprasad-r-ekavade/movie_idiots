@@ -98,6 +98,11 @@ import * as dirtyPictureZeenat from './dirty-picture-zeenat/script';
 import * as jailer2Reunion from './jailer2-reunion/script';
 import * as kantaraIffi from './kantara-iffi/script';
 import * as maatrubhumiReview from './maatrubhumi-review/script';
+import * as eethaReview from './eetha-review/script';
+import * as doomsday100cr from './doomsday-100cr/script';
+import * as dhurandharRerelease from './dhurandhar-rerelease/script';
+import * as toxicVijay from './toxic-vijay/script';
+import * as doomsdayInfinity from './doomsday-infinity/script';
 import * as omFlop from './om-flop/script';
 import * as doomsdayTracking from './doomsday-tracking/script';
 
@@ -222,4 +227,9 @@ export const SHORTS: ShortEntry[] = [
   jailer2Reunion,
   kantaraIffi,
   maatrubhumiReview,
+  eethaReview,
+  doomsday100cr,
+  dhurandharRerelease,
+  toxicVijay,
+  doomsdayInfinity,
 ];

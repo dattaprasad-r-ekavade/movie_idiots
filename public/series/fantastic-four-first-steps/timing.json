@@ -1,0 +1,4763 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 6.199999999999989
+  },
+  {
+   "start": 6.199999999999989,
+   "duration": 14.66,
+   "voice": "series/fantastic-four-first-steps/voice/tight/8a1e0f901724.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "We"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "do"
+    },
+    {
+     "start": 0.52,
+     "end": 0.8,
+     "text": "know"
+    },
+    {
+     "start": 0.84,
+     "end": 0.92,
+     "text": "the"
+    },
+    {
+     "start": 0.96,
+     "end": 1.6,
+     "text": "story."
+    },
+    {
+     "start": 1.68,
+     "end": 2.16,
+     "text": "Hollywood"
+    },
+    {
+     "start": 2.2,
+     "end": 2.293,
+     "text": "told"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "it"
+    },
+    {
+     "start": 2.44,
+     "end": 2.533,
+     "text": "to"
+    },
+    {
+     "start": 2.56,
+     "end": 2.8,
+     "text": "us"
+    },
+    {
+     "start": 2.827,
+     "end": 3.84,
+     "text": "twice."
+    },
+    {
+     "start": 3.88,
+     "end": 4.16,
+     "text": "Fox"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "made"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "a"
+    },
+    {
+     "start": 4.6,
+     "end": 5.28,
+     "text": "Fantastic"
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "Four"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "in"
+    },
+    {
+     "start": 5.76,
+     "end": 5.88,
+     "text": "two"
+    },
+    {
+     "start": 5.92,
+     "end": 6.272,
+     "text": "thousand"
+    },
+    {
+     "start": 6.32,
+     "end": 6.88,
+     "text": "five,"
+    },
+    {
+     "start": 6.96,
+     "end": 7.227,
+     "text": "then"
+    },
+    {
+     "start": 7.253,
+     "end": 7.52,
+     "text": "started"
+    },
+    {
+     "start": 7.56,
+     "end": 7.76,
+     "text": "over"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "in"
+    },
+    {
+     "start": 8,
+     "end": 8.12,
+     "text": "two"
+    },
+    {
+     "start": 8.16,
+     "end": 8.448,
+     "text": "thousand"
+    },
+    {
+     "start": 8.48,
+     "end": 9.52,
+     "text": "fifteen."
+    },
+    {
+     "start": 9.573,
+     "end": 9.76,
+     "text": "This"
+    },
+    {
+     "start": 9.787,
+     "end": 10.24,
+     "text": "time,"
+    },
+    {
+     "start": 10.32,
+     "end": 10.64,
+     "text": "Marvel"
+    },
+    {
+     "start": 10.72,
+     "end": 11.28,
+     "text": "squeezes"
+    },
+    {
+     "start": 11.32,
+     "end": 11.44,
+     "text": "the"
+    },
+    {
+     "start": 11.52,
+     "end": 11.92,
+     "text": "origin"
+    },
+    {
+     "start": 11.973,
+     "end": 12.24,
+     "text": "into"
+    },
+    {
+     "start": 12.28,
+     "end": 12.32,
+     "text": "a"
+    },
+    {
+     "start": 12.4,
+     "end": 12.64,
+     "text": "short"
+    },
+    {
+     "start": 12.68,
+     "end": 12.76,
+     "text": "TV"
+    },
+    {
+     "start": 12.8,
+     "end": 13.28,
+     "text": "special"
+    },
+    {
+     "start": 13.36,
+     "end": 13.44,
+     "text": "at"
+    },
+    {
+     "start": 13.48,
+     "end": 13.627,
+     "text": "the"
+    },
+    {
+     "start": 13.653,
+     "end": 14.48,
+     "text": "start."
+    }
+   ]
+  },
+  {
+   "start": 20.85999999999999,
+   "duration": 2.8999999999999773
+  },
+  {
+   "start": 23.759999999999966,
+   "duration": 9.219999999999999,
+   "voice": "series/fantastic-four-first-steps/voice/tight/13a455d4ebd5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "My"
+    },
+    {
+     "start": 0.28,
+     "end": 1.04,
+     "text": "take:"
+    },
+    {
+     "start": 1.08,
+     "end": 1.32,
+     "text": "seven"
+    },
+    {
+     "start": 1.36,
+     "end": 1.467,
+     "text": "and"
+    },
+    {
+     "start": 1.493,
+     "end": 1.52,
+     "text": "a"
+    },
+    {
+     "start": 1.6,
+     "end": 1.76,
+     "text": "half"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "out"
+    },
+    {
+     "start": 2.027,
+     "end": 2.08,
+     "text": "of"
+    },
+    {
+     "start": 2.24,
+     "end": 3.04,
+     "text": "ten."
+    },
+    {
+     "start": 3.08,
+     "end": 3.227,
+     "text": "It's"
+    },
+    {
+     "start": 3.253,
+     "end": 3.28,
+     "text": "a"
+    },
+    {
+     "start": 3.36,
+     "end": 3.52,
+     "text": "good"
+    },
+    {
+     "start": 3.56,
+     "end": 3.96,
+     "text": "outing"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "with"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "a"
+    },
+    {
+     "start": 4.32,
+     "end": 4.68,
+     "text": "standard"
+    },
+    {
+     "start": 4.72,
+     "end": 5.68,
+     "text": "story."
+    },
+    {
+     "start": 5.76,
+     "end": 6.08,
+     "text": "After"
+    },
+    {
+     "start": 6.12,
+     "end": 6.32,
+     "text": "two"
+    },
+    {
+     "start": 6.36,
+     "end": 7.013,
+     "text": "reboots,"
+    },
+    {
+     "start": 7.04,
+     "end": 7.28,
+     "text": "this"
+    },
+    {
+     "start": 7.36,
+     "end": 7.72,
+     "text": "cast"
+    },
+    {
+     "start": 7.76,
+     "end": 8.24,
+     "text": "finally"
+    },
+    {
+     "start": 8.32,
+     "end": 9.04,
+     "text": "lands."
+    }
+   ]
+  },
+  {
+   "start": 32.97999999999996,
+   "duration": 3.46,
+   "voice": "series/fantastic-four-first-steps/voice/tight/5801699e2d30.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.72,
+     "text": "So,"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "third"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "time's"
+    },
+    {
+     "start": 1.32,
+     "end": 1.36,
+     "text": "the"
+    },
+    {
+     "start": 1.44,
+     "end": 2.32,
+     "text": "charm?"
+    },
+    {
+     "start": 2.36,
+     "end": 3.28,
+     "text": "Mostly."
+    }
+   ]
+  },
+  {
+   "start": 36.43999999999996,
+   "duration": 3.3800000000000003,
+   "voice": "series/fantastic-four-first-steps/voice/tight/55e227ccef98.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "This"
+    },
+    {
+     "start": 0.32,
+     "end": 0.38,
+     "text": "is"
+    },
+    {
+     "start": 0.4,
+     "end": 0.587,
+     "text": "The"
+    },
+    {
+     "start": 0.64,
+     "end": 1.28,
+     "text": "Fantastic"
+    },
+    {
+     "start": 1.36,
+     "end": 2,
+     "text": "Four:"
+    },
+    {
+     "start": 2.04,
+     "end": 2.28,
+     "text": "First"
+    },
+    {
+     "start": 2.32,
+     "end": 3.2,
+     "text": "Steps."
+    }
+   ]
+  },
+  {
+   "start": 39.819999999999965,
+   "duration": 12.64,
+   "voice": "series/fantastic-four-first-steps/voice/tight/8cc66830c720.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "We'll"
+    },
+    {
+     "start": 0.4,
+     "end": 0.56,
+     "text": "cover"
+    },
+    {
+     "start": 0.72,
+     "end": 1.12,
+     "text": "Fox's"
+    },
+    {
+     "start": 1.24,
+     "end": 1.36,
+     "text": "two"
+    },
+    {
+     "start": 1.44,
+     "end": 1.76,
+     "text": "tries"
+    },
+    {
+     "start": 1.84,
+     "end": 2.16,
+     "text": "before"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "this"
+    },
+    {
+     "start": 2.4,
+     "end": 3.067,
+     "text": "one,"
+    },
+    {
+     "start": 3.093,
+     "end": 3.12,
+     "text": "the"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "man"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "who"
+    },
+    {
+     "start": 3.6,
+     "end": 3.68,
+     "text": "was"
+    },
+    {
+     "start": 3.8,
+     "end": 3.92,
+     "text": "in"
+    },
+    {
+     "start": 4,
+     "end": 4.32,
+     "text": "every"
+    },
+    {
+     "start": 4.72,
+     "end": 5.16,
+     "text": "movie,"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "a"
+    },
+    {
+     "start": 5.36,
+     "end": 5.84,
+     "text": "Galactus"
+    },
+    {
+     "start": 5.88,
+     "end": 5.92,
+     "text": "who"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "is"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "not"
+    },
+    {
+     "start": 6.48,
+     "end": 6.56,
+     "text": "a"
+    },
+    {
+     "start": 7,
+     "end": 7.48,
+     "text": "cloud,"
+    },
+    {
+     "start": 7.52,
+     "end": 7.68,
+     "text": "why"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "he"
+    },
+    {
+     "start": 7.88,
+     "end": 8.16,
+     "text": "leaves"
+    },
+    {
+     "start": 8.28,
+     "end": 8.4,
+     "text": "so"
+    },
+    {
+     "start": 8.48,
+     "end": 9.24,
+     "text": "fast,"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "and"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "the"
+    },
+    {
+     "start": 9.64,
+     "end": 9.76,
+     "text": "scene"
+    },
+    {
+     "start": 9.84,
+     "end": 10,
+     "text": "that"
+    },
+    {
+     "start": 10.04,
+     "end": 10.32,
+     "text": "sends"
+    },
+    {
+     "start": 10.44,
+     "end": 10.56,
+     "text": "this"
+    },
+    {
+     "start": 10.76,
+     "end": 10.96,
+     "text": "family"
+    },
+    {
+     "start": 11.04,
+     "end": 11.2,
+     "text": "to"
+    },
+    {
+     "start": 11.24,
+     "end": 12.24,
+     "text": "Doomsday."
+    }
+   ]
+  },
+  {
+   "start": 52.459999999999965,
+   "duration": 11.94,
+   "voice": "series/fantastic-four-first-steps/voice/tight/8563223c2f8f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Before"
+    },
+    {
+     "start": 0.48,
+     "end": 1.14,
+     "text": "Fox,"
+    },
+    {
+     "start": 1.16,
+     "end": 1.28,
+     "text": "there"
+    },
+    {
+     "start": 1.307,
+     "end": 1.48,
+     "text": "was"
+    },
+    {
+     "start": 1.52,
+     "end": 1.536,
+     "text": "a"
+    },
+    {
+     "start": 1.552,
+     "end": 1.84,
+     "text": "film"
+    },
+    {
+     "start": 1.92,
+     "end": 2.44,
+     "text": "almost"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "nobody"
+    },
+    {
+     "start": 2.96,
+     "end": 3.72,
+     "text": "saw."
+    },
+    {
+     "start": 3.76,
+     "end": 3.88,
+     "text": "In"
+    },
+    {
+     "start": 3.92,
+     "end": 4.24,
+     "text": "nineteen"
+    },
+    {
+     "start": 4.28,
+     "end": 4.64,
+     "text": "ninety"
+    },
+    {
+     "start": 4.68,
+     "end": 5.24,
+     "text": "four,"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "a"
+    },
+    {
+     "start": 5.44,
+     "end": 5.68,
+     "text": "low"
+    },
+    {
+     "start": 5.76,
+     "end": 6.16,
+     "text": "budget"
+    },
+    {
+     "start": 6.32,
+     "end": 6.8,
+     "text": "Fantastic"
+    },
+    {
+     "start": 6.88,
+     "end": 7.12,
+     "text": "Four"
+    },
+    {
+     "start": 7.173,
+     "end": 7.34,
+     "text": "was"
+    },
+    {
+     "start": 7.36,
+     "end": 7.76,
+     "text": "made"
+    },
+    {
+     "start": 7.8,
+     "end": 8.08,
+     "text": "mainly"
+    },
+    {
+     "start": 8.16,
+     "end": 8.28,
+     "text": "to"
+    },
+    {
+     "start": 8.3,
+     "end": 8.44,
+     "text": "keep"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "the"
+    },
+    {
+     "start": 8.64,
+     "end": 9.493,
+     "text": "rights."
+    },
+    {
+     "start": 9.52,
+     "end": 9.573,
+     "text": "It"
+    },
+    {
+     "start": 9.6,
+     "end": 9.808,
+     "text": "was"
+    },
+    {
+     "start": 9.824,
+     "end": 10.08,
+     "text": "never"
+    },
+    {
+     "start": 10.24,
+     "end": 10.64,
+     "text": "officially"
+    },
+    {
+     "start": 10.72,
+     "end": 11.76,
+     "text": "released."
+    }
+   ]
+  },
+  {
+   "start": 64.39999999999996,
+   "duration": 11.379999999999999,
+   "voice": "series/fantastic-four-first-steps/voice/tight/3e4150121951.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Fox's"
+    },
+    {
+     "start": 0.6,
+     "end": 0.747,
+     "text": "two"
+    },
+    {
+     "start": 0.8,
+     "end": 1.2,
+     "text": "thousand"
+    },
+    {
+     "start": 1.227,
+     "end": 1.52,
+     "text": "five"
+    },
+    {
+     "start": 1.6,
+     "end": 2.16,
+     "text": "film"
+    },
+    {
+     "start": 2.2,
+     "end": 2.36,
+     "text": "made"
+    },
+    {
+     "start": 2.4,
+     "end": 2.76,
+     "text": "about"
+    },
+    {
+     "start": 2.8,
+     "end": 3,
+     "text": "three"
+    },
+    {
+     "start": 3.04,
+     "end": 3.44,
+     "text": "hundred"
+    },
+    {
+     "start": 3.48,
+     "end": 3.84,
+     "text": "thirty"
+    },
+    {
+     "start": 3.92,
+     "end": 4.24,
+     "text": "million"
+    },
+    {
+     "start": 4.32,
+     "end": 5.16,
+     "text": "dollars,"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "with"
+    },
+    {
+     "start": 5.467,
+     "end": 5.76,
+     "text": "twenty"
+    },
+    {
+     "start": 5.8,
+     "end": 6.12,
+     "text": "eight"
+    },
+    {
+     "start": 6.16,
+     "end": 6.4,
+     "text": "percent"
+    },
+    {
+     "start": 6.48,
+     "end": 6.62,
+     "text": "from"
+    },
+    {
+     "start": 6.64,
+     "end": 7.64,
+     "text": "critics."
+    },
+    {
+     "start": 7.68,
+     "end": 7.76,
+     "text": "The"
+    },
+    {
+     "start": 7.84,
+     "end": 8.4,
+     "text": "sequel"
+    },
+    {
+     "start": 8.427,
+     "end": 8.693,
+     "text": "brought"
+    },
+    {
+     "start": 8.747,
+     "end": 8.8,
+     "text": "the"
+    },
+    {
+     "start": 8.84,
+     "end": 9.12,
+     "text": "Silver"
+    },
+    {
+     "start": 9.2,
+     "end": 9.8,
+     "text": "Surfer,"
+    },
+    {
+     "start": 9.84,
+     "end": 9.96,
+     "text": "and"
+    },
+    {
+     "start": 10,
+     "end": 11.2,
+     "text": "Galactus."
+    }
+   ]
+  },
+  {
+   "start": 75.77999999999996,
+   "duration": 1.54,
+   "voice": "series/fantastic-four-first-steps/voice/tight/47d1446bee9d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "As"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "a"
+    },
+    {
+     "start": 0.32,
+     "end": 1.36,
+     "text": "cloud."
+    }
+   ]
+  },
+  {
+   "start": 77.31999999999996,
+   "duration": 8.42,
+   "voice": "series/fantastic-four-first-steps/voice/tight/7d740649155a.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Years"
+    },
+    {
+     "start": 0.4,
+     "end": 1.04,
+     "text": "later,"
+    },
+    {
+     "start": 1.12,
+     "end": 1.52,
+     "text": "director"
+    },
+    {
+     "start": 1.6,
+     "end": 1.76,
+     "text": "Tim"
+    },
+    {
+     "start": 1.84,
+     "end": 2.24,
+     "text": "Story"
+    },
+    {
+     "start": 2.36,
+     "end": 2.48,
+     "text": "was"
+    },
+    {
+     "start": 2.56,
+     "end": 2.88,
+     "text": "asked"
+    },
+    {
+     "start": 2.96,
+     "end": 3.12,
+     "text": "if"
+    },
+    {
+     "start": 3.2,
+     "end": 3.28,
+     "text": "that"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "was"
+    },
+    {
+     "start": 3.56,
+     "end": 3.68,
+     "text": "the"
+    },
+    {
+     "start": 3.84,
+     "end": 4,
+     "text": "best"
+    },
+    {
+     "start": 4.16,
+     "end": 4.32,
+     "text": "version"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "of"
+    },
+    {
+     "start": 4.56,
+     "end": 5.573,
+     "text": "Galactus."
+    },
+    {
+     "start": 5.627,
+     "end": 5.68,
+     "text": "His"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "answer"
+    },
+    {
+     "start": 6.08,
+     "end": 6.6,
+     "text": "was,"
+    },
+    {
+     "start": 6.64,
+     "end": 7.36,
+     "text": "absolutely"
+    },
+    {
+     "start": 7.44,
+     "end": 8.24,
+     "text": "not."
+    }
+   ]
+  },
+  {
+   "start": 85.73999999999997,
+   "duration": 18.74,
+   "voice": "series/fantastic-four-first-steps/voice/tight/c9c590ceba2d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.48,
+     "end": 0.56,
+     "text": "two"
+    },
+    {
+     "start": 0.6,
+     "end": 0.96,
+     "text": "thousand"
+    },
+    {
+     "start": 1.04,
+     "end": 1.52,
+     "text": "fifteen"
+    },
+    {
+     "start": 1.6,
+     "end": 2,
+     "text": "reboot"
+    },
+    {
+     "start": 2.08,
+     "end": 2.32,
+     "text": "went"
+    },
+    {
+     "start": 2.4,
+     "end": 3.32,
+     "text": "worse."
+    },
+    {
+     "start": 3.36,
+     "end": 3.68,
+     "text": "Fox"
+    },
+    {
+     "start": 3.76,
+     "end": 4.08,
+     "text": "ordered"
+    },
+    {
+     "start": 4.24,
+     "end": 5.173,
+     "text": "reshoots."
+    },
+    {
+     "start": 5.227,
+     "end": 5.28,
+     "text": "A"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "day"
+    },
+    {
+     "start": 5.52,
+     "end": 5.76,
+     "text": "before"
+    },
+    {
+     "start": 5.84,
+     "end": 6.56,
+     "text": "release,"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "director"
+    },
+    {
+     "start": 7.04,
+     "end": 7.2,
+     "text": "Josh"
+    },
+    {
+     "start": 7.28,
+     "end": 7.6,
+     "text": "Trank"
+    },
+    {
+     "start": 7.68,
+     "end": 8.08,
+     "text": "tweeted"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "that"
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "he'd"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "had"
+    },
+    {
+     "start": 8.72,
+     "end": 8.853,
+     "text": "a"
+    },
+    {
+     "start": 8.987,
+     "end": 9.44,
+     "text": "fantastic"
+    },
+    {
+     "start": 9.52,
+     "end": 9.84,
+     "text": "version"
+    },
+    {
+     "start": 9.92,
+     "end": 9.96,
+     "text": "a"
+    },
+    {
+     "start": 10,
+     "end": 10.16,
+     "text": "year"
+    },
+    {
+     "start": 10.24,
+     "end": 10.84,
+     "text": "ago,"
+    },
+    {
+     "start": 10.88,
+     "end": 11.04,
+     "text": "then"
+    },
+    {
+     "start": 11.24,
+     "end": 11.44,
+     "text": "deleted"
+    },
+    {
+     "start": 11.52,
+     "end": 12.053,
+     "text": "it."
+    },
+    {
+     "start": 12.107,
+     "end": 12.16,
+     "text": "The"
+    },
+    {
+     "start": 12.28,
+     "end": 12.4,
+     "text": "film"
+    },
+    {
+     "start": 12.56,
+     "end": 12.72,
+     "text": "made"
+    },
+    {
+     "start": 12.8,
+     "end": 12.88,
+     "text": "one"
+    },
+    {
+     "start": 12.96,
+     "end": 13.28,
+     "text": "hundred"
+    },
+    {
+     "start": 13.4,
+     "end": 13.6,
+     "text": "sixty"
+    },
+    {
+     "start": 13.68,
+     "end": 13.84,
+     "text": "eight"
+    },
+    {
+     "start": 13.92,
+     "end": 14.32,
+     "text": "million"
+    },
+    {
+     "start": 14.36,
+     "end": 14.4,
+     "text": "on"
+    },
+    {
+     "start": 14.56,
+     "end": 14.6,
+     "text": "a"
+    },
+    {
+     "start": 14.64,
+     "end": 14.72,
+     "text": "one"
+    },
+    {
+     "start": 14.8,
+     "end": 15.12,
+     "text": "hundred"
+    },
+    {
+     "start": 15.28,
+     "end": 15.44,
+     "text": "twenty"
+    },
+    {
+     "start": 15.52,
+     "end": 15.76,
+     "text": "million"
+    },
+    {
+     "start": 15.84,
+     "end": 16.56,
+     "text": "budget,"
+    },
+    {
+     "start": 16.64,
+     "end": 16.72,
+     "text": "with"
+    },
+    {
+     "start": 16.84,
+     "end": 16.96,
+     "text": "nine"
+    },
+    {
+     "start": 17.04,
+     "end": 17.44,
+     "text": "percent"
+    },
+    {
+     "start": 17.52,
+     "end": 17.6,
+     "text": "from"
+    },
+    {
+     "start": 17.68,
+     "end": 18.56,
+     "text": "critics."
+    }
+   ]
+  },
+  {
+   "start": 104.47999999999996,
+   "duration": 11.040000000000001,
+   "voice": "series/fantastic-four-first-steps/voice/tight/187417aa170c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "In"
+    },
+    {
+     "start": 0.24,
+     "end": 0.56,
+     "text": "March"
+    },
+    {
+     "start": 0.587,
+     "end": 0.853,
+     "text": "twenty"
+    },
+    {
+     "start": 0.88,
+     "end": 1.84,
+     "text": "nineteen,"
+    },
+    {
+     "start": 1.88,
+     "end": 2.24,
+     "text": "Disney"
+    },
+    {
+     "start": 2.32,
+     "end": 2.88,
+     "text": "bought"
+    },
+    {
+     "start": 2.96,
+     "end": 3.16,
+     "text": "Fox,"
+    },
+    {
+     "start": 3.2,
+     "end": 3.32,
+     "text": "and"
+    },
+    {
+     "start": 3.36,
+     "end": 3.52,
+     "text": "the"
+    },
+    {
+     "start": 3.627,
+     "end": 4.08,
+     "text": "Fantastic"
+    },
+    {
+     "start": 4.16,
+     "end": 4.507,
+     "text": "Four"
+    },
+    {
+     "start": 4.533,
+     "end": 4.76,
+     "text": "came"
+    },
+    {
+     "start": 4.8,
+     "end": 5.04,
+     "text": "home"
+    },
+    {
+     "start": 5.08,
+     "end": 5.173,
+     "text": "to"
+    },
+    {
+     "start": 5.2,
+     "end": 5.52,
+     "text": "Marvel"
+    },
+    {
+     "start": 5.6,
+     "end": 6.76,
+     "text": "Studios."
+    },
+    {
+     "start": 6.8,
+     "end": 7.147,
+     "text": "After"
+    },
+    {
+     "start": 7.173,
+     "end": 7.28,
+     "text": "two"
+    },
+    {
+     "start": 7.36,
+     "end": 7.68,
+     "text": "origin"
+    },
+    {
+     "start": 7.76,
+     "end": 8.507,
+     "text": "stories,"
+    },
+    {
+     "start": 8.533,
+     "end": 8.96,
+     "text": "Marvel"
+    },
+    {
+     "start": 9,
+     "end": 9.36,
+     "text": "barely"
+    },
+    {
+     "start": 9.4,
+     "end": 9.72,
+     "text": "tells"
+    },
+    {
+     "start": 9.76,
+     "end": 10.64,
+     "text": "one."
+    }
+   ]
+  },
+  {
+   "start": 115.51999999999997,
+   "duration": 11.86,
+   "voice": "series/fantastic-four-first-steps/voice/tight/8d7a9ee26ffe.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Now,"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "the"
+    },
+    {
+     "start": 0.88,
+     "end": 1.76,
+     "text": "cast."
+    },
+    {
+     "start": 1.84,
+     "end": 1.952,
+     "text": "If"
+    },
+    {
+     "start": 1.984,
+     "end": 2.08,
+     "text": "you"
+    },
+    {
+     "start": 2.12,
+     "end": 2.32,
+     "text": "felt"
+    },
+    {
+     "start": 2.4,
+     "end": 2.8,
+     "text": "Pedro"
+    },
+    {
+     "start": 2.84,
+     "end": 3.28,
+     "text": "Pascal"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "was"
+    },
+    {
+     "start": 3.56,
+     "end": 3.72,
+     "text": "in"
+    },
+    {
+     "start": 3.76,
+     "end": 4.2,
+     "text": "every"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "film"
+    },
+    {
+     "start": 4.44,
+     "end": 4.56,
+     "text": "you"
+    },
+    {
+     "start": 4.6,
+     "end": 4.853,
+     "text": "watched"
+    },
+    {
+     "start": 4.88,
+     "end": 5.08,
+     "text": "that"
+    },
+    {
+     "start": 5.12,
+     "end": 5.712,
+     "text": "year,"
+    },
+    {
+     "start": 5.744,
+     "end": 5.84,
+     "text": "you"
+    },
+    {
+     "start": 5.88,
+     "end": 6.12,
+     "text": "weren't"
+    },
+    {
+     "start": 6.16,
+     "end": 6.92,
+     "text": "wrong."
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "The"
+    },
+    {
+     "start": 7.08,
+     "end": 7.387,
+     "text": "Ringer"
+    },
+    {
+     "start": 7.413,
+     "end": 7.88,
+     "text": "counted"
+    },
+    {
+     "start": 7.92,
+     "end": 8.32,
+     "text": "seven"
+    },
+    {
+     "start": 8.4,
+     "end": 8.6,
+     "text": "big"
+    },
+    {
+     "start": 8.64,
+     "end": 9.02,
+     "text": "movies"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "or"
+    },
+    {
+     "start": 9.2,
+     "end": 9.573,
+     "text": "series"
+    },
+    {
+     "start": 9.6,
+     "end": 9.72,
+     "text": "for"
+    },
+    {
+     "start": 9.76,
+     "end": 9.96,
+     "text": "him"
+    },
+    {
+     "start": 10,
+     "end": 10.107,
+     "text": "in"
+    },
+    {
+     "start": 10.133,
+     "end": 10.44,
+     "text": "about"
+    },
+    {
+     "start": 10.48,
+     "end": 10.72,
+     "text": "ten"
+    },
+    {
+     "start": 10.8,
+     "end": 11.68,
+     "text": "months."
+    }
+   ]
+  },
+  {
+   "start": 127.37999999999997,
+   "duration": 13.14,
+   "voice": "series/fantastic-four-first-steps/voice/tight/9824a890d052.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Here"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "he"
+    },
+    {
+     "start": 0.48,
+     "end": 0.72,
+     "text": "plays"
+    },
+    {
+     "start": 0.8,
+     "end": 1.04,
+     "text": "Reed"
+    },
+    {
+     "start": 1.12,
+     "end": 1.52,
+     "text": "Richards"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "as"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "a"
+    },
+    {
+     "start": 1.92,
+     "end": 2.24,
+     "text": "worried"
+    },
+    {
+     "start": 2.44,
+     "end": 2.96,
+     "text": "dad,"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "not"
+    },
+    {
+     "start": 3.2,
+     "end": 3.24,
+     "text": "a"
+    },
+    {
+     "start": 3.28,
+     "end": 4.293,
+     "text": "lecture."
+    },
+    {
+     "start": 4.347,
+     "end": 4.64,
+     "text": "Vanessa"
+    },
+    {
+     "start": 4.76,
+     "end": 5.12,
+     "text": "Kirby's"
+    },
+    {
+     "start": 5.2,
+     "end": 5.52,
+     "text": "Sue"
+    },
+    {
+     "start": 5.6,
+     "end": 5.84,
+     "text": "runs"
+    },
+    {
+     "start": 5.92,
+     "end": 6,
+     "text": "the"
+    },
+    {
+     "start": 6.36,
+     "end": 6.853,
+     "text": "room."
+    },
+    {
+     "start": 6.987,
+     "end": 7.12,
+     "text": "Joseph"
+    },
+    {
+     "start": 7.16,
+     "end": 7.52,
+     "text": "Quinn's"
+    },
+    {
+     "start": 7.72,
+     "end": 7.92,
+     "text": "Johnny"
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "is"
+    },
+    {
+     "start": 8.32,
+     "end": 9.013,
+     "text": "cocky,"
+    },
+    {
+     "start": 9.067,
+     "end": 9.12,
+     "text": "and"
+    },
+    {
+     "start": 9.2,
+     "end": 9.44,
+     "text": "Ebon"
+    },
+    {
+     "start": 9.52,
+     "end": 10.24,
+     "text": "Moss-Bachrach"
+    },
+    {
+     "start": 10.32,
+     "end": 10.56,
+     "text": "makes"
+    },
+    {
+     "start": 10.64,
+     "end": 10.8,
+     "text": "Ben"
+    },
+    {
+     "start": 10.88,
+     "end": 11.2,
+     "text": "Grimm"
+    },
+    {
+     "start": 11.32,
+     "end": 11.44,
+     "text": "the"
+    },
+    {
+     "start": 11.56,
+     "end": 11.92,
+     "text": "warmest"
+    },
+    {
+     "start": 12.04,
+     "end": 12.16,
+     "text": "Thing"
+    },
+    {
+     "start": 12.56,
+     "end": 12.96,
+     "text": "yet."
+    }
+   ]
+  },
+  {
+   "start": 140.51999999999998,
+   "duration": 7.54,
+   "voice": "series/fantastic-four-first-steps/voice/tight/7a3847b4c39d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "That's"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "the"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "cast"
+    },
+    {
+     "start": 1.08,
+     "end": 1.28,
+     "text": "landing"
+    },
+    {
+     "start": 1.36,
+     "end": 1.627,
+     "text": "I"
+    },
+    {
+     "start": 1.893,
+     "end": 2.187,
+     "text": "mean."
+    },
+    {
+     "start": 2.213,
+     "end": 2.24,
+     "text": "For"
+    },
+    {
+     "start": 2.32,
+     "end": 2.4,
+     "text": "the"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "first"
+    },
+    {
+     "start": 2.8,
+     "end": 3.28,
+     "text": "time,"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "they"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "feel"
+    },
+    {
+     "start": 3.68,
+     "end": 3.84,
+     "text": "like"
+    },
+    {
+     "start": 4,
+     "end": 4.04,
+     "text": "a"
+    },
+    {
+     "start": 4.08,
+     "end": 4.907,
+     "text": "family,"
+    },
+    {
+     "start": 5.013,
+     "end": 5.12,
+     "text": "not"
+    },
+    {
+     "start": 5.24,
+     "end": 5.36,
+     "text": "four"
+    },
+    {
+     "start": 5.44,
+     "end": 5.76,
+     "text": "actors"
+    },
+    {
+     "start": 5.84,
+     "end": 5.92,
+     "text": "in"
+    },
+    {
+     "start": 6.12,
+     "end": 6.32,
+     "text": "matching"
+    },
+    {
+     "start": 6.4,
+     "end": 7.36,
+     "text": "suits."
+    }
+   ]
+  },
+  {
+   "start": 148.05999999999997,
+   "duration": 17.86,
+   "voice": "series/fantastic-four-first-steps/voice/tight/f86c45aa941c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "world"
+    },
+    {
+     "start": 0.56,
+     "end": 1.68,
+     "text": "helps."
+    },
+    {
+     "start": 1.76,
+     "end": 1.88,
+     "text": "It's"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "a"
+    },
+    {
+     "start": 2.12,
+     "end": 2.4,
+     "text": "retro"
+    },
+    {
+     "start": 2.48,
+     "end": 2.96,
+     "text": "nineteen"
+    },
+    {
+     "start": 3.08,
+     "end": 3.44,
+     "text": "sixties"
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "New"
+    },
+    {
+     "start": 3.76,
+     "end": 4.08,
+     "text": "York"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "on"
+    },
+    {
+     "start": 4.32,
+     "end": 4.64,
+     "text": "another"
+    },
+    {
+     "start": 4.72,
+     "end": 5.36,
+     "text": "Earth,"
+    },
+    {
+     "start": 5.4,
+     "end": 5.44,
+     "text": "with"
+    },
+    {
+     "start": 5.52,
+     "end": 5.6,
+     "text": "a"
+    },
+    {
+     "start": 5.8,
+     "end": 6,
+     "text": "robot"
+    },
+    {
+     "start": 6.08,
+     "end": 6.32,
+     "text": "called"
+    },
+    {
+     "start": 6.44,
+     "end": 7.08,
+     "text": "Herbie,"
+    },
+    {
+     "start": 7.12,
+     "end": 7.36,
+     "text": "built"
+    },
+    {
+     "start": 7.48,
+     "end": 7.76,
+     "text": "partly"
+    },
+    {
+     "start": 7.8,
+     "end": 7.84,
+     "text": "as"
+    },
+    {
+     "start": 8,
+     "end": 8.08,
+     "text": "a"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "real"
+    },
+    {
+     "start": 8.32,
+     "end": 9.333,
+     "text": "puppet."
+    },
+    {
+     "start": 9.387,
+     "end": 9.44,
+     "text": "And"
+    },
+    {
+     "start": 9.48,
+     "end": 9.76,
+     "text": "Sue's"
+    },
+    {
+     "start": 9.88,
+     "end": 10.32,
+     "text": "pregnancy"
+    },
+    {
+     "start": 10.36,
+     "end": 10.56,
+     "text": "belly"
+    },
+    {
+     "start": 10.64,
+     "end": 10.72,
+     "text": "was"
+    },
+    {
+     "start": 10.88,
+     "end": 11.227,
+     "text": "a"
+    },
+    {
+     "start": 11.573,
+     "end": 11.96,
+     "text": "prop."
+    },
+    {
+     "start": 12,
+     "end": 12.32,
+     "text": "Kirby"
+    },
+    {
+     "start": 12.44,
+     "end": 12.56,
+     "text": "says"
+    },
+    {
+     "start": 12.64,
+     "end": 12.72,
+     "text": "the"
+    },
+    {
+     "start": 12.8,
+     "end": 13.2,
+     "text": "costume"
+    },
+    {
+     "start": 13.28,
+     "end": 13.52,
+     "text": "team"
+    },
+    {
+     "start": 13.6,
+     "end": 13.76,
+     "text": "filled"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "it"
+    },
+    {
+     "start": 14,
+     "end": 14.08,
+     "text": "with"
+    },
+    {
+     "start": 14.16,
+     "end": 14.4,
+     "text": "rice"
+    },
+    {
+     "start": 14.48,
+     "end": 15.16,
+     "text": "packets,"
+    },
+    {
+     "start": 15.2,
+     "end": 15.24,
+     "text": "and"
+    },
+    {
+     "start": 15.28,
+     "end": 15.36,
+     "text": "it"
+    },
+    {
+     "start": 15.48,
+     "end": 15.6,
+     "text": "got"
+    },
+    {
+     "start": 15.68,
+     "end": 15.92,
+     "text": "so"
+    },
+    {
+     "start": 16,
+     "end": 16.24,
+     "text": "heavy"
+    },
+    {
+     "start": 16.32,
+     "end": 16.48,
+     "text": "her"
+    },
+    {
+     "start": 16.6,
+     "end": 16.72,
+     "text": "back"
+    },
+    {
+     "start": 16.8,
+     "end": 17.68,
+     "text": "hurt."
+    }
+   ]
+  },
+  {
+   "start": 165.91999999999996,
+   "duration": 5.680000000000001,
+   "voice": "series/fantastic-four-first-steps/voice/tight/385fff1b41b9.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "But"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "a"
+    },
+    {
+     "start": 0.44,
+     "end": 0.64,
+     "text": "family"
+    },
+    {
+     "start": 0.72,
+     "end": 1.04,
+     "text": "film"
+    },
+    {
+     "start": 1.12,
+     "end": 1.36,
+     "text": "still"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "needs"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "a"
+    },
+    {
+     "start": 1.84,
+     "end": 2.6,
+     "text": "threat."
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "And"
+    },
+    {
+     "start": 2.8,
+     "end": 2.96,
+     "text": "this"
+    },
+    {
+     "start": 3.04,
+     "end": 3.48,
+     "text": "time,"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "the"
+    },
+    {
+     "start": 3.68,
+     "end": 4,
+     "text": "threat"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "has"
+    },
+    {
+     "start": 4.32,
+     "end": 4.36,
+     "text": "a"
+    },
+    {
+     "start": 4.4,
+     "end": 5.28,
+     "text": "face."
+    }
+   ]
+  },
+  {
+   "start": 171.59999999999997,
+   "duration": 5.06,
+   "voice": "series/fantastic-four-first-steps/voice/tight/660e618524b2.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.36,
+     "text": "First"
+    },
+    {
+     "start": 0.4,
+     "end": 0.76,
+     "text": "comes"
+    },
+    {
+     "start": 0.8,
+     "end": 0.94,
+     "text": "his"
+    },
+    {
+     "start": 0.96,
+     "end": 1.68,
+     "text": "herald,"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "the"
+    },
+    {
+     "start": 1.88,
+     "end": 2.24,
+     "text": "Silver"
+    },
+    {
+     "start": 2.32,
+     "end": 3.12,
+     "text": "Surfer,"
+    },
+    {
+     "start": 3.147,
+     "end": 3.467,
+     "text": "played"
+    },
+    {
+     "start": 3.493,
+     "end": 3.68,
+     "text": "by"
+    },
+    {
+     "start": 3.72,
+     "end": 4.04,
+     "text": "Julia"
+    },
+    {
+     "start": 4.08,
+     "end": 4.88,
+     "text": "Garner."
+    }
+   ]
+  },
+  {
+   "start": 176.65999999999997,
+   "duration": 5.5
+  },
+  {
+   "start": 182.15999999999997,
+   "duration": 4.739999999999999,
+   "voice": "series/fantastic-four-first-steps/voice/tight/6e5f60e9ce46.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.12,
+     "text": "And"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "team"
+    },
+    {
+     "start": 0.64,
+     "end": 0.853,
+     "text": "asks"
+    },
+    {
+     "start": 0.88,
+     "end": 1.04,
+     "text": "the"
+    },
+    {
+     "start": 1.12,
+     "end": 1.64,
+     "text": "question"
+    },
+    {
+     "start": 1.68,
+     "end": 1.84,
+     "text": "the"
+    },
+    {
+     "start": 1.88,
+     "end": 2.027,
+     "text": "two"
+    },
+    {
+     "start": 2.08,
+     "end": 2.4,
+     "text": "thousand"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "seven"
+    },
+    {
+     "start": 2.92,
+     "end": 3.2,
+     "text": "film"
+    },
+    {
+     "start": 3.28,
+     "end": 3.6,
+     "text": "never"
+    },
+    {
+     "start": 3.68,
+     "end": 4.56,
+     "text": "answered."
+    }
+   ]
+  },
+  {
+   "start": 186.89999999999998,
+   "duration": 4.100000000000136
+  },
+  {
+   "start": 191.0000000000001,
+   "duration": 11.54,
+   "voice": "series/fantastic-four-first-steps/voice/tight/524765a76d8e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "This"
+    },
+    {
+     "start": 0.32,
+     "end": 0.8,
+     "text": "time,"
+    },
+    {
+     "start": 0.88,
+     "end": 1.36,
+     "text": "Galactus"
+    },
+    {
+     "start": 1.44,
+     "end": 1.6,
+     "text": "is"
+    },
+    {
+     "start": 1.64,
+     "end": 1.92,
+     "text": "Ralph"
+    },
+    {
+     "start": 2,
+     "end": 2.48,
+     "text": "Ineson"
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "in"
+    },
+    {
+     "start": 2.72,
+     "end": 2.8,
+     "text": "a"
+    },
+    {
+     "start": 2.84,
+     "end": 3.28,
+     "text": "practical"
+    },
+    {
+     "start": 3.36,
+     "end": 3.68,
+     "text": "armour"
+    },
+    {
+     "start": 3.8,
+     "end": 3.92,
+     "text": "suit"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "of"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "about"
+    },
+    {
+     "start": 4.48,
+     "end": 4.64,
+     "text": "three"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "hundred"
+    },
+    {
+     "start": 5.12,
+     "end": 5.36,
+     "text": "fifty"
+    },
+    {
+     "start": 5.52,
+     "end": 6.64,
+     "text": "pounds."
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "One"
+    },
+    {
+     "start": 6.96,
+     "end": 7.28,
+     "text": "critic"
+    },
+    {
+     "start": 7.4,
+     "end": 7.52,
+     "text": "called"
+    },
+    {
+     "start": 7.68,
+     "end": 7.84,
+     "text": "him"
+    },
+    {
+     "start": 7.92,
+     "end": 8.48,
+     "text": "genuinely"
+    },
+    {
+     "start": 8.56,
+     "end": 9.547,
+     "text": "menacing,"
+    },
+    {
+     "start": 9.733,
+     "end": 9.92,
+     "text": "especially"
+    },
+    {
+     "start": 9.96,
+     "end": 10,
+     "text": "in"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "his"
+    },
+    {
+     "start": 10.36,
+     "end": 10.48,
+     "text": "first"
+    },
+    {
+     "start": 10.56,
+     "end": 11.36,
+     "text": "scene."
+    }
+   ]
+  },
+  {
+   "start": 202.5400000000001,
+   "duration": 2.5,
+   "voice": "series/fantastic-four-first-steps/voice/tight/766ea9983466.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "he"
+    },
+    {
+     "start": 0.32,
+     "end": 0.72,
+     "text": "wants"
+    },
+    {
+     "start": 0.8,
+     "end": 1.04,
+     "text": "one"
+    },
+    {
+     "start": 1.16,
+     "end": 1.28,
+     "text": "thing"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "from"
+    },
+    {
+     "start": 1.92,
+     "end": 2.32,
+     "text": "them."
+    }
+   ]
+  },
+  {
+   "start": 205.0400000000001,
+   "duration": 4.699999999999818
+  },
+  {
+   "start": 209.73999999999992,
+   "duration": 9.94,
+   "voice": "series/fantastic-four-first-steps/voice/tight/b87be2cddb9e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Sue's"
+    },
+    {
+     "start": 0.48,
+     "end": 0.96,
+     "text": "unborn"
+    },
+    {
+     "start": 1.04,
+     "end": 1.68,
+     "text": "son,"
+    },
+    {
+     "start": 1.76,
+     "end": 2.88,
+     "text": "Franklin."
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "The"
+    },
+    {
+     "start": 3.16,
+     "end": 3.28,
+     "text": "team"
+    },
+    {
+     "start": 3.4,
+     "end": 4.16,
+     "text": "escapes,"
+    },
+    {
+     "start": 4.32,
+     "end": 4.56,
+     "text": "Franklin"
+    },
+    {
+     "start": 4.64,
+     "end": 4.8,
+     "text": "is"
+    },
+    {
+     "start": 4.92,
+     "end": 5.04,
+     "text": "born"
+    },
+    {
+     "start": 5.08,
+     "end": 5.12,
+     "text": "on"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "the"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "way"
+    },
+    {
+     "start": 5.52,
+     "end": 6.133,
+     "text": "home,"
+    },
+    {
+     "start": 6.187,
+     "end": 6.24,
+     "text": "and"
+    },
+    {
+     "start": 6.32,
+     "end": 6.4,
+     "text": "the"
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "whole"
+    },
+    {
+     "start": 6.92,
+     "end": 7.12,
+     "text": "planet"
+    },
+    {
+     "start": 7.2,
+     "end": 7.36,
+     "text": "wants"
+    },
+    {
+     "start": 7.4,
+     "end": 7.44,
+     "text": "to"
+    },
+    {
+     "start": 7.52,
+     "end": 7.76,
+     "text": "know"
+    },
+    {
+     "start": 7.88,
+     "end": 8,
+     "text": "why"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "they"
+    },
+    {
+     "start": 8.2,
+     "end": 8.4,
+     "text": "didn't"
+    },
+    {
+     "start": 8.48,
+     "end": 8.64,
+     "text": "just"
+    },
+    {
+     "start": 8.76,
+     "end": 8.88,
+     "text": "hand"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "him"
+    },
+    {
+     "start": 9.12,
+     "end": 9.76,
+     "text": "over."
+    }
+   ]
+  },
+  {
+   "start": 219.67999999999992,
+   "duration": 7.62,
+   "voice": "series/fantastic-four-first-steps/voice/tight/acc61a66ef1c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "That's"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "the"
+    },
+    {
+     "start": 0.6,
+     "end": 0.96,
+     "text": "film's"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "best"
+    },
+    {
+     "start": 1.36,
+     "end": 2.267,
+     "text": "idea."
+    },
+    {
+     "start": 2.293,
+     "end": 2.32,
+     "text": "And"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "the"
+    },
+    {
+     "start": 2.56,
+     "end": 2.88,
+     "text": "final"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "plan"
+    },
+    {
+     "start": 3.28,
+     "end": 3.36,
+     "text": "is"
+    },
+    {
+     "start": 3.44,
+     "end": 3.52,
+     "text": "to"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "use"
+    },
+    {
+     "start": 3.84,
+     "end": 4.24,
+     "text": "Franklin"
+    },
+    {
+     "start": 4.36,
+     "end": 4.48,
+     "text": "as"
+    },
+    {
+     "start": 4.52,
+     "end": 5.32,
+     "text": "bait."
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "The"
+    },
+    {
+     "start": 5.64,
+     "end": 5.84,
+     "text": "family"
+    },
+    {
+     "start": 6,
+     "end": 6.24,
+     "text": "reacts"
+    },
+    {
+     "start": 6.28,
+     "end": 6.32,
+     "text": "the"
+    },
+    {
+     "start": 6.4,
+     "end": 6.56,
+     "text": "way"
+    },
+    {
+     "start": 6.64,
+     "end": 6.8,
+     "text": "you"
+    },
+    {
+     "start": 7.12,
+     "end": 7.44,
+     "text": "would."
+    }
+   ]
+  },
+  {
+   "start": 227.29999999999993,
+   "duration": 5.800000000000182
+  },
+  {
+   "start": 233.1000000000001,
+   "duration": 2.8200000000000003,
+   "voice": "series/fantastic-four-first-steps/voice/tight/fbfca8af2f9d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Then"
+    },
+    {
+     "start": 0.24,
+     "end": 0.8,
+     "text": "Galactus"
+    },
+    {
+     "start": 0.96,
+     "end": 1.36,
+     "text": "finally"
+    },
+    {
+     "start": 1.44,
+     "end": 1.76,
+     "text": "reaches"
+    },
+    {
+     "start": 1.84,
+     "end": 2.64,
+     "text": "Earth."
+    }
+   ]
+  },
+  {
+   "start": 235.9200000000001,
+   "duration": 2.5
+  },
+  {
+   "start": 238.4200000000001,
+   "duration": 11.459999999999999,
+   "voice": "series/fantastic-four-first-steps/voice/tight/0f23871a435b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "In"
+    },
+    {
+     "start": 0.16,
+     "end": 0.36,
+     "text": "the"
+    },
+    {
+     "start": 0.4,
+     "end": 0.84,
+     "text": "film,"
+    },
+    {
+     "start": 0.88,
+     "end": 1.02,
+     "text": "his"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "name"
+    },
+    {
+     "start": 1.36,
+     "end": 1.48,
+     "text": "is"
+    },
+    {
+     "start": 1.52,
+     "end": 1.72,
+     "text": "first"
+    },
+    {
+     "start": 1.76,
+     "end": 2.24,
+     "text": "spoken"
+    },
+    {
+     "start": 2.32,
+     "end": 2.373,
+     "text": "at"
+    },
+    {
+     "start": 2.4,
+     "end": 2.68,
+     "text": "about"
+    },
+    {
+     "start": 2.72,
+     "end": 2.96,
+     "text": "twenty"
+    },
+    {
+     "start": 3.04,
+     "end": 3.16,
+     "text": "one"
+    },
+    {
+     "start": 3.2,
+     "end": 3.6,
+     "text": "minutes"
+    },
+    {
+     "start": 3.68,
+     "end": 4.44,
+     "text": "in."
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "He"
+    },
+    {
+     "start": 4.64,
+     "end": 4.92,
+     "text": "lands"
+    },
+    {
+     "start": 4.96,
+     "end": 5.08,
+     "text": "in"
+    },
+    {
+     "start": 5.12,
+     "end": 5.28,
+     "text": "New"
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "York"
+    },
+    {
+     "start": 5.64,
+     "end": 5.72,
+     "text": "at"
+    },
+    {
+     "start": 5.76,
+     "end": 6.08,
+     "text": "about"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "an"
+    },
+    {
+     "start": 6.32,
+     "end": 6.56,
+     "text": "hour"
+    },
+    {
+     "start": 6.613,
+     "end": 6.74,
+     "text": "and"
+    },
+    {
+     "start": 6.76,
+     "end": 7.04,
+     "text": "twenty"
+    },
+    {
+     "start": 7.12,
+     "end": 7.88,
+     "text": "five."
+    },
+    {
+     "start": 7.92,
+     "end": 7.98,
+     "text": "And"
+    },
+    {
+     "start": 8,
+     "end": 8.28,
+     "text": "about"
+    },
+    {
+     "start": 8.32,
+     "end": 8.48,
+     "text": "ten"
+    },
+    {
+     "start": 8.52,
+     "end": 8.84,
+     "text": "minutes"
+    },
+    {
+     "start": 8.88,
+     "end": 9.493,
+     "text": "later,"
+    },
+    {
+     "start": 9.52,
+     "end": 9.728,
+     "text": "he's"
+    },
+    {
+     "start": 9.744,
+     "end": 9.92,
+     "text": "gone"
+    },
+    {
+     "start": 9.947,
+     "end": 10.053,
+     "text": "through"
+    },
+    {
+     "start": 10.08,
+     "end": 10.24,
+     "text": "a"
+    },
+    {
+     "start": 10.28,
+     "end": 11.28,
+     "text": "portal."
+    }
+   ]
+  },
+  {
+   "start": 249.8800000000001,
+   "duration": 10.58,
+   "voice": "series/fantastic-four-first-steps/voice/tight/3ae510392faa.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "That's"
+    },
+    {
+     "start": 0.44,
+     "end": 0.56,
+     "text": "my"
+    },
+    {
+     "start": 0.68,
+     "end": 0.8,
+     "text": "weak"
+    },
+    {
+     "start": 0.88,
+     "end": 1.68,
+     "text": "spot."
+    },
+    {
+     "start": 1.76,
+     "end": 2.16,
+     "text": "Galactus"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "was"
+    },
+    {
+     "start": 2.44,
+     "end": 2.56,
+     "text": "a"
+    },
+    {
+     "start": 2.64,
+     "end": 2.88,
+     "text": "big"
+    },
+    {
+     "start": 2.92,
+     "end": 3.467,
+     "text": "villain,"
+    },
+    {
+     "start": 3.493,
+     "end": 3.52,
+     "text": "and"
+    },
+    {
+     "start": 3.6,
+     "end": 3.76,
+     "text": "it"
+    },
+    {
+     "start": 3.96,
+     "end": 4.16,
+     "text": "ended"
+    },
+    {
+     "start": 4.24,
+     "end": 4.48,
+     "text": "so"
+    },
+    {
+     "start": 4.56,
+     "end": 5.467,
+     "text": "quickly."
+    },
+    {
+     "start": 5.493,
+     "end": 5.52,
+     "text": "The"
+    },
+    {
+     "start": 5.6,
+     "end": 5.84,
+     "text": "film"
+    },
+    {
+     "start": 5.92,
+     "end": 6.16,
+     "text": "spends"
+    },
+    {
+     "start": 6.28,
+     "end": 6.4,
+     "text": "an"
+    },
+    {
+     "start": 6.48,
+     "end": 6.8,
+     "text": "hour"
+    },
+    {
+     "start": 6.96,
+     "end": 7.12,
+     "text": "building"
+    },
+    {
+     "start": 7.16,
+     "end": 7.2,
+     "text": "the"
+    },
+    {
+     "start": 7.28,
+     "end": 7.76,
+     "text": "Devourer"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "of"
+    },
+    {
+     "start": 8.2,
+     "end": 8.84,
+     "text": "Worlds,"
+    },
+    {
+     "start": 8.88,
+     "end": 9.12,
+     "text": "then"
+    },
+    {
+     "start": 9.24,
+     "end": 9.44,
+     "text": "rushes"
+    },
+    {
+     "start": 9.52,
+     "end": 9.6,
+     "text": "the"
+    },
+    {
+     "start": 9.68,
+     "end": 10.4,
+     "text": "fight."
+    }
+   ]
+  },
+  {
+   "start": 260.4600000000001,
+   "duration": 14.1,
+   "voice": "series/fantastic-four-first-steps/voice/tight/ec39a01b42bf.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "Some"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "critics"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "felt"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "it"
+    },
+    {
+     "start": 1.2,
+     "end": 1.92,
+     "text": "too."
+    },
+    {
+     "start": 2,
+     "end": 2.16,
+     "text": "One"
+    },
+    {
+     "start": 2.24,
+     "end": 2.48,
+     "text": "student"
+    },
+    {
+     "start": 2.64,
+     "end": 2.8,
+     "text": "paper"
+    },
+    {
+     "start": 2.88,
+     "end": 2.96,
+     "text": "put"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "it"
+    },
+    {
+     "start": 3.24,
+     "end": 3.96,
+     "text": "simply:"
+    },
+    {
+     "start": 4,
+     "end": 4.56,
+     "text": "Galactus"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "was"
+    },
+    {
+     "start": 5,
+     "end": 5.12,
+     "text": "too"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "large"
+    },
+    {
+     "start": 5.48,
+     "end": 5.52,
+     "text": "of"
+    },
+    {
+     "start": 5.6,
+     "end": 5.68,
+     "text": "a"
+    },
+    {
+     "start": 5.76,
+     "end": 6.6,
+     "text": "story."
+    },
+    {
+     "start": 6.64,
+     "end": 7.2,
+     "text": "Slashfilm"
+    },
+    {
+     "start": 7.32,
+     "end": 7.44,
+     "text": "called"
+    },
+    {
+     "start": 7.48,
+     "end": 7.52,
+     "text": "the"
+    },
+    {
+     "start": 7.6,
+     "end": 7.92,
+     "text": "ending"
+    },
+    {
+     "start": 7.96,
+     "end": 8,
+     "text": "one"
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "of"
+    },
+    {
+     "start": 8.24,
+     "end": 8.32,
+     "text": "the"
+    },
+    {
+     "start": 8.52,
+     "end": 8.72,
+     "text": "most"
+    },
+    {
+     "start": 8.8,
+     "end": 9.28,
+     "text": "baffling"
+    },
+    {
+     "start": 9.36,
+     "end": 9.6,
+     "text": "final"
+    },
+    {
+     "start": 9.68,
+     "end": 9.92,
+     "text": "acts"
+    },
+    {
+     "start": 9.96,
+     "end": 10,
+     "text": "in"
+    },
+    {
+     "start": 10.08,
+     "end": 10.16,
+     "text": "the"
+    },
+    {
+     "start": 10.6,
+     "end": 11.08,
+     "text": "series."
+    },
+    {
+     "start": 11.12,
+     "end": 11.36,
+     "text": "Even"
+    },
+    {
+     "start": 11.44,
+     "end": 11.76,
+     "text": "Sue's"
+    },
+    {
+     "start": 11.84,
+     "end": 12.08,
+     "text": "death"
+    },
+    {
+     "start": 12.16,
+     "end": 12.24,
+     "text": "is"
+    },
+    {
+     "start": 12.32,
+     "end": 12.64,
+     "text": "undone"
+    },
+    {
+     "start": 12.72,
+     "end": 12.8,
+     "text": "in"
+    },
+    {
+     "start": 12.88,
+     "end": 12.933,
+     "text": "a"
+    },
+    {
+     "start": 12.987,
+     "end": 13.04,
+     "text": "few"
+    },
+    {
+     "start": 13.12,
+     "end": 13.92,
+     "text": "minutes."
+    }
+   ]
+  },
+  {
+   "start": 274.5600000000001,
+   "duration": 10.760658,
+   "voice": "series/fantastic-four-first-steps/voice/tight/41d183d4e27b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "rest"
+    },
+    {
+     "start": 0.64,
+     "end": 0.8,
+     "text": "is"
+    },
+    {
+     "start": 0.92,
+     "end": 1.04,
+     "text": "my"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "other"
+    },
+    {
+     "start": 1.36,
+     "end": 2.133,
+     "text": "problem:"
+    },
+    {
+     "start": 2.187,
+     "end": 2.4,
+     "text": "it's"
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "too"
+    },
+    {
+     "start": 3.02,
+     "end": 3.5799999999999996,
+     "text": "generic."
+    },
+    {
+     "start": 3.6199999999999997,
+     "end": 3.78,
+     "text": "Big"
+    },
+    {
+     "start": 3.86,
+     "end": 4.46,
+     "text": "threat,"
+    },
+    {
+     "start": 4.5,
+     "end": 4.82,
+     "text": "family"
+    },
+    {
+     "start": 4.9,
+     "end": 4.98,
+     "text": "in"
+    },
+    {
+     "start": 5.3,
+     "end": 5.66,
+     "text": "danger,"
+    },
+    {
+     "start": 5.7,
+     "end": 6.687,
+     "text": "sacrifice,"
+    },
+    {
+     "start": 6.793,
+     "end": 6.9,
+     "text": "happy"
+    },
+    {
+     "start": 6.98,
+     "end": 7.819999999999999,
+     "text": "parade."
+    },
+    {
+     "start": 7.86,
+     "end": 8.02,
+     "text": "The"
+    },
+    {
+     "start": 8.1,
+     "end": 8.18,
+     "text": "look"
+    },
+    {
+     "start": 8.26,
+     "end": 8.42,
+     "text": "is"
+    },
+    {
+     "start": 8.5,
+     "end": 9.113,
+     "text": "new."
+    },
+    {
+     "start": 9.167,
+     "end": 9.219999999999999,
+     "text": "The"
+    },
+    {
+     "start": 9.299999999999999,
+     "end": 9.7,
+     "text": "story"
+    },
+    {
+     "start": 9.78,
+     "end": 10.580658,
+     "text": "isn't."
+    }
+   ]
+  },
+  {
+   "start": 285.3206580000001,
+   "duration": 3
+  },
+  {
+   "start": 288.3206580000001,
+   "duration": 7.14,
+   "voice": "series/fantastic-four-first-steps/voice/tight/d4e3c49593ed.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.44,
+     "text": "Critics"
+    },
+    {
+     "start": 0.48,
+     "end": 0.7,
+     "text": "liked"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "it"
+    },
+    {
+     "start": 0.92,
+     "end": 1.04,
+     "text": "more"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "than"
+    },
+    {
+     "start": 1.36,
+     "end": 1.96,
+     "text": "me."
+    },
+    {
+     "start": 2,
+     "end": 2.48,
+     "text": "Eighty"
+    },
+    {
+     "start": 2.52,
+     "end": 2.6,
+     "text": "six"
+    },
+    {
+     "start": 2.64,
+     "end": 3,
+     "text": "percent"
+    },
+    {
+     "start": 3.04,
+     "end": 3.16,
+     "text": "on"
+    },
+    {
+     "start": 3.2,
+     "end": 3.48,
+     "text": "Rotten"
+    },
+    {
+     "start": 3.52,
+     "end": 4.38,
+     "text": "Tomatoes,"
+    },
+    {
+     "start": 4.4,
+     "end": 4.6,
+     "text": "and"
+    },
+    {
+     "start": 4.64,
+     "end": 4.88,
+     "text": "an"
+    },
+    {
+     "start": 5.04,
+     "end": 5.2,
+     "text": "A"
+    },
+    {
+     "start": 5.28,
+     "end": 5.76,
+     "text": "minus"
+    },
+    {
+     "start": 5.8,
+     "end": 6.96,
+     "text": "CinemaScore."
+    }
+   ]
+  },
+  {
+   "start": 295.4606580000001,
+   "duration": 15.94,
+   "voice": "series/fantastic-four-first-steps/voice/tight/ec391fd79e51.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "Worldwide"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "it"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "made"
+    },
+    {
+     "start": 1.12,
+     "end": 1.44,
+     "text": "about"
+    },
+    {
+     "start": 1.56,
+     "end": 1.68,
+     "text": "five"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "hundred"
+    },
+    {
+     "start": 2.08,
+     "end": 2.32,
+     "text": "twenty"
+    },
+    {
+     "start": 2.48,
+     "end": 2.56,
+     "text": "two"
+    },
+    {
+     "start": 2.72,
+     "end": 3.04,
+     "text": "million"
+    },
+    {
+     "start": 3.12,
+     "end": 3.96,
+     "text": "dollars."
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "That"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "made"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "it"
+    },
+    {
+     "start": 4.56,
+     "end": 5.04,
+     "text": "Marvel's"
+    },
+    {
+     "start": 5.24,
+     "end": 5.44,
+     "text": "highest"
+    },
+    {
+     "start": 5.52,
+     "end": 5.84,
+     "text": "grossing"
+    },
+    {
+     "start": 5.92,
+     "end": 6.08,
+     "text": "film"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "of"
+    },
+    {
+     "start": 6.32,
+     "end": 6.36,
+     "text": "the"
+    },
+    {
+     "start": 6.4,
+     "end": 7.173,
+     "text": "year."
+    },
+    {
+     "start": 7.227,
+     "end": 7.28,
+     "text": "But"
+    },
+    {
+     "start": 7.44,
+     "end": 7.76,
+     "text": "Disney's"
+    },
+    {
+     "start": 7.84,
+     "end": 8.08,
+     "text": "own"
+    },
+    {
+     "start": 8.2,
+     "end": 8.56,
+     "text": "filings"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "put"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "the"
+    },
+    {
+     "start": 9.04,
+     "end": 9.2,
+     "text": "budget"
+    },
+    {
+     "start": 9.28,
+     "end": 9.44,
+     "text": "at"
+    },
+    {
+     "start": 9.56,
+     "end": 9.68,
+     "text": "three"
+    },
+    {
+     "start": 9.72,
+     "end": 10.08,
+     "text": "hundred"
+    },
+    {
+     "start": 10.12,
+     "end": 10.56,
+     "text": "seventy"
+    },
+    {
+     "start": 10.64,
+     "end": 10.8,
+     "text": "one"
+    },
+    {
+     "start": 11,
+     "end": 11.2,
+     "text": "million"
+    },
+    {
+     "start": 11.4,
+     "end": 11.6,
+     "text": "before"
+    },
+    {
+     "start": 11.72,
+     "end": 11.84,
+     "text": "tax"
+    },
+    {
+     "start": 11.92,
+     "end": 12.747,
+     "text": "credits,"
+    },
+    {
+     "start": 12.773,
+     "end": 12.8,
+     "text": "and"
+    },
+    {
+     "start": 12.88,
+     "end": 12.96,
+     "text": "the"
+    },
+    {
+     "start": 13.12,
+     "end": 13.28,
+     "text": "second"
+    },
+    {
+     "start": 13.4,
+     "end": 13.68,
+     "text": "weekend"
+    },
+    {
+     "start": 13.76,
+     "end": 14.08,
+     "text": "dropped"
+    },
+    {
+     "start": 14.2,
+     "end": 14.56,
+     "text": "sixty"
+    },
+    {
+     "start": 14.68,
+     "end": 14.8,
+     "text": "six"
+    },
+    {
+     "start": 14.88,
+     "end": 15.76,
+     "text": "percent."
+    }
+   ]
+  },
+  {
+   "start": 311.4006580000001,
+   "duration": 7.840000000000001,
+   "voice": "series/fantastic-four-first-steps/voice/tight/9788e7048daf.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "In"
+    },
+    {
+     "start": 0.24,
+     "end": 0.96,
+     "text": "India,"
+    },
+    {
+     "start": 1.04,
+     "end": 1.52,
+     "text": "Sacnilk"
+    },
+    {
+     "start": 1.56,
+     "end": 2.06,
+     "text": "estimates"
+    },
+    {
+     "start": 2.08,
+     "end": 2.44,
+     "text": "about"
+    },
+    {
+     "start": 2.48,
+     "end": 2.8,
+     "text": "thirty"
+    },
+    {
+     "start": 2.88,
+     "end": 3.12,
+     "text": "eight"
+    },
+    {
+     "start": 3.16,
+     "end": 3.52,
+     "text": "crore"
+    },
+    {
+     "start": 3.56,
+     "end": 4.2,
+     "text": "net,"
+    },
+    {
+     "start": 4.24,
+     "end": 4.6,
+     "text": "across"
+    },
+    {
+     "start": 4.64,
+     "end": 5.227,
+     "text": "English,"
+    },
+    {
+     "start": 5.253,
+     "end": 5.72,
+     "text": "Hindi,"
+    },
+    {
+     "start": 5.76,
+     "end": 6.16,
+     "text": "Tamil"
+    },
+    {
+     "start": 6.24,
+     "end": 6.4,
+     "text": "and"
+    },
+    {
+     "start": 6.44,
+     "end": 7.44,
+     "text": "Telugu."
+    }
+   ]
+  },
+  {
+   "start": 319.24065800000005,
+   "duration": 11.7,
+   "voice": "series/fantastic-four-first-steps/voice/tight/d54703a90bda.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.48,
+     "end": 1.04,
+     "text": "mid-credits"
+    },
+    {
+     "start": 1.2,
+     "end": 2,
+     "text": "scene."
+    },
+    {
+     "start": 2.12,
+     "end": 2.24,
+     "text": "Four"
+    },
+    {
+     "start": 2.36,
+     "end": 2.48,
+     "text": "years"
+    },
+    {
+     "start": 2.56,
+     "end": 3.24,
+     "text": "later,"
+    },
+    {
+     "start": 3.28,
+     "end": 3.44,
+     "text": "Sue"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "is"
+    },
+    {
+     "start": 3.68,
+     "end": 3.92,
+     "text": "reading"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "to"
+    },
+    {
+     "start": 4.16,
+     "end": 4.72,
+     "text": "Franklin"
+    },
+    {
+     "start": 4.8,
+     "end": 4.88,
+     "text": "and"
+    },
+    {
+     "start": 4.96,
+     "end": 5.12,
+     "text": "goes"
+    },
+    {
+     "start": 5.16,
+     "end": 5.2,
+     "text": "to"
+    },
+    {
+     "start": 5.28,
+     "end": 5.36,
+     "text": "get"
+    },
+    {
+     "start": 5.44,
+     "end": 5.76,
+     "text": "another"
+    },
+    {
+     "start": 6.16,
+     "end": 6.6,
+     "text": "book."
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "text": "When"
+    },
+    {
+     "start": 6.8,
+     "end": 6.88,
+     "text": "she"
+    },
+    {
+     "start": 6.96,
+     "end": 7.2,
+     "text": "comes"
+    },
+    {
+     "start": 7.28,
+     "end": 7.733,
+     "text": "back,"
+    },
+    {
+     "start": 7.787,
+     "end": 7.84,
+     "text": "a"
+    },
+    {
+     "start": 7.96,
+     "end": 8.08,
+     "text": "man"
+    },
+    {
+     "start": 8.12,
+     "end": 8.16,
+     "text": "in"
+    },
+    {
+     "start": 8.32,
+     "end": 8.427,
+     "text": "a"
+    },
+    {
+     "start": 8.533,
+     "end": 8.64,
+     "text": "green"
+    },
+    {
+     "start": 8.72,
+     "end": 8.96,
+     "text": "cloak"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "is"
+    },
+    {
+     "start": 9.2,
+     "end": 9.28,
+     "text": "with"
+    },
+    {
+     "start": 9.36,
+     "end": 9.8,
+     "text": "him,"
+    },
+    {
+     "start": 9.84,
+     "end": 10.08,
+     "text": "holding"
+    },
+    {
+     "start": 10.24,
+     "end": 10.347,
+     "text": "a"
+    },
+    {
+     "start": 10.453,
+     "end": 10.56,
+     "text": "metal"
+    },
+    {
+     "start": 11.04,
+     "end": 11.52,
+     "text": "mask."
+    }
+   ]
+  },
+  {
+   "start": 330.94065800000004,
+   "duration": 15,
+   "voice": "series/fantastic-four-first-steps/voice/tight/ecf6e12e0af3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "That's"
+    },
+    {
+     "start": 0.4,
+     "end": 0.72,
+     "text": "Doctor"
+    },
+    {
+     "start": 0.8,
+     "end": 1.52,
+     "text": "Doom,"
+    },
+    {
+     "start": 1.6,
+     "end": 1.84,
+     "text": "Robert"
+    },
+    {
+     "start": 1.92,
+     "end": 2.16,
+     "text": "Downey"
+    },
+    {
+     "start": 2.24,
+     "end": 2.88,
+     "text": "Junior,"
+    },
+    {
+     "start": 2.96,
+     "end": 3.92,
+     "text": "uncredited,"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "with"
+    },
+    {
+     "start": 4.16,
+     "end": 4.24,
+     "text": "his"
+    },
+    {
+     "start": 4.32,
+     "end": 4.64,
+     "text": "face"
+    },
+    {
+     "start": 4.72,
+     "end": 4.96,
+     "text": "never"
+    },
+    {
+     "start": 5.04,
+     "end": 6,
+     "text": "shown."
+    },
+    {
+     "start": 6.08,
+     "end": 6.4,
+     "text": "Vanessa"
+    },
+    {
+     "start": 6.52,
+     "end": 6.8,
+     "text": "Kirby"
+    },
+    {
+     "start": 6.92,
+     "end": 7.04,
+     "text": "says"
+    },
+    {
+     "start": 7.12,
+     "end": 7.28,
+     "text": "he"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "filmed"
+    },
+    {
+     "start": 7.6,
+     "end": 7.68,
+     "text": "it"
+    },
+    {
+     "start": 7.76,
+     "end": 8,
+     "text": "during"
+    },
+    {
+     "start": 8.04,
+     "end": 8.08,
+     "text": "the"
+    },
+    {
+     "start": 8.24,
+     "end": 8.4,
+     "text": "making"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "of"
+    },
+    {
+     "start": 8.64,
+     "end": 9.12,
+     "text": "Avengers:"
+    },
+    {
+     "start": 9.16,
+     "end": 10.24,
+     "text": "Doomsday."
+    },
+    {
+     "start": 10.32,
+     "end": 10.56,
+     "text": "Then"
+    },
+    {
+     "start": 10.64,
+     "end": 10.72,
+     "text": "the"
+    },
+    {
+     "start": 10.8,
+     "end": 10.96,
+     "text": "end"
+    },
+    {
+     "start": 11.16,
+     "end": 11.36,
+     "text": "credits"
+    },
+    {
+     "start": 11.44,
+     "end": 11.52,
+     "text": "say"
+    },
+    {
+     "start": 11.6,
+     "end": 11.68,
+     "text": "it"
+    },
+    {
+     "start": 11.76,
+     "end": 12.587,
+     "text": "outright:"
+    },
+    {
+     "start": 12.613,
+     "end": 12.64,
+     "text": "the"
+    },
+    {
+     "start": 12.72,
+     "end": 13.36,
+     "text": "Fantastic"
+    },
+    {
+     "start": 13.44,
+     "end": 13.76,
+     "text": "Four"
+    },
+    {
+     "start": 13.88,
+     "end": 14,
+     "text": "will"
+    },
+    {
+     "start": 14.3,
+     "end": 14.82,
+     "text": "return."
+    }
+   ]
+  },
+  {
+   "start": 345.94065800000004,
+   "duration": 8.64,
+   "voice": "series/fantastic-four-first-steps/voice/tight/385117c69875.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "The"
+    },
+    {
+     "start": 0.293,
+     "end": 0.44,
+     "text": "Fox"
+    },
+    {
+     "start": 0.48,
+     "end": 0.96,
+     "text": "films"
+    },
+    {
+     "start": 1.04,
+     "end": 1.32,
+     "text": "never"
+    },
+    {
+     "start": 1.36,
+     "end": 1.48,
+     "text": "got"
+    },
+    {
+     "start": 1.52,
+     "end": 1.733,
+     "text": "their"
+    },
+    {
+     "start": 1.76,
+     "end": 2.08,
+     "text": "cast"
+    },
+    {
+     "start": 2.12,
+     "end": 2.92,
+     "text": "right."
+    },
+    {
+     "start": 2.96,
+     "end": 3.16,
+     "text": "This"
+    },
+    {
+     "start": 3.2,
+     "end": 3.48,
+     "text": "one"
+    },
+    {
+     "start": 3.52,
+     "end": 4,
+     "text": "finally"
+    },
+    {
+     "start": 4.08,
+     "end": 4.76,
+     "text": "did,"
+    },
+    {
+     "start": 4.8,
+     "end": 4.92,
+     "text": "and"
+    },
+    {
+     "start": 4.96,
+     "end": 5.28,
+     "text": "Marvel"
+    },
+    {
+     "start": 5.36,
+     "end": 5.5,
+     "text": "is"
+    },
+    {
+     "start": 5.52,
+     "end": 5.88,
+     "text": "putting"
+    },
+    {
+     "start": 5.92,
+     "end": 6.12,
+     "text": "all"
+    },
+    {
+     "start": 6.16,
+     "end": 6.48,
+     "text": "four"
+    },
+    {
+     "start": 6.56,
+     "end": 6.96,
+     "text": "straight"
+    },
+    {
+     "start": 7.04,
+     "end": 7.32,
+     "text": "into"
+    },
+    {
+     "start": 7.34,
+     "end": 8.24,
+     "text": "Doomsday."
+    }
+   ]
+  },
+  {
+   "start": 354.580658,
+   "duration": 8.5,
+   "voice": "series/fantastic-four-first-steps/voice/tight/8d90313a7a1c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.6,
+     "text": "So,"
+    },
+    {
+     "start": 0.64,
+     "end": 0.96,
+     "text": "seven"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "and"
+    },
+    {
+     "start": 1.28,
+     "end": 1.36,
+     "text": "a"
+    },
+    {
+     "start": 1.36,
+     "end": 1.76,
+     "text": "half"
+    },
+    {
+     "start": 1.84,
+     "end": 1.96,
+     "text": "out"
+    },
+    {
+     "start": 2,
+     "end": 2.16,
+     "text": "of"
+    },
+    {
+     "start": 2.2,
+     "end": 2.92,
+     "text": "ten."
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "A"
+    },
+    {
+     "start": 3.12,
+     "end": 3.28,
+     "text": "good"
+    },
+    {
+     "start": 3.36,
+     "end": 4.08,
+     "text": "outing,"
+    },
+    {
+     "start": 4.12,
+     "end": 4.16,
+     "text": "a"
+    },
+    {
+     "start": 4.24,
+     "end": 4.56,
+     "text": "cast"
+    },
+    {
+     "start": 4.6,
+     "end": 4.907,
+     "text": "that"
+    },
+    {
+     "start": 4.933,
+     "end": 5.44,
+     "text": "finally"
+    },
+    {
+     "start": 5.52,
+     "end": 6.133,
+     "text": "lands,"
+    },
+    {
+     "start": 6.16,
+     "end": 6.32,
+     "text": "and"
+    },
+    {
+     "start": 6.4,
+     "end": 6.44,
+     "text": "a"
+    },
+    {
+     "start": 6.48,
+     "end": 6.76,
+     "text": "real"
+    },
+    {
+     "start": 6.8,
+     "end": 7.32,
+     "text": "Galactus"
+    },
+    {
+     "start": 7.36,
+     "end": 7.467,
+     "text": "at"
+    },
+    {
+     "start": 7.493,
+     "end": 8.32,
+     "text": "last."
+    }
+   ]
+  },
+  {
+   "start": 363.080658,
+   "duration": 6.9799999999999995,
+   "voice": "series/fantastic-four-first-steps/voice/tight/e7dba259254e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "My"
+    },
+    {
+     "start": 0.24,
+     "end": 0.4,
+     "text": "weak"
+    },
+    {
+     "start": 0.48,
+     "end": 1.36,
+     "text": "spot:"
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "the"
+    },
+    {
+     "start": 1.6,
+     "end": 1.92,
+     "text": "story"
+    },
+    {
+     "start": 2.04,
+     "end": 2.16,
+     "text": "is"
+    },
+    {
+     "start": 2.24,
+     "end": 2.4,
+     "text": "too"
+    },
+    {
+     "start": 2.48,
+     "end": 3.28,
+     "text": "generic,"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "and"
+    },
+    {
+     "start": 3.52,
+     "end": 4,
+     "text": "Galactus"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "was"
+    },
+    {
+     "start": 4.28,
+     "end": 4.4,
+     "text": "a"
+    },
+    {
+     "start": 4.52,
+     "end": 4.64,
+     "text": "big"
+    },
+    {
+     "start": 4.72,
+     "end": 5.04,
+     "text": "villain"
+    },
+    {
+     "start": 5.12,
+     "end": 5.2,
+     "text": "who"
+    },
+    {
+     "start": 5.28,
+     "end": 5.68,
+     "text": "ended"
+    },
+    {
+     "start": 5.8,
+     "end": 5.92,
+     "text": "so"
+    },
+    {
+     "start": 6,
+     "end": 6.8,
+     "text": "quickly."
+    }
+   ]
+  },
+  {
+   "start": 370.06065800000005,
+   "duration": 8.1,
+   "voice": "series/fantastic-four-first-steps/voice/tight/26c74b5599ed.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "A"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "man"
+    },
+    {
+     "start": 0.44,
+     "end": 0.48,
+     "text": "in"
+    },
+    {
+     "start": 0.56,
+     "end": 0.64,
+     "text": "a"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "green"
+    },
+    {
+     "start": 1.04,
+     "end": 1.44,
+     "text": "cloak"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "just"
+    },
+    {
+     "start": 1.76,
+     "end": 1.92,
+     "text": "met"
+    },
+    {
+     "start": 2,
+     "end": 2.987,
+     "text": "Franklin."
+    },
+    {
+     "start": 3.093,
+     "end": 3.2,
+     "text": "Before"
+    },
+    {
+     "start": 3.24,
+     "end": 3.28,
+     "text": "he"
+    },
+    {
+     "start": 3.36,
+     "end": 4.2,
+     "text": "arrives,"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "one"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "more"
+    },
+    {
+     "start": 4.64,
+     "end": 4.8,
+     "text": "stop"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "on"
+    },
+    {
+     "start": 5,
+     "end": 5.04,
+     "text": "the"
+    },
+    {
+     "start": 5.12,
+     "end": 5.84,
+     "text": "road:"
+    },
+    {
+     "start": 5.92,
+     "end": 6.76,
+     "text": "Spider-Man,"
+    },
+    {
+     "start": 6.8,
+     "end": 7.04,
+     "text": "Brand"
+    },
+    {
+     "start": 7.12,
+     "end": 7.2,
+     "text": "New"
+    },
+    {
+     "start": 7.36,
+     "end": 7.92,
+     "text": "Day."
+    }
+   ]
+  },
+  {
+   "start": 378.16065800000007,
+   "duration": 22
+  }
+ ],
+ "total": 400.16065800000007
+}

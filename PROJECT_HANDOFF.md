@@ -1,5 +1,32 @@
 # Movie Idiots — project handoff and continuation plan
 
+## Status at wind-down (9 December 2026)
+
+The owner stopped the channel after *Avengers: Doomsday* (India release 17 Dec 2026). Reason: about 57 net subscribers in three months, flat weekly views, and running costs above any likely revenue (`docs/analytics/review-2026-12-08.md`, `docs/analytics/api-2026-12-09.json`). No new work is planned.
+
+Everything is uploaded and scheduled through the YouTube API (`scripts/series.ts upload`). Rows with video IDs are in `docs/uploads.csv`.
+
+| Date (IST) | Video | ID |
+|---|---|---|
+| 10 Dec 17:00 | Captain America: Brave New World | edhZAzpfwtU |
+| 10 Dec 19:00 | Mental Facts #21 (Toxic) | xfZOpsZ9_A8 |
+| 11 Dec 17:00 | Thunderbolts* | nnY4f6avXSU |
+| 11 Dec 19:00 | Mental Facts #22 (Doomsday IMAX) | UvwHWxMVtLM |
+| 12 Dec 17:00 | The Fantastic Four: First Steps | g9qRWVhZG3I |
+| 14 Dec 17:00 | Spider-Man: Brand New Day | CraSNFFGgRk |
+| 16 Dec 17:00 | Avengers: Doomsday, watch this first (last video) | obXYzTvmGNg |
+
+Loose ends:
+
+- The first F4 upload, `OzM3J5-E8D4`, is private and unscheduled. Delete it in Studio if you want; nothing links to it.
+- ElevenLabs (Creator plan) renews on 17 Dec. Cancel it before then if the channel stays closed. The cloned voice stays in the account until the account is deleted.
+- Masters of uploaded episodes are in `D:\Archive\movie-idiots\series\<slug>\episode-filmcraft.mp4`. Raw renders were deleted; rebuild with `npx tsx --env-file=.env scripts/series.ts render <slug>` (needs the owner's film files in `D:\Movies\MCU`). For a thumbnail swap, run `scripts/series.ts thumbnail <slug> --confirm`.
+- `src/youtube.ts` `setPrivacy` now sends `publishAt: null`, so making a scheduled video private also clears its schedule.
+
+To restart later, read `docs/road-to-doomsday.md` (long-form pipeline), `docs/collage-shorts.md` (Shorts), `docs/channel-voice.md` (voice rules), and `docs/post-doomsday-ideas.md` plus `docs/hindi-reviews-plan.md` (the unstarted Hindi review ideas). The section below is the original October handoff; parts of it are out of date.
+
+---
+
 Updated 7 October 2026 (pulled `main` to `585bbfb`; Shorts idea backlog in `docs/shorts-ideas.md`). Start here when resuming in another checkout or agent session.
 
 Repository: https://github.com/dattaprasad-r-ekavade/movie_idiots

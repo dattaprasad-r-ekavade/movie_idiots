@@ -23,4 +23,13 @@ async def main():
         json.dump(words, timing, ensure_ascii=False)
     print(json.dumps({"voice": config.get("voice", "hi-IN-MadhurNeural"), "words": len(words)}))
 
-asyncio.run(main())
+# Edge sometimes returns no audio for a valid request (seen Dec 2026); retry a few times before giving up.
+for attempt in range(6):
+    try:
+        asyncio.run(main())
+        break
+    except edge_tts.exceptions.NoAudioReceived:
+        if attempt == 5:
+            raise
+        import time
+        time.sleep(2 + attempt * 2)

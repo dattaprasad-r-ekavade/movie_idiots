@@ -31,6 +31,13 @@ import {episode as doctorStrangeMultiverseOfMadness} from './doctor-strange-mult
 import {episode as loveAndThunderWakandaForever} from './love-and-thunder-wakanda-forever';
 import {episode as quantumaniaTheMarvels} from './quantumania-the-marvels';
 import {episode as guardiansVol3} from './guardians-of-the-galaxy-vol-3';
+import {episode as xMenPrimer} from './x-men-primer';
+import {episode as deadpoolAndWolverine} from './deadpool-and-wolverine';
+import {episode as captainAmericaBraveNewWorld} from './captain-america-brave-new-world';
+import {episode as thunderbolts} from './thunderbolts';
+import {episode as fantasticFourFirstSteps} from './fantastic-four-first-steps';
+import {episode as spiderManBrandNewDay} from './spider-man-brand-new-day';
+import {episode as avengersDoomsdayBeforeYouWatch} from './avengers-doomsday-before-you-watch';
 import {episode as cardsSample} from './cards-sample';
 
-export const EPISODES: Episode[] = [ironMan, incredibleHulk, ironMan2, thor, captainAmerica, avengers, ironMan3DarkWorld, winterSoldier, ageOfUltron, guardians, antMan, civilWar, doctorStrange, guardiansVol2, spiderManHomecoming, thorRagnarok, blackPanther, avengersInfinityWar, antManAndTheWasp, captainMarvel, avengersEndgame, spiderManFarFromHome, blackWidow, shangChi, eternals, lokiWhatIf, spiderManNoWayHome, doctorStrangeMultiverseOfMadness, loveAndThunderWakandaForever, quantumaniaTheMarvels, guardiansVol3, cardsSample];
+export const EPISODES: Episode[] = [ironMan, incredibleHulk, ironMan2, thor, captainAmerica, avengers, ironMan3DarkWorld, winterSoldier, ageOfUltron, guardians, antMan, civilWar, doctorStrange, guardiansVol2, spiderManHomecoming, thorRagnarok, blackPanther, avengersInfinityWar, antManAndTheWasp, captainMarvel, avengersEndgame, spiderManFarFromHome, blackWidow, shangChi, eternals, lokiWhatIf, spiderManNoWayHome, doctorStrangeMultiverseOfMadness, loveAndThunderWakandaForever, quantumaniaTheMarvels, guardiansVol3, xMenPrimer, deadpoolAndWolverine, captainAmericaBraveNewWorld, thunderbolts, fantasticFourFirstSteps, spiderManBrandNewDay, avengersDoomsdayBeforeYouWatch, cardsSample];

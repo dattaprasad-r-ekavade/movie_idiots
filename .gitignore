@@ -21,3 +21,6 @@ public/series/*/music.wav
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Film clips for mascot gag tests (not ours to commit)
+public/mascot-test/

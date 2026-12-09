@@ -4,6 +4,7 @@ import React from 'react';
 import {random, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C} from '../theme';
 import type {Timing} from '../timeline';
+import {CaseFx, ScreenFace, facePalette, type Face2} from './ScreenFace';
 
 export type Expression = 'neutral' | 'happy' | 'shock' | 'skeptic' | 'wink' | 'sad' | 'angry';
 export type PoseName = 'idle' | 'wave' | 'point' | 'shrug' | 'present' | 'facepalm' | 'thumbsUp' | 'think';
@@ -133,10 +134,16 @@ export type TVHeadProps = {
   glove?: string;
   tie?: string;
   idle?: boolean;
+  /** v2 roast face (ScreenFace). Overrides `expression` when set. */
+  face2?: Face2;
+  /** Counter value for the 'win' / 'sin' faces. */
+  count?: number;
+  /** Draw only the TV head (for overlays on film clips). viewBox becomes the head box. */
+  headOnly?: boolean;
 };
 
 /** viewBox 600×1000. Feet rest at y≈960. */
-export function TVHead({width = 600, expression = 'neutral', pose = POSES.idle, mouth = 0, screen = 'face', glove, tie = C.red, idle = true}: TVHeadProps) {
+export function TVHead({width = 600, expression = 'neutral', pose = POSES.idle, mouth = 0, screen = 'face', glove, tie = C.red, idle = true, face2, count = 0, headOnly = false}: TVHeadProps) {
   const frame = useCurrentFrame();
   const breathe = idle ? Math.sin(frame / 18) * 4 : 0;
   const sway = idle ? Math.sin(frame / 27) * 1.2 : 0;
@@ -147,7 +154,7 @@ export function TVHead({width = 600, expression = 'neutral', pose = POSES.idle, 
   const flicker = 0.92 + random(`tv-${Math.floor(frame / 2)}`) * 0.08;
   const thumb = pose.right.elbow > 110 && pose.right.shoulder > 0 && pose.right.shoulder < 45;
   return (
-    <svg viewBox="0 0 600 1000" width={width} style={{overflow: 'visible'}}>
+    <svg viewBox={headOnly ? '120 0 360 400' : '0 0 600 1000'} width={width} style={{overflow: 'visible'}}>
       <defs>
         <clipPath id="tv-screen">
           <rect x={172} y={150} width={220} height={196} rx={40} />
@@ -163,14 +170,17 @@ export function TVHead({width = 600, expression = 'neutral', pose = POSES.idle, 
           </feMerge>
         </filter>
       </defs>
+      {!headOnly && <>
       {/* legs + shoes */}
       <path d="M232,640 L292,640 L288,930 L240,930Z" fill={SUIT_DARK} />
       <path d="M308,640 L368,640 L360,930 L312,930Z" fill={SUIT_DARK} />
       <path d="M222,925 Q226,905 262,905 L292,908 L294,955 L214,955 Q206,940 222,925Z" fill="#111" />
       <path d="M306,908 L338,905 Q374,905 378,925 Q394,940 386,955 L306,955Z" fill="#111" />
+      </>}
       <g transform={`translate(0 ${breathe}) rotate(${sway} 300 640)`}>
         {/* back arm first when it crosses behind */}
-        <ArmRig arm={pose.left} mirror={false} glove={glove} />
+        {!headOnly && <ArmRig arm={pose.left} mirror={false} glove={glove} />}
+        {!headOnly && <>
         {/* torso */}
         <path d="M178,412 Q300,388 422,412 L398,668 L202,668Z" fill={SUIT} />
         <path d="M262,402 L338,402 L300,540Z" fill={C.white} />
@@ -181,6 +191,7 @@ export function TVHead({width = 600, expression = 'neutral', pose = POSES.idle, 
         <circle cx={300} cy={580} r={7} fill="#0d0f18" />
         <circle cx={300} cy={622} r={7} fill="#0d0f18" />
         <path d="M352,470 L392,466 L390,478 L352,482Z" fill={C.white} opacity={0.9} />
+        </>}
         {/* neck */}
         <rect x={270} y={372} width={60} height={34} rx={8} fill="#2a2d36" />
         {/* antennas */}
@@ -197,9 +208,13 @@ export function TVHead({width = 600, expression = 'neutral', pose = POSES.idle, 
         <rect x={148} y={124} width={304} height={256} rx={34} fill={CASE} />
         <rect x={148} y={124} width={304} height={30} rx={15} fill={CASE_LIGHT} opacity={0.6} />
         <rect x={160} y={138} width={244} height={220} rx={46} fill="#22252d" />
-        <rect x={172} y={150} width={220} height={196} rx={40} fill={SCREEN} />
+        <rect x={172} y={150} width={220} height={196} rx={40} fill={face2 ? facePalette(face2).tint : SCREEN} />
         <g clipPath="url(#tv-screen)" opacity={flicker}>
-          {screen === 'face' ? (
+          {face2 && screen === 'face' ? (
+            <g filter="url(#tv-glow)">
+              <ScreenFace face={face2} frame={frame} open={mouth} count={count} blink={blink} />
+            </g>
+          ) : screen === 'face' ? (
             <g filter="url(#tv-glow)">
               <Eye x={238} y={232} kind={expression} side="l" blink={blink} />
               <Eye x={326} y={232} kind={expression} side="r" blink={blink} />
@@ -226,7 +241,8 @@ export function TVHead({width = 600, expression = 'neutral', pose = POSES.idle, 
           <line key={y} x1={414} y1={y} x2={440} y2={y} stroke="#22252d" strokeWidth={5} strokeLinecap="round" />
         ))}
         <circle cx={418} cy={360} r={5} fill={frame % 60 < 30 ? '#ff4d4d' : '#6a2020'} />
-        <ArmRig arm={pose.right} mirror glove={glove} thumb={thumb} />
+        {face2 && <CaseFx face={face2} frame={frame} />}
+        {!headOnly && <ArmRig arm={pose.right} mirror glove={glove} thumb={thumb} />}
       </g>
     </svg>
   );

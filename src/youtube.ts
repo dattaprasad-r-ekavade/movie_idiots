@@ -225,7 +225,8 @@ export async function setPrivacy(videoId: string, privacyStatus: 'private' | 'un
   const cur = await yt.videos.list({part: ['status'], id: [videoId]});
   const status = cur.data.items?.[0]?.status;
   if (!status) throw new Error(`No video ${videoId} on this channel`);
-  const res = await yt.videos.update({part: ['status'], requestBody: {id: videoId, status: {...status, privacyStatus, publishAt: undefined}}});
+  // publishAt must be null, not undefined: JSON drops undefined and YouTube then keeps the old schedule.
+  const res = await yt.videos.update({part: ['status'], requestBody: {id: videoId, status: {...status, privacyStatus, publishAt: null}}});
   return res.data.status;
 }
 
@@ -255,4 +256,25 @@ export async function localize(videoId: string, lang: string, text: {title: stri
 export async function setThumbnail(videoId: string, file: string) {
   const yt = await api();
   await yt.thumbnails.set({videoId, media: {body: createReadStream(file)}});
+}
+
+/** YouTube Analytics API v2 reports.query for this channel (read-only; needs the API enabled in the Cloud project). */
+export async function analyticsReport(params: Record<string, string>) {
+  const client = await authClient();
+  const url = new URL('https://youtubeanalytics.googleapis.com/v2/reports');
+  for (const [k, v] of Object.entries({ids: 'channel==MINE', ...params})) url.searchParams.set(k, v);
+  const res = await client.request<{columnHeaders: {name: string}[]; rows?: (string | number)[][]}>({url: url.toString()});
+  const cols = res.data.columnHeaders.map((c) => c.name);
+  return (res.data.rows ?? []).map((r) => Object.fromEntries(r.map((v, i) => [cols[i], v])));
+}
+
+/** Public counts and duration for any number of this channel's videos (Data API, 1 unit per 50). */
+export async function videoStats(ids: string[]) {
+  const yt = await api();
+  const out: {id: string; title: string; publishedAt: string; duration: string; views: number; likes: number; comments: number}[] = [];
+  for (let i = 0; i < ids.length; i += 50) {
+    const res = await yt.videos.list({part: ['snippet', 'statistics', 'contentDetails'], id: ids.slice(i, i + 50)});
+    for (const v of res.data.items ?? []) out.push({id: v.id!, title: v.snippet?.title ?? '', publishedAt: v.snippet?.publishedAt ?? '', duration: v.contentDetails?.duration ?? '', views: Number(v.statistics?.viewCount ?? 0), likes: Number(v.statistics?.likeCount ?? 0), comments: Number(v.statistics?.commentCount ?? 0)});
+  }
+  return out;
 }
