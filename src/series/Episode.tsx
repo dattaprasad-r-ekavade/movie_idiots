@@ -240,10 +240,10 @@ function CardView({card, e, duration, words}: {card: Card; e: Episode; duration:
       return (
         <AbsoluteFill style={center}>
           <Backdrop />
-          <Title size={40} color={C.gold}>A Movie Idiots revisit</Title>
+          <Title size={40} color={C.gold}>{e.standalone?.kicker ?? 'A Movie Idiots revisit'}</Title>
           <Title size={e.film.length > 40 ? 120 : 190} color={C.ink} delay={6}>{e.film}</Title>
           <Title size={60} color={C.steel} delay={12}>{e.year}</Title>
-          <div style={{marginTop: 20, opacity: 0.85}}><Pop src={asset('logo')} width={520} delay={18} /></div>
+          {!e.standalone && <div style={{marginTop: 20, opacity: 0.85}}><Pop src={asset('logo')} width={520} delay={18} /></div>}
         </AbsoluteFill>
       );
     case 'doom':
@@ -278,12 +278,12 @@ function CardView({card, e, duration, words}: {card: Card; e: Episode; duration:
         <AbsoluteFill style={center}>
           <Backdrop />
           <Title size={64} color={C.gold}>{card.title}</Title>
-          <div style={{display: 'flex', flexDirection: 'column', gap: 26, marginTop: 20}}>
+          <div style={{display: 'flex', flexDirection: 'column', gap: card.items.length > 4 ? 14 : 26, marginTop: 20, marginBottom: card.items.length > 4 ? 120 : 0}}>
             {card.items.map((item, i) => (
               <Stagger key={i} i={i} n={card.items.length} duration={duration}>
                 <div style={{display: 'flex', alignItems: 'center', gap: 28}}>
-                  <div style={{width: 62, height: 62, borderRadius: 12, background: C.red, color: C.ink, fontFamily: F.title, fontSize: 40, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>✕</div>
-                  <div style={{fontFamily: F.title, fontSize: 70, color: C.ink, textTransform: 'uppercase'}}>{item}</div>
+                  <div style={{width: card.items.length > 4 ? 50 : 62, height: card.items.length > 4 ? 50 : 62, borderRadius: 12, background: card.mark === 'check' ? '#2f8f4e' : card.mark === 'number' ? C.gold : C.red, color: card.mark === 'number' ? C.bg : C.ink, fontFamily: F.title, fontSize: 40, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{card.mark === 'check' ? '✓' : card.mark === 'number' ? i + 1 : '✕'}</div>
+                  <div style={{fontFamily: F.title, fontSize: card.items.length > 4 ? 54 : 70, color: C.ink, textTransform: 'uppercase'}}>{item}</div>
                 </div>
               </Stagger>
             ))}
@@ -363,14 +363,14 @@ function CardView({card, e, duration, words}: {card: Card; e: Episode; duration:
     case 'outro':
       return <EndCTA duration={duration} clicks={{like: wordFrame(words, 'like', 40, true), share: wordFrame(words, 'share', 80), sub: wordFrame(words, 'subscri', 120)}} />;
     case 'endscreen':
-      return <EndScreen logo={asset('logo')} next={e.next} duration={duration} />;
+      return <EndScreen logo={e.standalone ? undefined : asset('logo')} next={e.next} duration={duration} tagline={e.standalone?.tagline} nextLabel={e.standalone?.nextLabel} accent={e.standalone?.accent} glow={e.standalone?.glow} />;
     case 'next':
       return (
         <AbsoluteFill style={center}>
           <Backdrop />
-          <Title size={50} color={C.gold}>Next on the road</Title>
+          <Title size={50} color={C.gold}>{e.standalone?.nextLabel ?? 'Next on the road'}</Title>
           <Title size={e.next.length > 20 ? 100 : 120} color={C.ink} delay={8}>{e.next}</Title>
-          <div style={{marginTop: 30, opacity: interpolate(frame, [duration - 20, duration], [1, 0], clamp)}}><Pop src={asset('logo')} width={600} delay={20} /></div>
+          {!e.standalone && <div style={{marginTop: 30, opacity: interpolate(frame, [duration - 20, duration], [1, 0], clamp)}}><Pop src={asset('logo')} width={600} delay={20} /></div>}
         </AbsoluteFill>
       );
   }

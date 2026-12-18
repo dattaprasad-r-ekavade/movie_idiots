@@ -11,7 +11,7 @@ export type Card =
   /** The Doomsday link: an image beside up to four lines (defaults: Downey returns as Doctor Doom, teaser poster). */
   | {card: 'doom'; poster?: string; lines?: [string, string, string, string?]}
   | {card: 'chapter'; text: string; kicker?: string}
-  | {card: 'list'; title: string; items: string[]}
+  | {card: 'list'; title: string; items: string[]; /** Marker before each item: 'x' (default, a red cross), 'check' or 'number'. */ mark?: 'x' | 'check' | 'number'}
   | {card: 'steps'; title: string; items: {year: string; text: string}[]}
   | {card: 'numbers'; items: {value: string; label: string}[]}
   | {card: 'love'; n: number; text: string}
@@ -93,6 +93,24 @@ export type Episode = {
   musicCredit?: string;
   /** Description credit for trailer and interview footage (channels and titles). */
   footageCredit?: string;
+  /** Standalone episodes outside Road to Doomsday: end-screen and description text in place of the series lines. */
+  standalone?: {
+    /** Small line above the film name on the title card (default "A Movie Idiots revisit"). */
+    kicker?: string;
+    /** End-screen line under the logo (default "One Marvel movie at a time"). */
+    tagline: string;
+    /** Label above the next-video box and on the `next` card (default "Next on the road"). */
+    nextLabel: string;
+    /** Description lines in place of the series line and "Next on the road" (English, Hindi). */
+    line: string;
+    lineHi: string;
+    /** Rights holders for the fair-use line (default "Marvel Studios"), and the companies Movie Idiots is not affiliated with. */
+    owner: string;
+    notAffiliated: string;
+    /** End-screen accent and background glow colours (default Doomsday green). The series logo is not shown. */
+    accent?: string;
+    glow?: string;
+  };
   /** Fact sources (URL + what it supports); listed by site name in the YouTube description. */
   sources?: {url: string; note: string}[];
   /** YouTube text for `series package` (see the youtube-seo skill): opening paragraph(s), 3 hashtags, tags. */

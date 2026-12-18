@@ -195,7 +195,7 @@ export function EndCTA({headline = 'Thanks for watching', duration, clicks: at}:
  * spaces for YouTube end-screen elements (two videos and the subscribe button; add them in YouTube Studio, last 5-20 s).
  * Frames: video boxes at x 200 / 1040, y 300, 680x383; subscribe circle centred at (960, 850), 220 px.
  */
-export function EndScreen({logo, next, duration, bpm = 92}: {logo: string; next: string; duration?: number; bpm?: number}) {
+export function EndScreen({logo, next, duration, bpm = 92, tagline = 'One Marvel movie at a time', nextLabel = 'Next on the road', accent = '#3cff6a', glow = '#1d7a3a'}: {logo?: string; next: string; duration?: number; bpm?: number; tagline?: string; nextLabel?: string; accent?: string; glow?: string}) {
   const frame = useCurrentFrame();
   const {fps, durationInFrames: comp} = useVideoConfig();
   const total = duration ?? comp;
@@ -227,19 +227,19 @@ export function EndScreen({logo, next, duration, bpm = 92}: {logo: string; next:
   };
   return (
     <AbsoluteFill style={{opacity: out, background: C.bg}}>
-      <AbsoluteFill style={{background: `radial-gradient(ellipse at ${50 + 10 * Math.sin(frame / 90)}% ${45 + 6 * Math.cos(frame / 70)}%, #1d7a3a44 0%, #7a101833 35%, ${C.bg} 70%)`}} />
+      <AbsoluteFill style={{background: `radial-gradient(ellipse at ${50 + 10 * Math.sin(frame / 90)}% ${45 + 6 * Math.cos(frame / 70)}%, ${glow}44 0%, #7a101833 35%, ${C.bg} 70%)`}} />
       {/* Light rays behind the logo. */}
-      <AbsoluteFill style={{opacity: 0.18 * (1 - settle) * logoIn, background: `repeating-conic-gradient(from ${frame * 0.4}deg at 50% 45%, #3cff6a 0deg 4deg, transparent 4deg 18deg)`}} />
+      <AbsoluteFill style={{opacity: 0.18 * (1 - settle) * logoIn, background: `repeating-conic-gradient(from ${frame * 0.4}deg at 50% 45%, ${accent} 0deg 4deg, transparent 4deg 18deg)`}} />
       {embers.map((m, i) => (
-        <div key={i} style={{position: 'absolute', left: m.x, top: m.y, width: m.s, height: m.s, borderRadius: '50%', background: m.gold ? C.gold : '#3cff6a', opacity: m.o, boxShadow: `0 0 ${m.s * 3}px ${m.gold ? C.gold : '#3cff6a'}`}} />
+        <div key={i} style={{position: 'absolute', left: m.x, top: m.y, width: m.s, height: m.s, borderRadius: '50%', background: m.gold ? C.gold : accent, opacity: m.o, boxShadow: `0 0 ${m.s * 3}px ${m.gold ? C.gold : accent}`}} />
       ))}
-      <div style={{position: 'absolute', left: '50%', top: interpolate(settle, [0, 1], [470, 120]), transform: `translate(-50%, -50%) scale(${logoIn * interpolate(settle, [0, 1], [1, 0.42]) * (1 + 0.015 * bob)})`, filter: `drop-shadow(0 0 ${30 + 20 * bob}px #3cff6a88)`}}>
-        <Img src={logo} style={{width: 900}} />
+      <div style={{position: 'absolute', left: '50%', top: interpolate(settle, [0, 1], [470, 120]), transform: `translate(-50%, -50%) scale(${logoIn * interpolate(settle, [0, 1], [1, 0.42]) * (1 + 0.015 * bob)})`, filter: `drop-shadow(0 0 ${30 + 20 * bob}px ${accent}88)`}}>
+        {logo ? <Img src={logo} style={{width: 900}} /> : <div style={{fontFamily: F.title, fontSize: 190, lineHeight: 1, color: C.gold, textTransform: 'uppercase', letterSpacing: 6, whiteSpace: 'nowrap'}}>Movie Idiots</div>}
       </div>
       <div style={{position: 'absolute', left: 0, right: 0, top: 760, textAlign: 'center', fontFamily: F.title, fontSize: 44, color: C.ink, textTransform: 'uppercase', letterSpacing: 2, opacity: interpolate(frame, [fps * 1.4, fps * 2], [0, 1], clamp) * (1 - frames)}}>
-        One Marvel movie at a time
+        {tagline}
       </div>
-      <Box x={200} label="Next on the road" title={next} delay={0} />
+      <Box x={200} label={nextLabel} title={next} delay={0} />
       <Box x={1040} label="Watch next" delay={6} />
       {/* Subscribe button space (YouTube draws the channel icon here). */}
       <div style={{position: 'absolute', left: 960 - 110, top: 850 - 110, width: 220, height: 220, borderRadius: '50%', border: `4px solid ${C.red}`, boxShadow: `0 0 ${24 + 24 * bob}px ${C.red}88`, opacity: frames, transform: `scale(${0.9 + 0.1 * frames + 0.03 * bob})`}} />

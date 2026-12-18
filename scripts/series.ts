@@ -296,8 +296,7 @@ ${e.title}
 DESCRIPTION
 ${e.youtube.description}
 
-Road to Doomsday: one Marvel movie at a time, from the very beginning.
-Next on the road: ${e.next}.
+${seriesLines(e).en.join('\n')}
 
 ${e.youtube.hashtags.map((h) => `#${h}`).join(' ')}
 
@@ -317,7 +316,7 @@ ${e.footageCredit ? `FOOTAGE CREDITS
 ${e.footageCredit}
 
 ` : ''}FAIR USE
-This video is commentary and criticism. Short film clips (6 seconds or less each), posters and stills are used to discuss and review the film. ${e.film} and all related characters belong to Marvel Studios. Movie Idiots is not affiliated with Marvel, Disney, Paramount or Universal.
+This video is commentary and criticism. Short film clips (6 seconds or less each), posters and stills are used to discuss and review the film. ${e.film} and all related characters belong to ${e.standalone?.owner ?? 'Marvel Studios'}. Movie Idiots is not affiliated with ${e.standalone?.notAffiliated ?? 'Marvel, Disney, Paramount or Universal'}.
 
 MUSIC
 ${e.musicCredit ?? MUSIC_CREDIT}
@@ -356,6 +355,12 @@ function uploadText() {
 const SERIES_LINE = 'Road to Doomsday: one Marvel movie at a time, from the very beginning.';
 const SERIES_LINE_HI = 'Road to Doomsday: शुरुआत से, एक-एक करके हर Marvel film.';
 
+/** Description lines after the opening paragraph: the series line and next film, or a standalone episode's own line. */
+function seriesLines(e: ReturnType<typeof episode>) {
+  if (e.standalone) return {en: [e.standalone.line], hi: [e.standalone.lineHi]};
+  return {en: [SERIES_LINE, `Next on the road: ${e.next}.`], hi: [SERIES_LINE_HI, `अगली film: ${e.next}.`]};
+}
+
 /** Hindi title/description from episode.youtube.hi: swaps the opening paragraph and series lines, keeps chapters, sources and credits. */
 function hindiText(t: {title: string; description: string}) {
   const e = episode();
@@ -363,8 +368,7 @@ function hindiText(t: {title: string; description: string}) {
   if (!hi) return undefined;
   const swaps: [string, string][] = [
     [e.youtube!.description, hi.description],
-    [SERIES_LINE, SERIES_LINE_HI],
-    [`Next on the road: ${e.next}.`, `अगली film: ${e.next}.`],
+    ...seriesLines(e).en.map((l, i): [string, string] => [l, seriesLines(e).hi[i]]),
   ];
   let description = t.description;
   for (const [a, b] of swaps) {
@@ -437,7 +441,7 @@ async function upload() {
   set('length_s', String(Math.round(probe(file))));
   set('format', 'series');
   set('video_id', res.id);
-  set('notes', `Road to Doomsday long-form; uploaded via API ${new Date().toISOString().slice(0, 10)}, scheduled ${ist} IST`);
+  set('notes', `${e.standalone ? 'Standalone long-form' : 'Road to Doomsday long-form'}; uploaded via API ${new Date().toISOString().slice(0, 10)}, scheduled ${ist} IST`);
   rows.push(row);
   writeFileSync(csv, stringifyCsv(rows));
 }
