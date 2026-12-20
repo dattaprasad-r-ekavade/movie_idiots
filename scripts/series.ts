@@ -411,7 +411,8 @@ async function upload() {
   const m = at.match(/^(\d{4}-\d{2}-\d{2})[ T](\d{1,2}):(\d{2})$/);
   if (!m) throw new Error('Pass --at "YYYY-MM-DD HH:mm" (India time)');
   const when = new Date(`${m[1]}T${m[2].padStart(2, '0')}:${m[3]}:00+05:30`);
-  if (when.getTime() < Date.now() + 60 * 60 * 1000) throw new Error('Schedule at least an hour ahead');
+  const lead = Number(option('min-lead', '60'));
+  if (when.getTime() < Date.now() + lead * 60 * 1000) throw new Error(`Schedule at least ${lead} min ahead (--min-lead N to change)`);
   const file = outDir(option('file', 'episode-filmcraft.mp4'));
   const thumb = outDir('thumbnail.jpg');
   const t = uploadText();
@@ -441,7 +442,7 @@ async function upload() {
   set('length_s', String(Math.round(probe(file))));
   set('format', 'series');
   set('video_id', res.id);
-  set('notes', `${e.standalone ? 'Standalone long-form' : 'Road to Doomsday long-form'}; uploaded via API ${new Date().toISOString().slice(0, 10)}, scheduled ${ist} IST`);
+  set('notes', `${episode().standalone ? 'Standalone long-form' : 'Road to Doomsday long-form'}; uploaded via API ${new Date().toISOString().slice(0, 10)}, scheduled ${ist} IST`);
   rows.push(row);
   writeFileSync(csv, stringifyCsv(rows));
 }

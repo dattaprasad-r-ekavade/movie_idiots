@@ -1,0 +1,5760 @@
+{
+ "beats": [
+  {
+   "start": 0,
+   "duration": 5.3999999999999915
+  },
+  {
+   "start": 5.3999999999999915,
+   "duration": 11.54,
+   "voice": "series/avengers-doomsday-review/voice/tight/271ef7d8d945.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Critics"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "gave"
+    },
+    {
+     "start": 0.72,
+     "end": 1.24,
+     "text": "Avengers:"
+    },
+    {
+     "start": 1.28,
+     "end": 1.76,
+     "text": "Doomsday"
+    },
+    {
+     "start": 2,
+     "end": 2.32,
+     "text": "forty"
+    },
+    {
+     "start": 2.48,
+     "end": 2.88,
+     "text": "percent"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "on"
+    },
+    {
+     "start": 3.12,
+     "end": 3.36,
+     "text": "Rotten"
+    },
+    {
+     "start": 3.44,
+     "end": 4.2,
+     "text": "Tomatoes."
+    },
+    {
+     "start": 4.4,
+     "end": 4.64,
+     "text": "That's"
+    },
+    {
+     "start": 4.68,
+     "end": 4.72,
+     "text": "the"
+    },
+    {
+     "start": 4.96,
+     "end": 5.28,
+     "text": "lowest"
+    },
+    {
+     "start": 5.44,
+     "end": 5.6,
+     "text": "score"
+    },
+    {
+     "start": 5.64,
+     "end": 5.68,
+     "text": "in"
+    },
+    {
+     "start": 5.76,
+     "end": 5.84,
+     "text": "the"
+    },
+    {
+     "start": 5.92,
+     "end": 6.16,
+     "text": "whole"
+    },
+    {
+     "start": 6.24,
+     "end": 7.12,
+     "text": "MCU."
+    },
+    {
+     "start": 7.44,
+     "end": 7.76,
+     "text": "Fans"
+    },
+    {
+     "start": 7.84,
+     "end": 7.92,
+     "text": "gave"
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "it"
+    },
+    {
+     "start": 8.28,
+     "end": 8.48,
+     "text": "eighty"
+    },
+    {
+     "start": 8.56,
+     "end": 9.04,
+     "text": "three."
+    },
+    {
+     "start": 9.28,
+     "end": 9.52,
+     "text": "Same"
+    },
+    {
+     "start": 9.6,
+     "end": 10.24,
+     "text": "movie."
+    },
+    {
+     "start": 10.48,
+     "end": 10.56,
+     "text": "So"
+    },
+    {
+     "start": 10.64,
+     "end": 10.8,
+     "text": "who's"
+    },
+    {
+     "start": 10.88,
+     "end": 11.36,
+     "text": "right?"
+    }
+   ]
+  },
+  {
+   "start": 16.93999999999999,
+   "duration": 7.3,
+   "voice": "series/avengers-doomsday-review/voice/tight/b234de313553.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "I've"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "seen"
+    },
+    {
+     "start": 0.56,
+     "end": 1.093,
+     "text": "it."
+    },
+    {
+     "start": 1.147,
+     "end": 1.2,
+     "text": "The"
+    },
+    {
+     "start": 1.28,
+     "end": 1.68,
+     "text": "critics"
+    },
+    {
+     "start": 1.76,
+     "end": 1.88,
+     "text": "blew"
+    },
+    {
+     "start": 1.92,
+     "end": 2,
+     "text": "the"
+    },
+    {
+     "start": 2.08,
+     "end": 2.48,
+     "text": "problems"
+    },
+    {
+     "start": 2.56,
+     "end": 2.64,
+     "text": "out"
+    },
+    {
+     "start": 2.68,
+     "end": 2.72,
+     "text": "of"
+    },
+    {
+     "start": 2.8,
+     "end": 3.867,
+     "text": "proportion."
+    },
+    {
+     "start": 3.893,
+     "end": 3.92,
+     "text": "But"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "the"
+    },
+    {
+     "start": 4.32,
+     "end": 4.56,
+     "text": "problems"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "are"
+    },
+    {
+     "start": 4.8,
+     "end": 5.707,
+     "text": "real."
+    },
+    {
+     "start": 5.813,
+     "end": 5.92,
+     "text": "Heavy"
+    },
+    {
+     "start": 6,
+     "end": 6.32,
+     "text": "spoilers"
+    },
+    {
+     "start": 6.4,
+     "end": 7.12,
+     "text": "ahead."
+    }
+   ]
+  },
+  {
+   "start": 24.23999999999999,
+   "duration": 2.7199999999999998,
+   "voice": "series/avengers-doomsday-review/voice/tight/cc176492186c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "This"
+    },
+    {
+     "start": 0.56,
+     "end": 0.62,
+     "text": "is"
+    },
+    {
+     "start": 0.64,
+     "end": 1.36,
+     "text": "Avengers:"
+    },
+    {
+     "start": 1.4,
+     "end": 2.32,
+     "text": "Doomsday."
+    }
+   ]
+  },
+  {
+   "start": 26.95999999999999,
+   "duration": 15.379999999999999,
+   "voice": "series/avengers-doomsday-review/voice/tight/dbda870704db.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Remember"
+    },
+    {
+     "start": 0.4,
+     "end": 0.48,
+     "text": "the"
+    },
+    {
+     "start": 0.56,
+     "end": 1.44,
+     "text": "hype?"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "In"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "March"
+    },
+    {
+     "start": 2,
+     "end": 2.24,
+     "text": "twenty"
+    },
+    {
+     "start": 2.4,
+     "end": 2.56,
+     "text": "twenty"
+    },
+    {
+     "start": 2.84,
+     "end": 3.16,
+     "text": "five,"
+    },
+    {
+     "start": 3.2,
+     "end": 3.52,
+     "text": "Marvel"
+    },
+    {
+     "start": 3.64,
+     "end": 3.84,
+     "text": "revealed"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "the"
+    },
+    {
+     "start": 4.08,
+     "end": 4.48,
+     "text": "cast"
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "one"
+    },
+    {
+     "start": 4.92,
+     "end": 5.04,
+     "text": "chair"
+    },
+    {
+     "start": 5.08,
+     "end": 5.12,
+     "text": "at"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "a"
+    },
+    {
+     "start": 5.6,
+     "end": 5.96,
+     "text": "time,"
+    },
+    {
+     "start": 6,
+     "end": 6.08,
+     "text": "in"
+    },
+    {
+     "start": 6.16,
+     "end": 6.24,
+     "text": "a"
+    },
+    {
+     "start": 6.32,
+     "end": 6.72,
+     "text": "livestream"
+    },
+    {
+     "start": 6.8,
+     "end": 6.96,
+     "text": "that"
+    },
+    {
+     "start": 7.16,
+     "end": 7.36,
+     "text": "ran"
+    },
+    {
+     "start": 7.48,
+     "end": 7.6,
+     "text": "five"
+    },
+    {
+     "start": 7.64,
+     "end": 7.68,
+     "text": "and"
+    },
+    {
+     "start": 7.76,
+     "end": 7.84,
+     "text": "a"
+    },
+    {
+     "start": 8,
+     "end": 8.16,
+     "text": "half"
+    },
+    {
+     "start": 8.32,
+     "end": 9.24,
+     "text": "hours."
+    },
+    {
+     "start": 9.28,
+     "end": 9.68,
+     "text": "Twenty"
+    },
+    {
+     "start": 9.76,
+     "end": 10.08,
+     "text": "seven"
+    },
+    {
+     "start": 10.16,
+     "end": 11.08,
+     "text": "chairs."
+    },
+    {
+     "start": 11.12,
+     "end": 11.44,
+     "text": "Disney"
+    },
+    {
+     "start": 11.6,
+     "end": 11.76,
+     "text": "says"
+    },
+    {
+     "start": 11.84,
+     "end": 11.92,
+     "text": "it"
+    },
+    {
+     "start": 12,
+     "end": 12.24,
+     "text": "pulled"
+    },
+    {
+     "start": 12.32,
+     "end": 12.48,
+     "text": "two"
+    },
+    {
+     "start": 12.52,
+     "end": 12.88,
+     "text": "hundred"
+    },
+    {
+     "start": 12.96,
+     "end": 13.32,
+     "text": "seventy"
+    },
+    {
+     "start": 13.36,
+     "end": 13.68,
+     "text": "five"
+    },
+    {
+     "start": 13.76,
+     "end": 14.16,
+     "text": "million"
+    },
+    {
+     "start": 14.24,
+     "end": 15.2,
+     "text": "views."
+    }
+   ]
+  },
+  {
+   "start": 42.33999999999999,
+   "duration": 11.06,
+   "voice": "series/avengers-doomsday-review/voice/tight/537edb24d226.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.48,
+     "text": "came"
+    },
+    {
+     "start": 0.56,
+     "end": 0.64,
+     "text": "the"
+    },
+    {
+     "start": 0.72,
+     "end": 1.6,
+     "text": "teasers,"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "one"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "a"
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "week"
+    },
+    {
+     "start": 2.32,
+     "end": 2.48,
+     "text": "over"
+    },
+    {
+     "start": 2.52,
+     "end": 2.56,
+     "text": "the"
+    },
+    {
+     "start": 2.6,
+     "end": 3.72,
+     "text": "holidays."
+    },
+    {
+     "start": 3.76,
+     "end": 4,
+     "text": "Steve"
+    },
+    {
+     "start": 4.08,
+     "end": 4.48,
+     "text": "Rogers"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "will"
+    },
+    {
+     "start": 5.04,
+     "end": 5.48,
+     "text": "return."
+    },
+    {
+     "start": 5.52,
+     "end": 5.76,
+     "text": "Thor"
+    },
+    {
+     "start": 5.84,
+     "end": 6,
+     "text": "will"
+    },
+    {
+     "start": 6.4,
+     "end": 6.853,
+     "text": "return."
+    },
+    {
+     "start": 6.907,
+     "end": 6.96,
+     "text": "The"
+    },
+    {
+     "start": 7.2,
+     "end": 7.44,
+     "text": "X-Men"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "will"
+    },
+    {
+     "start": 7.68,
+     "end": 8.6,
+     "text": "return."
+    },
+    {
+     "start": 8.64,
+     "end": 8.96,
+     "text": "Every"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "one"
+    },
+    {
+     "start": 9.2,
+     "end": 9.28,
+     "text": "of"
+    },
+    {
+     "start": 9.44,
+     "end": 9.6,
+     "text": "them"
+    },
+    {
+     "start": 9.68,
+     "end": 9.76,
+     "text": "was"
+    },
+    {
+     "start": 9.92,
+     "end": 10.24,
+     "text": "a"
+    },
+    {
+     "start": 10.56,
+     "end": 10.88,
+     "text": "promise."
+    }
+   ]
+  },
+  {
+   "start": 53.39999999999999,
+   "duration": 34.26,
+   "voice": "series/avengers-doomsday-review/voice/tight/cafd6bf4716c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.24,
+     "end": 0.32,
+     "text": "the"
+    },
+    {
+     "start": 0.4,
+     "end": 0.72,
+     "text": "money"
+    },
+    {
+     "start": 1.2,
+     "end": 2.16,
+     "text": "came."
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "In"
+    },
+    {
+     "start": 2.4,
+     "end": 3.44,
+     "text": "India,"
+    },
+    {
+     "start": 3.84,
+     "end": 4.48,
+     "text": "Sacnilk"
+    },
+    {
+     "start": 4.56,
+     "end": 5.12,
+     "text": "estimates"
+    },
+    {
+     "start": 5.2,
+     "end": 5.28,
+     "text": "a"
+    },
+    {
+     "start": 5.36,
+     "end": 5.6,
+     "text": "hundred"
+    },
+    {
+     "start": 5.68,
+     "end": 5.84,
+     "text": "and"
+    },
+    {
+     "start": 5.92,
+     "end": 6.32,
+     "text": "forty"
+    },
+    {
+     "start": 6.4,
+     "end": 6.8,
+     "text": "crore"
+    },
+    {
+     "start": 6.96,
+     "end": 7.36,
+     "text": "gross"
+    },
+    {
+     "start": 7.44,
+     "end": 7.6,
+     "text": "on"
+    },
+    {
+     "start": 7.68,
+     "end": 7.92,
+     "text": "day"
+    },
+    {
+     "start": 8,
+     "end": 8.76,
+     "text": "one,"
+    },
+    {
+     "start": 8.8,
+     "end": 8.96,
+     "text": "the"
+    },
+    {
+     "start": 9.04,
+     "end": 9.36,
+     "text": "first"
+    },
+    {
+     "start": 9.44,
+     "end": 9.92,
+     "text": "Hollywood"
+    },
+    {
+     "start": 10,
+     "end": 10.4,
+     "text": "film"
+    },
+    {
+     "start": 10.48,
+     "end": 10.8,
+     "text": "past"
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "a"
+    },
+    {
+     "start": 11.04,
+     "end": 11.28,
+     "text": "hundred"
+    },
+    {
+     "start": 11.44,
+     "end": 11.76,
+     "text": "crore"
+    },
+    {
+     "start": 11.84,
+     "end": 11.92,
+     "text": "on"
+    },
+    {
+     "start": 12.04,
+     "end": 12.16,
+     "text": "its"
+    },
+    {
+     "start": 12.24,
+     "end": 12.56,
+     "text": "first"
+    },
+    {
+     "start": 13,
+     "end": 13.52,
+     "text": "day."
+    },
+    {
+     "start": 13.64,
+     "end": 13.76,
+     "text": "That"
+    },
+    {
+     "start": 13.88,
+     "end": 14,
+     "text": "beat"
+    },
+    {
+     "start": 14.08,
+     "end": 14.48,
+     "text": "KGF"
+    },
+    {
+     "start": 14.56,
+     "end": 14.88,
+     "text": "Chapter"
+    },
+    {
+     "start": 15.04,
+     "end": 15.36,
+     "text": "Two"
+    },
+    {
+     "start": 15.44,
+     "end": 15.6,
+     "text": "and"
+    },
+    {
+     "start": 15.76,
+     "end": 16.4,
+     "text": "Spider-Man:"
+    },
+    {
+     "start": 16.52,
+     "end": 16.64,
+     "text": "Brand"
+    },
+    {
+     "start": 16.72,
+     "end": 16.88,
+     "text": "New"
+    },
+    {
+     "start": 16.96,
+     "end": 17.72,
+     "text": "Day."
+    },
+    {
+     "start": 17.76,
+     "end": 18.08,
+     "text": "Only"
+    },
+    {
+     "start": 18.2,
+     "end": 18.48,
+     "text": "Pushpa"
+    },
+    {
+     "start": 18.56,
+     "end": 19.04,
+     "text": "Two,"
+    },
+    {
+     "start": 19.12,
+     "end": 19.84,
+     "text": "RRR"
+    },
+    {
+     "start": 19.92,
+     "end": 20.08,
+     "text": "and"
+    },
+    {
+     "start": 20.12,
+     "end": 20.72,
+     "text": "Baahubali"
+    },
+    {
+     "start": 20.88,
+     "end": 21.04,
+     "text": "Two"
+    },
+    {
+     "start": 21.12,
+     "end": 21.44,
+     "text": "opened"
+    },
+    {
+     "start": 21.48,
+     "end": 21.76,
+     "text": "bigger"
+    },
+    {
+     "start": 21.84,
+     "end": 22.72,
+     "text": "here."
+    },
+    {
+     "start": 22.76,
+     "end": 22.8,
+     "text": "In"
+    },
+    {
+     "start": 22.88,
+     "end": 23.72,
+     "text": "America,"
+    },
+    {
+     "start": 23.76,
+     "end": 23.84,
+     "text": "the"
+    },
+    {
+     "start": 23.92,
+     "end": 24.32,
+     "text": "Thursday"
+    },
+    {
+     "start": 24.4,
+     "end": 24.88,
+     "text": "previews"
+    },
+    {
+     "start": 24.96,
+     "end": 25.12,
+     "text": "made"
+    },
+    {
+     "start": 25.2,
+     "end": 25.28,
+     "text": "a"
+    },
+    {
+     "start": 25.56,
+     "end": 25.84,
+     "text": "record"
+    },
+    {
+     "start": 26,
+     "end": 26.4,
+     "text": "seventy"
+    },
+    {
+     "start": 26.48,
+     "end": 26.8,
+     "text": "five"
+    },
+    {
+     "start": 26.96,
+     "end": 27.28,
+     "text": "million"
+    },
+    {
+     "start": 27.36,
+     "end": 28.24,
+     "text": "dollars,"
+    },
+    {
+     "start": 28.32,
+     "end": 28.4,
+     "text": "and"
+    },
+    {
+     "start": 28.48,
+     "end": 28.56,
+     "text": "by"
+    },
+    {
+     "start": 28.64,
+     "end": 28.72,
+     "text": "the"
+    },
+    {
+     "start": 28.8,
+     "end": 28.96,
+     "text": "end"
+    },
+    {
+     "start": 29.04,
+     "end": 29.2,
+     "text": "of"
+    },
+    {
+     "start": 29.56,
+     "end": 29.92,
+     "text": "Friday"
+    },
+    {
+     "start": 30,
+     "end": 30.08,
+     "text": "The"
+    },
+    {
+     "start": 30.16,
+     "end": 30.56,
+     "text": "Numbers"
+    },
+    {
+     "start": 30.64,
+     "end": 30.8,
+     "text": "had"
+    },
+    {
+     "start": 30.88,
+     "end": 30.96,
+     "text": "it"
+    },
+    {
+     "start": 31.04,
+     "end": 31.12,
+     "text": "at"
+    },
+    {
+     "start": 31.2,
+     "end": 31.6,
+     "text": "about"
+    },
+    {
+     "start": 31.68,
+     "end": 31.84,
+     "text": "one"
+    },
+    {
+     "start": 31.92,
+     "end": 32.32,
+     "text": "hundred"
+    },
+    {
+     "start": 32.48,
+     "end": 33.04,
+     "text": "eighty"
+    },
+    {
+     "start": 33.12,
+     "end": 34.08,
+     "text": "million."
+    }
+   ]
+  },
+  {
+   "start": 87.66,
+   "duration": 11.7,
+   "voice": "series/avengers-doomsday-review/voice/tight/bbbbe770e1d6.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.64,
+     "text": "critics"
+    },
+    {
+     "start": 0.72,
+     "end": 0.96,
+     "text": "came"
+    },
+    {
+     "start": 1.04,
+     "end": 1.2,
+     "text": "with"
+    },
+    {
+     "start": 1.28,
+     "end": 2.32,
+     "text": "knives."
+    },
+    {
+     "start": 2.4,
+     "end": 3.04,
+     "text": "IndieWire's"
+    },
+    {
+     "start": 3.2,
+     "end": 3.36,
+     "text": "David"
+    },
+    {
+     "start": 3.44,
+     "end": 3.92,
+     "text": "Ehrlich"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "called"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "it"
+    },
+    {
+     "start": 4.44,
+     "end": 4.56,
+     "text": "the"
+    },
+    {
+     "start": 4.64,
+     "end": 4.96,
+     "text": "worst"
+    },
+    {
+     "start": 5.04,
+     "end": 5.28,
+     "text": "movie"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "in"
+    },
+    {
+     "start": 5.48,
+     "end": 5.52,
+     "text": "the"
+    },
+    {
+     "start": 5.76,
+     "end": 6.32,
+     "text": "MCU"
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "by"
+    },
+    {
+     "start": 6.56,
+     "end": 6.64,
+     "text": "a"
+    },
+    {
+     "start": 6.92,
+     "end": 7.44,
+     "text": "considerable"
+    },
+    {
+     "start": 7.52,
+     "end": 8.533,
+     "text": "margin."
+    },
+    {
+     "start": 8.667,
+     "end": 9.04,
+     "text": "Slashfilm"
+    },
+    {
+     "start": 9.12,
+     "end": 9.28,
+     "text": "called"
+    },
+    {
+     "start": 9.36,
+     "end": 9.52,
+     "text": "it"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "an"
+    },
+    {
+     "start": 9.76,
+     "end": 10.32,
+     "text": "Infinity"
+    },
+    {
+     "start": 10.4,
+     "end": 10.64,
+     "text": "War"
+    },
+    {
+     "start": 10.68,
+     "end": 11.52,
+     "text": "knock-off."
+    }
+   ]
+  },
+  {
+   "start": 99.36,
+   "duration": 15.76,
+   "voice": "series/avengers-doomsday-review/voice/tight/f1132947b9c6.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "top"
+    },
+    {
+     "start": 0.52,
+     "end": 0.88,
+     "text": "critics"
+    },
+    {
+     "start": 1,
+     "end": 1.12,
+     "text": "were"
+    },
+    {
+     "start": 1.2,
+     "end": 1.52,
+     "text": "even"
+    },
+    {
+     "start": 1.6,
+     "end": 2.52,
+     "text": "harsher."
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "text": "By"
+    },
+    {
+     "start": 2.76,
+     "end": 3.44,
+     "text": "CinemaBlend's"
+    },
+    {
+     "start": 3.52,
+     "end": 3.88,
+     "text": "count,"
+    },
+    {
+     "start": 3.92,
+     "end": 4.4,
+     "text": "only"
+    },
+    {
+     "start": 4.52,
+     "end": 4.64,
+     "text": "four"
+    },
+    {
+     "start": 4.72,
+     "end": 4.8,
+     "text": "of"
+    },
+    {
+     "start": 4.88,
+     "end": 5.04,
+     "text": "the"
+    },
+    {
+     "start": 5.2,
+     "end": 5.36,
+     "text": "first"
+    },
+    {
+     "start": 5.44,
+     "end": 5.92,
+     "text": "twenty"
+    },
+    {
+     "start": 6.08,
+     "end": 6.24,
+     "text": "liked"
+    },
+    {
+     "start": 6.32,
+     "end": 6.84,
+     "text": "it."
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "The"
+    },
+    {
+     "start": 7.04,
+     "end": 7.68,
+     "text": "BBC"
+    },
+    {
+     "start": 7.76,
+     "end": 8,
+     "text": "called"
+    },
+    {
+     "start": 8.12,
+     "end": 8.24,
+     "text": "it"
+    },
+    {
+     "start": 8.32,
+     "end": 9.24,
+     "text": "lazy."
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "For"
+    },
+    {
+     "start": 9.84,
+     "end": 10.36,
+     "text": "comparison,"
+    },
+    {
+     "start": 10.4,
+     "end": 10.72,
+     "text": "critics"
+    },
+    {
+     "start": 10.8,
+     "end": 11.04,
+     "text": "gave"
+    },
+    {
+     "start": 11.12,
+     "end": 11.6,
+     "text": "Infinity"
+    },
+    {
+     "start": 11.68,
+     "end": 11.92,
+     "text": "War"
+    },
+    {
+     "start": 12,
+     "end": 12.32,
+     "text": "eighty"
+    },
+    {
+     "start": 12.4,
+     "end": 12.64,
+     "text": "five"
+    },
+    {
+     "start": 12.72,
+     "end": 13.413,
+     "text": "percent,"
+    },
+    {
+     "start": 13.467,
+     "end": 13.52,
+     "text": "and"
+    },
+    {
+     "start": 13.6,
+     "end": 14.16,
+     "text": "Endgame"
+    },
+    {
+     "start": 14.24,
+     "end": 14.64,
+     "text": "ninety"
+    },
+    {
+     "start": 15,
+     "end": 15.36,
+     "text": "four."
+    }
+   ]
+  },
+  {
+   "start": 115.12,
+   "duration": 19.62,
+   "voice": "series/avengers-doomsday-review/voice/tight/5e644bd812ed.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "To"
+    },
+    {
+     "start": 0.16,
+     "end": 0.24,
+     "text": "be"
+    },
+    {
+     "start": 0.32,
+     "end": 0.96,
+     "text": "fair,"
+    },
+    {
+     "start": 1.08,
+     "end": 1.2,
+     "text": "this"
+    },
+    {
+     "start": 1.36,
+     "end": 1.52,
+     "text": "movie"
+    },
+    {
+     "start": 1.6,
+     "end": 1.68,
+     "text": "had"
+    },
+    {
+     "start": 1.76,
+     "end": 1.84,
+     "text": "a"
+    },
+    {
+     "start": 1.96,
+     "end": 2.08,
+     "text": "rough"
+    },
+    {
+     "start": 2.16,
+     "end": 3.08,
+     "text": "life."
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "The"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "next"
+    },
+    {
+     "start": 3.52,
+     "end": 3.92,
+     "text": "Avengers"
+    },
+    {
+     "start": 4.04,
+     "end": 4.16,
+     "text": "film"
+    },
+    {
+     "start": 4.24,
+     "end": 4.32,
+     "text": "was"
+    },
+    {
+     "start": 4.4,
+     "end": 4.72,
+     "text": "supposed"
+    },
+    {
+     "start": 4.76,
+     "end": 4.8,
+     "text": "to"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "be"
+    },
+    {
+     "start": 5.04,
+     "end": 5.2,
+     "text": "The"
+    },
+    {
+     "start": 5.24,
+     "end": 5.52,
+     "text": "Kang"
+    },
+    {
+     "start": 5.64,
+     "end": 6.373,
+     "text": "Dynasty,"
+    },
+    {
+     "start": 6.427,
+     "end": 6.48,
+     "text": "with"
+    },
+    {
+     "start": 6.72,
+     "end": 6.96,
+     "text": "Jonathan"
+    },
+    {
+     "start": 7,
+     "end": 7.36,
+     "text": "Majors"
+    },
+    {
+     "start": 7.44,
+     "end": 7.52,
+     "text": "as"
+    },
+    {
+     "start": 7.6,
+     "end": 8.507,
+     "text": "Kang."
+    },
+    {
+     "start": 8.533,
+     "end": 8.56,
+     "text": "In"
+    },
+    {
+     "start": 8.8,
+     "end": 9.04,
+     "text": "December"
+    },
+    {
+     "start": 9.16,
+     "end": 9.28,
+     "text": "twenty"
+    },
+    {
+     "start": 9.36,
+     "end": 9.6,
+     "text": "twenty"
+    },
+    {
+     "start": 9.68,
+     "end": 10.267,
+     "text": "three,"
+    },
+    {
+     "start": 10.293,
+     "end": 10.64,
+     "text": "Majors"
+    },
+    {
+     "start": 10.72,
+     "end": 10.8,
+     "text": "was"
+    },
+    {
+     "start": 10.92,
+     "end": 11.28,
+     "text": "convicted"
+    },
+    {
+     "start": 11.36,
+     "end": 11.44,
+     "text": "of"
+    },
+    {
+     "start": 11.52,
+     "end": 11.84,
+     "text": "reckless"
+    },
+    {
+     "start": 11.92,
+     "end": 12.24,
+     "text": "assault"
+    },
+    {
+     "start": 12.32,
+     "end": 12.4,
+     "text": "and"
+    },
+    {
+     "start": 12.48,
+     "end": 13.333,
+     "text": "harassment,"
+    },
+    {
+     "start": 13.387,
+     "end": 13.44,
+     "text": "and"
+    },
+    {
+     "start": 13.52,
+     "end": 13.84,
+     "text": "Marvel"
+    },
+    {
+     "start": 13.92,
+     "end": 14.16,
+     "text": "dropped"
+    },
+    {
+     "start": 14.56,
+     "end": 15.067,
+     "text": "him."
+    },
+    {
+     "start": 15.173,
+     "end": 15.28,
+     "text": "Marvel"
+    },
+    {
+     "start": 15.36,
+     "end": 15.52,
+     "text": "moved"
+    },
+    {
+     "start": 15.6,
+     "end": 15.84,
+     "text": "away"
+    },
+    {
+     "start": 15.92,
+     "end": 16.08,
+     "text": "from"
+    },
+    {
+     "start": 16.12,
+     "end": 16.587,
+     "text": "Kang,"
+    },
+    {
+     "start": 16.613,
+     "end": 16.64,
+     "text": "and"
+    },
+    {
+     "start": 16.72,
+     "end": 17.12,
+     "text": "Avengers"
+    },
+    {
+     "start": 17.2,
+     "end": 17.52,
+     "text": "Five"
+    },
+    {
+     "start": 17.6,
+     "end": 17.92,
+     "text": "became"
+    },
+    {
+     "start": 18,
+     "end": 18.52,
+     "text": "Avengers:"
+    },
+    {
+     "start": 18.56,
+     "end": 19.44,
+     "text": "Doomsday."
+    }
+   ]
+  },
+  {
+   "start": 134.74,
+   "duration": 8.74,
+   "voice": "series/avengers-doomsday-review/voice/tight/c138425ad8c8.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Kang"
+    },
+    {
+     "start": 0.48,
+     "end": 0.96,
+     "text": "already"
+    },
+    {
+     "start": 1,
+     "end": 1.12,
+     "text": "had"
+    },
+    {
+     "start": 1.16,
+     "end": 1.2,
+     "text": "a"
+    },
+    {
+     "start": 1.28,
+     "end": 2.28,
+     "text": "problem."
+    },
+    {
+     "start": 2.32,
+     "end": 2.773,
+     "text": "Marvel's"
+    },
+    {
+     "start": 2.8,
+     "end": 3.147,
+     "text": "boss,"
+    },
+    {
+     "start": 3.173,
+     "end": 3.52,
+     "text": "Kevin"
+    },
+    {
+     "start": 3.56,
+     "end": 4,
+     "text": "Feige,"
+    },
+    {
+     "start": 4.08,
+     "end": 4.36,
+     "text": "later"
+    },
+    {
+     "start": 4.4,
+     "end": 5,
+     "text": "admitted"
+    },
+    {
+     "start": 5.04,
+     "end": 5.26,
+     "text": "that"
+    },
+    {
+     "start": 5.28,
+     "end": 5.92,
+     "text": "Quantumania"
+    },
+    {
+     "start": 5.96,
+     "end": 6.22,
+     "text": "was"
+    },
+    {
+     "start": 6.24,
+     "end": 6.44,
+     "text": "not"
+    },
+    {
+     "start": 6.48,
+     "end": 6.92,
+     "text": "received"
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "the"
+    },
+    {
+     "start": 7.08,
+     "end": 7.28,
+     "text": "way"
+    },
+    {
+     "start": 7.307,
+     "end": 7.36,
+     "text": "they"
+    },
+    {
+     "start": 7.44,
+     "end": 7.536,
+     "text": "would"
+    },
+    {
+     "start": 7.552,
+     "end": 7.68,
+     "text": "have"
+    },
+    {
+     "start": 7.76,
+     "end": 8.56,
+     "text": "liked."
+    }
+   ]
+  },
+  {
+   "start": 143.48000000000002,
+   "duration": 19.78,
+   "voice": "series/avengers-doomsday-review/voice/tight/0c94f20bbef3.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.32,
+     "text": "Marvel"
+    },
+    {
+     "start": 0.4,
+     "end": 0.72,
+     "text": "needed"
+    },
+    {
+     "start": 0.8,
+     "end": 0.88,
+     "text": "a"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "new"
+    },
+    {
+     "start": 1.2,
+     "end": 1.76,
+     "text": "villain,"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "and"
+    },
+    {
+     "start": 2.08,
+     "end": 3,
+     "text": "fast."
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "At"
+    },
+    {
+     "start": 3.2,
+     "end": 3.68,
+     "text": "Comic-Con"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "in"
+    },
+    {
+     "start": 4,
+     "end": 4.16,
+     "text": "July"
+    },
+    {
+     "start": 4.28,
+     "end": 4.4,
+     "text": "twenty"
+    },
+    {
+     "start": 4.48,
+     "end": 4.72,
+     "text": "twenty"
+    },
+    {
+     "start": 4.8,
+     "end": 5.32,
+     "text": "four,"
+    },
+    {
+     "start": 5.36,
+     "end": 5.44,
+     "text": "the"
+    },
+    {
+     "start": 5.48,
+     "end": 5.76,
+     "text": "Russo"
+    },
+    {
+     "start": 5.84,
+     "end": 6.453,
+     "text": "brothers,"
+    },
+    {
+     "start": 6.507,
+     "end": 6.56,
+     "text": "who"
+    },
+    {
+     "start": 6.68,
+     "end": 6.8,
+     "text": "made"
+    },
+    {
+     "start": 7.04,
+     "end": 7.28,
+     "text": "Infinity"
+    },
+    {
+     "start": 7.36,
+     "end": 7.52,
+     "text": "War"
+    },
+    {
+     "start": 7.6,
+     "end": 7.76,
+     "text": "and"
+    },
+    {
+     "start": 7.84,
+     "end": 8.6,
+     "text": "Endgame,"
+    },
+    {
+     "start": 8.64,
+     "end": 8.8,
+     "text": "came"
+    },
+    {
+     "start": 8.88,
+     "end": 9.4,
+     "text": "back,"
+    },
+    {
+     "start": 9.44,
+     "end": 9.6,
+     "text": "and"
+    },
+    {
+     "start": 9.76,
+     "end": 9.92,
+     "text": "Robert"
+    },
+    {
+     "start": 10,
+     "end": 10.24,
+     "text": "Downey"
+    },
+    {
+     "start": 10.44,
+     "end": 10.64,
+     "text": "Junior"
+    },
+    {
+     "start": 10.72,
+     "end": 10.8,
+     "text": "took"
+    },
+    {
+     "start": 10.88,
+     "end": 10.96,
+     "text": "off"
+    },
+    {
+     "start": 11,
+     "end": 11.04,
+     "text": "a"
+    },
+    {
+     "start": 11.12,
+     "end": 12.04,
+     "text": "mask."
+    },
+    {
+     "start": 12.08,
+     "end": 12.16,
+     "text": "The"
+    },
+    {
+     "start": 12.24,
+     "end": 12.4,
+     "text": "man"
+    },
+    {
+     "start": 12.48,
+     "end": 12.56,
+     "text": "who"
+    },
+    {
+     "start": 12.64,
+     "end": 12.88,
+     "text": "played"
+    },
+    {
+     "start": 13.04,
+     "end": 13.2,
+     "text": "Tony"
+    },
+    {
+     "start": 13.28,
+     "end": 13.76,
+     "text": "Stark"
+    },
+    {
+     "start": 13.88,
+     "end": 14,
+     "text": "was"
+    },
+    {
+     "start": 14.24,
+     "end": 14.48,
+     "text": "now"
+    },
+    {
+     "start": 14.64,
+     "end": 14.8,
+     "text": "Doctor"
+    },
+    {
+     "start": 14.96,
+     "end": 15.84,
+     "text": "Doom."
+    },
+    {
+     "start": 15.92,
+     "end": 16.16,
+     "text": "Variety"
+    },
+    {
+     "start": 16.24,
+     "end": 16.4,
+     "text": "called"
+    },
+    {
+     "start": 16.48,
+     "end": 16.56,
+     "text": "the"
+    },
+    {
+     "start": 16.6,
+     "end": 16.8,
+     "text": "deals"
+    },
+    {
+     "start": 16.88,
+     "end": 16.96,
+     "text": "for"
+    },
+    {
+     "start": 17.04,
+     "end": 17.36,
+     "text": "Downey"
+    },
+    {
+     "start": 17.4,
+     "end": 17.44,
+     "text": "and"
+    },
+    {
+     "start": 17.52,
+     "end": 17.6,
+     "text": "the"
+    },
+    {
+     "start": 17.76,
+     "end": 18.32,
+     "text": "Russos"
+    },
+    {
+     "start": 18.4,
+     "end": 18.64,
+     "text": "mega"
+    },
+    {
+     "start": 18.72,
+     "end": 19.6,
+     "text": "paydays."
+    }
+   ]
+  },
+  {
+   "start": 163.26000000000002,
+   "duration": 27.36,
+   "voice": "series/avengers-doomsday-review/voice/tight/bfb5f70ae811.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "you"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "can"
+    },
+    {
+     "start": 0.64,
+     "end": 0.88,
+     "text": "feel"
+    },
+    {
+     "start": 0.96,
+     "end": 1.04,
+     "text": "the"
+    },
+    {
+     "start": 1.12,
+     "end": 1.96,
+     "text": "rush."
+    },
+    {
+     "start": 2,
+     "end": 2.32,
+     "text": "Before"
+    },
+    {
+     "start": 2.4,
+     "end": 2.48,
+     "text": "this"
+    },
+    {
+     "start": 2.56,
+     "end": 3.08,
+     "text": "film,"
+    },
+    {
+     "start": 3.12,
+     "end": 3.28,
+     "text": "Doom"
+    },
+    {
+     "start": 3.36,
+     "end": 3.68,
+     "text": "got"
+    },
+    {
+     "start": 3.76,
+     "end": 3.92,
+     "text": "one"
+    },
+    {
+     "start": 4,
+     "end": 4.76,
+     "text": "tease,"
+    },
+    {
+     "start": 4.8,
+     "end": 4.84,
+     "text": "at"
+    },
+    {
+     "start": 4.88,
+     "end": 4.96,
+     "text": "the"
+    },
+    {
+     "start": 5.04,
+     "end": 5.12,
+     "text": "end"
+    },
+    {
+     "start": 5.16,
+     "end": 5.2,
+     "text": "of"
+    },
+    {
+     "start": 5.28,
+     "end": 5.84,
+     "text": "Fantastic"
+    },
+    {
+     "start": 5.92,
+     "end": 6.2,
+     "text": "Four:"
+    },
+    {
+     "start": 6.24,
+     "end": 6.48,
+     "text": "First"
+    },
+    {
+     "start": 6.56,
+     "end": 7.48,
+     "text": "Steps."
+    },
+    {
+     "start": 7.52,
+     "end": 7.76,
+     "text": "Now"
+    },
+    {
+     "start": 7.84,
+     "end": 8,
+     "text": "he's"
+    },
+    {
+     "start": 8.12,
+     "end": 8.24,
+     "text": "the"
+    },
+    {
+     "start": 8.4,
+     "end": 8.56,
+     "text": "main"
+    },
+    {
+     "start": 8.6,
+     "end": 8.88,
+     "text": "villain"
+    },
+    {
+     "start": 8.96,
+     "end": 9.04,
+     "text": "of"
+    },
+    {
+     "start": 9.2,
+     "end": 9.24,
+     "text": "a"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "two"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "and"
+    },
+    {
+     "start": 9.56,
+     "end": 9.6,
+     "text": "a"
+    },
+    {
+     "start": 9.68,
+     "end": 9.84,
+     "text": "half"
+    },
+    {
+     "start": 9.92,
+     "end": 10.16,
+     "text": "hour"
+    },
+    {
+     "start": 10.28,
+     "end": 10.8,
+     "text": "Avengers"
+    },
+    {
+     "start": 11.16,
+     "end": 11.56,
+     "text": "movie."
+    },
+    {
+     "start": 11.6,
+     "end": 11.76,
+     "text": "That's"
+    },
+    {
+     "start": 11.84,
+     "end": 11.92,
+     "text": "not"
+    },
+    {
+     "start": 12.08,
+     "end": 12.347,
+     "text": "a"
+    },
+    {
+     "start": 12.613,
+     "end": 12.92,
+     "text": "setup."
+    },
+    {
+     "start": 12.96,
+     "end": 13.12,
+     "text": "That's"
+    },
+    {
+     "start": 13.28,
+     "end": 13.387,
+     "text": "a"
+    },
+    {
+     "start": 13.493,
+     "end": 13.84,
+     "text": "cameo"
+    },
+    {
+     "start": 13.92,
+     "end": 14.08,
+     "text": "and"
+    },
+    {
+     "start": 14.16,
+     "end": 14.2,
+     "text": "a"
+    },
+    {
+     "start": 14.24,
+     "end": 15.24,
+     "text": "promotion."
+    },
+    {
+     "start": 15.28,
+     "end": 15.44,
+     "text": "Even"
+    },
+    {
+     "start": 15.52,
+     "end": 15.68,
+     "text": "the"
+    },
+    {
+     "start": 15.84,
+     "end": 16,
+     "text": "date"
+    },
+    {
+     "start": 16.28,
+     "end": 16.64,
+     "text": "moved,"
+    },
+    {
+     "start": 16.72,
+     "end": 16.8,
+     "text": "from"
+    },
+    {
+     "start": 16.96,
+     "end": 17.12,
+     "text": "May"
+    },
+    {
+     "start": 17.16,
+     "end": 17.2,
+     "text": "to"
+    },
+    {
+     "start": 17.28,
+     "end": 17.68,
+     "text": "December"
+    },
+    {
+     "start": 17.76,
+     "end": 18,
+     "text": "twenty"
+    },
+    {
+     "start": 18.16,
+     "end": 18.32,
+     "text": "twenty"
+    },
+    {
+     "start": 18.64,
+     "end": 19.013,
+     "text": "six,"
+    },
+    {
+     "start": 19.067,
+     "end": 19.12,
+     "text": "and"
+    },
+    {
+     "start": 19.32,
+     "end": 19.52,
+     "text": "Secret"
+    },
+    {
+     "start": 19.72,
+     "end": 19.92,
+     "text": "Wars"
+    },
+    {
+     "start": 20.04,
+     "end": 20.16,
+     "text": "moved"
+    },
+    {
+     "start": 20.24,
+     "end": 20.32,
+     "text": "with"
+    },
+    {
+     "start": 20.4,
+     "end": 20.827,
+     "text": "it."
+    },
+    {
+     "start": 20.853,
+     "end": 20.88,
+     "text": "And"
+    },
+    {
+     "start": 20.92,
+     "end": 20.96,
+     "text": "The"
+    },
+    {
+     "start": 21,
+     "end": 21.36,
+     "text": "Hollywood"
+    },
+    {
+     "start": 21.6,
+     "end": 21.84,
+     "text": "Reporter"
+    },
+    {
+     "start": 21.92,
+     "end": 22.08,
+     "text": "said"
+    },
+    {
+     "start": 22.16,
+     "end": 22.24,
+     "text": "there"
+    },
+    {
+     "start": 22.32,
+     "end": 22.4,
+     "text": "would"
+    },
+    {
+     "start": 22.44,
+     "end": 22.48,
+     "text": "be"
+    },
+    {
+     "start": 22.72,
+     "end": 22.827,
+     "text": "a"
+    },
+    {
+     "start": 22.933,
+     "end": 23.04,
+     "text": "healthy"
+    },
+    {
+     "start": 23.2,
+     "end": 23.44,
+     "text": "amount"
+    },
+    {
+     "start": 23.52,
+     "end": 23.6,
+     "text": "of"
+    },
+    {
+     "start": 23.68,
+     "end": 24,
+     "text": "extra"
+    },
+    {
+     "start": 24.08,
+     "end": 24.773,
+     "text": "filming,"
+    },
+    {
+     "start": 24.827,
+     "end": 24.88,
+     "text": "which"
+    },
+    {
+     "start": 24.96,
+     "end": 25.04,
+     "text": "ran"
+    },
+    {
+     "start": 25.12,
+     "end": 25.36,
+     "text": "into"
+    },
+    {
+     "start": 25.52,
+     "end": 25.68,
+     "text": "twenty"
+    },
+    {
+     "start": 25.88,
+     "end": 26.08,
+     "text": "twenty"
+    },
+    {
+     "start": 26.52,
+     "end": 26.96,
+     "text": "six."
+    }
+   ]
+  },
+  {
+   "start": 190.62,
+   "duration": 14.74,
+   "voice": "series/avengers-doomsday-review/voice/tight/9d404c3d688b.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Now"
+    },
+    {
+     "start": 0.32,
+     "end": 0.4,
+     "text": "the"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "good"
+    },
+    {
+     "start": 0.72,
+     "end": 1.52,
+     "text": "stuff."
+    },
+    {
+     "start": 1.6,
+     "end": 2.16,
+     "text": "First,"
+    },
+    {
+     "start": 2.2,
+     "end": 2.4,
+     "text": "the"
+    },
+    {
+     "start": 2.56,
+     "end": 3.44,
+     "text": "cast."
+    },
+    {
+     "start": 3.48,
+     "end": 3.627,
+     "text": "The"
+    },
+    {
+     "start": 3.68,
+     "end": 4.24,
+     "text": "Fantastic"
+    },
+    {
+     "start": 4.32,
+     "end": 4.853,
+     "text": "Four,"
+    },
+    {
+     "start": 4.907,
+     "end": 5.12,
+     "text": "the"
+    },
+    {
+     "start": 5.2,
+     "end": 5.32,
+     "text": "Fox"
+    },
+    {
+     "start": 5.36,
+     "end": 6.053,
+     "text": "X-Men,"
+    },
+    {
+     "start": 6.107,
+     "end": 6.16,
+     "text": "the"
+    },
+    {
+     "start": 6.2,
+     "end": 7.16,
+     "text": "Thunderbolts,"
+    },
+    {
+     "start": 7.2,
+     "end": 7.88,
+     "text": "Thor,"
+    },
+    {
+     "start": 7.92,
+     "end": 8.2,
+     "text": "Steve"
+    },
+    {
+     "start": 8.24,
+     "end": 8.944,
+     "text": "Rogers,"
+    },
+    {
+     "start": 8.976,
+     "end": 9.52,
+     "text": "Wakanda"
+    },
+    {
+     "start": 9.6,
+     "end": 9.8,
+     "text": "and"
+    },
+    {
+     "start": 9.84,
+     "end": 10.76,
+     "text": "Shang-Chi,"
+    },
+    {
+     "start": 10.8,
+     "end": 11,
+     "text": "in"
+    },
+    {
+     "start": 11.04,
+     "end": 11.4,
+     "text": "one"
+    },
+    {
+     "start": 11.44,
+     "end": 12.28,
+     "text": "film."
+    },
+    {
+     "start": 12.32,
+     "end": 12.48,
+     "text": "Even"
+    },
+    {
+     "start": 12.56,
+     "end": 12.64,
+     "text": "the"
+    },
+    {
+     "start": 12.68,
+     "end": 13.2,
+     "text": "characters"
+    },
+    {
+     "start": 13.24,
+     "end": 13.467,
+     "text": "can't"
+    },
+    {
+     "start": 13.493,
+     "end": 13.72,
+     "text": "keep"
+    },
+    {
+     "start": 13.76,
+     "end": 14.56,
+     "text": "up."
+    }
+   ]
+  },
+  {
+   "start": 205.36,
+   "duration": 5.939999999999998
+  },
+  {
+   "start": 211.3,
+   "duration": 12.26,
+   "voice": "series/avengers-doomsday-review/voice/tight/a77c0292ff40.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.24,
+     "end": 0.64,
+     "text": "the"
+    },
+    {
+     "start": 0.72,
+     "end": 1,
+     "text": "old"
+    },
+    {
+     "start": 1.04,
+     "end": 1.173,
+     "text": "Fox"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "X-Men"
+    },
+    {
+     "start": 1.52,
+     "end": 1.68,
+     "text": "are"
+    },
+    {
+     "start": 1.76,
+     "end": 2.52,
+     "text": "back:"
+    },
+    {
+     "start": 2.56,
+     "end": 2.88,
+     "text": "Patrick"
+    },
+    {
+     "start": 2.96,
+     "end": 3.4,
+     "text": "Stewart's"
+    },
+    {
+     "start": 3.44,
+     "end": 4.16,
+     "text": "Professor"
+    },
+    {
+     "start": 4.24,
+     "end": 4.68,
+     "text": "X,"
+    },
+    {
+     "start": 4.72,
+     "end": 4.88,
+     "text": "Ian"
+    },
+    {
+     "start": 4.96,
+     "end": 5.52,
+     "text": "McKellen's"
+    },
+    {
+     "start": 5.547,
+     "end": 6.507,
+     "text": "Magneto,"
+    },
+    {
+     "start": 6.56,
+     "end": 6.84,
+     "text": "James"
+    },
+    {
+     "start": 6.88,
+     "end": 7.48,
+     "text": "Marsden's"
+    },
+    {
+     "start": 7.52,
+     "end": 8.6,
+     "text": "Cyclops."
+    },
+    {
+     "start": 8.64,
+     "end": 8.76,
+     "text": "If"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "you"
+    },
+    {
+     "start": 8.96,
+     "end": 9.093,
+     "text": "grew"
+    },
+    {
+     "start": 9.12,
+     "end": 9.24,
+     "text": "up"
+    },
+    {
+     "start": 9.28,
+     "end": 9.44,
+     "text": "on"
+    },
+    {
+     "start": 9.52,
+     "end": 9.84,
+     "text": "those"
+    },
+    {
+     "start": 9.893,
+     "end": 10.44,
+     "text": "films,"
+    },
+    {
+     "start": 10.46,
+     "end": 10.74,
+     "text": "that's"
+    },
+    {
+     "start": 10.8,
+     "end": 10.84,
+     "text": "a"
+    },
+    {
+     "start": 10.88,
+     "end": 11.08,
+     "text": "big"
+    },
+    {
+     "start": 11.12,
+     "end": 12.08,
+     "text": "moment."
+    }
+   ]
+  },
+  {
+   "start": 223.56,
+   "duration": 11.62,
+   "voice": "series/avengers-doomsday-review/voice/tight/a809978df870.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.88,
+     "text": "Second,"
+    },
+    {
+     "start": 0.96,
+     "end": 1.84,
+     "text": "Doom."
+    },
+    {
+     "start": 1.88,
+     "end": 2.56,
+     "text": "GamesRadar"
+    },
+    {
+     "start": 2.6,
+     "end": 2.88,
+     "text": "called"
+    },
+    {
+     "start": 2.92,
+     "end": 3.34,
+     "text": "Downey's"
+    },
+    {
+     "start": 3.36,
+     "end": 3.6,
+     "text": "turn"
+    },
+    {
+     "start": 3.68,
+     "end": 3.92,
+     "text": "an"
+    },
+    {
+     "start": 4.08,
+     "end": 4.52,
+     "text": "all-time"
+    },
+    {
+     "start": 4.56,
+     "end": 5,
+     "text": "comic-book"
+    },
+    {
+     "start": 5.04,
+     "end": 5.28,
+     "text": "movie"
+    },
+    {
+     "start": 5.36,
+     "end": 6.36,
+     "text": "performance."
+    },
+    {
+     "start": 6.4,
+     "end": 6.64,
+     "text": "After"
+    },
+    {
+     "start": 6.68,
+     "end": 7,
+     "text": "Julian"
+    },
+    {
+     "start": 7.04,
+     "end": 7.48,
+     "text": "McMahon"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "and"
+    },
+    {
+     "start": 7.68,
+     "end": 7.92,
+     "text": "Toby"
+    },
+    {
+     "start": 8,
+     "end": 8.68,
+     "text": "Kebbell,"
+    },
+    {
+     "start": 8.72,
+     "end": 8.88,
+     "text": "this"
+    },
+    {
+     "start": 8.96,
+     "end": 9.14,
+     "text": "is"
+    },
+    {
+     "start": 9.2,
+     "end": 9.36,
+     "text": "the"
+    },
+    {
+     "start": 9.44,
+     "end": 9.627,
+     "text": "best"
+    },
+    {
+     "start": 9.653,
+     "end": 9.92,
+     "text": "Doom"
+    },
+    {
+     "start": 9.96,
+     "end": 10.16,
+     "text": "we've"
+    },
+    {
+     "start": 10.24,
+     "end": 10.32,
+     "text": "had"
+    },
+    {
+     "start": 10.4,
+     "end": 10.48,
+     "text": "on"
+    },
+    {
+     "start": 10.56,
+     "end": 11.44,
+     "text": "screen."
+    }
+   ]
+  },
+  {
+   "start": 235.18,
+   "duration": 3.5
+  },
+  {
+   "start": 238.68,
+   "duration": 21.52,
+   "voice": "series/avengers-doomsday-review/voice/tight/1ef6ef886a3c.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.8,
+     "text": "Third,"
+    },
+    {
+     "start": 0.88,
+     "end": 1.2,
+     "text": "what"
+    },
+    {
+     "start": 1.24,
+     "end": 1.6,
+     "text": "comes"
+    },
+    {
+     "start": 1.64,
+     "end": 2.4,
+     "text": "next."
+    },
+    {
+     "start": 2.48,
+     "end": 2.68,
+     "text": "The"
+    },
+    {
+     "start": 2.72,
+     "end": 3.16,
+     "text": "post-credits"
+    },
+    {
+     "start": 3.2,
+     "end": 3.52,
+     "text": "scene"
+    },
+    {
+     "start": 3.6,
+     "end": 4.16,
+     "text": "promises"
+    },
+    {
+     "start": 4.24,
+     "end": 4.44,
+     "text": "that"
+    },
+    {
+     "start": 4.48,
+     "end": 4.8,
+     "text": "Emperor"
+    },
+    {
+     "start": 4.88,
+     "end": 5.12,
+     "text": "God"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "Doom"
+    },
+    {
+     "start": 5.52,
+     "end": 5.64,
+     "text": "will"
+    },
+    {
+     "start": 5.68,
+     "end": 6.52,
+     "text": "return,"
+    },
+    {
+     "start": 6.56,
+     "end": 6.72,
+     "text": "and"
+    },
+    {
+     "start": 6.76,
+     "end": 7.44,
+     "text": "Battleworld"
+    },
+    {
+     "start": 7.6,
+     "end": 7.66,
+     "text": "is"
+    },
+    {
+     "start": 7.68,
+     "end": 8.12,
+     "text": "already"
+    },
+    {
+     "start": 8.16,
+     "end": 8.9,
+     "text": "waiting,"
+    },
+    {
+     "start": 8.92,
+     "end": 9,
+     "text": "with"
+    },
+    {
+     "start": 9.04,
+     "end": 9.12,
+     "text": "the"
+    },
+    {
+     "start": 9.2,
+     "end": 9.36,
+     "text": "Red"
+    },
+    {
+     "start": 9.44,
+     "end": 10.04,
+     "text": "King,"
+    },
+    {
+     "start": 10.08,
+     "end": 10.44,
+     "text": "Hulks"
+    },
+    {
+     "start": 10.48,
+     "end": 10.8,
+     "text": "riding"
+    },
+    {
+     "start": 10.88,
+     "end": 11.12,
+     "text": "Devil"
+    },
+    {
+     "start": 11.16,
+     "end": 12.12,
+     "text": "Dinosaurs,"
+    },
+    {
+     "start": 12.14,
+     "end": 12.213,
+     "text": "and"
+    },
+    {
+     "start": 12.24,
+     "end": 12.32,
+     "text": "a"
+    },
+    {
+     "start": 12.4,
+     "end": 12.64,
+     "text": "Red"
+    },
+    {
+     "start": 12.72,
+     "end": 13,
+     "text": "Hulk"
+    },
+    {
+     "start": 13.04,
+     "end": 13.227,
+     "text": "with"
+    },
+    {
+     "start": 13.253,
+     "end": 13.76,
+     "text": "Harrison"
+    },
+    {
+     "start": 13.8,
+     "end": 14.08,
+     "text": "Ford's"
+    },
+    {
+     "start": 14.12,
+     "end": 15.12,
+     "text": "face."
+    },
+    {
+     "start": 15.2,
+     "end": 15.547,
+     "text": "Secret"
+    },
+    {
+     "start": 15.573,
+     "end": 15.8,
+     "text": "Wars"
+    },
+    {
+     "start": 15.84,
+     "end": 16.2,
+     "text": "arrives"
+    },
+    {
+     "start": 16.24,
+     "end": 16.373,
+     "text": "in"
+    },
+    {
+     "start": 16.427,
+     "end": 16.84,
+     "text": "December"
+    },
+    {
+     "start": 16.88,
+     "end": 17.12,
+     "text": "twenty"
+    },
+    {
+     "start": 17.147,
+     "end": 17.387,
+     "text": "twenty"
+    },
+    {
+     "start": 17.44,
+     "end": 18.02,
+     "text": "seven,"
+    },
+    {
+     "start": 18.04,
+     "end": 18.213,
+     "text": "from"
+    },
+    {
+     "start": 18.267,
+     "end": 18.64,
+     "text": "the"
+    },
+    {
+     "start": 18.667,
+     "end": 18.8,
+     "text": "same"
+    },
+    {
+     "start": 18.88,
+     "end": 19.8,
+     "text": "directors."
+    },
+    {
+     "start": 19.82,
+     "end": 20.08,
+     "text": "I'm"
+    },
+    {
+     "start": 20.107,
+     "end": 21.12,
+     "text": "excited."
+    }
+   ]
+  },
+  {
+   "start": 260.2,
+   "duration": 10.5,
+   "voice": "series/avengers-doomsday-review/voice/tight/0cc828e34c4f.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.56,
+     "text": "Now"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "the"
+    },
+    {
+     "start": 0.8,
+     "end": 1.72,
+     "text": "bad."
+    },
+    {
+     "start": 1.76,
+     "end": 2,
+     "text": "This"
+    },
+    {
+     "start": 2.08,
+     "end": 2.36,
+     "text": "film"
+    },
+    {
+     "start": 2.4,
+     "end": 2.76,
+     "text": "kills"
+    },
+    {
+     "start": 2.8,
+     "end": 3,
+     "text": "our"
+    },
+    {
+     "start": 3.04,
+     "end": 4.053,
+     "text": "favourites."
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "We"
+    },
+    {
+     "start": 4.24,
+     "end": 4.52,
+     "text": "lose"
+    },
+    {
+     "start": 4.54,
+     "end": 4.76,
+     "text": "Tobey"
+    },
+    {
+     "start": 4.8,
+     "end": 5.34,
+     "text": "Maguire's"
+    },
+    {
+     "start": 5.36,
+     "end": 6.36,
+     "text": "Spider-Man."
+    },
+    {
+     "start": 6.4,
+     "end": 6.48,
+     "text": "We"
+    },
+    {
+     "start": 6.52,
+     "end": 6.84,
+     "text": "lose"
+    },
+    {
+     "start": 6.86,
+     "end": 7.36,
+     "text": "Deadpool"
+    },
+    {
+     "start": 7.413,
+     "end": 7.547,
+     "text": "and"
+    },
+    {
+     "start": 7.573,
+     "end": 8.44,
+     "text": "Wolverine,"
+    },
+    {
+     "start": 8.48,
+     "end": 8.54,
+     "text": "and"
+    },
+    {
+     "start": 8.56,
+     "end": 8.88,
+     "text": "the"
+    },
+    {
+     "start": 8.92,
+     "end": 9.28,
+     "text": "X-Men"
+    },
+    {
+     "start": 9.32,
+     "end": 9.44,
+     "text": "go"
+    },
+    {
+     "start": 9.48,
+     "end": 9.64,
+     "text": "with"
+    },
+    {
+     "start": 9.68,
+     "end": 10.32,
+     "text": "them."
+    }
+   ]
+  },
+  {
+   "start": 270.7,
+   "duration": 2.5999999999999943
+  },
+  {
+   "start": 273.29999999999995,
+   "duration": 11.379999999999999,
+   "voice": "series/avengers-doomsday-review/voice/tight/48c4ef8d5b73.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "And"
+    },
+    {
+     "start": 0.32,
+     "end": 1.2,
+     "text": "Thor."
+    },
+    {
+     "start": 1.24,
+     "end": 1.44,
+     "text": "He's"
+    },
+    {
+     "start": 1.48,
+     "end": 1.6,
+     "text": "been"
+    },
+    {
+     "start": 1.68,
+     "end": 1.8,
+     "text": "with"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "us"
+    },
+    {
+     "start": 2.04,
+     "end": 2.32,
+     "text": "since"
+    },
+    {
+     "start": 2.347,
+     "end": 2.667,
+     "text": "twenty"
+    },
+    {
+     "start": 2.72,
+     "end": 3.68,
+     "text": "eleven."
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "At"
+    },
+    {
+     "start": 3.867,
+     "end": 3.893,
+     "text": "the"
+    },
+    {
+     "start": 3.92,
+     "end": 4.08,
+     "text": "end"
+    },
+    {
+     "start": 4.12,
+     "end": 4.2,
+     "text": "of"
+    },
+    {
+     "start": 4.24,
+     "end": 4.36,
+     "text": "Love"
+    },
+    {
+     "start": 4.4,
+     "end": 4.48,
+     "text": "and"
+    },
+    {
+     "start": 4.56,
+     "end": 5.12,
+     "text": "Thunder,"
+    },
+    {
+     "start": 5.16,
+     "end": 5.24,
+     "text": "he"
+    },
+    {
+     "start": 5.28,
+     "end": 5.68,
+     "text": "adopted"
+    },
+    {
+     "start": 5.72,
+     "end": 5.76,
+     "text": "a"
+    },
+    {
+     "start": 5.84,
+     "end": 6.08,
+     "text": "little"
+    },
+    {
+     "start": 6.16,
+     "end": 6.76,
+     "text": "girl,"
+    },
+    {
+     "start": 6.8,
+     "end": 7.64,
+     "text": "Love."
+    },
+    {
+     "start": 7.68,
+     "end": 7.733,
+     "text": "In"
+    },
+    {
+     "start": 7.76,
+     "end": 7.98,
+     "text": "his"
+    },
+    {
+     "start": 8,
+     "end": 8.68,
+     "text": "teaser,"
+    },
+    {
+     "start": 8.72,
+     "end": 8.8,
+     "text": "he"
+    },
+    {
+     "start": 8.88,
+     "end": 9.1,
+     "text": "asked"
+    },
+    {
+     "start": 9.12,
+     "end": 9.26,
+     "text": "his"
+    },
+    {
+     "start": 9.28,
+     "end": 9.6,
+     "text": "father"
+    },
+    {
+     "start": 9.68,
+     "end": 9.867,
+     "text": "for"
+    },
+    {
+     "start": 9.893,
+     "end": 10.08,
+     "text": "one"
+    },
+    {
+     "start": 10.12,
+     "end": 10.32,
+     "text": "more"
+    },
+    {
+     "start": 10.4,
+     "end": 11.2,
+     "text": "fight."
+    }
+   ]
+  },
+  {
+   "start": 284.67999999999995,
+   "duration": 5
+  },
+  {
+   "start": 289.67999999999995,
+   "duration": 4.5,
+   "voice": "series/avengers-doomsday-review/voice/tight/49f169983dab.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "He"
+    },
+    {
+     "start": 0.16,
+     "end": 0.4,
+     "text": "doesn't"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "go"
+    },
+    {
+     "start": 0.84,
+     "end": 1.52,
+     "text": "home."
+    },
+    {
+     "start": 1.6,
+     "end": 1.84,
+     "text": "Doom"
+    },
+    {
+     "start": 1.92,
+     "end": 2.24,
+     "text": "kills"
+    },
+    {
+     "start": 2.6,
+     "end": 3,
+     "text": "him."
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "text": "That"
+    },
+    {
+     "start": 3.32,
+     "end": 3.44,
+     "text": "one"
+    },
+    {
+     "start": 3.52,
+     "end": 4.32,
+     "text": "hurt."
+    }
+   ]
+  },
+  {
+   "start": 294.17999999999995,
+   "duration": 16.6,
+   "voice": "series/avengers-doomsday-review/voice/tight/b99b0e665241.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.08,
+     "text": "The"
+    },
+    {
+     "start": 0.16,
+     "end": 0.48,
+     "text": "script"
+    },
+    {
+     "start": 0.56,
+     "end": 0.88,
+     "text": "feels"
+    },
+    {
+     "start": 0.96,
+     "end": 1.92,
+     "text": "rushed."
+    },
+    {
+     "start": 2.08,
+     "end": 2.24,
+     "text": "Twenty"
+    },
+    {
+     "start": 2.4,
+     "end": 2.72,
+     "text": "seven"
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "main"
+    },
+    {
+     "start": 3.24,
+     "end": 3.44,
+     "text": "players"
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "in"
+    },
+    {
+     "start": 3.72,
+     "end": 3.76,
+     "text": "two"
+    },
+    {
+     "start": 3.84,
+     "end": 3.92,
+     "text": "and"
+    },
+    {
+     "start": 3.96,
+     "end": 4,
+     "text": "a"
+    },
+    {
+     "start": 4.12,
+     "end": 4.24,
+     "text": "half"
+    },
+    {
+     "start": 4.32,
+     "end": 5.12,
+     "text": "hours,"
+    },
+    {
+     "start": 5.2,
+     "end": 5.44,
+     "text": "so"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "big"
+    },
+    {
+     "start": 5.76,
+     "end": 6.16,
+     "text": "moments"
+    },
+    {
+     "start": 6.24,
+     "end": 6.48,
+     "text": "end"
+    },
+    {
+     "start": 6.64,
+     "end": 6.8,
+     "text": "before"
+    },
+    {
+     "start": 6.88,
+     "end": 6.96,
+     "text": "they"
+    },
+    {
+     "start": 7.4,
+     "end": 7.867,
+     "text": "land."
+    },
+    {
+     "start": 7.893,
+     "end": 7.92,
+     "text": "The"
+    },
+    {
+     "start": 8,
+     "end": 8.24,
+     "text": "film"
+    },
+    {
+     "start": 8.32,
+     "end": 8.56,
+     "text": "never"
+    },
+    {
+     "start": 8.64,
+     "end": 8.88,
+     "text": "slows"
+    },
+    {
+     "start": 9.04,
+     "end": 9.2,
+     "text": "down"
+    },
+    {
+     "start": 9.28,
+     "end": 9.36,
+     "text": "long"
+    },
+    {
+     "start": 9.44,
+     "end": 9.68,
+     "text": "enough"
+    },
+    {
+     "start": 9.76,
+     "end": 9.84,
+     "text": "for"
+    },
+    {
+     "start": 9.88,
+     "end": 9.92,
+     "text": "you"
+    },
+    {
+     "start": 10.04,
+     "end": 10.16,
+     "text": "to"
+    },
+    {
+     "start": 10.24,
+     "end": 10.4,
+     "text": "feel"
+    },
+    {
+     "start": 10.48,
+     "end": 11.467,
+     "text": "anything."
+    },
+    {
+     "start": 11.493,
+     "end": 11.52,
+     "text": "The"
+    },
+    {
+     "start": 11.72,
+     "end": 11.92,
+     "text": "Houston"
+    },
+    {
+     "start": 12.04,
+     "end": 12.48,
+     "text": "Chronicle"
+    },
+    {
+     "start": 12.6,
+     "end": 12.72,
+     "text": "called"
+    },
+    {
+     "start": 12.8,
+     "end": 12.88,
+     "text": "it"
+    },
+    {
+     "start": 12.96,
+     "end": 13.12,
+     "text": "an"
+    },
+    {
+     "start": 13.2,
+     "end": 13.76,
+     "text": "alternately"
+    },
+    {
+     "start": 13.84,
+     "end": 14.56,
+     "text": "entertaining"
+    },
+    {
+     "start": 14.64,
+     "end": 14.88,
+     "text": "and"
+    },
+    {
+     "start": 14.92,
+     "end": 15.52,
+     "text": "frustrating"
+    },
+    {
+     "start": 15.82,
+     "end": 16.42,
+     "text": "experience."
+    }
+   ]
+  },
+  {
+   "start": 310.78,
+   "duration": 25.3,
+   "voice": "series/avengers-doomsday-review/voice/tight/4a8618a0afb9.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Then"
+    },
+    {
+     "start": 0.32,
+     "end": 0.56,
+     "text": "there's"
+    },
+    {
+     "start": 0.64,
+     "end": 0.72,
+     "text": "the"
+    },
+    {
+     "start": 0.84,
+     "end": 1.96,
+     "text": "homework."
+    },
+    {
+     "start": 2,
+     "end": 2.56,
+     "text": "Nerdist's"
+    },
+    {
+     "start": 2.64,
+     "end": 2.88,
+     "text": "full"
+    },
+    {
+     "start": 3,
+     "end": 3.12,
+     "text": "watch"
+    },
+    {
+     "start": 3.2,
+     "end": 3.44,
+     "text": "list"
+    },
+    {
+     "start": 3.52,
+     "end": 3.76,
+     "text": "is"
+    },
+    {
+     "start": 3.84,
+     "end": 4.32,
+     "text": "fourteen"
+    },
+    {
+     "start": 4.52,
+     "end": 4.72,
+     "text": "movies"
+    },
+    {
+     "start": 4.8,
+     "end": 5.04,
+     "text": "and"
+    },
+    {
+     "start": 5.16,
+     "end": 5.28,
+     "text": "two"
+    },
+    {
+     "start": 5.36,
+     "end": 6.32,
+     "text": "shows."
+    },
+    {
+     "start": 6.36,
+     "end": 6.4,
+     "text": "You"
+    },
+    {
+     "start": 6.52,
+     "end": 6.64,
+     "text": "need"
+    },
+    {
+     "start": 6.72,
+     "end": 7.04,
+     "text": "Loki"
+    },
+    {
+     "start": 7.08,
+     "end": 7.12,
+     "text": "for"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "the"
+    },
+    {
+     "start": 7.4,
+     "end": 8.28,
+     "text": "multiverse,"
+    },
+    {
+     "start": 8.32,
+     "end": 8.72,
+     "text": "Deadpool"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "and"
+    },
+    {
+     "start": 8.92,
+     "end": 9.36,
+     "text": "Wolverine"
+    },
+    {
+     "start": 9.44,
+     "end": 9.52,
+     "text": "for"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "the"
+    },
+    {
+     "start": 9.8,
+     "end": 9.92,
+     "text": "Fox"
+    },
+    {
+     "start": 10,
+     "end": 10.84,
+     "text": "heroes,"
+    },
+    {
+     "start": 10.88,
+     "end": 11.12,
+     "text": "First"
+    },
+    {
+     "start": 11.2,
+     "end": 11.44,
+     "text": "Steps"
+    },
+    {
+     "start": 11.52,
+     "end": 11.6,
+     "text": "for"
+    },
+    {
+     "start": 11.68,
+     "end": 12.293,
+     "text": "Doom,"
+    },
+    {
+     "start": 12.347,
+     "end": 12.4,
+     "text": "and"
+    },
+    {
+     "start": 12.48,
+     "end": 13.04,
+     "text": "Thunderbolts"
+    },
+    {
+     "start": 13.12,
+     "end": 13.2,
+     "text": "for"
+    },
+    {
+     "start": 13.28,
+     "end": 13.36,
+     "text": "the"
+    },
+    {
+     "start": 13.44,
+     "end": 13.52,
+     "text": "New"
+    },
+    {
+     "start": 13.6,
+     "end": 14.76,
+     "text": "Avengers."
+    },
+    {
+     "start": 14.8,
+     "end": 14.96,
+     "text": "Joe"
+    },
+    {
+     "start": 15.04,
+     "end": 15.36,
+     "text": "Russo"
+    },
+    {
+     "start": 15.44,
+     "end": 16,
+     "text": "reportedly"
+    },
+    {
+     "start": 16.08,
+     "end": 16.32,
+     "text": "said"
+    },
+    {
+     "start": 16.4,
+     "end": 16.56,
+     "text": "you"
+    },
+    {
+     "start": 16.64,
+     "end": 16.88,
+     "text": "only"
+    },
+    {
+     "start": 16.96,
+     "end": 17.2,
+     "text": "really"
+    },
+    {
+     "start": 17.28,
+     "end": 17.52,
+     "text": "need"
+    },
+    {
+     "start": 17.6,
+     "end": 18.2,
+     "text": "two,"
+    },
+    {
+     "start": 18.24,
+     "end": 18.72,
+     "text": "Loki"
+    },
+    {
+     "start": 18.8,
+     "end": 18.88,
+     "text": "and"
+    },
+    {
+     "start": 18.96,
+     "end": 20.04,
+     "text": "Endgame."
+    },
+    {
+     "start": 20.08,
+     "end": 20.36,
+     "text": "Sorry,"
+    },
+    {
+     "start": 20.4,
+     "end": 21.013,
+     "text": "Joe."
+    },
+    {
+     "start": 21.067,
+     "end": 21.28,
+     "text": "That's"
+    },
+    {
+     "start": 21.4,
+     "end": 21.52,
+     "text": "more"
+    },
+    {
+     "start": 21.6,
+     "end": 21.92,
+     "text": "homework"
+    },
+    {
+     "start": 22,
+     "end": 22.16,
+     "text": "than"
+    },
+    {
+     "start": 22.4,
+     "end": 22.64,
+     "text": "Infinity"
+    },
+    {
+     "start": 22.72,
+     "end": 22.96,
+     "text": "War"
+    },
+    {
+     "start": 23.04,
+     "end": 23.12,
+     "text": "or"
+    },
+    {
+     "start": 23.2,
+     "end": 23.68,
+     "text": "Endgame"
+    },
+    {
+     "start": 23.76,
+     "end": 24,
+     "text": "ever"
+    },
+    {
+     "start": 24.08,
+     "end": 24.32,
+     "text": "asked"
+    },
+    {
+     "start": 24.4,
+     "end": 25.12,
+     "text": "for."
+    }
+   ]
+  },
+  {
+   "start": 336.08,
+   "duration": 20.919999999999998,
+   "voice": "series/avengers-doomsday-review/voice/tight/14cc5a32c25e.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "Comic"
+    },
+    {
+     "start": 0.32,
+     "end": 0.64,
+     "text": "fans"
+    },
+    {
+     "start": 0.72,
+     "end": 0.8,
+     "text": "have"
+    },
+    {
+     "start": 0.92,
+     "end": 1.04,
+     "text": "their"
+    },
+    {
+     "start": 1.12,
+     "end": 1.28,
+     "text": "own"
+    },
+    {
+     "start": 1.36,
+     "end": 2.44,
+     "text": "complaint."
+    },
+    {
+     "start": 2.48,
+     "end": 2.72,
+     "text": "Doom"
+    },
+    {
+     "start": 2.8,
+     "end": 3.04,
+     "text": "first"
+    },
+    {
+     "start": 3.12,
+     "end": 3.44,
+     "text": "appeared"
+    },
+    {
+     "start": 3.52,
+     "end": 3.6,
+     "text": "in"
+    },
+    {
+     "start": 3.68,
+     "end": 4.24,
+     "text": "Fantastic"
+    },
+    {
+     "start": 4.32,
+     "end": 4.4,
+     "text": "Four"
+    },
+    {
+     "start": 4.48,
+     "end": 4.72,
+     "text": "number"
+    },
+    {
+     "start": 4.8,
+     "end": 5.253,
+     "text": "five,"
+    },
+    {
+     "start": 5.307,
+     "end": 5.36,
+     "text": "in"
+    },
+    {
+     "start": 5.44,
+     "end": 5.84,
+     "text": "nineteen"
+    },
+    {
+     "start": 5.96,
+     "end": 6.24,
+     "text": "sixty"
+    },
+    {
+     "start": 6.56,
+     "end": 6.96,
+     "text": "two,"
+    },
+    {
+     "start": 7.04,
+     "end": 7.12,
+     "text": "and"
+    },
+    {
+     "start": 7.2,
+     "end": 7.28,
+     "text": "two"
+    },
+    {
+     "start": 7.4,
+     "end": 7.52,
+     "text": "years"
+    },
+    {
+     "start": 7.8,
+     "end": 8.08,
+     "text": "later"
+    },
+    {
+     "start": 8.24,
+     "end": 8.4,
+     "text": "Marvel"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "gave"
+    },
+    {
+     "start": 8.64,
+     "end": 8.72,
+     "text": "him"
+    },
+    {
+     "start": 8.8,
+     "end": 8.88,
+     "text": "an"
+    },
+    {
+     "start": 9.36,
+     "end": 9.867,
+     "text": "origin."
+    },
+    {
+     "start": 9.893,
+     "end": 9.92,
+     "text": "And"
+    },
+    {
+     "start": 10,
+     "end": 10.2,
+     "text": "it's"
+    },
+    {
+     "start": 10.32,
+     "end": 10.427,
+     "text": "a"
+    },
+    {
+     "start": 10.533,
+     "end": 10.64,
+     "text": "really"
+    },
+    {
+     "start": 10.72,
+     "end": 10.88,
+     "text": "good"
+    },
+    {
+     "start": 10.96,
+     "end": 11.64,
+     "text": "one."
+    },
+    {
+     "start": 11.68,
+     "end": 12,
+     "text": "Victor"
+    },
+    {
+     "start": 12.08,
+     "end": 12.32,
+     "text": "meets"
+    },
+    {
+     "start": 12.36,
+     "end": 12.56,
+     "text": "Reed"
+    },
+    {
+     "start": 12.64,
+     "end": 12.72,
+     "text": "at"
+    },
+    {
+     "start": 13.08,
+     "end": 13.493,
+     "text": "college."
+    },
+    {
+     "start": 13.547,
+     "end": 13.6,
+     "text": "He"
+    },
+    {
+     "start": 13.68,
+     "end": 13.8,
+     "text": "builds"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "a"
+    },
+    {
+     "start": 14.12,
+     "end": 14.32,
+     "text": "machine"
+    },
+    {
+     "start": 14.4,
+     "end": 14.48,
+     "text": "to"
+    },
+    {
+     "start": 14.56,
+     "end": 14.64,
+     "text": "reach"
+    },
+    {
+     "start": 14.72,
+     "end": 14.88,
+     "text": "his"
+    },
+    {
+     "start": 15,
+     "end": 15.28,
+     "text": "mother's"
+    },
+    {
+     "start": 15.32,
+     "end": 15.52,
+     "text": "soul"
+    },
+    {
+     "start": 15.6,
+     "end": 15.76,
+     "text": "in"
+    },
+    {
+     "start": 16.12,
+     "end": 16.52,
+     "text": "hell."
+    },
+    {
+     "start": 16.56,
+     "end": 16.6,
+     "text": "It"
+    },
+    {
+     "start": 16.64,
+     "end": 17.28,
+     "text": "explodes"
+    },
+    {
+     "start": 17.36,
+     "end": 17.52,
+     "text": "and"
+    },
+    {
+     "start": 17.6,
+     "end": 17.84,
+     "text": "scars"
+    },
+    {
+     "start": 17.92,
+     "end": 18.08,
+     "text": "his"
+    },
+    {
+     "start": 18.16,
+     "end": 18.76,
+     "text": "face,"
+    },
+    {
+     "start": 18.8,
+     "end": 18.96,
+     "text": "and"
+    },
+    {
+     "start": 19.08,
+     "end": 19.44,
+     "text": "monks"
+    },
+    {
+     "start": 19.56,
+     "end": 19.68,
+     "text": "forge"
+    },
+    {
+     "start": 19.8,
+     "end": 19.92,
+     "text": "his"
+    },
+    {
+     "start": 20.220000000000002,
+     "end": 20.74,
+     "text": "mask."
+    }
+   ]
+  },
+  {
+   "start": 357,
+   "duration": 6.199999999999999
+  },
+  {
+   "start": 363.2,
+   "duration": 10.58,
+   "voice": "series/avengers-doomsday-review/voice/tight/1e7fee6a2021.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "The"
+    },
+    {
+     "start": 0.24,
+     "end": 0.48,
+     "text": "film"
+    },
+    {
+     "start": 0.56,
+     "end": 0.96,
+     "text": "skips"
+    },
+    {
+     "start": 1.04,
+     "end": 1.52,
+     "text": "almost"
+    },
+    {
+     "start": 1.68,
+     "end": 1.76,
+     "text": "all"
+    },
+    {
+     "start": 1.84,
+     "end": 1.92,
+     "text": "of"
+    },
+    {
+     "start": 2.04,
+     "end": 2.64,
+     "text": "it."
+    },
+    {
+     "start": 2.72,
+     "end": 3.387,
+     "text": "Here,"
+    },
+    {
+     "start": 3.413,
+     "end": 3.6,
+     "text": "Doom"
+    },
+    {
+     "start": 3.68,
+     "end": 3.92,
+     "text": "lost"
+    },
+    {
+     "start": 4,
+     "end": 4.08,
+     "text": "a"
+    },
+    {
+     "start": 4.24,
+     "end": 4.4,
+     "text": "wife"
+    },
+    {
+     "start": 4.48,
+     "end": 4.56,
+     "text": "and"
+    },
+    {
+     "start": 4.64,
+     "end": 4.72,
+     "text": "a"
+    },
+    {
+     "start": 4.8,
+     "end": 5.307,
+     "text": "son,"
+    },
+    {
+     "start": 5.333,
+     "end": 5.36,
+     "text": "and"
+    },
+    {
+     "start": 5.44,
+     "end": 5.52,
+     "text": "he"
+    },
+    {
+     "start": 5.6,
+     "end": 5.92,
+     "text": "blames"
+    },
+    {
+     "start": 6,
+     "end": 6.92,
+     "text": "Steve."
+    },
+    {
+     "start": 6.96,
+     "end": 7.04,
+     "text": "It"
+    },
+    {
+     "start": 7.12,
+     "end": 7.28,
+     "text": "works"
+    },
+    {
+     "start": 7.36,
+     "end": 7.44,
+     "text": "for"
+    },
+    {
+     "start": 7.52,
+     "end": 7.6,
+     "text": "the"
+    },
+    {
+     "start": 7.92,
+     "end": 8.28,
+     "text": "plot."
+    },
+    {
+     "start": 8.32,
+     "end": 8.4,
+     "text": "But"
+    },
+    {
+     "start": 8.48,
+     "end": 8.56,
+     "text": "it"
+    },
+    {
+     "start": 8.64,
+     "end": 8.96,
+     "text": "isn't"
+    },
+    {
+     "start": 9.04,
+     "end": 9.44,
+     "text": "Doom's"
+    },
+    {
+     "start": 9.52,
+     "end": 10.4,
+     "text": "story."
+    }
+   ]
+  },
+  {
+   "start": 373.78,
+   "duration": 6.16,
+   "voice": "series/avengers-doomsday-review/voice/tight/461cb6647d79.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.2,
+     "end": 0.24,
+     "text": "the"
+    },
+    {
+     "start": 0.56,
+     "end": 1.36,
+     "text": "effects."
+    },
+    {
+     "start": 1.44,
+     "end": 1.52,
+     "text": "For"
+    },
+    {
+     "start": 1.56,
+     "end": 1.6,
+     "text": "a"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "film"
+    },
+    {
+     "start": 2,
+     "end": 2.24,
+     "text": "this"
+    },
+    {
+     "start": 2.32,
+     "end": 2.88,
+     "text": "big,"
+    },
+    {
+     "start": 2.96,
+     "end": 3.04,
+     "text": "a"
+    },
+    {
+     "start": 3.12,
+     "end": 3.2,
+     "text": "lot"
+    },
+    {
+     "start": 3.24,
+     "end": 3.28,
+     "text": "of"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "text": "it"
+    },
+    {
+     "start": 3.52,
+     "end": 3.68,
+     "text": "looks"
+    },
+    {
+     "start": 3.76,
+     "end": 3.84,
+     "text": "like"
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "it"
+    },
+    {
+     "start": 4.08,
+     "end": 4.16,
+     "text": "was"
+    },
+    {
+     "start": 4.24,
+     "end": 4.48,
+     "text": "finished"
+    },
+    {
+     "start": 4.56,
+     "end": 4.64,
+     "text": "in"
+    },
+    {
+     "start": 4.68,
+     "end": 4.72,
+     "text": "a"
+    },
+    {
+     "start": 4.8,
+     "end": 5.76,
+     "text": "hurry."
+    }
+   ]
+  },
+  {
+   "start": 379.94,
+   "duration": 7.779999999999999,
+   "voice": "series/avengers-doomsday-review/voice/tight/af8b27554c35.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.24,
+     "text": "So"
+    },
+    {
+     "start": 0.28,
+     "end": 0.4,
+     "text": "why"
+    },
+    {
+     "start": 0.48,
+     "end": 0.64,
+     "text": "do"
+    },
+    {
+     "start": 0.667,
+     "end": 1.04,
+     "text": "critics"
+    },
+    {
+     "start": 1.093,
+     "end": 1.24,
+     "text": "and"
+    },
+    {
+     "start": 1.28,
+     "end": 1.64,
+     "text": "fans"
+    },
+    {
+     "start": 1.68,
+     "end": 1.92,
+     "text": "see"
+    },
+    {
+     "start": 2,
+     "end": 2.24,
+     "text": "such"
+    },
+    {
+     "start": 2.32,
+     "end": 2.72,
+     "text": "different"
+    },
+    {
+     "start": 2.8,
+     "end": 3.64,
+     "text": "films?"
+    },
+    {
+     "start": 3.68,
+     "end": 3.72,
+     "text": "The"
+    },
+    {
+     "start": 3.76,
+     "end": 4.08,
+     "text": "Daily"
+    },
+    {
+     "start": 4.12,
+     "end": 4.52,
+     "text": "Beast's"
+    },
+    {
+     "start": 4.56,
+     "end": 4.8,
+     "text": "Nick"
+    },
+    {
+     "start": 4.84,
+     "end": 5.28,
+     "text": "Schager"
+    },
+    {
+     "start": 5.36,
+     "end": 5.48,
+     "text": "put"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "text": "the"
+    },
+    {
+     "start": 5.7,
+     "end": 6.04,
+     "text": "critics'"
+    },
+    {
+     "start": 6.08,
+     "end": 6.4,
+     "text": "case"
+    },
+    {
+     "start": 6.48,
+     "end": 6.64,
+     "text": "in"
+    },
+    {
+     "start": 6.72,
+     "end": 6.88,
+     "text": "one"
+    },
+    {
+     "start": 6.96,
+     "end": 7.6,
+     "text": "line."
+    }
+   ]
+  },
+  {
+   "start": 387.71999999999997,
+   "duration": 16.18,
+   "voice": "series/avengers-doomsday-review/voice/tight/bbd5b4c436de.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.28,
+     "text": "But"
+    },
+    {
+     "start": 0.3,
+     "end": 0.64,
+     "text": "critics"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "don't"
+    },
+    {
+     "start": 0.96,
+     "end": 1.12,
+     "text": "even"
+    },
+    {
+     "start": 1.2,
+     "end": 1.44,
+     "text": "agree"
+    },
+    {
+     "start": 1.52,
+     "end": 1.6,
+     "text": "with"
+    },
+    {
+     "start": 1.68,
+     "end": 1.8,
+     "text": "each"
+    },
+    {
+     "start": 1.84,
+     "end": 2.6,
+     "text": "other."
+    },
+    {
+     "start": 2.64,
+     "end": 2.68,
+     "text": "The"
+    },
+    {
+     "start": 2.72,
+     "end": 3.4,
+     "text": "Associated"
+    },
+    {
+     "start": 3.44,
+     "end": 3.92,
+     "text": "Press's"
+    },
+    {
+     "start": 3.96,
+     "end": 4.2,
+     "text": "Mark"
+    },
+    {
+     "start": 4.24,
+     "end": 4.72,
+     "text": "Kennedy"
+    },
+    {
+     "start": 4.8,
+     "end": 5,
+     "text": "called"
+    },
+    {
+     "start": 5.04,
+     "end": 5.36,
+     "text": "the"
+    },
+    {
+     "start": 5.4,
+     "end": 6,
+     "text": "world-building"
+    },
+    {
+     "start": 6.08,
+     "end": 6.267,
+     "text": "and"
+    },
+    {
+     "start": 6.293,
+     "end": 6.88,
+     "text": "pacing"
+    },
+    {
+     "start": 6.96,
+     "end": 8.04,
+     "text": "incredible."
+    },
+    {
+     "start": 8.08,
+     "end": 8.16,
+     "text": "The"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "same"
+    },
+    {
+     "start": 8.52,
+     "end": 8.907,
+     "text": "pacing"
+    },
+    {
+     "start": 8.933,
+     "end": 9.147,
+     "text": "that"
+    },
+    {
+     "start": 9.173,
+     "end": 9.4,
+     "text": "felt"
+    },
+    {
+     "start": 9.44,
+     "end": 9.76,
+     "text": "too"
+    },
+    {
+     "start": 9.84,
+     "end": 10.053,
+     "text": "fast"
+    },
+    {
+     "start": 10.08,
+     "end": 10.213,
+     "text": "to"
+    },
+    {
+     "start": 10.24,
+     "end": 10.92,
+     "text": "me."
+    },
+    {
+     "start": 10.96,
+     "end": 11.04,
+     "text": "In"
+    },
+    {
+     "start": 11.08,
+     "end": 11.12,
+     "text": "the"
+    },
+    {
+     "start": 11.2,
+     "end": 11.36,
+     "text": "same"
+    },
+    {
+     "start": 11.44,
+     "end": 11.88,
+     "text": "review,"
+    },
+    {
+     "start": 11.92,
+     "end": 12.04,
+     "text": "he"
+    },
+    {
+     "start": 12.08,
+     "end": 12.347,
+     "text": "called"
+    },
+    {
+     "start": 12.373,
+     "end": 12.64,
+     "text": "Channing"
+    },
+    {
+     "start": 12.68,
+     "end": 13.173,
+     "text": "Tatum's"
+    },
+    {
+     "start": 13.2,
+     "end": 14.16,
+     "text": "Cajun-accented"
+    },
+    {
+     "start": 14.24,
+     "end": 14.84,
+     "text": "Gambit"
+    },
+    {
+     "start": 14.88,
+     "end": 16,
+     "text": "horrible."
+    }
+   ]
+  },
+  {
+   "start": 403.9,
+   "duration": 15.78,
+   "voice": "series/avengers-doomsday-review/voice/tight/81fbe88bc9e5.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.48,
+     "text": "Newsday"
+    },
+    {
+     "start": 0.56,
+     "end": 0.72,
+     "text": "called"
+    },
+    {
+     "start": 0.8,
+     "end": 0.96,
+     "text": "it"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "a"
+    },
+    {
+     "start": 1.2,
+     "end": 1.76,
+     "text": "guaranteed"
+    },
+    {
+     "start": 1.84,
+     "end": 2.92,
+     "text": "crowd-pleaser,"
+    },
+    {
+     "start": 2.96,
+     "end": 3.12,
+     "text": "even"
+    },
+    {
+     "start": 3.16,
+     "end": 3.2,
+     "text": "if"
+    },
+    {
+     "start": 3.28,
+     "end": 3.52,
+     "text": "only"
+    },
+    {
+     "start": 3.64,
+     "end": 4.773,
+     "text": "mathematically."
+    },
+    {
+     "start": 4.827,
+     "end": 4.88,
+     "text": "And"
+    },
+    {
+     "start": 4.96,
+     "end": 5.84,
+     "text": "ComicBookMovie's"
+    },
+    {
+     "start": 5.96,
+     "end": 6.08,
+     "text": "Mark"
+    },
+    {
+     "start": 6.16,
+     "end": 6.64,
+     "text": "Cassidy"
+    },
+    {
+     "start": 6.72,
+     "end": 7.04,
+     "text": "said"
+    },
+    {
+     "start": 7.12,
+     "end": 7.28,
+     "text": "it"
+    },
+    {
+     "start": 7.36,
+     "end": 7.6,
+     "text": "isn't"
+    },
+    {
+     "start": 7.64,
+     "end": 7.68,
+     "text": "on"
+    },
+    {
+     "start": 7.76,
+     "end": 7.92,
+     "text": "the"
+    },
+    {
+     "start": 8.04,
+     "end": 8.16,
+     "text": "same"
+    },
+    {
+     "start": 8.24,
+     "end": 8.48,
+     "text": "level"
+    },
+    {
+     "start": 8.56,
+     "end": 8.64,
+     "text": "as"
+    },
+    {
+     "start": 8.72,
+     "end": 9.2,
+     "text": "Infinity"
+    },
+    {
+     "start": 9.28,
+     "end": 9.52,
+     "text": "War"
+    },
+    {
+     "start": 9.6,
+     "end": 9.68,
+     "text": "or"
+    },
+    {
+     "start": 9.76,
+     "end": 10.667,
+     "text": "Endgame,"
+    },
+    {
+     "start": 10.693,
+     "end": 10.72,
+     "text": "but"
+    },
+    {
+     "start": 10.8,
+     "end": 10.88,
+     "text": "he"
+    },
+    {
+     "start": 11.04,
+     "end": 11.2,
+     "text": "still"
+    },
+    {
+     "start": 11.28,
+     "end": 11.6,
+     "text": "enjoyed"
+    },
+    {
+     "start": 11.68,
+     "end": 11.76,
+     "text": "the"
+    },
+    {
+     "start": 11.84,
+     "end": 11.92,
+     "text": "hell"
+    },
+    {
+     "start": 12,
+     "end": 12.08,
+     "text": "out"
+    },
+    {
+     "start": 12.16,
+     "end": 12.24,
+     "text": "of"
+    },
+    {
+     "start": 12.32,
+     "end": 13.013,
+     "text": "it."
+    },
+    {
+     "start": 13.067,
+     "end": 13.2,
+     "text": "That's"
+    },
+    {
+     "start": 13.28,
+     "end": 13.36,
+     "text": "the"
+    },
+    {
+     "start": 13.48,
+     "end": 13.6,
+     "text": "fan"
+    },
+    {
+     "start": 13.84,
+     "end": 14.08,
+     "text": "reaction"
+    },
+    {
+     "start": 14.16,
+     "end": 14.4,
+     "text": "in"
+    },
+    {
+     "start": 14.48,
+     "end": 14.64,
+     "text": "one"
+    },
+    {
+     "start": 14.72,
+     "end": 15.6,
+     "text": "sentence."
+    }
+   ]
+  },
+  {
+   "start": 419.67999999999995,
+   "duration": 12.8,
+   "voice": "series/avengers-doomsday-review/voice/tight/06a2607b232d.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.16,
+     "text": "And"
+    },
+    {
+     "start": 0.24,
+     "end": 0.64,
+     "text": "fans"
+    },
+    {
+     "start": 0.72,
+     "end": 1,
+     "text": "didn't"
+    },
+    {
+     "start": 1.04,
+     "end": 1.28,
+     "text": "wait"
+    },
+    {
+     "start": 1.3,
+     "end": 1.4,
+     "text": "for"
+    },
+    {
+     "start": 1.44,
+     "end": 2.453,
+     "text": "reviews."
+    },
+    {
+     "start": 2.507,
+     "end": 2.72,
+     "text": "Before"
+    },
+    {
+     "start": 2.76,
+     "end": 3.408,
+     "text": "release,"
+    },
+    {
+     "start": 3.424,
+     "end": 3.44,
+     "text": "a"
+    },
+    {
+     "start": 3.52,
+     "end": 3.84,
+     "text": "Morgan"
+    },
+    {
+     "start": 3.92,
+     "end": 4.32,
+     "text": "Stanley"
+    },
+    {
+     "start": 4.4,
+     "end": 4.88,
+     "text": "analyst"
+    },
+    {
+     "start": 4.96,
+     "end": 5.24,
+     "text": "wrote"
+    },
+    {
+     "start": 5.28,
+     "end": 5.547,
+     "text": "that"
+    },
+    {
+     "start": 5.573,
+     "end": 6.04,
+     "text": "pent-up"
+    },
+    {
+     "start": 6.08,
+     "end": 6.28,
+     "text": "fan"
+    },
+    {
+     "start": 6.32,
+     "end": 6.72,
+     "text": "demand"
+    },
+    {
+     "start": 6.773,
+     "end": 6.96,
+     "text": "would"
+    },
+    {
+     "start": 7,
+     "end": 7.48,
+     "text": "likely"
+    },
+    {
+     "start": 7.52,
+     "end": 8.16,
+     "text": "override"
+    },
+    {
+     "start": 8.2,
+     "end": 8.56,
+     "text": "softer"
+    },
+    {
+     "start": 8.6,
+     "end": 9.72,
+     "text": "reviews."
+    },
+    {
+     "start": 9.76,
+     "end": 10,
+     "text": "The"
+    },
+    {
+     "start": 10.08,
+     "end": 10.3,
+     "text": "record"
+    },
+    {
+     "start": 10.31,
+     "end": 10.86,
+     "text": "previews"
+    },
+    {
+     "start": 10.88,
+     "end": 11.173,
+     "text": "proved"
+    },
+    {
+     "start": 11.2,
+     "end": 11.42,
+     "text": "that"
+    },
+    {
+     "start": 11.44,
+     "end": 12.4,
+     "text": "right."
+    }
+   ]
+  },
+  {
+   "start": 432.47999999999996,
+   "duration": 18.58,
+   "voice": "series/avengers-doomsday-review/voice/tight/f8f446da3bf4.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.64,
+     "text": "So,"
+    },
+    {
+     "start": 0.72,
+     "end": 0.88,
+     "text": "my"
+    },
+    {
+     "start": 0.96,
+     "end": 1.76,
+     "text": "score:"
+    },
+    {
+     "start": 1.84,
+     "end": 2,
+     "text": "seven"
+    },
+    {
+     "start": 2.08,
+     "end": 2.16,
+     "text": "and"
+    },
+    {
+     "start": 2.24,
+     "end": 2.32,
+     "text": "a"
+    },
+    {
+     "start": 2.44,
+     "end": 2.56,
+     "text": "half"
+    },
+    {
+     "start": 2.64,
+     "end": 2.72,
+     "text": "out"
+    },
+    {
+     "start": 2.8,
+     "end": 2.96,
+     "text": "of"
+    },
+    {
+     "start": 3.12,
+     "end": 3.84,
+     "text": "ten."
+    },
+    {
+     "start": 3.92,
+     "end": 4,
+     "text": "The"
+    },
+    {
+     "start": 4.08,
+     "end": 4.48,
+     "text": "critics"
+    },
+    {
+     "start": 4.56,
+     "end": 5.52,
+     "text": "over-exaggerated"
+    },
+    {
+     "start": 5.56,
+     "end": 5.6,
+     "text": "the"
+    },
+    {
+     "start": 5.68,
+     "end": 6.68,
+     "text": "problems."
+    },
+    {
+     "start": 6.72,
+     "end": 6.8,
+     "text": "The"
+    },
+    {
+     "start": 6.96,
+     "end": 7.2,
+     "text": "visuals"
+    },
+    {
+     "start": 7.28,
+     "end": 7.36,
+     "text": "are"
+    },
+    {
+     "start": 7.44,
+     "end": 8.08,
+     "text": "decent,"
+    },
+    {
+     "start": 8.16,
+     "end": 8.24,
+     "text": "but"
+    },
+    {
+     "start": 8.32,
+     "end": 8.48,
+     "text": "they"
+    },
+    {
+     "start": 8.56,
+     "end": 8.64,
+     "text": "show"
+    },
+    {
+     "start": 8.8,
+     "end": 8.84,
+     "text": "a"
+    },
+    {
+     "start": 8.88,
+     "end": 9.12,
+     "text": "rushed"
+    },
+    {
+     "start": 9.2,
+     "end": 10.08,
+     "text": "production,"
+    },
+    {
+     "start": 10.16,
+     "end": 10.24,
+     "text": "and"
+    },
+    {
+     "start": 10.32,
+     "end": 10.48,
+     "text": "too"
+    },
+    {
+     "start": 10.6,
+     "end": 10.72,
+     "text": "much"
+    },
+    {
+     "start": 10.8,
+     "end": 11.28,
+     "text": "CGI"
+    },
+    {
+     "start": 11.36,
+     "end": 11.6,
+     "text": "instead"
+    },
+    {
+     "start": 11.68,
+     "end": 11.76,
+     "text": "of"
+    },
+    {
+     "start": 11.84,
+     "end": 12.24,
+     "text": "practical"
+    },
+    {
+     "start": 12.32,
+     "end": 13.24,
+     "text": "sets."
+    },
+    {
+     "start": 13.28,
+     "end": 13.52,
+     "text": "It's"
+    },
+    {
+     "start": 13.64,
+     "end": 13.76,
+     "text": "better"
+    },
+    {
+     "start": 13.84,
+     "end": 13.92,
+     "text": "than"
+    },
+    {
+     "start": 14,
+     "end": 14.08,
+     "text": "Age"
+    },
+    {
+     "start": 14.12,
+     "end": 14.16,
+     "text": "of"
+    },
+    {
+     "start": 14.24,
+     "end": 14.6,
+     "text": "Ultron,"
+    },
+    {
+     "start": 14.64,
+     "end": 14.72,
+     "text": "at"
+    },
+    {
+     "start": 14.8,
+     "end": 15.44,
+     "text": "least,"
+    },
+    {
+     "start": 15.52,
+     "end": 15.6,
+     "text": "and"
+    },
+    {
+     "start": 15.68,
+     "end": 16,
+     "text": "critics"
+    },
+    {
+     "start": 16.04,
+     "end": 16.24,
+     "text": "gave"
+    },
+    {
+     "start": 16.32,
+     "end": 16.48,
+     "text": "that"
+    },
+    {
+     "start": 16.6,
+     "end": 16.72,
+     "text": "one"
+    },
+    {
+     "start": 16.8,
+     "end": 17.08,
+     "text": "seventy"
+    },
+    {
+     "start": 17.12,
+     "end": 17.36,
+     "text": "five"
+    },
+    {
+     "start": 17.44,
+     "end": 18.4,
+     "text": "percent."
+    }
+   ]
+  },
+  {
+   "start": 451.05999999999995,
+   "duration": 6.66,
+   "voice": "series/avengers-doomsday-review/voice/tight/9aed5592b596.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Secret"
+    },
+    {
+     "start": 0.56,
+     "end": 0.8,
+     "text": "Wars"
+    },
+    {
+     "start": 0.88,
+     "end": 0.96,
+     "text": "is"
+    },
+    {
+     "start": 1.04,
+     "end": 1.12,
+     "text": "a"
+    },
+    {
+     "start": 1.2,
+     "end": 1.36,
+     "text": "year"
+    },
+    {
+     "start": 1.44,
+     "end": 2.16,
+     "text": "away."
+    },
+    {
+     "start": 2.2,
+     "end": 2.32,
+     "text": "I'm"
+    },
+    {
+     "start": 2.48,
+     "end": 2.64,
+     "text": "looking"
+    },
+    {
+     "start": 2.8,
+     "end": 2.96,
+     "text": "forward"
+    },
+    {
+     "start": 3.04,
+     "end": 3.12,
+     "text": "to"
+    },
+    {
+     "start": 3.2,
+     "end": 3.52,
+     "text": "it,"
+    },
+    {
+     "start": 3.56,
+     "end": 3.6,
+     "text": "and"
+    },
+    {
+     "start": 3.68,
+     "end": 3.76,
+     "text": "I"
+    },
+    {
+     "start": 3.84,
+     "end": 4,
+     "text": "hope"
+    },
+    {
+     "start": 4.04,
+     "end": 4.08,
+     "text": "the"
+    },
+    {
+     "start": 4.16,
+     "end": 4.48,
+     "text": "makers"
+    },
+    {
+     "start": 4.6,
+     "end": 4.72,
+     "text": "stay"
+    },
+    {
+     "start": 4.8,
+     "end": 5.28,
+     "text": "focused"
+    },
+    {
+     "start": 5.36,
+     "end": 5.52,
+     "text": "and"
+    },
+    {
+     "start": 5.64,
+     "end": 5.76,
+     "text": "do"
+    },
+    {
+     "start": 5.92,
+     "end": 6.48,
+     "text": "better."
+    }
+   ]
+  },
+  {
+   "start": 457.71999999999997,
+   "duration": 7.9399999999999995,
+   "voice": "series/avengers-doomsday-review/voice/tight/9d1cc48acd66.mp3",
+   "words": [
+    {
+     "start": 0,
+     "end": 0.4,
+     "text": "Critics"
+    },
+    {
+     "start": 0.44,
+     "end": 0.56,
+     "text": "or"
+    },
+    {
+     "start": 0.64,
+     "end": 1.28,
+     "text": "fans,"
+    },
+    {
+     "start": 1.32,
+     "end": 1.573,
+     "text": "who's"
+    },
+    {
+     "start": 1.6,
+     "end": 2.4,
+     "text": "right?"
+    },
+    {
+     "start": 2.44,
+     "end": 2.56,
+     "text": "Tell"
+    },
+    {
+     "start": 2.6,
+     "end": 2.68,
+     "text": "us"
+    },
+    {
+     "start": 2.72,
+     "end": 2.773,
+     "text": "in"
+    },
+    {
+     "start": 2.8,
+     "end": 2.88,
+     "text": "the"
+    },
+    {
+     "start": 2.96,
+     "end": 3.4,
+     "text": "comments,"
+    },
+    {
+     "start": 3.44,
+     "end": 3.76,
+     "text": "fellow"
+    },
+    {
+     "start": 3.84,
+     "end": 4.8,
+     "text": "idiots."
+    },
+    {
+     "start": 4.88,
+     "end": 5.68,
+     "text": "Next,"
+    },
+    {
+     "start": 5.76,
+     "end": 6,
+     "text": "our"
+    },
+    {
+     "start": 6.08,
+     "end": 6.56,
+     "text": "Dune:"
+    },
+    {
+     "start": 6.6,
+     "end": 6.8,
+     "text": "Part"
+    },
+    {
+     "start": 6.88,
+     "end": 7.12,
+     "text": "Three"
+    },
+    {
+     "start": 7.16,
+     "end": 7.76,
+     "text": "review."
+    }
+   ]
+  },
+  {
+   "start": 465.65999999999997,
+   "duration": 22
+  }
+ ],
+ "total": 487.65999999999997
+}
