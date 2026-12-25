@@ -3,8 +3,8 @@
 
 /** A cut from the source film. Timecodes are HH:MM:SS.mmm in the source; at most 6 s each.
  * `source` overrides the episode's film file (double-bill episodes cut from two films).
- * `crop` is an ffmpeg crop (w:h:x:y) that removes bars baked into a trailer. `gamma` above 1 lifts a dark shot. */
-export type Clip = {from: string; to: string; line?: string; broll?: boolean; source?: string; crop?: string; gamma?: number};
+ * `crop` is an ffmpeg crop (w:h:x:y) that removes bars baked into a trailer. `gamma` above 1 lifts a dark shot. `flip` mirrors the picture. */
+export type Clip = {from: string; to: string; line?: string; broll?: boolean; source?: string; crop?: string; gamma?: number; flip?: boolean};
 
 export type Card =
   | {card: 'title' | 'next'}

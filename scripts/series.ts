@@ -8,6 +8,7 @@
 import {execFileSync, spawnSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {renderMedia, selectComposition} from '@remotion/renderer';
@@ -56,13 +57,13 @@ function clips() {
     if (length <= 0 || length > MAX_CLIP_SECONDS) throw new Error(`${id}: ${length.toFixed(2)} s; clips must be 0-${MAX_CLIP_SECONDS} s`);
     const out = assetDir('clips', `${id}.mp4`);
     // Recut when the timecodes change (a sidecar records the range each file was cut from).
-    const stamp = `${c.from}-${c.to}${c.broll ? ' broll' : ''}${c.source ? ` ${c.source}` : ''}${c.crop ? ` crop ${c.crop}` : ''}${c.gamma ? ` gamma ${c.gamma}` : ''}`;
+    const stamp = `${c.from}-${c.to}${c.broll ? ' broll' : ''}${c.source ? ` ${c.source}` : ''}${c.crop ? ` crop ${c.crop}` : ''}${c.gamma ? ` gamma ${c.gamma}` : ''}${c.flip ? ' flip' : ''}`;
     const sidecar = `${out}.range`;
     if (existsSync(out) && existsSync(sidecar) && readFileSync(sidecar, 'utf8') === stamp) continue;
     const src = c.source ?? e.source;
     // Dual-audio copies (Hindi default + English) must cut with the English track; take the first video stream only.
     const audio = c.broll ? ['-an'] : ['-map', `0:a:${englishAudio(src)}`, '-c:a', 'aac', '-b:a', '192k', '-ac', '2'];
-    execFileSync('ffmpeg', ['-v', 'error', '-ss', c.from, '-i', src, '-t', length.toFixed(3), '-map', '0:v:0', ...(c.crop || c.gamma ? ['-vf', [c.crop && `crop=${c.crop}`, c.gamma && `eq=gamma=${c.gamma}:saturation=1.06`].filter(Boolean).join(',')] : []), '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', '-pix_fmt', 'yuv420p', ...audio, '-movflags', '+faststart', '-y', out]);
+    execFileSync('ffmpeg', ['-v', 'error', '-ss', c.from, '-i', src, '-t', length.toFixed(3), '-map', '0:v:0', ...(c.crop || c.gamma || c.flip ? ['-vf', [c.crop && `crop=${c.crop}`, c.gamma && `eq=gamma=${c.gamma}:saturation=1.06`, c.flip && 'hflip'].filter(Boolean).join(',')] : []), '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', '-pix_fmt', 'yuv420p', ...audio, '-movflags', '+faststart', '-y', out]);
     writeFileSync(sidecar, stamp);
     console.log(`${id}.mp4  ${length.toFixed(2)} s${c.broll ? ' (muted b-roll)' : ''}`);
   }
@@ -236,7 +237,8 @@ async function render() {
   // Cues depend only on timing.json, so partial renders (the parts of a long episode) write them too.
   writeCues(timing);
   const output = outDir(beats ? `draft-beats${beats}.mp4` : draft ? 'draft.mp4' : 'episode.mp4');
-  const raw = output.replace(/\.mp4$/, '.raw.mp4');
+  // The intermediate file goes to the temp folder, so the project drive needs room only for the result.
+  const raw = path.join(tmpdir(), `${slug}-${path.basename(output, '.mp4')}.raw.mp4`);
   let last = -1;
   const started = Date.now();
   await renderMedia({serveUrl, composition, inputProps, codec: 'h264', audioCodec: 'aac', crf: draft ? 26 : 17, scale: draft ? 0.5 : 1, concurrency: renderConcurrency(), chromiumOptions: chromiumOptions(), frameRange, outputLocation: raw, overwrite: true, logLevel: 'error',
